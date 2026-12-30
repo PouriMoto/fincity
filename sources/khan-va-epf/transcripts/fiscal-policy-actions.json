@@ -1,0 +1,478 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/class-12-macroeconomics/x29cdf3f0a895464f:government-budget-and-the-economy/x29cdf3f0a895464f:fiscal-policy/v/fiscal-policy-actions",
+  "slug": "fiscal-policy-actions",
+  "title": "Fiscal policy actions",
+  "description": "Adam Smith and classical economists advocated for a minimal government role in the economy. The Great Depression challenged this view, leading John Maynard Keynes to propose that government intervention through spending could stimulate economic recovery, a theory first applied by President Franklin D. Roosevelt. Keynesian Theory suggests using fiscal policy—altering taxation and spending—to stabilize the economy's fluctuations, aiming to increase GDP by managing aggregate supply and demand, with supply-side policies targeting producers and demand-side policies targeting consumers.",
+  "segments": [
+    {
+      "timestamp": "0:01",
+      "text": "- [Instructor] In this video,\nwe're gonna talk about things"
+    },
+    {
+      "timestamp": "0:02",
+      "text": "that the government might try to do"
+    },
+    {
+      "timestamp": "0:05",
+      "text": "in order to help stimulate the economy."
+    },
+    {
+      "timestamp": "0:08",
+      "text": "And so when we're talking\nabout fiscal policy actions,"
+    },
+    {
+      "timestamp": "0:11",
+      "text": "we're thinking about the government."
+    },
+    {
+      "timestamp": "0:13",
+      "text": "So if we're talking about\nsetting interest rates"
+    },
+    {
+      "timestamp": "0:16",
+      "text": "or the money supply,\nthat's a central bank,"
+    },
+    {
+      "timestamp": "0:18",
+      "text": "that's monetary policy."
+    },
+    {
+      "timestamp": "0:19",
+      "text": "Well, if we're talking about\nwhether it's the government"
+    },
+    {
+      "timestamp": "0:21",
+      "text": "spending money and trying to\nput money into people's hands"
+    },
+    {
+      "timestamp": "0:25",
+      "text": "or change tax policy, that\nis fiscal policy actions."
+    },
+    {
+      "timestamp": "0:29",
+      "text": "Now, you might be wondering,"
+    },
+    {
+      "timestamp": "0:30",
+      "text": "who are these three characters\nthat I had an AI generate?"
+    },
+    {
+      "timestamp": "0:35",
+      "text": "Well, on the left here\nyou have Adam Smith,"
+    },
+    {
+      "timestamp": "0:37",
+      "text": "and let me do that in a\nmore respectable color."
+    },
+    {
+      "timestamp": "0:40",
+      "text": "So this is Adam Smith,"
+    },
+    {
+      "timestamp": "0:44",
+      "text": "who was an 18th century\nScottish economist,"
+    },
+    {
+      "timestamp": "0:48",
+      "text": "famous for writing \"The\nWealth of Nations\" in 1776."
+    },
+    {
+      "timestamp": "0:52",
+      "text": "Considered the father\nof classical economics,"
+    },
+    {
+      "timestamp": "0:56",
+      "text": "that a lot of what we\nbelieve about free markets"
+    },
+    {
+      "timestamp": "0:59",
+      "text": "and people, for the most part,"
+    },
+    {
+      "timestamp": "1:00",
+      "text": "acting in their own\nself-interest oftentimes"
+    },
+    {
+      "timestamp": "1:02",
+      "text": "being good for everyone and\nmarkets and market set pricing,"
+    },
+    {
+      "timestamp": "1:08",
+      "text": "actually determining how\nresources are allocated"
+    },
+    {
+      "timestamp": "1:11",
+      "text": "to be maybe the best way of doing it."
+    },
+    {
+      "timestamp": "1:13",
+      "text": "That all comes from Adam Smith."
+    },
+    {
+      "timestamp": "1:15",
+      "text": "Now Adam Smith, he talked\na lot about things like"
+    },
+    {
+      "timestamp": "1:17",
+      "text": "the invisible hand of the market,"
+    },
+    {
+      "timestamp": "1:19",
+      "text": "that you shouldn't need a\ncentral planner in there."
+    },
+    {
+      "timestamp": "1:22",
+      "text": "And you could imagine he didn't believe"
+    },
+    {
+      "timestamp": "1:24",
+      "text": "that the government\nshould play a huge role"
+    },
+    {
+      "timestamp": "1:27",
+      "text": "in trying to determine\nhow the economy unfolds."
+    },
+    {
+      "timestamp": "1:32",
+      "text": "Now, you fast forward and\nthere's many booms and busts"
+    },
+    {
+      "timestamp": "1:35",
+      "text": "in many economies,\nincluding the United States,"
+    },
+    {
+      "timestamp": "1:37",
+      "text": "but especially if you\nfast forward to 1929."
+    },
+    {
+      "timestamp": "1:41",
+      "text": "You have a stock market\nbust in the United States,"
+    },
+    {
+      "timestamp": "1:45",
+      "text": "and then we go into the Great Depression."
+    },
+    {
+      "timestamp": "1:49",
+      "text": "And generally speaking, there are targets"
+    },
+    {
+      "timestamp": "1:51",
+      "text": "that we would like in an economy."
+    },
+    {
+      "timestamp": "1:53",
+      "text": "In other videos, we talk about,"
+    },
+    {
+      "timestamp": "1:54",
+      "text": "\"Hey, maybe we have about a 2% inflation."
+    },
+    {
+      "timestamp": "1:57",
+      "text": "Seems just about right.\""
+    },
+    {
+      "timestamp": "1:59",
+      "text": "You don't want higher than that."
+    },
+    {
+      "timestamp": "2:00",
+      "text": "Then you can have hyperinflation"
+    },
+    {
+      "timestamp": "2:02",
+      "text": "and it can become destructive,\nor not even hyper."
+    },
+    {
+      "timestamp": "2:04",
+      "text": "Even if you have three,\nfour, 5% inflation,"
+    },
+    {
+      "timestamp": "2:07",
+      "text": "it can become destructive."
+    },
+    {
+      "timestamp": "2:08",
+      "text": "And if you have much lower than this,"
+    },
+    {
+      "timestamp": "2:09",
+      "text": "it can be the sign of a slowing economy."
+    },
+    {
+      "timestamp": "2:11",
+      "text": "And if you have negative\ninflation or deflation,"
+    },
+    {
+      "timestamp": "2:13",
+      "text": "that can be really bad for the economy."
+    },
+    {
+      "timestamp": "2:15",
+      "text": "So 2% inflation is what\npeople often talk about."
+    },
+    {
+      "timestamp": "2:20",
+      "text": "And people often talk about\nroughly 4% unemployment"
+    },
+    {
+      "timestamp": "2:24",
+      "text": "as being full employment."
+    },
+    {
+      "timestamp": "2:26",
+      "text": "Now you might say, why 4% and not 0%?"
+    },
+    {
+      "timestamp": "2:29",
+      "text": "Well, there's always people\nwho are switching jobs"
+    },
+    {
+      "timestamp": "2:31",
+      "text": "and looking for jobs,"
+    },
+    {
+      "timestamp": "2:32",
+      "text": "so there's always going to be\nsome friction in the market."
+    },
+    {
+      "timestamp": "2:35",
+      "text": "And so economists has generally thought"
+    },
+    {
+      "timestamp": "2:37",
+      "text": "about three and a half to\nsay four and a half percent"
+    },
+    {
+      "timestamp": "2:39",
+      "text": "unemployment as roughly full employment."
+    },
+    {
+      "timestamp": "2:43",
+      "text": "So this is what a lot\nof folks would consider"
+    },
+    {
+      "timestamp": "2:46",
+      "text": "the Goldilocks zone."
+    },
+    {
+      "timestamp": "2:48",
+      "text": "And in 1929 going into the\n1930s, we fell well out of that."
+    },
+    {
+      "timestamp": "2:52",
+      "text": "In particular, unemployment skyrocketed."
+    },
+    {
+      "timestamp": "2:56",
+      "text": "It went to double digits.\nPeople were really hurting."
+    },
+    {
+      "timestamp": "2:59",
+      "text": "And some people believed,\n\"Hey, we should just"
+    },
+    {
+      "timestamp": "3:01",
+      "text": "let the market sort it all\nout,\" like Adam Smith said."
+    },
+    {
+      "timestamp": "3:05",
+      "text": "But as things went on and on\nand people were suffering,"
+    },
+    {
+      "timestamp": "3:09",
+      "text": "other people started to argue that,"
+    },
+    {
+      "timestamp": "3:10",
+      "text": "\"Hey, maybe the government\nshould take an active role.\""
+    },
+    {
+      "timestamp": "3:13",
+      "text": "And a lot of that was inspired\nby this gentleman in front,"
+    },
+    {
+      "timestamp": "3:17",
+      "text": "who is John Maynard Keynes."
+    },
+    {
+      "timestamp": "3:20",
+      "text": "And I used to mispronounce it as Keynes"
+    },
+    {
+      "timestamp": "3:22",
+      "text": "'cause it looks like\nthat, but it's Keynes."
+    },
+    {
+      "timestamp": "3:24",
+      "text": "John Maynard Keynes,"
+    },
+    {
+      "timestamp": "3:25",
+      "text": "who was a very prominent\nBritish economist,"
+    },
+    {
+      "timestamp": "3:27",
+      "text": "roughly a hundred years ago."
+    },
+    {
+      "timestamp": "3:29",
+      "text": "And he argued that the\ngovernment had an active role"
+    },
+    {
+      "timestamp": "3:33",
+      "text": "in the economy to smooth\nout the ups and downs"
+    },
+    {
+      "timestamp": "3:36",
+      "text": "that might happen, so that\nwhen we are in these downs,"
+    },
+    {
+      "timestamp": "3:39",
+      "text": "that the government\ncould actively spend more"
+    },
+    {
+      "timestamp": "3:42",
+      "text": "and potentially tax less in order"
+    },
+    {
+      "timestamp": "3:44",
+      "text": "to stimulate things back\ntowards an upward trajectory."
+    },
+    {
+      "timestamp": "3:48",
+      "text": "And Franklin Delano Roosevelt,"
+    },
+    {
+      "timestamp": "3:50",
+      "text": "who was elected president in\n1932 and took office in 1933,"
+    },
+    {
+      "timestamp": "3:54",
+      "text": "took what Keynes had\nto say very seriously."
+    },
+    {
+      "timestamp": "3:56",
+      "text": "His predecessor, Herbert Hoover,"
+    },
+    {
+      "timestamp": "3:58",
+      "text": "was a little bit more in\nthe camp of Adam Smith,"
+    },
+    {
+      "timestamp": "4:01",
+      "text": "and it wasn't having a lot of effect."
+    },
+    {
+      "timestamp": "4:03",
+      "text": "So FDR started aggressively\nspending government money,"
+    },
+    {
+      "timestamp": "4:08",
+      "text": "oftentimes money that the\ngovernment didn't have,"
+    },
+    {
+      "timestamp": "4:11",
+      "text": "borrowing money in order to spend it"
+    },
+    {
+      "timestamp": "4:13",
+      "text": "in order to drive a recovery."
+    },
+    {
+      "timestamp": "4:15",
+      "text": "Now, people today still\ndebate to what degree"
+    },
+    {
+      "timestamp": "4:18",
+      "text": "that Keynesian economics\nshould drive government policy."
+    },
+    {
+      "timestamp": "4:22",
+      "text": "People on the left tend to argue that,"
+    },
+    {
+      "timestamp": "4:24",
+      "text": "\"Hey, it's good if you\nstimulate the economy.\""
+    },
+    {
+      "timestamp": "4:26",
+      "text": "Maybe by spending more,"
+    },
+    {
+      "timestamp": "4:27",
+      "text": "putting more money in people's pockets."
+    },
+    {
+      "timestamp": "4:29",
+      "text": "People on the right either\nmight be a little bit more"
+    },
+    {
+      "timestamp": "4:33",
+      "text": "on the side of Adam Smith,"
+    },
+    {
+      "timestamp": "4:34",
+      "text": "or they might favor the side\nof Keynesian policy that says,"
+    },
+    {
+      "timestamp": "4:38",
+      "text": "\"Hey, maybe we should tax less,\nput more money into people's"
+    },
+    {
+      "timestamp": "4:41",
+      "text": "and corporations pockets that way.\""
+    },
+    {
+      "timestamp": "4:43",
+      "text": "And then that could stimulate the economy."
+    },
+    {
+      "timestamp": "4:45",
+      "text": "Corporations will have higher profits,"
+    },
+    {
+      "timestamp": "4:47",
+      "text": "they'll be in a better chance to hire."
+    },
+    {
+      "timestamp": "4:49",
+      "text": "People will have more\nmoney in their pocket"
+    },
+    {
+      "timestamp": "4:51",
+      "text": "and they'll be in a\nbetter position to spend."
+    },
+    {
+      "timestamp": "4:53",
+      "text": "But generally speaking these days,"
+    },
+    {
+      "timestamp": "4:55",
+      "text": "politicians of both sides of the spectrum"
+    },
+    {
+      "timestamp": "4:58",
+      "text": "really are invoking Keynes in some way"
+    },
+    {
+      "timestamp": "5:01",
+      "text": "because they do think that the government,"
+    },
+    {
+      "timestamp": "5:03",
+      "text": "not just the federal, not\njust the central bank,"
+    },
+    {
+      "timestamp": "5:05",
+      "text": "has a role in fiscal policy in order"
+    },
+    {
+      "timestamp": "5:08",
+      "text": "to hopefully smooth out\nthese bumps in the economy."
+    }
+  ],
+  "full_text": "- [Instructor] In this video,\nwe're gonna talk about things that the government might try to do in order to help stimulate the economy. And so when we're talking\nabout fiscal policy actions, we're thinking about the government. So if we're talking about\nsetting interest rates or the money supply,\nthat's a central bank, that's monetary policy. Well, if we're talking about\nwhether it's the government spending money and trying to\nput money into people's hands or change tax policy, that\nis fiscal policy actions. Now, you might be wondering, who are these three characters\nthat I had an AI generate? Well, on the left here\nyou have Adam Smith, and let me do that in a\nmore respectable color. So this is Adam Smith, who was an 18th century\nScottish economist, famous for writing \"The\nWealth of Nations\" in 1776. Considered the father\nof classical economics, that a lot of what we\nbelieve about free markets and people, for the most part, acting in their own\nself-interest oftentimes being good for everyone and\nmarkets and market set pricing, actually determining how\nresources are allocated to be maybe the best way of doing it. That all comes from Adam Smith. Now Adam Smith, he talked\na lot about things like the invisible hand of the market, that you shouldn't need a\ncentral planner in there. And you could imagine he didn't believe that the government\nshould play a huge role in trying to determine\nhow the economy unfolds. Now, you fast forward and\nthere's many booms and busts in many economies,\nincluding the United States, but especially if you\nfast forward to 1929. You have a stock market\nbust in the United States, and then we go into the Great Depression. And generally speaking, there are targets that we would like in an economy. In other videos, we talk about, \"Hey, maybe we have about a 2% inflation. Seems just about right.\" You don't want higher than that. Then you can have hyperinflation and it can become destructive,\nor not even hyper. Even if you have three,\nfour, 5% inflation, it can become destructive. And if you have much lower than this, it can be the sign of a slowing economy. And if you have negative\ninflation or deflation, that can be really bad for the economy. So 2% inflation is what\npeople often talk about. And people often talk about\nroughly 4% unemployment as being full employment. Now you might say, why 4% and not 0%? Well, there's always people\nwho are switching jobs and looking for jobs, so there's always going to be\nsome friction in the market. And so economists has generally thought about three and a half to\nsay four and a half percent unemployment as roughly full employment. So this is what a lot\nof folks would consider the Goldilocks zone. And in 1929 going into the\n1930s, we fell well out of that. In particular, unemployment skyrocketed. It went to double digits.\nPeople were really hurting. And some people believed,\n\"Hey, we should just let the market sort it all\nout,\" like Adam Smith said. But as things went on and on\nand people were suffering, other people started to argue that, \"Hey, maybe the government\nshould take an active role.\" And a lot of that was inspired\nby this gentleman in front, who is John Maynard Keynes. And I used to mispronounce it as Keynes 'cause it looks like\nthat, but it's Keynes. John Maynard Keynes, who was a very prominent\nBritish economist, roughly a hundred years ago. And he argued that the\ngovernment had an active role in the economy to smooth\nout the ups and downs that might happen, so that\nwhen we are in these downs, that the government\ncould actively spend more and potentially tax less in order to stimulate things back\ntowards an upward trajectory. And Franklin Delano Roosevelt, who was elected president in\n1932 and took office in 1933, took what Keynes had\nto say very seriously. His predecessor, Herbert Hoover, was a little bit more in\nthe camp of Adam Smith, and it wasn't having a lot of effect. So FDR started aggressively\nspending government money, oftentimes money that the\ngovernment didn't have, borrowing money in order to spend it in order to drive a recovery. Now, people today still\ndebate to what degree that Keynesian economics\nshould drive government policy. People on the left tend to argue that, \"Hey, it's good if you\nstimulate the economy.\" Maybe by spending more, putting more money in people's pockets. People on the right either\nmight be a little bit more on the side of Adam Smith, or they might favor the side\nof Keynesian policy that says, \"Hey, maybe we should tax less,\nput more money into people's and corporations pockets that way.\" And then that could stimulate the economy. Corporations will have higher profits, they'll be in a better chance to hire. People will have more\nmoney in their pocket and they'll be in a\nbetter position to spend. But generally speaking these days, politicians of both sides of the spectrum really are invoking Keynes in some way because they do think that the government, not just the federal, not\njust the central bank, has a role in fiscal policy in order to hopefully smooth out\nthese bumps in the economy.",
+  "segment_count": 117
+}

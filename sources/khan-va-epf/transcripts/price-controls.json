@@ -1,0 +1,542 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/economics-personal-finance-va/x3ed8f3aede624754:the-microeconomy-and-price-systems/x3ed8f3aede624754:price-controls/v/price-controls",
+  "slug": "price-controls",
+  "title": "Price controls",
+  "description": "In mixed economies the government sometimes enters the market to control the price of a good or a service by placing a price ceiling or a price floor.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Instructor] So in this video,"
+    },
+    {
+      "timestamp": "0:00",
+      "text": "we're gonna talk a little\nbit about price controls"
+    },
+    {
+      "timestamp": "0:03",
+      "text": "and to do that, we're going to review"
+    },
+    {
+      "timestamp": "0:05",
+      "text": "what we might already know\nabout supply and demand."
+    },
+    {
+      "timestamp": "0:07",
+      "text": "So this is your traditional"
+    },
+    {
+      "timestamp": "0:09",
+      "text": "supply and demand graphs or curves,"
+    },
+    {
+      "timestamp": "0:12",
+      "text": "however you want to think about it."
+    },
+    {
+      "timestamp": "0:13",
+      "text": "In our vertical axis, you have price,"
+    },
+    {
+      "timestamp": "0:16",
+      "text": "horizontal axis, you have quantity"
+    },
+    {
+      "timestamp": "0:18",
+      "text": "and this, in yellow we\nhave our demand curve"
+    },
+    {
+      "timestamp": "0:21",
+      "text": "and in green we have our supply curve"
+    },
+    {
+      "timestamp": "0:24",
+      "text": "and we can just make sure we\nunderstand the intuition here."
+    },
+    {
+      "timestamp": "0:28",
+      "text": "At A, if we just think about demand,"
+    },
+    {
+      "timestamp": "0:30",
+      "text": "at a high price, people\naren't going to want"
+    },
+    {
+      "timestamp": "0:34",
+      "text": "too high of a quantity and at a low price,"
+    },
+    {
+      "timestamp": "0:36",
+      "text": "people might demand a lot of it"
+    },
+    {
+      "timestamp": "0:37",
+      "text": "because it's now more\naffordable, it's cheaper."
+    },
+    {
+      "timestamp": "0:40",
+      "text": "Similarly, at a low price,"
+    },
+    {
+      "timestamp": "0:42",
+      "text": "suppliers aren't going to want\nto produce a lot of quantity"
+    },
+    {
+      "timestamp": "0:45",
+      "text": "and at a high price,\nthey would wanna produce"
+    },
+    {
+      "timestamp": "0:47",
+      "text": "a lot of quantity and\nwhere these two intersect"
+    },
+    {
+      "timestamp": "0:50",
+      "text": "is the equilibrium price and\nthe equilibrium quantity."
+    },
+    {
+      "timestamp": "0:55",
+      "text": "So we could write EQ\nfor equilibrium quantity"
+    },
+    {
+      "timestamp": "1:00",
+      "text": "and EP for equilibrium price\nif we wanna write it that way"
+    },
+    {
+      "timestamp": "1:05",
+      "text": "and what we have learned"
+    },
+    {
+      "timestamp": "1:06",
+      "text": "and there's many videos on Khan Academy"
+    },
+    {
+      "timestamp": "1:08",
+      "text": "that go into a lot more depth on this,"
+    },
+    {
+      "timestamp": "1:09",
+      "text": "is if you have shifts in the\nsupply or the demand curve,"
+    },
+    {
+      "timestamp": "1:12",
+      "text": "you would get a new equilibrium price"
+    },
+    {
+      "timestamp": "1:14",
+      "text": "and equilibrium quantity."
+    },
+    {
+      "timestamp": "1:16",
+      "text": "Let's say for some\nreason, all of a sudden,"
+    },
+    {
+      "timestamp": "1:19",
+      "text": "firms become a lot more\nproductive and supply shifts up,"
+    },
+    {
+      "timestamp": "1:24",
+      "text": "so it shifts to the right,"
+    },
+    {
+      "timestamp": "1:25",
+      "text": "so this is the new supply\ncurve right over here,"
+    },
+    {
+      "timestamp": "1:28",
+      "text": "well, now your equilibrium\nprice has gone down"
+    },
+    {
+      "timestamp": "1:32",
+      "text": "and your equilibrium quantity has gone up."
+    },
+    {
+      "timestamp": "1:34",
+      "text": "Similarly, let's just start from actually"
+    },
+    {
+      "timestamp": "1:37",
+      "text": "where we were before, so I\ndon't make this too messy."
+    },
+    {
+      "timestamp": "1:40",
+      "text": "If let's say the demand shifts\nup, maybe there's more folks"
+    },
+    {
+      "timestamp": "1:45",
+      "text": "or something got very\npopular and so demand shifts,"
+    },
+    {
+      "timestamp": "1:51",
+      "text": "you can think of it up or to the right."
+    },
+    {
+      "timestamp": "1:53",
+      "text": "Well, now we have a\nhigher equilibrium price"
+    },
+    {
+      "timestamp": "1:57",
+      "text": "and a higher equilibrium quantity."
+    },
+    {
+      "timestamp": "2:00",
+      "text": "Now, what we're gonna\nthink about in this video"
+    },
+    {
+      "timestamp": "2:02",
+      "text": "is we're talking about price controls"
+    },
+    {
+      "timestamp": "2:03",
+      "text": "and as that implies, it's\nnot just letting the market"
+    },
+    {
+      "timestamp": "2:06",
+      "text": "hit an equilibrium, depending on where"
+    },
+    {
+      "timestamp": "2:08",
+      "text": "the supply and demand\ncurves are, it's actively,"
+    },
+    {
+      "timestamp": "2:11",
+      "text": "it's someone actively or\nactually trying to control"
+    },
+    {
+      "timestamp": "2:15",
+      "text": "the prices in the market"
+    },
+    {
+      "timestamp": "2:16",
+      "text": "and that's usually going\nto be the government."
+    },
+    {
+      "timestamp": "2:19",
+      "text": "So the first one I will talk\nabout is a price ceiling,"
+    },
+    {
+      "timestamp": "2:23",
+      "text": "price ceiling and this is someone,"
+    },
+    {
+      "timestamp": "2:27",
+      "text": "usually the government\nsaying you cannot charge"
+    },
+    {
+      "timestamp": "2:30",
+      "text": "more than a certain amount for something"
+    },
+    {
+      "timestamp": "2:32",
+      "text": "and a good example of a price ceiling"
+    },
+    {
+      "timestamp": "2:34",
+      "text": "that happens in some\nplaces is rent control,"
+    },
+    {
+      "timestamp": "2:38",
+      "text": "rent control."
+    },
+    {
+      "timestamp": "2:40",
+      "text": "So let's say what's drawn here"
+    },
+    {
+      "timestamp": "2:42",
+      "text": "is just what the market would look like"
+    },
+    {
+      "timestamp": "2:44",
+      "text": "without rent control."
+    },
+    {
+      "timestamp": "2:45",
+      "text": "You have this equilibrium price here"
+    },
+    {
+      "timestamp": "2:47",
+      "text": "and you have this equilibrium quantity."
+    },
+    {
+      "timestamp": "2:49",
+      "text": "Now in a rent controlled world,"
+    },
+    {
+      "timestamp": "2:52",
+      "text": "the government in most cases will say,"
+    },
+    {
+      "timestamp": "2:54",
+      "text": "\"Well, we don't like people charging"
+    },
+    {
+      "timestamp": "2:56",
+      "text": "the equilibrium price or rent."
+    },
+    {
+      "timestamp": "2:59",
+      "text": "We are going to put a ceiling on it\""
+    },
+    {
+      "timestamp": "3:01",
+      "text": "and so let's say they\nput this right over here"
+    },
+    {
+      "timestamp": "3:05",
+      "text": "as the rent control price."
+    },
+    {
+      "timestamp": "3:07",
+      "text": "Lemme put price ceiling maybe for PC"
+    },
+    {
+      "timestamp": "3:10",
+      "text": "and let me draw a line\nthere and now what happens"
+    },
+    {
+      "timestamp": "3:15",
+      "text": "if we say that is the price\nthat has to be charged?"
+    },
+    {
+      "timestamp": "3:18",
+      "text": "Well, what's going to be suppliers?"
+    },
+    {
+      "timestamp": "3:20",
+      "text": "Suppliers are now going to produce less"
+    },
+    {
+      "timestamp": "3:23",
+      "text": "than they had before based on these curves"
+    },
+    {
+      "timestamp": "3:25",
+      "text": "and the consumers or the\npeople who are looking"
+    },
+    {
+      "timestamp": "3:29",
+      "text": "for places to stay are\ngoing to demand more"
+    },
+    {
+      "timestamp": "3:33",
+      "text": "and so what we have is,"
+    },
+    {
+      "timestamp": "3:35",
+      "text": "is that the supply that we now have"
+    },
+    {
+      "timestamp": "3:38",
+      "text": "is a lot lower than the demand."
+    },
+    {
+      "timestamp": "3:41",
+      "text": "So we have a shortage."
+    },
+    {
+      "timestamp": "3:44",
+      "text": "You have a shortage in this situation."
+    },
+    {
+      "timestamp": "3:47",
+      "text": "Another very visible example\nof it was in the 1970s"
+    },
+    {
+      "timestamp": "3:50",
+      "text": "when the government tried to put in"
+    },
+    {
+      "timestamp": "3:51",
+      "text": "price controls on gasoline."
+    },
+    {
+      "timestamp": "3:54",
+      "text": "You had a shortage and you had lines"
+    },
+    {
+      "timestamp": "3:56",
+      "text": "going for miles for\npeople trying to get gas,"
+    },
+    {
+      "timestamp": "3:59",
+      "text": "but there wasn't enough gas to be had."
+    },
+    {
+      "timestamp": "4:02",
+      "text": "Once again, producers weren't\nwilling to produce as much"
+    },
+    {
+      "timestamp": "4:04",
+      "text": "at the lower price"
+    },
+    {
+      "timestamp": "4:05",
+      "text": "and there was way more\ndemand at the lower price."
+    },
+    {
+      "timestamp": "4:08",
+      "text": "So typically price\nceilings, like rent control"
+    },
+    {
+      "timestamp": "4:11",
+      "text": "or caps on any type of prices"
+    },
+    {
+      "timestamp": "4:14",
+      "text": "tend to lead to some kind of shortage."
+    },
+    {
+      "timestamp": "4:16",
+      "text": "Now, the other type of price\ncontrol you will often see"
+    },
+    {
+      "timestamp": "4:20",
+      "text": "is a price floor,"
+    },
+    {
+      "timestamp": "4:21",
+      "text": "price floor and a common version\nof this is a minimum wage,"
+    },
+    {
+      "timestamp": "4:28",
+      "text": "minimum wage."
+    },
+    {
+      "timestamp": "4:31",
+      "text": "In a minimum wage world, the\nsuppliers are people working,"
+    },
+    {
+      "timestamp": "4:36",
+      "text": "people who wanna be labor"
+    },
+    {
+      "timestamp": "4:38",
+      "text": "and the demand is coming from employers."
+    },
+    {
+      "timestamp": "4:42",
+      "text": "Now, again, this is our equilibrium price"
+    },
+    {
+      "timestamp": "4:44",
+      "text": "and this is our equilibrium quantity,"
+    },
+    {
+      "timestamp": "4:46",
+      "text": "but we're now having a price floor."
+    },
+    {
+      "timestamp": "4:48",
+      "text": "We're saying, \"Hey, we don't\nlike this equilibrium price,\""
+    },
+    {
+      "timestamp": "4:51",
+      "text": "which would be what the\nequilibrium wages are"
+    },
+    {
+      "timestamp": "4:53",
+      "text": "in say, one of these labor markets,"
+    },
+    {
+      "timestamp": "4:55",
+      "text": "\"we are going to raise it,"
+    },
+    {
+      "timestamp": "4:56",
+      "text": "we want people to make more money.\""
+    },
+    {
+      "timestamp": "4:58",
+      "text": "So let's call this the price\nfloor, right over here."
+    },
+    {
+      "timestamp": "5:02",
+      "text": "I'll put it right over there"
+    },
+    {
+      "timestamp": "5:04",
+      "text": "and now what is going to happen?"
+    },
+    {
+      "timestamp": "5:06",
+      "text": "Well, at this price,\nthere is a lot less demand"
+    },
+    {
+      "timestamp": "5:11",
+      "text": "for the labor."
+    },
+    {
+      "timestamp": "5:12",
+      "text": "The employers are saying, \"Hey,\nif I have to pay that much,"
+    },
+    {
+      "timestamp": "5:16",
+      "text": "I might not need as many people,"
+    },
+    {
+      "timestamp": "5:18",
+      "text": "or I can't afford to have as many people\""
+    },
+    {
+      "timestamp": "5:20",
+      "text": "and at that higher salary, higher wage,"
+    },
+    {
+      "timestamp": "5:23",
+      "text": "you have more people willing to work."
+    },
+    {
+      "timestamp": "5:26",
+      "text": "So what you have here\nis you have a surplus."
+    },
+    {
+      "timestamp": "5:30",
+      "text": "So if these grass hold"
+    },
+    {
+      "timestamp": "5:32",
+      "text": "and these are fairly\nsimplified assumptions here,"
+    },
+    {
+      "timestamp": "5:35",
+      "text": "you might increase the unemployment rate."
+    },
+    {
+      "timestamp": "5:37",
+      "text": "That is typically one\nof the main arguments"
+    },
+    {
+      "timestamp": "5:39",
+      "text": "against something like a minimum wage."
+    },
+    {
+      "timestamp": "5:41",
+      "text": "Now, there's arguments that\nyou could have either way,"
+    },
+    {
+      "timestamp": "5:43",
+      "text": "but this gives you the basic understanding"
+    },
+    {
+      "timestamp": "5:45",
+      "text": "of how price controls work"
+    },
+    {
+      "timestamp": "5:47",
+      "text": "at least when you just think about it"
+    },
+    {
+      "timestamp": "5:49",
+      "text": "from a supply and demand curve"
+    },
+    {
+      "timestamp": "5:50",
+      "text": "and how they could theoretically lead"
+    },
+    {
+      "timestamp": "5:52",
+      "text": "to shortages or surpluses."
+    }
+  ],
+  "full_text": "- [Instructor] So in this video, we're gonna talk a little\nbit about price controls and to do that, we're going to review what we might already know\nabout supply and demand. So this is your traditional supply and demand graphs or curves, however you want to think about it. In our vertical axis, you have price, horizontal axis, you have quantity and this, in yellow we\nhave our demand curve and in green we have our supply curve and we can just make sure we\nunderstand the intuition here. At A, if we just think about demand, at a high price, people\naren't going to want too high of a quantity and at a low price, people might demand a lot of it because it's now more\naffordable, it's cheaper. Similarly, at a low price, suppliers aren't going to want\nto produce a lot of quantity and at a high price,\nthey would wanna produce a lot of quantity and\nwhere these two intersect is the equilibrium price and\nthe equilibrium quantity. So we could write EQ\nfor equilibrium quantity and EP for equilibrium price\nif we wanna write it that way and what we have learned and there's many videos on Khan Academy that go into a lot more depth on this, is if you have shifts in the\nsupply or the demand curve, you would get a new equilibrium price and equilibrium quantity. Let's say for some\nreason, all of a sudden, firms become a lot more\nproductive and supply shifts up, so it shifts to the right, so this is the new supply\ncurve right over here, well, now your equilibrium\nprice has gone down and your equilibrium quantity has gone up. Similarly, let's just start from actually where we were before, so I\ndon't make this too messy. If let's say the demand shifts\nup, maybe there's more folks or something got very\npopular and so demand shifts, you can think of it up or to the right. Well, now we have a\nhigher equilibrium price and a higher equilibrium quantity. Now, what we're gonna\nthink about in this video is we're talking about price controls and as that implies, it's\nnot just letting the market hit an equilibrium, depending on where the supply and demand\ncurves are, it's actively, it's someone actively or\nactually trying to control the prices in the market and that's usually going\nto be the government. So the first one I will talk\nabout is a price ceiling, price ceiling and this is someone, usually the government\nsaying you cannot charge more than a certain amount for something and a good example of a price ceiling that happens in some\nplaces is rent control, rent control. So let's say what's drawn here is just what the market would look like without rent control. You have this equilibrium price here and you have this equilibrium quantity. Now in a rent controlled world, the government in most cases will say, \"Well, we don't like people charging the equilibrium price or rent. We are going to put a ceiling on it\" and so let's say they\nput this right over here as the rent control price. Lemme put price ceiling maybe for PC and let me draw a line\nthere and now what happens if we say that is the price\nthat has to be charged? Well, what's going to be suppliers? Suppliers are now going to produce less than they had before based on these curves and the consumers or the\npeople who are looking for places to stay are\ngoing to demand more and so what we have is, is that the supply that we now have is a lot lower than the demand. So we have a shortage. You have a shortage in this situation. Another very visible example\nof it was in the 1970s when the government tried to put in price controls on gasoline. You had a shortage and you had lines going for miles for\npeople trying to get gas, but there wasn't enough gas to be had. Once again, producers weren't\nwilling to produce as much at the lower price and there was way more\ndemand at the lower price. So typically price\nceilings, like rent control or caps on any type of prices tend to lead to some kind of shortage. Now, the other type of price\ncontrol you will often see is a price floor, price floor and a common version\nof this is a minimum wage, minimum wage. In a minimum wage world, the\nsuppliers are people working, people who wanna be labor and the demand is coming from employers. Now, again, this is our equilibrium price and this is our equilibrium quantity, but we're now having a price floor. We're saying, \"Hey, we don't\nlike this equilibrium price,\" which would be what the\nequilibrium wages are in say, one of these labor markets, \"we are going to raise it, we want people to make more money.\" So let's call this the price\nfloor, right over here. I'll put it right over there and now what is going to happen? Well, at this price,\nthere is a lot less demand for the labor. The employers are saying, \"Hey,\nif I have to pay that much, I might not need as many people, or I can't afford to have as many people\" and at that higher salary, higher wage, you have more people willing to work. So what you have here\nis you have a surplus. So if these grass hold and these are fairly\nsimplified assumptions here, you might increase the unemployment rate. That is typically one\nof the main arguments against something like a minimum wage. Now, there's arguments that\nyou could have either way, but this gives you the basic understanding of how price controls work at least when you just think about it from a supply and demand curve and how they could theoretically lead to shortages or surpluses.",
+  "segment_count": 133
+}

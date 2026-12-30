@@ -1,0 +1,44 @@
+schema_version: 1
+id: investing.inflation-time-value
+version: 1
+order: 20
+status: planned
+title:
+  fa: تورم، بازده و ارزش زمانی پول
+  en: Inflation, Returns and Time Value
+description:
+  fa: فهم قدرت خرید، بازده اسمی و واقعی و ارزش زمانی پول.
+  en: A structured learning package covering inflation, returns and time value.
+problem_statement:
+  fa: فهم قدرت خرید، بازده اسمی و واقعی و ارزش زمانی پول.
+  en: A learner needs a structured way to understand and apply inflation, returns and time value.
+prerequisites: []
+learning_objectives:
+- id: investing.inflation-time-value.objective.1
+  text:
+    fa: فرد بتواند مفاهیم اصلی «تورم، بازده و ارزش زمانی پول» را در یک موقعیت آموزشی توضیح دهد و به کار گیرد.
+    en: Learners can explain and apply the core ideas of inflation, returns and time value in a learning scenario.
+parts:
+- inflation
+- nominal-real
+- compounding
+- long-term-scenarios
+lesson_ids:
+- inflation
+- nominal-real-return
+- time-value
+- long-term-return-scenarios
+measurement_dimensions:
+- investment_literacy
+indicator_ids:
+- inflation_real_return_knowledge
+- time_horizon_understanding
+activity_ids: []
+completion:
+  required_parts: all
+  final_review: null
+  completion_does_not_imply_real_world_financial_improvement: true
+estimated_minutes: null
+content_quality:
+  evidence_review_required: true
+  expert_review_required_for_high_stakes_topics: true

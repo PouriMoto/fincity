@@ -1,0 +1,682 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/economics-personal-finance-va/x3ed8f3aede624754:producers-and-consumers-in-markets/x3ed8f3aede624754:productivity-and-economic-growth/v/productivity-effects-on-production",
+  "slug": "productivity-effects-on-production",
+  "title": "Productivity: effects on production",
+  "description": "Productivity is how efficiently a company uses resources like time and materials to produce goods or services. When productivity increases, a company can make more products faster and at lower costs, increasing its profits.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Presenter] What have here\nare two different pictures"
+    },
+    {
+      "timestamp": "0:02",
+      "text": "of ways that cars can be manufactured."
+    },
+    {
+      "timestamp": "0:05",
+      "text": "Here on the left we have someone"
+    },
+    {
+      "timestamp": "0:07",
+      "text": "literally making a car by hand."
+    },
+    {
+      "timestamp": "0:09",
+      "text": "They're doing this in\nsome type of a garage,"
+    },
+    {
+      "timestamp": "0:12",
+      "text": "there's no assembly line."
+    },
+    {
+      "timestamp": "0:14",
+      "text": "While here on the right,"
+    },
+    {
+      "timestamp": "0:15",
+      "text": "we have a very automated assembly line"
+    },
+    {
+      "timestamp": "0:18",
+      "text": "that's producing cars in bulk"
+    },
+    {
+      "timestamp": "0:22",
+      "text": "and what we wanna think\nabout in this video"
+    },
+    {
+      "timestamp": "0:24",
+      "text": "is what is the productivity difference"
+    },
+    {
+      "timestamp": "0:26",
+      "text": "or what could be the\nproductivity difference?"
+    },
+    {
+      "timestamp": "0:28",
+      "text": "Why does someone, or why does\na company take the trouble"
+    },
+    {
+      "timestamp": "0:31",
+      "text": "of creating these massive factories"
+    },
+    {
+      "timestamp": "0:33",
+      "text": "and even involving robots in this case"
+    },
+    {
+      "timestamp": "0:35",
+      "text": "and these assembly lines?"
+    },
+    {
+      "timestamp": "0:37",
+      "text": "It just seems so much more complicated"
+    },
+    {
+      "timestamp": "0:39",
+      "text": "and a little bit less romantic"
+    },
+    {
+      "timestamp": "0:41",
+      "text": "than someone in a garage\ndoing everything by hand."
+    },
+    {
+      "timestamp": "0:44",
+      "text": "And the answer there\nis, as you can imagine,"
+    },
+    {
+      "timestamp": "0:47",
+      "text": "based on the title of this\nvideo, it's, \"Productivity.\""
+    },
+    {
+      "timestamp": "0:51",
+      "text": "So let's imagine that when\nthese cars are finally produced"
+    },
+    {
+      "timestamp": "0:54",
+      "text": "and sold into the market,"
+    },
+    {
+      "timestamp": "0:55",
+      "text": "that they can be sold for the same amount"
+    },
+    {
+      "timestamp": "0:57",
+      "text": "and that's obviously not\nalways going to be the case,"
+    },
+    {
+      "timestamp": "0:59",
+      "text": "sometimes something that's\nhandmade can charge a premium,"
+    },
+    {
+      "timestamp": "1:02",
+      "text": "but let's say in either case"
+    },
+    {
+      "timestamp": "1:03",
+      "text": "they can be sold for $40,000\nper car, either of these cars,"
+    },
+    {
+      "timestamp": "1:11",
+      "text": "they are almost, well,\nthey're very similar"
+    },
+    {
+      "timestamp": "1:13",
+      "text": "in terms of what people are\nwilling to pay for them."
+    },
+    {
+      "timestamp": "1:15",
+      "text": "But let's just think about\nthe inputs that it takes,"
+    },
+    {
+      "timestamp": "1:17",
+      "text": "the factors of production that it takes"
+    },
+    {
+      "timestamp": "1:19",
+      "text": "to produce each of them."
+    },
+    {
+      "timestamp": "1:21",
+      "text": "So first, let's think about capital."
+    },
+    {
+      "timestamp": "1:25",
+      "text": "So you might immediately say, \"Well,"
+    },
+    {
+      "timestamp": "1:28",
+      "text": "to do the left hand picture,"
+    },
+    {
+      "timestamp": "1:30",
+      "text": "you need a garage, you need\nsome tools, some wood here,\""
+    },
+    {
+      "timestamp": "1:34",
+      "text": "so there's a little bit of capital."
+    },
+    {
+      "timestamp": "1:36",
+      "text": "Well, here on the right\nyou need a ton of capital."
+    },
+    {
+      "timestamp": "1:38",
+      "text": "This factory looks like it\nmight be tens of thousands,"
+    },
+    {
+      "timestamp": "1:42",
+      "text": "if not hundreds of\nthousands of square feet"
+    },
+    {
+      "timestamp": "1:44",
+      "text": "using a lot of land"
+    },
+    {
+      "timestamp": "1:45",
+      "text": "and actually, let me put,\n\"Land,\" over here as well."
+    },
+    {
+      "timestamp": "1:49",
+      "text": "So land plus certain types of capital,"
+    },
+    {
+      "timestamp": "1:51",
+      "text": "it seems like this one on\nthe right uses a lot more,"
+    },
+    {
+      "timestamp": "1:53",
+      "text": "these look like expensive robots."
+    },
+    {
+      "timestamp": "1:55",
+      "text": "This assembly line would cost millions"
+    },
+    {
+      "timestamp": "1:58",
+      "text": "if not tens of millions\nof dollars to produce."
+    },
+    {
+      "timestamp": "2:00",
+      "text": "So you might say, \"Hey,"
+    },
+    {
+      "timestamp": "2:02",
+      "text": "the land and capital is\nbigger on the right hand side,"
+    },
+    {
+      "timestamp": "2:05",
+      "text": "that is on the left.\""
+    },
+    {
+      "timestamp": "2:07",
+      "text": "But when we're thinking\nabout productivity,"
+    },
+    {
+      "timestamp": "2:08",
+      "text": "it's really important to think\nabout it on a per unit basis"
+    },
+    {
+      "timestamp": "2:12",
+      "text": "or on a per car basis"
+    },
+    {
+      "timestamp": "2:14",
+      "text": "and so when you take,\neven though it's cheaper"
+    },
+    {
+      "timestamp": "2:17",
+      "text": "to have this garage and\nnot a lot of capital,"
+    },
+    {
+      "timestamp": "2:19",
+      "text": "but you're using that garage to produce,"
+    },
+    {
+      "timestamp": "2:22",
+      "text": "in this case, let's say\nthey're able to produce a car"
+    },
+    {
+      "timestamp": "2:24",
+      "text": "every six months because\nit's being done by hand."
+    },
+    {
+      "timestamp": "2:27",
+      "text": "So all of that rent,\nall of this equipment,"
+    },
+    {
+      "timestamp": "2:29",
+      "text": "you only get two cars out of it per,"
+    },
+    {
+      "timestamp": "2:33",
+      "text": "or if you think about, not even not rent,"
+    },
+    {
+      "timestamp": "2:34",
+      "text": "say you bought the building,"
+    },
+    {
+      "timestamp": "2:36",
+      "text": "well you're going to think"
+    },
+    {
+      "timestamp": "2:37",
+      "text": "about the lifespan of that building,"
+    },
+    {
+      "timestamp": "2:38",
+      "text": "but you're only producing two cars a year."
+    },
+    {
+      "timestamp": "2:40",
+      "text": "And so let's say the land and\ncapital in the left scenario"
+    },
+    {
+      "timestamp": "2:45",
+      "text": "is it costs on a per car basis,"
+    },
+    {
+      "timestamp": "2:49",
+      "text": "it costs $10,000"
+    },
+    {
+      "timestamp": "2:53",
+      "text": "on a per car basis,"
+    },
+    {
+      "timestamp": "2:56",
+      "text": "here on the right, the land and capital"
+    },
+    {
+      "timestamp": "2:57",
+      "text": "could be hundreds of millions dollars,"
+    },
+    {
+      "timestamp": "3:00",
+      "text": "but they're also producing\ntens of thousands,"
+    },
+    {
+      "timestamp": "3:03",
+      "text": "if not hundreds of\nthousands of cars a year."
+    },
+    {
+      "timestamp": "3:05",
+      "text": "So if you take that very large\nland and capital expenditure,"
+    },
+    {
+      "timestamp": "3:10",
+      "text": "and if you were to divide\nit by the number of cars,"
+    },
+    {
+      "timestamp": "3:12",
+      "text": "it actually comes out much lower."
+    },
+    {
+      "timestamp": "3:13",
+      "text": "And I'm making up these numbers,"
+    },
+    {
+      "timestamp": "3:15",
+      "text": "but this tends to be the case,"
+    },
+    {
+      "timestamp": "3:17",
+      "text": "let's say in this case\nit is $2,000 per car."
+    },
+    {
+      "timestamp": "3:22",
+      "text": "Now let's think about\nother types of supplies"
+    },
+    {
+      "timestamp": "3:24",
+      "text": "and actually I should just\nkeep saying, \"Capital,\""
+    },
+    {
+      "timestamp": "3:26",
+      "text": "well, let's think about other resources,"
+    },
+    {
+      "timestamp": "3:28",
+      "text": "let's think about supplies right over here"
+    },
+    {
+      "timestamp": "3:32",
+      "text": "and let's say that they\nuse comparable components,"
+    },
+    {
+      "timestamp": "3:35",
+      "text": "but in the left hand scenario,"
+    },
+    {
+      "timestamp": "3:36",
+      "text": "they're buying them one at a time,"
+    },
+    {
+      "timestamp": "3:38",
+      "text": "they don't get any discounts,"
+    },
+    {
+      "timestamp": "3:40",
+      "text": "they're not a major\ncustomer for the suppliers."
+    },
+    {
+      "timestamp": "3:43",
+      "text": "So on the left hand side,\nthe supplies cost 25,000,"
+    },
+    {
+      "timestamp": "3:48",
+      "text": "actually, let me make\nit a little bit lower"
+    },
+    {
+      "timestamp": "3:49",
+      "text": "just so the numbers work out,"
+    },
+    {
+      "timestamp": "3:50",
+      "text": "let's say that the\nsupplies here cost $15,000"
+    },
+    {
+      "timestamp": "3:54",
+      "text": "on the left."
+    },
+    {
+      "timestamp": "3:57",
+      "text": "Now on the right you might say,"
+    },
+    {
+      "timestamp": "3:58",
+      "text": "\"Well, wouldn't it cost the same?\""
+    },
+    {
+      "timestamp": "3:59",
+      "text": "Well here you have a lot\nmore purchasing power,"
+    },
+    {
+      "timestamp": "4:02",
+      "text": "you might be able to buy things in bulk,"
+    },
+    {
+      "timestamp": "4:03",
+      "text": "usually when you buy things in bulk,"
+    },
+    {
+      "timestamp": "4:05",
+      "text": "you can get a cheaper rate on it."
+    },
+    {
+      "timestamp": "4:06",
+      "text": "And so let's say"
+    },
+    {
+      "timestamp": "4:07",
+      "text": "when they are able to\nuse that buying power,"
+    },
+    {
+      "timestamp": "4:10",
+      "text": "it's $10,000 per car."
+    },
+    {
+      "timestamp": "4:14",
+      "text": "And then, last but not least,"
+    },
+    {
+      "timestamp": "4:15",
+      "text": "and there's other things we\ncould probably consider here,"
+    },
+    {
+      "timestamp": "4:17",
+      "text": "but let's think about labor,\nlet's think about labor."
+    },
+    {
+      "timestamp": "4:22",
+      "text": "So here you have one person"
+    },
+    {
+      "timestamp": "4:24",
+      "text": "generating a car every six months"
+    },
+    {
+      "timestamp": "4:27",
+      "text": "and so if their salary is,"
+    },
+    {
+      "timestamp": "4:32",
+      "text": "well, let's just say\nit's even $30,000 a year,"
+    },
+    {
+      "timestamp": "4:36",
+      "text": "you have $15,000"
+    },
+    {
+      "timestamp": "4:38",
+      "text": "and obviously you might have\nbenefits and other things,"
+    },
+    {
+      "timestamp": "4:40",
+      "text": "$15,000 of labor per car."
+    },
+    {
+      "timestamp": "4:43",
+      "text": "Once again, this is\nall on a per car basis."
+    },
+    {
+      "timestamp": "4:46",
+      "text": "Well, here on the right they're\nusing very little labor,"
+    },
+    {
+      "timestamp": "4:49",
+      "text": "we don't even see people in this picture,"
+    },
+    {
+      "timestamp": "4:51",
+      "text": "but let's assume there\nis some labor involved"
+    },
+    {
+      "timestamp": "4:53",
+      "text": "and let's say it is $1,000\nper car, $1,000 per car."
+    },
+    {
+      "timestamp": "4:59",
+      "text": "So how much profit is each of these?"
+    },
+    {
+      "timestamp": "5:01",
+      "text": "And I could put in other cost and things,"
+    },
+    {
+      "timestamp": "5:03",
+      "text": "we could think about energy,"
+    },
+    {
+      "timestamp": "5:05",
+      "text": "there, once again, this big factory"
+    },
+    {
+      "timestamp": "5:07",
+      "text": "is gonna use a lot more energy in total,"
+    },
+    {
+      "timestamp": "5:09",
+      "text": "but on a per car basis,"
+    },
+    {
+      "timestamp": "5:11",
+      "text": "it's probably going to\nbe using less energy"
+    },
+    {
+      "timestamp": "5:14",
+      "text": "than what we have here on the left."
+    },
+    {
+      "timestamp": "5:16",
+      "text": "But let's just factor in\nwhat we have already written,"
+    },
+    {
+      "timestamp": "5:18",
+      "text": "we don't have to go into super\ndetail to make the point."
+    },
+    {
+      "timestamp": "5:20",
+      "text": "The producer on the left,"
+    },
+    {
+      "timestamp": "5:23",
+      "text": "it's $10,000 plus $15,000,"
+    },
+    {
+      "timestamp": "5:27",
+      "text": "let me circle it, $10,000\nplus $15,000, plus $15,000,"
+    },
+    {
+      "timestamp": "5:32",
+      "text": "they are spending $40,000."
+    },
+    {
+      "timestamp": "5:36",
+      "text": "So let me write this here,"
+    },
+    {
+      "timestamp": "5:37",
+      "text": "so their costs are $40,000 per car"
+    },
+    {
+      "timestamp": "5:41",
+      "text": "while what's going on here on the right?"
+    },
+    {
+      "timestamp": "5:43",
+      "text": "We have $2,000 plus\n$10,000, that's $12,000,"
+    },
+    {
+      "timestamp": "5:48",
+      "text": "plus $1,000, that's $13,000."
+    },
+    {
+      "timestamp": "5:51",
+      "text": "Let me put that in a color you\ncan actually see, that is..."
+    },
+    {
+      "timestamp": "5:56",
+      "text": "That's not a color you can see!"
+    },
+    {
+      "timestamp": "5:57",
+      "text": "That is $13,000, this picture's\nkind of hard to look at,"
+    },
+    {
+      "timestamp": "6:03",
+      "text": "but you can already see a\nvery big difference in profit."
+    },
+    {
+      "timestamp": "6:05",
+      "text": "If this car can be sold\nfor $40,000 on the left,"
+    },
+    {
+      "timestamp": "6:09",
+      "text": "they're making zero profit."
+    },
+    {
+      "timestamp": "6:12",
+      "text": "Well, here on the right,\n$40,000 minus $13,000,"
+    },
+    {
+      "timestamp": "6:17",
+      "text": "they're making $27,000 of profit per car."
+    },
+    {
+      "timestamp": "6:22",
+      "text": "And so, you can see there's\na very strong incentive"
+    },
+    {
+      "timestamp": "6:25",
+      "text": "to be this producer on the right."
+    },
+    {
+      "timestamp": "6:27",
+      "text": "It might take a ton of\nmore land and capital"
+    },
+    {
+      "timestamp": "6:29",
+      "text": "and there's probably many more workers"
+    },
+    {
+      "timestamp": "6:31",
+      "text": "that we're not seeing in the picture"
+    },
+    {
+      "timestamp": "6:32",
+      "text": "and all of these robots"
+    },
+    {
+      "timestamp": "6:33",
+      "text": "and to do things at this\nscale, it's maybe even riskier,"
+    },
+    {
+      "timestamp": "6:36",
+      "text": "'cause you're putting a\nlot of capital to work,"
+    },
+    {
+      "timestamp": "6:39",
+      "text": "but if it all works out"
+    },
+    {
+      "timestamp": "6:40",
+      "text": "and you're able to get this productivity"
+    },
+    {
+      "timestamp": "6:42",
+      "text": "on a per unit basis,"
+    },
+    {
+      "timestamp": "6:44",
+      "text": "you could be making a\nlot more money per car,"
+    },
+    {
+      "timestamp": "6:47",
+      "text": "not to mention that they're also selling"
+    },
+    {
+      "timestamp": "6:49",
+      "text": "many, many more cars."
+    },
+    {
+      "timestamp": "6:50",
+      "text": "Now, this could give this producer,"
+    },
+    {
+      "timestamp": "6:52",
+      "text": "if they really wanna put the\nother producer in a bind,"
+    },
+    {
+      "timestamp": "6:54",
+      "text": "they could lower price and\nstill make more of a profit"
+    },
+    {
+      "timestamp": "6:57",
+      "text": "or they can take all of that\nprofit and they can reinvest it"
+    },
+    {
+      "timestamp": "7:01",
+      "text": "into even more automation,\ninto more factories,"
+    },
+    {
+      "timestamp": "7:04",
+      "text": "into other ways to improve\nproductivity even more."
+    },
+    {
+      "timestamp": "7:08",
+      "text": "And so the more profit, if\nit's reinvested in innovation,"
+    },
+    {
+      "timestamp": "7:12",
+      "text": "in productivity, then\nyou're actually in a world"
+    },
+    {
+      "timestamp": "7:16",
+      "text": "where they can get a\nfurther and further lead."
+    }
+  ],
+  "full_text": "- [Presenter] What have here\nare two different pictures of ways that cars can be manufactured. Here on the left we have someone literally making a car by hand. They're doing this in\nsome type of a garage, there's no assembly line. While here on the right, we have a very automated assembly line that's producing cars in bulk and what we wanna think\nabout in this video is what is the productivity difference or what could be the\nproductivity difference? Why does someone, or why does\na company take the trouble of creating these massive factories and even involving robots in this case and these assembly lines? It just seems so much more complicated and a little bit less romantic than someone in a garage\ndoing everything by hand. And the answer there\nis, as you can imagine, based on the title of this\nvideo, it's, \"Productivity.\" So let's imagine that when\nthese cars are finally produced and sold into the market, that they can be sold for the same amount and that's obviously not\nalways going to be the case, sometimes something that's\nhandmade can charge a premium, but let's say in either case they can be sold for $40,000\nper car, either of these cars, they are almost, well,\nthey're very similar in terms of what people are\nwilling to pay for them. But let's just think about\nthe inputs that it takes, the factors of production that it takes to produce each of them. So first, let's think about capital. So you might immediately say, \"Well, to do the left hand picture, you need a garage, you need\nsome tools, some wood here,\" so there's a little bit of capital. Well, here on the right\nyou need a ton of capital. This factory looks like it\nmight be tens of thousands, if not hundreds of\nthousands of square feet using a lot of land and actually, let me put,\n\"Land,\" over here as well. So land plus certain types of capital, it seems like this one on\nthe right uses a lot more, these look like expensive robots. This assembly line would cost millions if not tens of millions\nof dollars to produce. So you might say, \"Hey, the land and capital is\nbigger on the right hand side, that is on the left.\" But when we're thinking\nabout productivity, it's really important to think\nabout it on a per unit basis or on a per car basis and so when you take,\neven though it's cheaper to have this garage and\nnot a lot of capital, but you're using that garage to produce, in this case, let's say\nthey're able to produce a car every six months because\nit's being done by hand. So all of that rent,\nall of this equipment, you only get two cars out of it per, or if you think about, not even not rent, say you bought the building, well you're going to think about the lifespan of that building, but you're only producing two cars a year. And so let's say the land and\ncapital in the left scenario is it costs on a per car basis, it costs $10,000 on a per car basis, here on the right, the land and capital could be hundreds of millions dollars, but they're also producing\ntens of thousands, if not hundreds of\nthousands of cars a year. So if you take that very large\nland and capital expenditure, and if you were to divide\nit by the number of cars, it actually comes out much lower. And I'm making up these numbers, but this tends to be the case, let's say in this case\nit is $2,000 per car. Now let's think about\nother types of supplies and actually I should just\nkeep saying, \"Capital,\" well, let's think about other resources, let's think about supplies right over here and let's say that they\nuse comparable components, but in the left hand scenario, they're buying them one at a time, they don't get any discounts, they're not a major\ncustomer for the suppliers. So on the left hand side,\nthe supplies cost 25,000, actually, let me make\nit a little bit lower just so the numbers work out, let's say that the\nsupplies here cost $15,000 on the left. Now on the right you might say, \"Well, wouldn't it cost the same?\" Well here you have a lot\nmore purchasing power, you might be able to buy things in bulk, usually when you buy things in bulk, you can get a cheaper rate on it. And so let's say when they are able to\nuse that buying power, it's $10,000 per car. And then, last but not least, and there's other things we\ncould probably consider here, but let's think about labor,\nlet's think about labor. So here you have one person generating a car every six months and so if their salary is, well, let's just say\nit's even $30,000 a year, you have $15,000 and obviously you might have\nbenefits and other things, $15,000 of labor per car. Once again, this is\nall on a per car basis. Well, here on the right they're\nusing very little labor, we don't even see people in this picture, but let's assume there\nis some labor involved and let's say it is $1,000\nper car, $1,000 per car. So how much profit is each of these? And I could put in other cost and things, we could think about energy, there, once again, this big factory is gonna use a lot more energy in total, but on a per car basis, it's probably going to\nbe using less energy than what we have here on the left. But let's just factor in\nwhat we have already written, we don't have to go into super\ndetail to make the point. The producer on the left, it's $10,000 plus $15,000, let me circle it, $10,000\nplus $15,000, plus $15,000, they are spending $40,000. So let me write this here, so their costs are $40,000 per car while what's going on here on the right? We have $2,000 plus\n$10,000, that's $12,000, plus $1,000, that's $13,000. Let me put that in a color you\ncan actually see, that is... That's not a color you can see! That is $13,000, this picture's\nkind of hard to look at, but you can already see a\nvery big difference in profit. If this car can be sold\nfor $40,000 on the left, they're making zero profit. Well, here on the right,\n$40,000 minus $13,000, they're making $27,000 of profit per car. And so, you can see there's\na very strong incentive to be this producer on the right. It might take a ton of\nmore land and capital and there's probably many more workers that we're not seeing in the picture and all of these robots and to do things at this\nscale, it's maybe even riskier, 'cause you're putting a\nlot of capital to work, but if it all works out and you're able to get this productivity on a per unit basis, you could be making a\nlot more money per car, not to mention that they're also selling many, many more cars. Now, this could give this producer, if they really wanna put the\nother producer in a bind, they could lower price and\nstill make more of a profit or they can take all of that\nprofit and they can reinvest it into even more automation,\ninto more factories, into other ways to improve\nproductivity even more. And so the more profit, if\nit's reinvested in innovation, in productivity, then\nyou're actually in a world where they can get a\nfurther and further lead.",
+  "segment_count": 168
+}

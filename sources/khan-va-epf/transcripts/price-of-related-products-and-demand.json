@@ -1,0 +1,502 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/ap-macroeconomics/basic-economics-concepts-macro/demand/v/price-of-related-products-and-demand",
+  "slug": "price-of-related-products-and-demand",
+  "title": "Price of related products and demand",
+  "description": "Changes in the prices of related products (either substitutes or complements) can affect the demand curve for a particular product.The example of an ebook illustrates how the demand curve can shift to the left or right depending on whether the prices of related products go up or down.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "We've talked a little bit\nabout the law of demand which"
+    },
+    {
+      "timestamp": "0:02",
+      "text": "tells us all else equal, if we\nraise the price of a product,"
+    },
+    {
+      "timestamp": "0:08",
+      "text": "then the quantity demanded\nfor that product will go down."
+    },
+    {
+      "timestamp": "0:11",
+      "text": "Common sense."
+    },
+    {
+      "timestamp": "0:12",
+      "text": "If we lower the price, than the\nquantity demanded will go up,"
+    },
+    {
+      "timestamp": "0:14",
+      "text": "and we'll see a few\nspecial cases for this."
+    },
+    {
+      "timestamp": "0:16",
+      "text": "But what I want to do\nin this video is focus"
+    },
+    {
+      "timestamp": "0:18",
+      "text": "on these other things that\nwe've been holding equal,"
+    },
+    {
+      "timestamp": "0:21",
+      "text": "the things that allow us to\nmake this statement, that"
+    },
+    {
+      "timestamp": "0:23",
+      "text": "allow us to move\nalong this curve,"
+    },
+    {
+      "timestamp": "0:25",
+      "text": "and think about if we were to\nchange one of those things,"
+    },
+    {
+      "timestamp": "0:27",
+      "text": "that we were\notherwise considering"
+    },
+    {
+      "timestamp": "0:29",
+      "text": "equal, how does that\nchange the actual curve?"
+    },
+    {
+      "timestamp": "0:32",
+      "text": "How does that actually\nchange the whole quantity"
+    },
+    {
+      "timestamp": "0:34",
+      "text": "demanded price relationship?"
+    },
+    {
+      "timestamp": "0:37",
+      "text": "And so the first of these\nthat I will focus on,"
+    },
+    {
+      "timestamp": "0:40",
+      "text": "the first is the price\nof competing products."
+    },
+    {
+      "timestamp": "0:50",
+      "text": "So if you assume that\nthe price of-- actually I"
+    },
+    {
+      "timestamp": "0:53",
+      "text": "shouldn't say\ncompeting products,"
+    },
+    {
+      "timestamp": "0:54",
+      "text": "I'll say the price\nof related products,"
+    },
+    {
+      "timestamp": "0:56",
+      "text": "because we'll see that\nthey're not competing."
+    },
+    {
+      "timestamp": "0:59",
+      "text": "The price of related\nproducts is one of the things"
+    },
+    {
+      "timestamp": "1:04",
+      "text": "that we're assuming is constant\nwhen we, it's beheld equal when"
+    },
+    {
+      "timestamp": "1:08",
+      "text": "we show this relationship."
+    },
+    {
+      "timestamp": "1:10",
+      "text": "We're assuming that these\nother things aren't changing."
+    },
+    {
+      "timestamp": "1:13",
+      "text": "Now, what would happen\nif these things changed?"
+    },
+    {
+      "timestamp": "1:16",
+      "text": "Well, imagine we have,\nsay, other ebooks-- books"
+    },
+    {
+      "timestamp": "1:28",
+      "text": "is price-- price goes up."
+    },
+    {
+      "timestamp": "1:32",
+      "text": "The price of other ebooks go up."
+    },
+    {
+      "timestamp": "1:35",
+      "text": "So what will that\ndo to our price"
+    },
+    {
+      "timestamp": "1:37",
+      "text": "quantity demanded relationship?"
+    },
+    {
+      "timestamp": "1:40",
+      "text": "If other ebooks prices go up,\nnow all of a sudden, my ebook,"
+    },
+    {
+      "timestamp": "1:44",
+      "text": "regardless of what\nprice point we're at,"
+    },
+    {
+      "timestamp": "1:47",
+      "text": "at any of the price\npoints, my ebook"
+    },
+    {
+      "timestamp": "1:49",
+      "text": "is going to look more desirable."
+    },
+    {
+      "timestamp": "1:51",
+      "text": "At $2, it's more likely\nthat people will want it,"
+    },
+    {
+      "timestamp": "1:55",
+      "text": "because the other\nstuff's more expensive."
+    },
+    {
+      "timestamp": "1:57",
+      "text": "At $4 more people will want it,\nat $6 more people will want it,"
+    },
+    {
+      "timestamp": "2:00",
+      "text": "$8 more people will want it, at\n$10 more people will want it."
+    },
+    {
+      "timestamp": "2:03",
+      "text": "So if this were to happen,\nthat would actually"
+    },
+    {
+      "timestamp": "2:05",
+      "text": "shift the entire demand\ncurve to the right."
+    },
+    {
+      "timestamp": "2:09",
+      "text": "So it would start to\nlook something like this."
+    },
+    {
+      "timestamp": "2:17",
+      "text": "That is scenario one."
+    },
+    {
+      "timestamp": "2:18",
+      "text": "And these other ebooks,\nwe can call them"
+    },
+    {
+      "timestamp": "2:20",
+      "text": "substitutes for my product."
+    },
+    {
+      "timestamp": "2:23",
+      "text": "So this right over here,\nthese other ebooks,"
+    },
+    {
+      "timestamp": "2:25",
+      "text": "these are substitutes."
+    },
+    {
+      "timestamp": "2:31",
+      "text": "People might say, oh, you\nknow, that other book looks"
+    },
+    {
+      "timestamp": "2:33",
+      "text": "kind of comparable, if\none is more expensive"
+    },
+    {
+      "timestamp": "2:35",
+      "text": "or one is cheaper, maybe\nI'll read one or the other."
+    },
+    {
+      "timestamp": "2:38",
+      "text": "So in order to make\nthis statement, in order"
+    },
+    {
+      "timestamp": "2:40",
+      "text": "to stay along this\ncurve, we have"
+    },
+    {
+      "timestamp": "2:42",
+      "text": "to assume that this\nthing is constant."
+    },
+    {
+      "timestamp": "2:44",
+      "text": "If this thing changes, this\nis going to move the curve."
+    },
+    {
+      "timestamp": "2:47",
+      "text": "If other ebooks\nprices go up, it'll"
+    },
+    {
+      "timestamp": "2:49",
+      "text": "probably shift our\ncurve to the right."
+    },
+    {
+      "timestamp": "2:50",
+      "text": "If other ebooks\nprices go down, that"
+    },
+    {
+      "timestamp": "2:53",
+      "text": "will shift our entire\ncurve to the left."
+    },
+    {
+      "timestamp": "2:55",
+      "text": "So this is actually\nchanging our demand."
+    },
+    {
+      "timestamp": "2:58",
+      "text": "It's changing our\nwhole relationship."
+    },
+    {
+      "timestamp": "3:00",
+      "text": "So it's shifting\ndemand to the right."
+    },
+    {
+      "timestamp": "3:02",
+      "text": "So let me write that."
+    },
+    {
+      "timestamp": "3:03",
+      "text": "So this is going\nto shift demand."
+    },
+    {
+      "timestamp": "3:08",
+      "text": "So the entire relationship,\ndemand, to the right."
+    },
+    {
+      "timestamp": "3:12",
+      "text": "I really want to make sure\nthat you have this point clear."
+    },
+    {
+      "timestamp": "3:15",
+      "text": "When we hold\neverything else equal,"
+    },
+    {
+      "timestamp": "3:17",
+      "text": "we're moving along a\ngiven demand curve."
+    },
+    {
+      "timestamp": "3:20",
+      "text": "We're essentially saying\nthe demand, the price"
+    },
+    {
+      "timestamp": "3:23",
+      "text": "quantity demanded\nrelationship, is held constant,"
+    },
+    {
+      "timestamp": "3:26",
+      "text": "and we can pick\na price and we'll"
+    },
+    {
+      "timestamp": "3:27",
+      "text": "get a certain quantity demanded."
+    },
+    {
+      "timestamp": "3:29",
+      "text": "We're moving along the curve."
+    },
+    {
+      "timestamp": "3:32",
+      "text": "If we change one\nof those things,"
+    },
+    {
+      "timestamp": "3:33",
+      "text": "we might actually\nshift the curve."
+    },
+    {
+      "timestamp": "3:36",
+      "text": "We'll actually change\nthis demand schedule,"
+    },
+    {
+      "timestamp": "3:38",
+      "text": "which will change this curve."
+    },
+    {
+      "timestamp": "3:40",
+      "text": "Now, there other\nrelated products,"
+    },
+    {
+      "timestamp": "3:43",
+      "text": "they don't just have\nto be substitutes."
+    },
+    {
+      "timestamp": "3:45",
+      "text": "So, for example, let's\nthink about scenario two."
+    },
+    {
+      "timestamp": "3:49",
+      "text": "Or maybe the price\nof a Kindle goes up."
+    },
+    {
+      "timestamp": "3:59",
+      "text": "Let me write this this way."
+    },
+    {
+      "timestamp": "4:02",
+      "text": "Kindle's price goes up."
+    },
+    {
+      "timestamp": "4:06",
+      "text": "Now, the Kindle is\nnot a substitute."
+    },
+    {
+      "timestamp": "4:07",
+      "text": "People don't either buy an\nebook or they won't either"
+    },
+    {
+      "timestamp": "4:11",
+      "text": "buy my ebook or a Kindle."
+    },
+    {
+      "timestamp": "4:13",
+      "text": "Kindle is a compliment."
+    },
+    {
+      "timestamp": "4:14",
+      "text": "You actually need a Kindle or\nan iPad or something like it"
+    },
+    {
+      "timestamp": "4:17",
+      "text": "in order to consume my ebook."
+    },
+    {
+      "timestamp": "4:20",
+      "text": "So this right over\nhere is a complement."
+    },
+    {
+      "timestamp": "4:25",
+      "text": "So if a complement's price\nbecomes more expensive,"
+    },
+    {
+      "timestamp": "4:28",
+      "text": "and this is one of\nthe things people"
+    },
+    {
+      "timestamp": "4:30",
+      "text": "might use to buy my book,\nthen it would actually,"
+    },
+    {
+      "timestamp": "4:32",
+      "text": "for any given price, lower\nthe quantity demanded."
+    },
+    {
+      "timestamp": "4:36",
+      "text": "So in this situation,\nif my book is"
+    },
+    {
+      "timestamp": "4:37",
+      "text": "$2, since fewer people\nare going to have Kindles,"
+    },
+    {
+      "timestamp": "4:40",
+      "text": "or since maybe they\nused some of their money"
+    },
+    {
+      "timestamp": "4:42",
+      "text": "already to buy the\nKindle, they're"
+    },
+    {
+      "timestamp": "4:43",
+      "text": "going to have less to\nbuy my book or just fewer"
+    },
+    {
+      "timestamp": "4:45",
+      "text": "people will have the Kindle,\nfor any given price is going"
+    },
+    {
+      "timestamp": "4:48",
+      "text": "to lower the quantity demanded."
+    },
+    {
+      "timestamp": "4:53",
+      "text": "And so it'll\nessentially will shift,"
+    },
+    {
+      "timestamp": "4:54",
+      "text": "it'll change the entire demand\ncurve will shift the demand"
+    },
+    {
+      "timestamp": "4:57",
+      "text": "curve to the left."
+    },
+    {
+      "timestamp": "4:59",
+      "text": "So this right over\nhere is scenario two."
+    },
+    {
+      "timestamp": "5:01",
+      "text": "And you could imagine\nthe other way,"
+    },
+    {
+      "timestamp": "5:03",
+      "text": "if the Kindle's\nprice went down, then"
+    },
+    {
+      "timestamp": "5:05",
+      "text": "that would shift my\ndemand curve to the right."
+    },
+    {
+      "timestamp": "5:07",
+      "text": "If the price of\nsubstitutes went down,"
+    },
+    {
+      "timestamp": "5:10",
+      "text": "then that would shift my\nentire curve to the left."
+    },
+    {
+      "timestamp": "5:13",
+      "text": "So you can think about\nall the scenarios,"
+    },
+    {
+      "timestamp": "5:14",
+      "text": "and actually I encourage you to."
+    },
+    {
+      "timestamp": "5:15",
+      "text": "Think about drawing yourself,\nthink about for products,"
+    },
+    {
+      "timestamp": "5:17",
+      "text": "that could be an ebook or could\nbe some other type of product,"
+    },
+    {
+      "timestamp": "5:20",
+      "text": "and think about\nwhat would happen."
+    },
+    {
+      "timestamp": "5:22",
+      "text": "Well, one, think about what\nthe related products are,"
+    },
+    {
+      "timestamp": "5:24",
+      "text": "the substitutes and potentially\ncomplements, and then"
+    },
+    {
+      "timestamp": "5:26",
+      "text": "think about what happen\nas those prices change."
+    },
+    {
+      "timestamp": "5:29",
+      "text": "And always keep in mind the\ndifference between demand,"
+    },
+    {
+      "timestamp": "5:32",
+      "text": "which is this entire\nrelationship, the entire curve"
+    },
+    {
+      "timestamp": "5:35",
+      "text": "that we can move along if we\nhold everything else equal"
+    },
+    {
+      "timestamp": "5:38",
+      "text": "and only change price,\nand quantity demanded,"
+    },
+    {
+      "timestamp": "5:41",
+      "text": "which is a particular quantity\nfor our particular price"
+    },
+    {
+      "timestamp": "5:44",
+      "text": "holding everything else equal."
+    }
+  ],
+  "full_text": "We've talked a little bit\nabout the law of demand which tells us all else equal, if we\nraise the price of a product, then the quantity demanded\nfor that product will go down. Common sense. If we lower the price, than the\nquantity demanded will go up, and we'll see a few\nspecial cases for this. But what I want to do\nin this video is focus on these other things that\nwe've been holding equal, the things that allow us to\nmake this statement, that allow us to move\nalong this curve, and think about if we were to\nchange one of those things, that we were\notherwise considering equal, how does that\nchange the actual curve? How does that actually\nchange the whole quantity demanded price relationship? And so the first of these\nthat I will focus on, the first is the price\nof competing products. So if you assume that\nthe price of-- actually I shouldn't say\ncompeting products, I'll say the price\nof related products, because we'll see that\nthey're not competing. The price of related\nproducts is one of the things that we're assuming is constant\nwhen we, it's beheld equal when we show this relationship. We're assuming that these\nother things aren't changing. Now, what would happen\nif these things changed? Well, imagine we have,\nsay, other ebooks-- books is price-- price goes up. The price of other ebooks go up. So what will that\ndo to our price quantity demanded relationship? If other ebooks prices go up,\nnow all of a sudden, my ebook, regardless of what\nprice point we're at, at any of the price\npoints, my ebook is going to look more desirable. At $2, it's more likely\nthat people will want it, because the other\nstuff's more expensive. At $4 more people will want it,\nat $6 more people will want it, $8 more people will want it, at\n$10 more people will want it. So if this were to happen,\nthat would actually shift the entire demand\ncurve to the right. So it would start to\nlook something like this. That is scenario one. And these other ebooks,\nwe can call them substitutes for my product. So this right over here,\nthese other ebooks, these are substitutes. People might say, oh, you\nknow, that other book looks kind of comparable, if\none is more expensive or one is cheaper, maybe\nI'll read one or the other. So in order to make\nthis statement, in order to stay along this\ncurve, we have to assume that this\nthing is constant. If this thing changes, this\nis going to move the curve. If other ebooks\nprices go up, it'll probably shift our\ncurve to the right. If other ebooks\nprices go down, that will shift our entire\ncurve to the left. So this is actually\nchanging our demand. It's changing our\nwhole relationship. So it's shifting\ndemand to the right. So let me write that. So this is going\nto shift demand. So the entire relationship,\ndemand, to the right. I really want to make sure\nthat you have this point clear. When we hold\neverything else equal, we're moving along a\ngiven demand curve. We're essentially saying\nthe demand, the price quantity demanded\nrelationship, is held constant, and we can pick\na price and we'll get a certain quantity demanded. We're moving along the curve. If we change one\nof those things, we might actually\nshift the curve. We'll actually change\nthis demand schedule, which will change this curve. Now, there other\nrelated products, they don't just have\nto be substitutes. So, for example, let's\nthink about scenario two. Or maybe the price\nof a Kindle goes up. Let me write this this way. Kindle's price goes up. Now, the Kindle is\nnot a substitute. People don't either buy an\nebook or they won't either buy my ebook or a Kindle. Kindle is a compliment. You actually need a Kindle or\nan iPad or something like it in order to consume my ebook. So this right over\nhere is a complement. So if a complement's price\nbecomes more expensive, and this is one of\nthe things people might use to buy my book,\nthen it would actually, for any given price, lower\nthe quantity demanded. So in this situation,\nif my book is $2, since fewer people\nare going to have Kindles, or since maybe they\nused some of their money already to buy the\nKindle, they're going to have less to\nbuy my book or just fewer people will have the Kindle,\nfor any given price is going to lower the quantity demanded. And so it'll\nessentially will shift, it'll change the entire demand\ncurve will shift the demand curve to the left. So this right over\nhere is scenario two. And you could imagine\nthe other way, if the Kindle's\nprice went down, then that would shift my\ndemand curve to the right. If the price of\nsubstitutes went down, then that would shift my\nentire curve to the left. So you can think about\nall the scenarios, and actually I encourage you to. Think about drawing yourself,\nthink about for products, that could be an ebook or could\nbe some other type of product, and think about\nwhat would happen. Well, one, think about what\nthe related products are, the substitutes and potentially\ncomplements, and then think about what happen\nas those prices change. And always keep in mind the\ndifference between demand, which is this entire\nrelationship, the entire curve that we can move along if we\nhold everything else equal and only change price,\nand quantity demanded, which is a particular quantity\nfor our particular price holding everything else equal.",
+  "segment_count": 123
+}

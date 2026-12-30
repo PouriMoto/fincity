@@ -1,0 +1,11 @@
+---
+// U8.1: social icon. Tabler brand icons where they exist; simple monogram placeholders for Rubika/Bale/Eitaa (replace with the official logos from each brand kit).
+import Icon from './Icon.astro';
+interface Props { name: string; size?: number }
+const { name, size = 20 } = Astro.props;
+const mono: Record<string, [string, string]> = { rubika: ['ر', '#e0368b'], bale: ['ب', '#2ca87f'], eitaa: ['ا', '#f5821f'] };
+const m = mono[name];
+---
+{m ? (
+	<svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6" fill={m[1]} /><text x="12" y="17" text-anchor="middle" font-size="15" font-weight="800" fill="#fff" font-family="Vazirmatn, sans-serif">{m[0]}</text></svg>
+) : <Icon name={name} size={size} />}

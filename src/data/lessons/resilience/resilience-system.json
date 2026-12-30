@@ -1,0 +1,46 @@
+{
+ "order": 80,
+ "title": {
+  "fa": "طراحی سیستم تاب‌آوری مالی شخصی",
+  "en": "Designing your personal resilience system"
+ },
+ "icon": "building-fortress",
+ "desc": {
+  "fa": "شش ستون تاب‌آوری، ضعیف‌ترین حلقه، برنامه‌ی ۹۰ روزه و بازبینی ماهانه‌ی بیست‌دقیقه‌ای.",
+  "en": "Six resilience pillars, the weakest link, a 90-day plan and a twenty-minute monthly review."
+ },
+ "minutes": 30,
+ "level": "beginner",
+ "hasExercise": true,
+ "tags": {
+  "fa": [
+   "سیستم",
+   "تاب‌آوری",
+   "بازبینی"
+  ],
+  "en": [
+   "System",
+   "Resilience",
+   "Review"
+  ]
+ },
+ "engineLink": "resilience-system",
+ "concepts": [
+  "financial-resilience",
+  "weakest-link",
+  "90-day-plan",
+  "monthly-review"
+ ],
+ "cta": {
+  "fa": "داشبورد تاب‌آوری‌ات را روی برگه‌ی تمرین بساز",
+  "en": "Build your resilience dashboard on the worksheet"
+ },
+ "cover": {
+  "alt": {
+   "fa": "شش ستون روی یک پایه‌ی مشترک",
+   "en": "Six pillars on one shared base"
+  },
+  "desc": "شش ستون سرمه‌ای و فیروزه‌ای با ارتفاع‌های مختلف روی یک سکوی مشترک؛ یک ستون کوتاه‌تر با علامت ذره‌بین. پهن و کشیده.",
+  "prompt": "wide flat vector illustration, six pillars of different heights on one shared base, one shorter pillar highlighted with a magnifier, navy teal amber palette, no text, 16:7 banner"
+ }
+}

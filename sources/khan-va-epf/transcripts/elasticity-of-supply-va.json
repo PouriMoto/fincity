@@ -1,0 +1,334 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/economics-personal-finance-va/x3ed8f3aede624754:the-microeconomy-and-price-systems/x3ed8f3aede624754:elasticity/v/elasticity-of-supply-va",
+  "slug": "elasticity-of-supply-va",
+  "title": "Elasticity of supply",
+  "description": "Price elasticity of supply measures the change in quantity supplied relative to a change in price. A coefficient of supply elasticity can have values greater than 1, meaning the supply is elastic, less than 1, meaning the supply is inelastic, or unitary if the coefficient is equal to 1.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Lecturer] So let's talk a little bit"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "about elasticity of supply."
+    },
+    {
+      "timestamp": "0:04",
+      "text": "And the word elastic might\nmake you think of a rubber band"
+    },
+    {
+      "timestamp": "0:07",
+      "text": "or a piece of spandex,\nsomething that stretches."
+    },
+    {
+      "timestamp": "0:10",
+      "text": "And that's really what\nthis concept is about."
+    },
+    {
+      "timestamp": "0:12",
+      "text": "How much does supply stretch"
+    },
+    {
+      "timestamp": "0:14",
+      "text": "in response to changes in price?"
+    },
+    {
+      "timestamp": "0:18",
+      "text": "And so let's look at a tangible example,"
+    },
+    {
+      "timestamp": "0:20",
+      "text": "and then we'll analyze it in\na bunch of different ways."
+    },
+    {
+      "timestamp": "0:22",
+      "text": "We're told here"
+    },
+    {
+      "timestamp": "0:23",
+      "text": "that Daniela operates a\nhandmade soap business."
+    },
+    {
+      "timestamp": "0:27",
+      "text": "Recently, the price of her\nlavender soap increased"
+    },
+    {
+      "timestamp": "0:30",
+      "text": "from $4 per bar to $5 per bar."
+    },
+    {
+      "timestamp": "0:33",
+      "text": "Seeing the potential for more profit,"
+    },
+    {
+      "timestamp": "0:36",
+      "text": "Daniela increased her production\nfrom 1000 bars per month"
+    },
+    {
+      "timestamp": "0:40",
+      "text": "to 1500 bars per month."
+    },
+    {
+      "timestamp": "0:43",
+      "text": "So let's think about, let's analyze"
+    },
+    {
+      "timestamp": "0:45",
+      "text": "what the elasticity of\nsupply of bars of soap are."
+    },
+    {
+      "timestamp": "0:49",
+      "text": "And in other videos, we\ngo into a lot more depth."
+    },
+    {
+      "timestamp": "0:50",
+      "text": "This video, it's important for you"
+    },
+    {
+      "timestamp": "0:51",
+      "text": "to just get the intuition,"
+    },
+    {
+      "timestamp": "0:53",
+      "text": "although I find when you see the math,"
+    },
+    {
+      "timestamp": "0:55",
+      "text": "it oftentimes helps build an intuition."
+    },
+    {
+      "timestamp": "0:58",
+      "text": "So we define elasticity of supply,"
+    },
+    {
+      "timestamp": "1:00",
+      "text": "we define it as percent change\nin quantity over percent."
+    },
+    {
+      "timestamp": "1:09",
+      "text": "The Greek letter delta, this triangle,"
+    },
+    {
+      "timestamp": "1:10",
+      "text": "that's just shorthand for\nchange, percent change in price."
+    },
+    {
+      "timestamp": "1:15",
+      "text": "And in this situation,"
+    },
+    {
+      "timestamp": "1:16",
+      "text": "what is our percent change in quantity?"
+    },
+    {
+      "timestamp": "1:19",
+      "text": "And what is our percent change in price?"
+    },
+    {
+      "timestamp": "1:21",
+      "text": "Well, our percent change in quantity,"
+    },
+    {
+      "timestamp": "1:22",
+      "text": "if we go from 1,000 bars to 500 bars,"
+    },
+    {
+      "timestamp": "1:25",
+      "text": "we increase from 500 by 500\nbars on a base of 1,000."
+    },
+    {
+      "timestamp": "1:29",
+      "text": "So that's a +50% increase in quantity."
+    },
+    {
+      "timestamp": "1:36",
+      "text": "And then what's our\npercent change in price?"
+    },
+    {
+      "timestamp": "1:38",
+      "text": "Well, if we go from $4\nto $5, that's an increase"
+    },
+    {
+      "timestamp": "1:40",
+      "text": "of $1 off of a $4 base,\nso that's a 25% increase."
+    },
+    {
+      "timestamp": "1:47",
+      "text": "And so this is equal to two."
+    },
+    {
+      "timestamp": "1:49",
+      "text": "And so this number right over here,"
+    },
+    {
+      "timestamp": "1:51",
+      "text": "this is known as the\ncoefficient of elasticity."
+    },
+    {
+      "timestamp": "1:54",
+      "text": "In this case, we're\ncalculating the coefficient"
+    },
+    {
+      "timestamp": "1:56",
+      "text": "of elasticity of supply,"
+    },
+    {
+      "timestamp": "1:58",
+      "text": "coefficient of elasticity."
+    },
+    {
+      "timestamp": "2:02",
+      "text": "And in general, if you just see\na coefficient of elasticity,"
+    },
+    {
+      "timestamp": "2:05",
+      "text": "it tells you whether we're\ndealing with something"
+    },
+    {
+      "timestamp": "2:07",
+      "text": "that is more elastic or less elastic."
+    },
+    {
+      "timestamp": "2:09",
+      "text": "If this thing up here is greater than one,"
+    },
+    {
+      "timestamp": "2:13",
+      "text": "then we talk about it being elastic."
+    },
+    {
+      "timestamp": "2:17",
+      "text": "And if it's less than\none, we call it inelastic."
+    },
+    {
+      "timestamp": "2:21",
+      "text": "And think about why that\nactually makes sense."
+    },
+    {
+      "timestamp": "2:24",
+      "text": "If it's greater than one,"
+    },
+    {
+      "timestamp": "2:25",
+      "text": "just as we saw in this example here,"
+    },
+    {
+      "timestamp": "2:27",
+      "text": "that means that for a given\npercent change in price,"
+    },
+    {
+      "timestamp": "2:30",
+      "text": "you're going to get a larger"
+    },
+    {
+      "timestamp": "2:31",
+      "text": "than that percent change in quantity."
+    },
+    {
+      "timestamp": "2:33",
+      "text": "The quantity is stretching more."
+    },
+    {
+      "timestamp": "2:35",
+      "text": "On the other hand, if\nyou had a coefficient"
+    },
+    {
+      "timestamp": "2:37",
+      "text": "that's less than one,"
+    },
+    {
+      "timestamp": "2:38",
+      "text": "that meant that whatever your\npercent change in price was,"
+    },
+    {
+      "timestamp": "2:40",
+      "text": "your percent change in\nquantity is less than that."
+    },
+    {
+      "timestamp": "2:43",
+      "text": "So in this example,"
+    },
+    {
+      "timestamp": "2:45",
+      "text": "if Daniela increased her\nproduction from a 1,000 bars"
+    },
+    {
+      "timestamp": "2:49",
+      "text": "to 1100 bars, that would've\nonly been a 10% increase"
+    },
+    {
+      "timestamp": "2:53",
+      "text": "in quantity on a 25% increase in price."
+    },
+    {
+      "timestamp": "2:55",
+      "text": "And so that would've been\nan in elasticity of supply"
+    },
+    {
+      "timestamp": "3:00",
+      "text": "or in elastic supply."
+    },
+    {
+      "timestamp": "3:02",
+      "text": "But the important thing to realize here"
+    },
+    {
+      "timestamp": "3:04",
+      "text": "is that this is measuring how\nmuch supply is responsive,"
+    },
+    {
+      "timestamp": "3:09",
+      "text": "I guess you could say,\nto changes in price."
+    },
+    {
+      "timestamp": "3:13",
+      "text": "And we can quickly calculate that"
+    },
+    {
+      "timestamp": "3:15",
+      "text": "with the coefficient\nof elasticity of supply"
+    },
+    {
+      "timestamp": "3:17",
+      "text": "in this situation."
+    },
+    {
+      "timestamp": "3:19",
+      "text": "If it's greater than one,\nthat means quantity, supply"
+    },
+    {
+      "timestamp": "3:22",
+      "text": "is really responding to price."
+    },
+    {
+      "timestamp": "3:23",
+      "text": "It's really stretching"
+    },
+    {
+      "timestamp": "3:25",
+      "text": "when price changes in a certain direction."
+    },
+    {
+      "timestamp": "3:27",
+      "text": "And if it's less than one,"
+    },
+    {
+      "timestamp": "3:28",
+      "text": "that means it doesn't change that much,"
+    },
+    {
+      "timestamp": "3:30",
+      "text": "depending on how much,"
+    },
+    {
+      "timestamp": "3:31",
+      "text": "when price changes a certain percentage,"
+    },
+    {
+      "timestamp": "3:33",
+      "text": "it won't change as high of a percentage."
+    }
+  ],
+  "full_text": "- [Lecturer] So let's talk a little bit about elasticity of supply. And the word elastic might\nmake you think of a rubber band or a piece of spandex,\nsomething that stretches. And that's really what\nthis concept is about. How much does supply stretch in response to changes in price? And so let's look at a tangible example, and then we'll analyze it in\na bunch of different ways. We're told here that Daniela operates a\nhandmade soap business. Recently, the price of her\nlavender soap increased from $4 per bar to $5 per bar. Seeing the potential for more profit, Daniela increased her production\nfrom 1000 bars per month to 1500 bars per month. So let's think about, let's analyze what the elasticity of\nsupply of bars of soap are. And in other videos, we\ngo into a lot more depth. This video, it's important for you to just get the intuition, although I find when you see the math, it oftentimes helps build an intuition. So we define elasticity of supply, we define it as percent change\nin quantity over percent. The Greek letter delta, this triangle, that's just shorthand for\nchange, percent change in price. And in this situation, what is our percent change in quantity? And what is our percent change in price? Well, our percent change in quantity, if we go from 1,000 bars to 500 bars, we increase from 500 by 500\nbars on a base of 1,000. So that's a +50% increase in quantity. And then what's our\npercent change in price? Well, if we go from $4\nto $5, that's an increase of $1 off of a $4 base,\nso that's a 25% increase. And so this is equal to two. And so this number right over here, this is known as the\ncoefficient of elasticity. In this case, we're\ncalculating the coefficient of elasticity of supply, coefficient of elasticity. And in general, if you just see\na coefficient of elasticity, it tells you whether we're\ndealing with something that is more elastic or less elastic. If this thing up here is greater than one, then we talk about it being elastic. And if it's less than\none, we call it inelastic. And think about why that\nactually makes sense. If it's greater than one, just as we saw in this example here, that means that for a given\npercent change in price, you're going to get a larger than that percent change in quantity. The quantity is stretching more. On the other hand, if\nyou had a coefficient that's less than one, that meant that whatever your\npercent change in price was, your percent change in\nquantity is less than that. So in this example, if Daniela increased her\nproduction from a 1,000 bars to 1100 bars, that would've\nonly been a 10% increase in quantity on a 25% increase in price. And so that would've been\nan in elasticity of supply or in elastic supply. But the important thing to realize here is that this is measuring how\nmuch supply is responsive, I guess you could say,\nto changes in price. And we can quickly calculate that with the coefficient\nof elasticity of supply in this situation. If it's greater than one,\nthat means quantity, supply is really responding to price. It's really stretching when price changes in a certain direction. And if it's less than one, that means it doesn't change that much, depending on how much, when price changes a certain percentage, it won't change as high of a percentage.",
+  "segment_count": 81
+}

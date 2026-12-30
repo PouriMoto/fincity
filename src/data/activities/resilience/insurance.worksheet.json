@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "type": "worksheet",
+ "status": "live",
+ "title": {
+  "fa": "کاربرگ مرور ریسک و بیمه",
+  "en": "Risk and insurance worksheet"
+ },
+ "entry": {
+  "fa": "/worksheets/resilience/insurance-fa.html",
+  "en": "/worksheets/resilience/insurance-en.html"
+ },
+ "measures": [
+  "risk_review_completed"
+ ],
+ "completion": "all_required_fields",
+ "bands": [
+  "worry"
+ ],
+ "storage": "bands_only"
+}

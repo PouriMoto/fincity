@@ -1,0 +1,802 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/ap-macroeconomics/basic-economics-concepts-macro/market-equilibrium-disequilibrium-and-changes-in-equilibrium/v/market-equilibrium",
+  "slug": "market-equilibrium",
+  "title": "Market equilibrium",
+  "description": "Explore the dynamics of supply and demand in through an example of an apple market. By graphing the demand and supply curves, you'll learn how different prices impact the quantity supplied and demanded. You'll also learn how shortages and surpluses arise, how they are resolved through price adjustments, and how the market converges on an equilibrium price and quantity.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "So, let's say we are in the apple market."
+    },
+    {
+      "timestamp": "0:03",
+      "text": "What I want to do in\nthis video is think about"
+    },
+    {
+      "timestamp": "0:05",
+      "text": "both demand and supply for the apples at"
+    },
+    {
+      "timestamp": "0:08",
+      "text": "different prices."
+    },
+    {
+      "timestamp": "0:10",
+      "text": "Let's draw ourselves a little graph here."
+    },
+    {
+      "timestamp": "0:13",
+      "text": "We already know this right over here,"
+    },
+    {
+      "timestamp": "0:15",
+      "text": "the vertical axis is the price axis, and"
+    },
+    {
+      "timestamp": "0:17",
+      "text": "this we're going to\nsay is price per pound."
+    },
+    {
+      "timestamp": "0:20",
+      "text": "The horizontal axis this is the quantity."
+    },
+    {
+      "timestamp": "0:24",
+      "text": "The quantity of apples."
+    },
+    {
+      "timestamp": "0:26",
+      "text": "Let's put some tick marks here."
+    },
+    {
+      "timestamp": "0:27",
+      "text": "Let's say that's $1 a pound, $2 a pound,"
+    },
+    {
+      "timestamp": "0:30",
+      "text": "$3 a pound, $4 a pound, and $5, and"
+    },
+    {
+      "timestamp": "0:34",
+      "text": "let's say this is\nthousands of pounds produce"
+    },
+    {
+      "timestamp": "0:38",
+      "text": "and we have to set a period."
+    },
+    {
+      "timestamp": "0:39",
+      "text": "Let's say this is for the\nnext week, and so this is"
+    },
+    {
+      "timestamp": "0:42",
+      "text": "1000 pounds, 2000, 3000, 4000, and 5000."
+    },
+    {
+      "timestamp": "0:49",
+      "text": "Now, let's think about\nboth the supply and the"
+    },
+    {
+      "timestamp": "0:51",
+      "text": "demand curves for this\nmarket, or potential"
+    },
+    {
+      "timestamp": "0:54",
+      "text": "supply and demand curves."
+    },
+    {
+      "timestamp": "0:56",
+      "text": "First I will do the demand.\nIf the price of apples were"
+    },
+    {
+      "timestamp": "1:03",
+      "text": "really high, and I encourage you to always"
+    },
+    {
+      "timestamp": "1:04",
+      "text": "think about this when\nyou are about to draw"
+    },
+    {
+      "timestamp": "1:06",
+      "text": "your demand and supply\ncurves. If the price"
+    },
+    {
+      "timestamp": "1:09",
+      "text": "of apples were really\nhigh, what would happen"
+    },
+    {
+      "timestamp": "1:11",
+      "text": "to consumers? Well, they\nwouldn't demand much."
+    },
+    {
+      "timestamp": "1:15",
+      "text": "The quantity demanded would be low."
+    },
+    {
+      "timestamp": "1:17",
+      "text": "If the price were high, maybe the quantity"
+    },
+    {
+      "timestamp": "1:20",
+      "text": "demanded is like 500 apples."
+    },
+    {
+      "timestamp": "1:24",
+      "text": "And once again I am\nbeing very careful to say"
+    },
+    {
+      "timestamp": "1:26",
+      "text": "the quantity demanded is 500 apples."
+    },
+    {
+      "timestamp": "1:28",
+      "text": "I'm not saying the demand is 500 apples."
+    },
+    {
+      "timestamp": "1:30",
+      "text": "The demand is the entire relationship."
+    },
+    {
+      "timestamp": "1:32",
+      "text": "The actual specific quantity, we call that"
+    },
+    {
+      "timestamp": "1:35",
+      "text": "the quantity demanded."
+    },
+    {
+      "timestamp": "1:37",
+      "text": "The price of $5 of quantity demanded would"
+    },
+    {
+      "timestamp": "1:40",
+      "text": "be about 500. Maybe at a\nprice of $1, the quantity"
+    },
+    {
+      "timestamp": "1:43",
+      "text": "demanded would be maybe 4000 pounds."
+    },
+    {
+      "timestamp": "1:47",
+      "text": "Our demand curve might\nlook something like this."
+    },
+    {
+      "timestamp": "1:50",
+      "text": "Might look something like that."
+    },
+    {
+      "timestamp": "1:52",
+      "text": "Let me draw it a little bit less bumpy."
+    },
+    {
+      "timestamp": "1:55",
+      "text": "So, our demand curve might\nlook something like that."
+    },
+    {
+      "timestamp": "1:57",
+      "text": "I can label it. That is our demand curve."
+    },
+    {
+      "timestamp": "2:01",
+      "text": "I'll think about our supply curve."
+    },
+    {
+      "timestamp": "2:03",
+      "text": "Well, there some price\nbelow which we aren't"
+    },
+    {
+      "timestamp": "2:06",
+      "text": "even willing to produce apples."
+    },
+    {
+      "timestamp": "2:08",
+      "text": "Let's say that's like 50 cents."
+    },
+    {
+      "timestamp": "2:10",
+      "text": "So at 50 cents that's where\nwere even just willing"
+    },
+    {
+      "timestamp": "2:12",
+      "text": "to start producing apples."
+    },
+    {
+      "timestamp": "2:14",
+      "text": "Let's say if apples ...\nif the price of apple got"
+    },
+    {
+      "timestamp": "2:16",
+      "text": "to a dollar where the\nquantity we've be willing"
+    },
+    {
+      "timestamp": "2:19",
+      "text": "to supply is about a 1000 pounds, and"
+    },
+    {
+      "timestamp": "2:22",
+      "text": "it just keeps increasing\nas the price increases."
+    },
+    {
+      "timestamp": "2:26",
+      "text": "So this is the supply curve, and"
+    },
+    {
+      "timestamp": "2:28",
+      "text": "when I talk about we, I'm talking about"
+    },
+    {
+      "timestamp": "2:30",
+      "text": "all the suppliers in this market."
+    },
+    {
+      "timestamp": "2:31",
+      "text": "We could be doing this\nfor a specific supplier."
+    },
+    {
+      "timestamp": "2:33",
+      "text": "We could be doing this\nfor a specific market."
+    },
+    {
+      "timestamp": "2:35",
+      "text": "We could be doing for\nthe global apple market."
+    },
+    {
+      "timestamp": "2:37",
+      "text": "However, you want to view it, but for the"
+    },
+    {
+      "timestamp": "2:39",
+      "text": "sake of this video let's\njust assume its like"
+    },
+    {
+      "timestamp": "2:41",
+      "text": "our little town that is fairly\nisolated and all of that."
+    },
+    {
+      "timestamp": "2:44",
+      "text": "Let's think about what happens\nin different scenarios."
+    },
+    {
+      "timestamp": "2:48",
+      "text": "What happens if the\nsuppliers of the apples"
+    },
+    {
+      "timestamp": "2:53",
+      "text": "going into that week for their\nown planning purposes ..."
+    },
+    {
+      "timestamp": "2:56",
+      "text": "They just think for whatever\nreason, that they're only going"
+    },
+    {
+      "timestamp": "3:00",
+      "text": "to be able to sell the\napples at $1 per pound."
+    },
+    {
+      "timestamp": "3:02",
+      "text": "Given the supply curve, they\nonly supply 1000 pounds."
+    },
+    {
+      "timestamp": "3:10",
+      "text": "This is what the suppliers plan for,"
+    },
+    {
+      "timestamp": "3:12",
+      "text": "and this is where they\nset the price point at $1."
+    },
+    {
+      "timestamp": "3:15",
+      "text": "One dollar per pound. Now, what's going to"
+    },
+    {
+      "timestamp": "3:18",
+      "text": "happen in that scenario?\nWell in that scenario"
+    },
+    {
+      "timestamp": "3:21",
+      "text": "they supplied 1000. The quantity\nsupplied is 1000 pounds."
+    },
+    {
+      "timestamp": "3:26",
+      "text": "Let me write this down.\nSo, I'll do it in pink"
+    },
+    {
+      "timestamp": "3:29",
+      "text": "for this scenario. So,\nthis scenario the quantity"
+    },
+    {
+      "timestamp": "3:34",
+      "text": "supplied is 1000 pounds."
+    },
+    {
+      "timestamp": "3:39",
+      "text": "What is the quantity\ndemanded? Quantity demanded."
+    },
+    {
+      "timestamp": "3:47",
+      "text": "This is all the scenario where\nthe price ... the price or the"
+    },
+    {
+      "timestamp": "3:51",
+      "text": "initial price that the\ngrowers or producers set"
+    },
+    {
+      "timestamp": "3:54",
+      "text": "was $1 per pound. One dollar per pound."
+    },
+    {
+      "timestamp": "3:58",
+      "text": "Well the quantity demanded\nat $1 per pound is"
+    },
+    {
+      "timestamp": "4:00",
+      "text": "4000 pounds of apples.\n4000 pound of apples."
+    },
+    {
+      "timestamp": "4:06",
+      "text": "What do we have here?"
+    },
+    {
+      "timestamp": "4:07",
+      "text": "Well, here we have a shortage."
+    },
+    {
+      "timestamp": "4:09",
+      "text": "We have a shortage of 3000\napples at that price point."
+    },
+    {
+      "timestamp": "4:18",
+      "text": "At a dollar, a lot more people\nare going to want to buy apples,"
+    },
+    {
+      "timestamp": "4:22",
+      "text": "and the producers just didn't ... I guess"
+    },
+    {
+      "timestamp": "4:25",
+      "text": "they didn't figure that out right."
+    },
+    {
+      "timestamp": "4:27",
+      "text": "They didn't produce enough apples."
+    },
+    {
+      "timestamp": "4:29",
+      "text": "Now what will naturally start happening?"
+    },
+    {
+      "timestamp": "4:31",
+      "text": "If you have the shortage\n... you have all these"
+    },
+    {
+      "timestamp": "4:34",
+      "text": "people who want to buy apples, and you"
+    },
+    {
+      "timestamp": "4:35",
+      "text": "only have so many apples there,"
+    },
+    {
+      "timestamp": "4:37",
+      "text": "what might happen in the\nnext period in the next week?"
+    },
+    {
+      "timestamp": "4:40",
+      "text": "Well, first of all,\nthose apples that are out"
+    },
+    {
+      "timestamp": "4:42",
+      "text": "there they might get bid up,\nso, the prices start going"
+    },
+    {
+      "timestamp": "4:45",
+      "text": "to start going up. The\nprices are going to start"
+    },
+    {
+      "timestamp": "4:47",
+      "text": "going up. People are\ngoing to start bidding up"
+    },
+    {
+      "timestamp": "4:49",
+      "text": "the apples. They want them so badly."
+    },
+    {
+      "timestamp": "4:51",
+      "text": "Their going to start bidding them up,"
+    },
+    {
+      "timestamp": "4:52",
+      "text": "and as they start getting\nbid up, the producers"
+    },
+    {
+      "timestamp": "4:54",
+      "text": "are going to say, \"Wow!\nThere's so many people"
+    },
+    {
+      "timestamp": "4:56",
+      "text": "are running out of apples.\nWe also need to increase"
+    },
+    {
+      "timestamp": "4:58",
+      "text": "the quantity produce.\""
+    },
+    {
+      "timestamp": "5:00",
+      "text": "The quantity will also go\nup. The price will go up."
+    },
+    {
+      "timestamp": "5:07",
+      "text": "If you look at from the\nsuppliers point of view."
+    },
+    {
+      "timestamp": "5:09",
+      "text": "The price will go up, and\nthe quantity will go up."
+    },
+    {
+      "timestamp": "5:12",
+      "text": "They will move along this line there."
+    },
+    {
+      "timestamp": "5:16",
+      "text": "So maybe in the next period\nthere's less of a shortage,"
+    },
+    {
+      "timestamp": "5:18",
+      "text": "or they move away from\nthat shortage situation."
+    },
+    {
+      "timestamp": "5:22",
+      "text": "If the price and quantity\nincrease a little bit,"
+    },
+    {
+      "timestamp": "5:25",
+      "text": "so maybe the price goes\nto $2, and the quantity"
+    },
+    {
+      "timestamp": "5:28",
+      "text": "goes to ... I don't know,\nthis looks like about"
+    },
+    {
+      "timestamp": "5:30",
+      "text": "1900 ... 1900 pounds,\nnow all of a sudden you"
+    },
+    {
+      "timestamp": "5:33",
+      "text": "have less of a shortage. I\nthink you see that I'm getting"
+    },
+    {
+      "timestamp": "5:37",
+      "text": "to an interesting point over here."
+    },
+    {
+      "timestamp": "5:38",
+      "text": "I won't go there just\nyet. I won't go there"
+    },
+    {
+      "timestamp": "5:40",
+      "text": "just yet. Let's think\nabout another situation."
+    },
+    {
+      "timestamp": "5:43",
+      "text": "Let's think about after this happens."
+    },
+    {
+      "timestamp": "5:44",
+      "text": "Price and quantity increases\nso much that essentially"
+    },
+    {
+      "timestamp": "5:47",
+      "text": "overshoots this interesting\npoint right over here."
+    },
+    {
+      "timestamp": "5:50",
+      "text": "So in the next week the\nsuppliers they'll say,"
+    },
+    {
+      "timestamp": "5:53",
+      "text": "\"Wow! People want our\napples so badly, let's set"
+    },
+    {
+      "timestamp": "5:57",
+      "text": "the price really high at\n$3, and at $3 we're really"
+    },
+    {
+      "timestamp": "6:00",
+      "text": "excited about producing apples.\""
+    },
+    {
+      "timestamp": "6:02",
+      "text": "So, we the suppliers\nare going to produce ..."
+    },
+    {
+      "timestamp": "6:06",
+      "text": "let me do this in a\ncolor I haven't used yet."
+    },
+    {
+      "timestamp": "6:08",
+      "text": "We the suppliers are going\nto produce at $3 a pound."
+    },
+    {
+      "timestamp": "6:12",
+      "text": "We are hoping to sell\n3000 pounds of apples."
+    },
+    {
+      "timestamp": "6:17",
+      "text": "This is where, maybe, they\nadjust to the next week."
+    },
+    {
+      "timestamp": "6:18",
+      "text": "What's going to happen\nthere at a price of $3."
+    },
+    {
+      "timestamp": "6:21",
+      "text": "That's the scenario right\nover here. The price of $3."
+    },
+    {
+      "timestamp": "6:26",
+      "text": "So, the price is now $3 per pound."
+    },
+    {
+      "timestamp": "6:31",
+      "text": "Well, now the quantity supplied\nis going to be 3000 pounds."
+    },
+    {
+      "timestamp": "6:43",
+      "text": "I could write 3000 pounds."
+    },
+    {
+      "timestamp": "6:47",
+      "text": "What is the quantity demanded?"
+    },
+    {
+      "timestamp": "6:49",
+      "text": "The quantity demanded is now much lower."
+    },
+    {
+      "timestamp": "6:56",
+      "text": "The price is high now,\nbecause the consumers"
+    },
+    {
+      "timestamp": "6:58",
+      "text": "might want to go buy other things, or they"
+    },
+    {
+      "timestamp": "6:59",
+      "text": "can't afford an apple,\nor whatever it might be."
+    },
+    {
+      "timestamp": "7:02",
+      "text": "Now the quantity\ndemanded, now that's looks"
+    },
+    {
+      "timestamp": "7:04",
+      "text": "like about 1300. 1300 pounds."
+    },
+    {
+      "timestamp": "7:09",
+      "text": "What situation do we have now?"
+    },
+    {
+      "timestamp": "7:12",
+      "text": "Well, now we have a much\nbigger supply then ... or"
+    },
+    {
+      "timestamp": "7:15",
+      "text": "the quantity supply is\nmuch bigger than the"
+    },
+    {
+      "timestamp": "7:17",
+      "text": "quantity demanded. Now we face a surplus."
+    },
+    {
+      "timestamp": "7:23",
+      "text": "So, now we have a surplus."
+    },
+    {
+      "timestamp": "7:26",
+      "text": "Let me draw that line\nthere. I want to make it"
+    },
+    {
+      "timestamp": "7:28",
+      "text": "clear this is all the same scenario."
+    },
+    {
+      "timestamp": "7:30",
+      "text": "We now have a surplus of ... what is this?"
+    },
+    {
+      "timestamp": "7:33",
+      "text": "700 will get us to 2000.\nWe have a surplus of 1700"
+    },
+    {
+      "timestamp": "7:36",
+      "text": "pounds of apples. Now what happens in a"
+    },
+    {
+      "timestamp": "7:40",
+      "text": "surplus situation? Well,\napples won't stay good"
+    },
+    {
+      "timestamp": "7:43",
+      "text": "forever, so maybe the\nproducers get a little"
+    },
+    {
+      "timestamp": "7:46",
+      "text": "desperate. They start selling."
+    },
+    {
+      "timestamp": "7:49",
+      "text": "They start reducing the price,\nmaybe to start attracting"
+    },
+    {
+      "timestamp": "7:52",
+      "text": "some consumers. They\nstart reducing the price."
+    },
+    {
+      "timestamp": "7:55",
+      "text": "When they start seeing that\nthe prices are going down,"
+    },
+    {
+      "timestamp": "7:58",
+      "text": "and you have this glut of\napples, there're all going bad"
+    },
+    {
+      "timestamp": "8:00",
+      "text": "and not getting sold, the\nquantity is also going to"
+    },
+    {
+      "timestamp": "8:05",
+      "text": "start going down.\nThey'll produce fewer and"
+    },
+    {
+      "timestamp": "8:07",
+      "text": "fewer apples, so we'll move\nhere along the supply curve."
+    },
+    {
+      "timestamp": "8:13",
+      "text": "As you decrease the price, what's going to"
+    },
+    {
+      "timestamp": "8:18",
+      "text": "happen to the demand curve?"
+    },
+    {
+      "timestamp": "8:20",
+      "text": "Well the demand is going to go up."
+    },
+    {
+      "timestamp": "8:21",
+      "text": "Over here the prices was too high, so it's"
+    },
+    {
+      "timestamp": "8:24",
+      "text": "natural for the sellers\nto lower the price."
+    },
+    {
+      "timestamp": "8:27",
+      "text": "When you lower the price it\nalso reduces the quantity."
+    },
+    {
+      "timestamp": "8:30",
+      "text": "We go this way."
+    },
+    {
+      "timestamp": "8:31",
+      "text": "When you lower the price\nit increases demand."
+    },
+    {
+      "timestamp": "8:33",
+      "text": "You go that way."
+    },
+    {
+      "timestamp": "8:34",
+      "text": "If the price from the get-go were too low,"
+    },
+    {
+      "timestamp": "8:37",
+      "text": "then you have this huge\nshortage, things get"
+    },
+    {
+      "timestamp": "8:39",
+      "text": "bid up. The prices go\nup. As the price goes"
+    },
+    {
+      "timestamp": "8:42",
+      "text": "up, the suppliers want to produce more."
+    },
+    {
+      "timestamp": "8:44",
+      "text": "They move up the curve.\nAs the price goes up"
+    },
+    {
+      "timestamp": "8:48",
+      "text": "then the people will demand less."
+    },
+    {
+      "timestamp": "8:50",
+      "text": "You see that's it's all\nconverging on a point"
+    },
+    {
+      "timestamp": "8:53",
+      "text": "right over here where\nthe two lines intersect."
+    },
+    {
+      "timestamp": "8:55",
+      "text": "Let me do that in a ... its all\nconverging right over there."
+    },
+    {
+      "timestamp": "8:59",
+      "text": "That's the price at which the\nquantity supplied will equal"
+    },
+    {
+      "timestamp": "9:08",
+      "text": "the quantity demanded. We\ncall this, which looks like"
+    },
+    {
+      "timestamp": "9:13",
+      "text": "for this scenario, maybe about $2.15."
+    },
+    {
+      "timestamp": "9:18",
+      "text": "Let me just write it there $2.15."
+    },
+    {
+      "timestamp": "9:20",
+      "text": "We call that the equilibrium price."
+    },
+    {
+      "timestamp": "9:25",
+      "text": "Equilibrium price is $2.15 a pound."
+    },
+    {
+      "timestamp": "9:32",
+      "text": "It's the price at which\nthe quantity supplied"
+    },
+    {
+      "timestamp": "9:35",
+      "text": "is equal to the quantity demanded."
+    },
+    {
+      "timestamp": "9:38",
+      "text": "This quantity supplied\nis equal to the quantity"
+    },
+    {
+      "timestamp": "9:45",
+      "text": "demanded. That's the equilibrium quantity."
+    },
+    {
+      "timestamp": "9:52",
+      "text": "That right over here looks like it's right"
+    },
+    {
+      "timestamp": "9:54",
+      "text": "about ... I don't know ... 2200 pounds."
+    },
+    {
+      "timestamp": "9:59",
+      "text": "2200 pounds."
+    },
+    {
+      "timestamp": "10:01",
+      "text": "Assuming that nothing\nelse changes, this is a"
+    },
+    {
+      "timestamp": "10:03",
+      "text": "good scenario for both\nthe consumers and the"
+    },
+    {
+      "timestamp": "10:06",
+      "text": "producers. They keep producing 2200."
+    },
+    {
+      "timestamp": "10:09",
+      "text": "They charge this price,\nand everything's happy."
+    },
+    {
+      "timestamp": "10:11",
+      "text": "All the apples get sold\nand none of them go bad."
+    }
+  ],
+  "full_text": "So, let's say we are in the apple market. What I want to do in\nthis video is think about both demand and supply for the apples at different prices. Let's draw ourselves a little graph here. We already know this right over here, the vertical axis is the price axis, and this we're going to\nsay is price per pound. The horizontal axis this is the quantity. The quantity of apples. Let's put some tick marks here. Let's say that's $1 a pound, $2 a pound, $3 a pound, $4 a pound, and $5, and let's say this is\nthousands of pounds produce and we have to set a period. Let's say this is for the\nnext week, and so this is 1000 pounds, 2000, 3000, 4000, and 5000. Now, let's think about\nboth the supply and the demand curves for this\nmarket, or potential supply and demand curves. First I will do the demand.\nIf the price of apples were really high, and I encourage you to always think about this when\nyou are about to draw your demand and supply\ncurves. If the price of apples were really\nhigh, what would happen to consumers? Well, they\nwouldn't demand much. The quantity demanded would be low. If the price were high, maybe the quantity demanded is like 500 apples. And once again I am\nbeing very careful to say the quantity demanded is 500 apples. I'm not saying the demand is 500 apples. The demand is the entire relationship. The actual specific quantity, we call that the quantity demanded. The price of $5 of quantity demanded would be about 500. Maybe at a\nprice of $1, the quantity demanded would be maybe 4000 pounds. Our demand curve might\nlook something like this. Might look something like that. Let me draw it a little bit less bumpy. So, our demand curve might\nlook something like that. I can label it. That is our demand curve. I'll think about our supply curve. Well, there some price\nbelow which we aren't even willing to produce apples. Let's say that's like 50 cents. So at 50 cents that's where\nwere even just willing to start producing apples. Let's say if apples ...\nif the price of apple got to a dollar where the\nquantity we've be willing to supply is about a 1000 pounds, and it just keeps increasing\nas the price increases. So this is the supply curve, and when I talk about we, I'm talking about all the suppliers in this market. We could be doing this\nfor a specific supplier. We could be doing this\nfor a specific market. We could be doing for\nthe global apple market. However, you want to view it, but for the sake of this video let's\njust assume its like our little town that is fairly\nisolated and all of that. Let's think about what happens\nin different scenarios. What happens if the\nsuppliers of the apples going into that week for their\nown planning purposes ... They just think for whatever\nreason, that they're only going to be able to sell the\napples at $1 per pound. Given the supply curve, they\nonly supply 1000 pounds. This is what the suppliers plan for, and this is where they\nset the price point at $1. One dollar per pound. Now, what's going to happen in that scenario?\nWell in that scenario they supplied 1000. The quantity\nsupplied is 1000 pounds. Let me write this down.\nSo, I'll do it in pink for this scenario. So,\nthis scenario the quantity supplied is 1000 pounds. What is the quantity\ndemanded? Quantity demanded. This is all the scenario where\nthe price ... the price or the initial price that the\ngrowers or producers set was $1 per pound. One dollar per pound. Well the quantity demanded\nat $1 per pound is 4000 pounds of apples.\n4000 pound of apples. What do we have here? Well, here we have a shortage. We have a shortage of 3000\napples at that price point. At a dollar, a lot more people\nare going to want to buy apples, and the producers just didn't ... I guess they didn't figure that out right. They didn't produce enough apples. Now what will naturally start happening? If you have the shortage\n... you have all these people who want to buy apples, and you only have so many apples there, what might happen in the\nnext period in the next week? Well, first of all,\nthose apples that are out there they might get bid up,\nso, the prices start going to start going up. The\nprices are going to start going up. People are\ngoing to start bidding up the apples. They want them so badly. Their going to start bidding them up, and as they start getting\nbid up, the producers are going to say, \"Wow!\nThere's so many people are running out of apples.\nWe also need to increase the quantity produce.\" The quantity will also go\nup. The price will go up. If you look at from the\nsuppliers point of view. The price will go up, and\nthe quantity will go up. They will move along this line there. So maybe in the next period\nthere's less of a shortage, or they move away from\nthat shortage situation. If the price and quantity\nincrease a little bit, so maybe the price goes\nto $2, and the quantity goes to ... I don't know,\nthis looks like about 1900 ... 1900 pounds,\nnow all of a sudden you have less of a shortage. I\nthink you see that I'm getting to an interesting point over here. I won't go there just\nyet. I won't go there just yet. Let's think\nabout another situation. Let's think about after this happens. Price and quantity increases\nso much that essentially overshoots this interesting\npoint right over here. So in the next week the\nsuppliers they'll say, \"Wow! People want our\napples so badly, let's set the price really high at\n$3, and at $3 we're really excited about producing apples.\" So, we the suppliers\nare going to produce ... let me do this in a\ncolor I haven't used yet. We the suppliers are going\nto produce at $3 a pound. We are hoping to sell\n3000 pounds of apples. This is where, maybe, they\nadjust to the next week. What's going to happen\nthere at a price of $3. That's the scenario right\nover here. The price of $3. So, the price is now $3 per pound. Well, now the quantity supplied\nis going to be 3000 pounds. I could write 3000 pounds. What is the quantity demanded? The quantity demanded is now much lower. The price is high now,\nbecause the consumers might want to go buy other things, or they can't afford an apple,\nor whatever it might be. Now the quantity\ndemanded, now that's looks like about 1300. 1300 pounds. What situation do we have now? Well, now we have a much\nbigger supply then ... or the quantity supply is\nmuch bigger than the quantity demanded. Now we face a surplus. So, now we have a surplus. Let me draw that line\nthere. I want to make it clear this is all the same scenario. We now have a surplus of ... what is this? 700 will get us to 2000.\nWe have a surplus of 1700 pounds of apples. Now what happens in a surplus situation? Well,\napples won't stay good forever, so maybe the\nproducers get a little desperate. They start selling. They start reducing the price,\nmaybe to start attracting some consumers. They\nstart reducing the price. When they start seeing that\nthe prices are going down, and you have this glut of\napples, there're all going bad and not getting sold, the\nquantity is also going to start going down.\nThey'll produce fewer and fewer apples, so we'll move\nhere along the supply curve. As you decrease the price, what's going to happen to the demand curve? Well the demand is going to go up. Over here the prices was too high, so it's natural for the sellers\nto lower the price. When you lower the price it\nalso reduces the quantity. We go this way. When you lower the price\nit increases demand. You go that way. If the price from the get-go were too low, then you have this huge\nshortage, things get bid up. The prices go\nup. As the price goes up, the suppliers want to produce more. They move up the curve.\nAs the price goes up then the people will demand less. You see that's it's all\nconverging on a point right over here where\nthe two lines intersect. Let me do that in a ... its all\nconverging right over there. That's the price at which the\nquantity supplied will equal the quantity demanded. We\ncall this, which looks like for this scenario, maybe about $2.15. Let me just write it there $2.15. We call that the equilibrium price. Equilibrium price is $2.15 a pound. It's the price at which\nthe quantity supplied is equal to the quantity demanded. This quantity supplied\nis equal to the quantity demanded. That's the equilibrium quantity. That right over here looks like it's right about ... I don't know ... 2200 pounds. 2200 pounds. Assuming that nothing\nelse changes, this is a good scenario for both\nthe consumers and the producers. They keep producing 2200. They charge this price,\nand everything's happy. All the apples get sold\nand none of them go bad.",
+  "segment_count": 198
+}

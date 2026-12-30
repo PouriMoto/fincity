@@ -1,0 +1,22 @@
+schema_version: 1
+id: life-design.long-term-goals.goal-horizon
+version: 1
+order: 20
+status: planned
+title:
+  fa: افق زمانی و اولویت
+  en: Goal horizon and priority
+description:
+  fa: تفکیک افق‌های زمانی و اولویت‌بندی.
+  en: Distinguish time horizons and prioritise.
+learning_objectives:
+- id: life-design.long-term-goals.goal-horizon.objective.1
+  text:
+    fa: فرد بتواند تفکیک افق‌های زمانی و اولویت‌بندی.
+    en: Learners can Distinguish time horizons and prioritise.
+  status: draft_for_review
+lesson_ids:
+- goal-horizons
+activity_ids: []
+indicator_ids:
+- goal_clarity

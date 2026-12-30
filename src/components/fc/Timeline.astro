@@ -1,0 +1,37 @@
+---
+// P1: "My path": one vertical timeline of what I did (games, worksheets, check-ins, map snapshots, baseline). Built from this device only.
+import { activities } from '../../data';
+import { locOf, t } from '../../lib/i18n';
+const lang = locOf(Astro.url, Astro.currentLocale) === 'en' ? 'en' : 'fa';
+const titles = Object.fromEntries(activities.map((a) => [a.id, a.title[lang]]));
+const copy = Object.fromEntries(['tlTitle', 'tlEmpty', 'tlGame', 'tlWorksheet', 'tlCheckin', 'tlMap', 'tlBaseline', 'tlImproved', 'tlFirst', 'tlMore', 'tlDevice', 'bandlow', 'bandmid', 'bandhigh'].map((k) => [k, t(lang, k)]));
+---
+<section class="fc-tl not-content" data-titles={JSON.stringify(titles)} data-copy={JSON.stringify(copy)} data-lang={lang} dir={lang === 'fa' ? 'rtl' : 'ltr'}></section>
+<script>
+	import { load } from '../../lib/fc';
+	import { buildTimeline } from '../../lib/timeline.mjs';
+	const root = document.querySelector<HTMLElement>('.fc-tl')!, T = JSON.parse(root.dataset.titles!), C = JSON.parse(root.dataset.copy!), loc = root.dataset.lang === 'fa' ? 'fa-IR' : 'en-GB';
+	const el = (tag: string, cls = '', text = '') => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
+	let shown = 20;
+	function sessions() { const out: Record<string, any[]> = {}; try { for (const k of Object.keys(localStorage)) if (k.startsWith('fc:sessions:')) out[k.slice(12)] = JSON.parse(localStorage.getItem(k) || '[]'); } catch { /* blocked */ } return out; }
+	function label(e: any) {
+		if (e.kind === 'game' || e.kind === 'worksheet' || e.kind === 'activity') return `${C[e.kind === 'game' ? 'tlGame' : 'tlWorksheet']}: ${T[e.id] || e.id}${e.band ? ' · ' + C['band' + e.band] : ''}`;
+		if (e.kind === 'checkin') return `${C.tlCheckin}: ${e.n.toLocaleString(loc)}`;
+		if (e.kind === 'map') return e.first ? C.tlFirst : `${C.tlMap}: ${e.n ? e.n.toLocaleString(loc) + ' ' + C.tlImproved : '='}`;
+		return C.tlBaseline;
+	}
+	function paint() {
+		const ev = buildTimeline({ sessions: sessions(), snaps: load<any[]>('cmap', []), checkins: load<any[]>('checkins', []), assessments: load<any[]>('assessments', []) }, 200);
+		root.replaceChildren(el('h3', '', C.tlTitle));
+		if (!ev.length) { root.append(el('p', 'mut', C.tlEmpty)); return; }
+		const ol = el('ol', 'line'); let day = '';
+		ev.slice(0, shown).forEach((e: any) => {
+			if (e.day !== day) { day = e.day; ol.append(el('li', 'day', new Date(e.t).toLocaleDateString(loc, { year: 'numeric', month: 'long', day: 'numeric' }))); }
+			ol.append(el('li', `ev ${e.kind}`, label(e)));
+		});
+		root.append(ol);
+		if (ev.length > shown) { const b = el('button', 'fc-link', C.tlMore) as HTMLButtonElement; b.type = 'button'; b.onclick = () => { shown += 20; paint(); }; root.append(b); }
+		root.append(el('small', 'mut', C.tlDevice));
+	}
+	paint(); window.addEventListener('fc:save', paint);
+</script>

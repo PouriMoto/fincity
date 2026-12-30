@@ -1,0 +1,298 @@
+{
+  "url": "https://www.khanacademy.org/math/math-1-illustrative-math-aligned/x193529144fa1e1f6:introduction-to-exponential-functions/x193529144fa1e1f6:compounding-interest/v/how-to-make-your-money-grow",
+  "slug": "how-to-make-your-money-grow",
+  "title": "How to make your money grow",
+  "description": "Compound interest helps your money grow by earning interest on both your original amount and any accumulated interest over time. This snowball effect can significantly increase your savings or investment value in the long run.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Instructor] In this video,\nwe're going to talk about"
+    },
+    {
+      "timestamp": "0:02",
+      "text": "the power of compound interest."
+    },
+    {
+      "timestamp": "0:04",
+      "text": "And to help us understand that,"
+    },
+    {
+      "timestamp": "0:06",
+      "text": "we're gonna compare it to simple interest."
+    },
+    {
+      "timestamp": "0:09",
+      "text": "Simple interest, let's say\nwe have a interest rate"
+    },
+    {
+      "timestamp": "0:11",
+      "text": "of 16% per year and we\nput in initially $1,000."
+    },
+    {
+      "timestamp": "0:16",
+      "text": "Simple interest would tell us\nthat every year that goes by,"
+    },
+    {
+      "timestamp": "0:20",
+      "text": "we are going to get 16%\nof that $1,000 added"
+    },
+    {
+      "timestamp": "0:23",
+      "text": "to the amount of money we have."
+    },
+    {
+      "timestamp": "0:24",
+      "text": "So 16% of 1,000 is $160, and\nyou can see right over here"
+    },
+    {
+      "timestamp": "0:29",
+      "text": "every year that goes\nby, we are adding $160."
+    },
+    {
+      "timestamp": "0:35",
+      "text": "Now, compound interest at first"
+    },
+    {
+      "timestamp": "0:37",
+      "text": "it might seem like a\nsmall or a subtle change,"
+    },
+    {
+      "timestamp": "0:40",
+      "text": "but it has huge consequences."
+    },
+    {
+      "timestamp": "0:42",
+      "text": "And over here, we've\ncalculated compound interest"
+    },
+    {
+      "timestamp": "0:45",
+      "text": "for several different interest rates."
+    },
+    {
+      "timestamp": "0:47",
+      "text": "But since we had 16%\non the simple interest,"
+    },
+    {
+      "timestamp": "0:49",
+      "text": "let's compare that to 16%\non the compound interest."
+    },
+    {
+      "timestamp": "0:53",
+      "text": "So in the first year\nit looks very similar."
+    },
+    {
+      "timestamp": "0:55",
+      "text": "We start with $1,000,\n16% of $1,000 is $160"
+    },
+    {
+      "timestamp": "1:01",
+      "text": "so we added $160, but we start to see"
+    },
+    {
+      "timestamp": "1:06",
+      "text": "a difference in year two."
+    },
+    {
+      "timestamp": "1:08",
+      "text": "What do you think is the\ndifference why we are now adding,"
+    },
+    {
+      "timestamp": "1:11",
+      "text": "if we just added another 160,"
+    },
+    {
+      "timestamp": "1:13",
+      "text": "we would get to 1320 like we had here?"
+    },
+    {
+      "timestamp": "1:16",
+      "text": "But here it looks like we're\ngetting 26 extra dollars"
+    },
+    {
+      "timestamp": "1:20",
+      "text": "than we had before, where\ndid that $26 come from?"
+    },
+    {
+      "timestamp": "1:25",
+      "text": "Well, it's because we're not just getting"
+    },
+    {
+      "timestamp": "1:27",
+      "text": "16% on our original $1,000 like we had"
+    },
+    {
+      "timestamp": "1:31",
+      "text": "in our simple interest, we're\ngetting 16% on the amount"
+    },
+    {
+      "timestamp": "1:35",
+      "text": "of money we had in the previous year,"
+    },
+    {
+      "timestamp": "1:36",
+      "text": "and the previous year had interest"
+    },
+    {
+      "timestamp": "1:38",
+      "text": "from the year before that included in it."
+    },
+    {
+      "timestamp": "1:41",
+      "text": "So we're actually getting\ninterest on the interest."
+    },
+    {
+      "timestamp": "1:44",
+      "text": "So we're getting 16% on the $1,000"
+    },
+    {
+      "timestamp": "1:46",
+      "text": "and then we're also\ngetting 16% on that $160"
+    },
+    {
+      "timestamp": "1:50",
+      "text": "that we got the previous year."
+    },
+    {
+      "timestamp": "1:51",
+      "text": "You add 'em together and\nwe're getting more money."
+    },
+    {
+      "timestamp": "1:53",
+      "text": "Now you might say, \"Hey...\"\nNow lemme just write that down."
+    },
+    {
+      "timestamp": "1:55",
+      "text": "This looks like we got a $186 in year two."
+    },
+    {
+      "timestamp": "1:59",
+      "text": "Now this might seem like a small change,"
+    },
+    {
+      "timestamp": "2:02",
+      "text": "but when you really compound\nits effect, no pun intended,"
+    },
+    {
+      "timestamp": "2:06",
+      "text": "or actually pun is very much intended,"
+    },
+    {
+      "timestamp": "2:08",
+      "text": "you see that it really builds."
+    },
+    {
+      "timestamp": "2:10",
+      "text": "And time is a really important factor."
+    },
+    {
+      "timestamp": "2:12",
+      "text": "Compounding interest\nreally pays off over time."
+    },
+    {
+      "timestamp": "2:16",
+      "text": "Look at the difference after 10 years,"
+    },
+    {
+      "timestamp": "2:19",
+      "text": "it looks like we have almost 50%"
+    },
+    {
+      "timestamp": "2:21",
+      "text": "more money with the same interest rate."
+    },
+    {
+      "timestamp": "2:23",
+      "text": "It's just compounding in this situation"
+    },
+    {
+      "timestamp": "2:25",
+      "text": "versus it's simple in the other one."
+    },
+    {
+      "timestamp": "2:27",
+      "text": "But after 20 years, we have almost..."
+    },
+    {
+      "timestamp": "2:30",
+      "text": "Or actually we have more\nthan four times the money."
+    },
+    {
+      "timestamp": "2:34",
+      "text": "So compound interest is a very big deal."
+    },
+    {
+      "timestamp": "2:37",
+      "text": "The good news is most\naccounts that you have"
+    },
+    {
+      "timestamp": "2:40",
+      "text": "that are giving you interest,"
+    },
+    {
+      "timestamp": "2:41",
+      "text": "as long as you keep the\ninterest that you're earning"
+    },
+    {
+      "timestamp": "2:43",
+      "text": "in the account, they compound."
+    },
+    {
+      "timestamp": "2:45",
+      "text": "So whether it's your savings account,"
+    },
+    {
+      "timestamp": "2:47",
+      "text": "a certificate of deposit, or even"
+    },
+    {
+      "timestamp": "2:49",
+      "text": "if you're thinking about\nreturns in the stock market"
+    },
+    {
+      "timestamp": "2:51",
+      "text": "every year, the return you're getting"
+    },
+    {
+      "timestamp": "2:54",
+      "text": "if you're keeping all\nyour money in the account,"
+    },
+    {
+      "timestamp": "2:56",
+      "text": "it compounds on the previous year."
+    },
+    {
+      "timestamp": "2:58",
+      "text": "And what you could see is that time"
+    },
+    {
+      "timestamp": "3:00",
+      "text": "really, really, really matters."
+    },
+    {
+      "timestamp": "3:01",
+      "text": "Sometimes you might think at\nthe beginning of your career,"
+    },
+    {
+      "timestamp": "3:04",
+      "text": "\"Oh, I can only save $50 a month,"
+    },
+    {
+      "timestamp": "3:06",
+      "text": "\"$100 a month, $200 a month,\"\nbut if you start early"
+    },
+    {
+      "timestamp": "3:10",
+      "text": "and you get reasonable interest rates"
+    },
+    {
+      "timestamp": "3:12",
+      "text": "and you allow that to compound over time,"
+    },
+    {
+      "timestamp": "3:16",
+      "text": "it can turn into a lot of money."
+    }
+  ],
+  "full_text": "- [Instructor] In this video,\nwe're going to talk about the power of compound interest. And to help us understand that, we're gonna compare it to simple interest. Simple interest, let's say\nwe have a interest rate of 16% per year and we\nput in initially $1,000. Simple interest would tell us\nthat every year that goes by, we are going to get 16%\nof that $1,000 added to the amount of money we have. So 16% of 1,000 is $160, and\nyou can see right over here every year that goes\nby, we are adding $160. Now, compound interest at first it might seem like a\nsmall or a subtle change, but it has huge consequences. And over here, we've\ncalculated compound interest for several different interest rates. But since we had 16%\non the simple interest, let's compare that to 16%\non the compound interest. So in the first year\nit looks very similar. We start with $1,000,\n16% of $1,000 is $160 so we added $160, but we start to see a difference in year two. What do you think is the\ndifference why we are now adding, if we just added another 160, we would get to 1320 like we had here? But here it looks like we're\ngetting 26 extra dollars than we had before, where\ndid that $26 come from? Well, it's because we're not just getting 16% on our original $1,000 like we had in our simple interest, we're\ngetting 16% on the amount of money we had in the previous year, and the previous year had interest from the year before that included in it. So we're actually getting\ninterest on the interest. So we're getting 16% on the $1,000 and then we're also\ngetting 16% on that $160 that we got the previous year. You add 'em together and\nwe're getting more money. Now you might say, \"Hey...\"\nNow lemme just write that down. This looks like we got a $186 in year two. Now this might seem like a small change, but when you really compound\nits effect, no pun intended, or actually pun is very much intended, you see that it really builds. And time is a really important factor. Compounding interest\nreally pays off over time. Look at the difference after 10 years, it looks like we have almost 50% more money with the same interest rate. It's just compounding in this situation versus it's simple in the other one. But after 20 years, we have almost... Or actually we have more\nthan four times the money. So compound interest is a very big deal. The good news is most\naccounts that you have that are giving you interest, as long as you keep the\ninterest that you're earning in the account, they compound. So whether it's your savings account, a certificate of deposit, or even if you're thinking about\nreturns in the stock market every year, the return you're getting if you're keeping all\nyour money in the account, it compounds on the previous year. And what you could see is that time really, really, really matters. Sometimes you might think at\nthe beginning of your career, \"Oh, I can only save $50 a month, \"$100 a month, $200 a month,\"\nbut if you start early and you get reasonable interest rates and you allow that to compound over time, it can turn into a lot of money.",
+  "segment_count": 72
+}

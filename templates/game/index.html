@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{{TITLE_FA}}</title>
+<style>
+/* SLOT 1 - tokens: personalise ONLY here (colors, font, radius). The logic below never needs to change. */
+:root{--bg:#f3f6f8;--ink:#10233b;--brand:#0e7c86;--accent:#f2a900;--ok:#2e9e5b;--bad:#e4572e;--card:#fff;--line:#d5dde4;--radius:14px;--font:Vazirmatn,Tahoma,system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1b2a;--ink:#e8eef5;--card:#17263a;--line:#2b3d55}}
+*{box-sizing:border-box}body{margin:0;font:16px/1.7 var(--font);background:var(--bg);color:var(--ink);min-height:100vh;display:grid;place-items:center;padding:1rem}
+main{width:100%;max-width:30rem}h1{font-size:1.2rem;color:var(--brand);margin:.2rem 0;text-align:center}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;margin:.6rem 0}
+.dots{display:flex;gap:.3rem;margin:.4rem 0}.dots i{flex:1;height:6px;border-radius:3px;background:var(--line)}.dots i.on{background:var(--brand)}.dots i.done{background:var(--ok)}
+button,.btn{font:inherit;font-weight:700;border:0;border-radius:10px;padding:.6rem 1rem;margin:.2rem 0;background:var(--ink);color:var(--bg);cursor:pointer;display:block;width:100%;text-align:center;text-decoration:none;min-height:44px}
+button.opt{background:var(--card);color:var(--ink);border:1.5px solid var(--line);text-align:start}
+button.opt:hover:not(:disabled),button.opt:focus-visible{border-color:var(--brand)}
+button.opt.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--card))}
+button.opt.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,var(--card))}
+button.go{background:var(--accent);color:#1a1405}
+.ok{color:var(--ok);font-weight:700}.no{color:var(--bad);font-weight:700}.mut{opacity:.8;font-size:.9rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:no-preference){.card{animation:in .25s ease-out}@keyframes in{from{opacity:0;transform:translateY(6px)}}}
+</style></head>
+<body><main><h1 id="t"></h1><div id="stage" aria-live="polite"></div></main>
+<!-- SLOT 2 - content as data: mechanic, indicators, options, scenario shells per audience, strings fa/en. -->
+<script type="application/json" id="fc-game">
+{
+ "id": "{{ID}}", "version": 1, "ref": "{{REF}}", "mechanic": "classify", "indicators": ["{{MEASURE}}"], "evidence": "knowledge", "action": "review-one-habit",
+ "options": [
+  {"id": "a", "label": {"fa": "گزینه‌ی الف", "en": "Option A"}, "tip": {"fa": "نکته‌ی الف", "en": "Tip A"}},
+  {"id": "b", "label": {"fa": "گزینه‌ی ب", "en": "Option B"}, "tip": {"fa": "نکته‌ی ب", "en": "Tip B"}}
+ ],
+ "shells": {
+  "default": [
+   {"t": {"fa": "سناریوی نمونه ۱", "en": "Sample scenario 1"}, "a": "a", "why": {"fa": "چون ...", "en": "Because ..."}},
+   {"t": {"fa": "سناریوی نمونه ۲", "en": "Sample scenario 2"}, "a": "b", "why": {"fa": "چون ...", "en": "Because ..."}},
+   {"t": {"fa": "سناریوی نمونه ۳", "en": "Sample scenario 3"}, "a": "a", "why": {"fa": "چون ...", "en": "Because ..."}},
+   {"t": {"fa": "سناریوی نمونه ۴", "en": "Sample scenario 4"}, "a": "b", "why": {"fa": "چون ...", "en": "Because ..."}},
+   {"t": {"fa": "سناریوی نمونه ۵", "en": "Sample scenario 5"}, "a": "a", "why": {"fa": "چون ...", "en": "Because ..."}}
+  ]
+ },
+ "strings": {
+  "fa": {"title": "{{TITLE_FA}}", "goal": "در هر مرحله یک گزینه را انتخاب کن.", "start": "شروع", "next": "بعدی", "finish": "دیدن نتیجه", "of": "از", "ok": "درست", "no": "نه کاملاً", "answerWas": "پاسخ:", "learned": "چه یاد گرفتی", "again": "دوباره", "action": "یک اقدام کوچک", "res_high": "عالی؛ این الگوها را خوب می‌شناسی.", "res_mid": "خوب پیش رفتی؛ چند مورد را دوباره ببین.", "res_low": "اشکالی ندارد؛ این الگوها عادی‌اند. درس را مرور کن و دوباره بازی کن."},
+  "en": {"title": "{{TITLE_EN}}", "goal": "Pick one option in each step.", "start": "Start", "next": "Next", "finish": "See result", "of": "of", "ok": "Right", "no": "Not quite", "answerWas": "Answer:", "learned": "What you learned", "again": "Play again", "action": "One small action", "res_high": "Great: you know these patterns well.", "res_mid": "Good run; review a few again.", "res_low": "No problem; these patterns are common. Review the lesson and try again."}
+ }
+}
+</script>
+<script src="/fc-sdk.js"></script>
+<script>
+/* ENGINE (G1 standard, mechanic "classify"). Do not edit per game: change the JSON above. Events go only through FC.* (bands/flags/small ints). */
+(function () {
+ var C = JSON.parse(document.getElementById('fc-game').textContent), q = location.search;
+ var lang = (q.match(/lang=(fa|en)/) || [])[1] || 'fa', shell = (q.match(/shell=([a-z_]+)/) || [])[1];
+ var R = C.shells[shell] || C.shells['default'], S = C.strings[lang], N = R.length, framed = window.parent !== window;
+ var ids = C.options.map(function (o) { return o.id; });
+ document.documentElement.lang = lang; document.documentElement.dir = lang === 'fa' ? 'rtl' : 'ltr'; document.title = S.title;
+ document.getElementById('t').textContent = S.title;
+ var stage = document.getElementById('stage'), i = 0, right = 0, seen = {};
+ function nf(n) { return n.toLocaleString(lang === 'fa' ? 'fa-IR' : 'en-US'); }
+ function h(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
+ function clear() { while (stage.firstChild) stage.removeChild(stage.firstChild); }
+ function dots() { var d = h('div', 'dots'); for (var k = 0; k < N; k++) d.appendChild(h('i', k < i ? 'done' : k === i ? 'on' : '')); return d; }
+ function intro() { clear(); var c = h('div', 'card'); c.appendChild(h('p', '', S.goal)); var b = h('button', 'go', S.start); b.type = 'button'; b.onclick = run; c.appendChild(b); stage.appendChild(c); b.focus(); }
+ function run() { i = 0; right = 0; seen = {}; FC.session.start({ activity: C.id, version: C.version, ref: C.ref }); FC.game.start(); round(); }
+ function round() {
+  var r = R[i]; FC.step('r' + (i + 1), i + 1, N); clear(); stage.appendChild(dots());
+  var c = h('div', 'card'); c.appendChild(h('small', 'mut', nf(i + 1) + ' ' + S.of + ' ' + nf(N))); var p = h('p', '', r.t[lang]); p.tabIndex = -1; c.appendChild(p);
+  var g = h('div'); g.setAttribute('role', 'group'); g.setAttribute('aria-label', r.t[lang]);
+  C.options.forEach(function (o) { var b = h('button', 'opt', o.label[lang]); b.type = 'button'; b.setAttribute('data-o', o.id); b.onclick = function () { choose(o.id, r, g, c); }; g.appendChild(b); });
+  c.appendChild(g); stage.appendChild(c); p.focus();
+ }
+ function choose(o, r, g, c) {
+  var ok = o === r.a; if (ok) right++; FC.pick('q' + (i + 1), o, { opts: ids });
+  [].forEach.call(g.children, function (b) { b.disabled = true; var id = b.getAttribute('data-o'); if (id === r.a) b.className += ' right'; else if (id === o) b.className += ' wrong'; });
+  var f = h('div'); f.setAttribute('role', 'status'); f.appendChild(h('p', ok ? 'ok' : 'no', ok ? S.ok : S.no)); f.appendChild(h('p', '', r.why[lang]));
+  var nb = h('button', 'go', i < N - 1 ? S.next : S.finish); nb.type = 'button'; nb.onclick = function () { i++; if (i < N) round(); else finish(); }; f.appendChild(nb); c.appendChild(f); nb.focus();
+ }
+ function finish() {
+  var edges = [Math.ceil(N * 0.5), Math.ceil(N * 0.8)], band = FC.band(right, edges, ['low', 'mid', 'high']);
+  FC.stat('correct', right); FC.game.end({ score: right, band: band });
+  FC.session.complete({ bands: { result: band }, correct: right });
+  clear(); i = N; stage.appendChild(dots());
+  var c = h('div', 'card'); c.appendChild(h('h2', '', nf(right) + ' ' + S.of + ' ' + nf(N))); c.appendChild(h('p', '', S['res_' + band]));
+  c.appendChild(h('b', '', S.learned)); var ul = h('ul'); C.options.forEach(function (o) { var li = h('li'); li.appendChild(h('b', '', o.label[lang] + ': ')); li.appendChild(document.createTextNode(o.tip[lang])); ul.appendChild(li); }); c.appendChild(ul);
+  if (!framed && C.action) { var a = h('a', 'btn go', S.action); a.href = FC.action.href(C.action); c.appendChild(a); }
+  var b = h('button', '', S.again); b.type = 'button'; b.onclick = run; c.appendChild(b); stage.appendChild(c);
+ }
+ intro();
+})();
+</script></body></html>

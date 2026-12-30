@@ -1,0 +1,22 @@
+schema_version: 1
+id: resilience.emergency-shocks.essential-costs
+version: 1
+order: 20
+status: planned
+title:
+  fa: هزینه‌های ضروری و شکاف حفاظتی
+  en: Essential costs and protection gaps
+description:
+  fa: شناخت هزینه‌های ضروری و نقاط آسیب‌پذیر.
+  en: Identify essential costs and vulnerabilities.
+learning_objectives:
+- id: resilience.emergency-shocks.essential-costs.objective.1
+  text:
+    fa: فرد بتواند شناخت هزینه‌های ضروری و نقاط آسیب‌پذیر.
+    en: Learners can Identify essential costs and vulnerabilities.
+  status: draft_for_review
+lesson_ids:
+- essential-costs
+activity_ids: []
+indicator_ids:
+- emergency_target_defined

@@ -1,0 +1,22 @@
+schema_version: 1
+id: investing.simulation-lab.portfolio-scenarios
+version: 1
+order: 30
+status: planned
+title:
+  fa: مقایسه ترکیب‌های فرضی
+  en: Comparing hypothetical mixes
+description:
+  fa: مقایسه ترکیب‌های فرضی بدون پیشنهاد پرتفوی شخصی.
+  en: Compare hypothetical mixes without personal portfolio advice.
+learning_objectives:
+- id: investing.simulation-lab.portfolio-scenarios.objective.1
+  text:
+    fa: فرد بتواند مقایسه ترکیب‌های فرضی بدون پیشنهاد پرتفوی شخصی.
+    en: Learners can Compare hypothetical mixes without personal portfolio advice.
+  status: draft_for_review
+lesson_ids:
+- hypothetical-mixes
+activity_ids: []
+indicator_ids:
+- diversification_understanding

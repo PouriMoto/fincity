@@ -1,0 +1,913 @@
+{
+ "version": 1,
+ "axes": [
+  {
+   "id": "knowledge",
+   "label": {
+    "fa": "دانش",
+    "en": "Knowledge"
+   }
+  },
+  {
+   "id": "attitude",
+   "label": {
+    "fa": "نگرش",
+    "en": "Attitude"
+   }
+  },
+  {
+   "id": "behavior",
+   "label": {
+    "fa": "رفتار",
+    "en": "Behavior"
+   }
+  }
+ ],
+ "levels": [
+  {
+   "v": 1,
+   "label": {
+    "fa": "شروع",
+    "en": "Starting"
+   }
+  },
+  {
+   "v": 2,
+   "label": {
+    "fa": "در راه",
+    "en": "On the way"
+   }
+  },
+  {
+   "v": 3,
+   "label": {
+    "fa": "استوار",
+    "en": "Solid"
+   }
+  },
+  {
+   "v": 4,
+   "label": {
+    "fa": "قوی",
+    "en": "Strong"
+   }
+  }
+ ],
+ "rules": {
+  "knowledge": {
+   "minAnswers": 3,
+   "cuts": [
+    40,
+    70,
+    90
+   ]
+  },
+  "behavior": {
+   "weeks": 8,
+   "minAnswers": 3,
+   "cuts": [
+    25,
+    50,
+    75
+   ]
+  }
+ },
+ "domains": [
+  {
+   "id": "financial_behavior",
+   "label": {
+    "fa": "رفتار و نگرش مالی",
+    "en": "Money behavior and attitude"
+   },
+   "icon": "brain",
+   "color": "teal",
+   "href": "learn/resilience/behavior",
+   "packages": [
+    "behavior"
+   ]
+  },
+  {
+   "id": "cashflow_management",
+   "label": {
+    "fa": "جریان نقدی و بودجه",
+    "en": "Cash flow and budget"
+   },
+   "icon": "chart-bar",
+   "color": "teal",
+   "href": "learn/resilience/cashflow",
+   "packages": [
+    "cashflow",
+    "budgeting"
+   ]
+  },
+  {
+   "id": "debt_obligations",
+   "label": {
+    "fa": "بدهی و تعهدات",
+    "en": "Debt and obligations"
+   },
+   "icon": "receipt",
+   "color": "coral",
+   "href": "learn/resilience/debt",
+   "packages": [
+    "debt"
+   ]
+  },
+  {
+   "id": "financial_resilience",
+   "label": {
+    "fa": "تاب‌آوری و ریسک",
+    "en": "Resilience and risk"
+   },
+   "icon": "shield-check",
+   "color": "teal",
+   "href": "learn/resilience/emergency-fund",
+   "packages": [
+    "emergency-shocks",
+    "insurance-risk",
+    "resilience-system"
+   ]
+  },
+  {
+   "id": "investing_literacy",
+   "label": {
+    "fa": "سواد سرمایه‌گذاری",
+    "en": "Investing literacy"
+   },
+   "icon": "trending-up",
+   "color": "amber",
+   "href": "paths/investing",
+   "packages": []
+  },
+  {
+   "id": "life_design",
+   "label": {
+    "fa": "طراحی زندگی مالی",
+    "en": "Financial life design"
+   },
+   "icon": "compass",
+   "color": "amber",
+   "href": "paths/life-design",
+   "packages": []
+  },
+  {
+   "id": "digital_security",
+   "label": {
+    "fa": "امنیت مالی دیجیتال و کلاهبرداری",
+    "en": "Digital security and scams"
+   },
+   "icon": "lock",
+   "color": "coral",
+   "href": null,
+   "packages": []
+  },
+  {
+   "id": "banking_credit",
+   "label": {
+    "fa": "بانک، پرداخت و اعتبار",
+    "en": "Banking, payments and credit"
+   },
+   "icon": "building-bank",
+   "color": "teal",
+   "href": null,
+   "packages": []
+  },
+  {
+   "id": "income_work",
+   "label": {
+    "fa": "درآمد، کار و مالیات",
+    "en": "Income, work and tax"
+   },
+   "icon": "briefcase",
+   "color": "amber",
+   "href": null,
+   "packages": []
+  }
+ ],
+ "indicators": [
+  {
+   "id": "money_orientation",
+   "domain": "financial_behavior",
+   "axis": "attitude",
+   "label": {
+    "fa": "گرایش مالی",
+    "en": "Money orientation"
+   },
+   "definition": {
+    "fa": "تیپ نگرش تو در تست شخصیت مالی (پس‌انداز، خرج، سرمایه‌گذاری، بخشش). بهتر/بدتر ندارد.",
+    "en": "Your attitude type in the money quiz (saver, spender, investor, giver). No better or worse."
+   },
+   "status": "live",
+   "version": 1,
+   "measure": {
+    "kind": "quiz"
+   },
+   "covers": [
+    "financial_behavior_awareness",
+    "reflection_quality"
+   ]
+  },
+  {
+   "id": "decision_bias_knowledge",
+   "domain": "financial_behavior",
+   "axis": "knowledge",
+   "label": {
+    "fa": "شناخت سوگیری‌های تصمیم",
+    "en": "Decision-bias knowledge"
+   },
+   "definition": {
+    "fa": "درصد پاسخ‌های درست به پرسش‌های دانشی درس رفتار مالی.",
+    "en": "Share of correct answers to the knowledge questions of the money-behavior lesson."
+   },
+   "status": "live",
+   "version": 1,
+   "measure": {
+    "kind": "ask",
+    "lessons": [
+     "resilience/behavior"
+    ]
+   },
+   "covers": [
+    "decision_bias_knowledge"
+   ]
+  },
+  {
+   "id": "financial_habit_followthrough",
+   "domain": "financial_behavior",
+   "axis": "behavior",
+   "label": {
+    "fa": "پیگیری عادت‌های مالی",
+    "en": "Habit follow-through"
+   },
+   "definition": {
+    "fa": "سهم «انجام شد» در یادآوری‌های کارهای من در ۸ هفته‌ی اخیر.",
+    "en": "Share of 'done' answers in My actions check-ins over the last 8 weeks."
+   },
+   "status": "live",
+   "version": 1,
+   "measure": {
+    "kind": "checkin"
+   },
+   "covers": [
+    "financial_habit_followthrough"
+   ]
+  },
+  {
+   "id": "cashflow_mapping",
+   "domain": "cashflow_management",
+   "axis": "attitude",
+   "label": {
+    "fa": "آگاهی از مسیر پول",
+    "en": "Cash-flow awareness"
+   },
+   "definition": {
+    "fa": "خودارزیابی تو از اینکه می‌دانی پولت هر ماه کجا می‌رود.",
+    "en": "Your self-rating of knowing where your money goes each month."
+   },
+   "status": "live",
+   "version": 1,
+   "measure": {
+    "kind": "baseline"
+   },
+   "covers": [
+    "cashflow_mapping"
+   ]
+  },
+  {
+   "id": "cashflow_budget_knowledge",
+   "domain": "cashflow_management",
+   "axis": "knowledge",
+   "label": {
+    "fa": "دانش جریان نقدی و بودجه",
+    "en": "Cash-flow and budget knowledge"
+   },
+   "definition": {
+    "fa": "درصد پاسخ‌های درست در درس‌های جریان نقدی و بودجه.",
+    "en": "Share of correct answers in the cash-flow and budgeting lessons."
+   },
+   "status": "live",
+   "version": 1,
+   "measure": {
+    "kind": "ask",
+    "lessons": [
+     "resilience/cashflow",
+     "resilience/budgeting",
+     "resilience/periodic-costs",
+     "resilience/irregular-income",
+     "resilience/tracking-30-days",
+     "resilience/budget-basics",
+     "resilience/reduce-expenses",
+     "resilience/save-wisely",
+     "resilience/budget-review"
+    ]
+   },
+   "covers": [
+    "expense_categorization"
+   ]
+  },
+  {
+   "id": "cashflow_tracking_attitude",
+   "domain": "cashflow_management",
+   "axis": "attitude",
+   "label": {
+    "fa": "نگرش به دیدن عدد خرج",
+    "en": "Stance toward seeing spending numbers"
+   },
+   "definition": {
+    "fa": "توصیف خودت از اینکه چقدر به عدد واقعی خرج‌هایت نگاه می‌کنی؛ نمره نیست.",
+    "en": "Your own description of how much you look at your real spending numbers; not a score."
+   },
+   "status": "planned",
+   "version": 1,
+   "measure": {
+    "kind": "planned",
+    "package": "cashflow"
+   },
+   "covers": []
+  },
+  {
+   "id": "budget_review_followthrough",
+   "domain": "cashflow_management",
+   "axis": "behavior",
+   "label": {
+    "fa": "بازبینی بودجه",
+    "en": "Budget review"
+   },
+   "definition": {
+    "fa": "ثبت بازبینی بودجه در کارهای من.",
+    "en": "Budget reviews logged in My actions."
+   },
+   "status": "planned",
+   "version": 1,
+   "measure": {
+    "kind": "planned",
+    "package": "budgeting"
+   },
+   "covers": [
+    "budget_plan_created",
+    "budget_review_done"
+   ]
+  },
+  {
+   "id": "debt_concepts_knowledge",
+   "domain": "debt_obligations",
+   "axis": "knowledge",
+   "label": {
+    "fa": "دانش بدهی",
+    "en": "Debt knowledge"
+   },
+   "definition": {
+    "fa": "درصد پاسخ‌های درست در درس بدهی.",
+    "en": "Share of correct answers in the debt lesson."
+   },
+   "status": "live",
+   "version": 1,
+   "measure": {
+    "kind": "ask",
+    "lessons": [
+     "resilience/debt"
+    ]
+   },
+   "covers": [
+    "debt_concepts_knowledge"
+   ]
+  },
+  {
+   "id": "debt_stance_attitude",
+   "domain": "debt_obligations",
+   "axis": "attitude",
+   "label": {
+    "fa": "نگرش به بدهی و تعهد",
+    "en": "Attitude to debt"
+   },
+   "definition": {
+    "fa": "خودارزیابی درباره‌ی آگاهی از تعهدها و نگاه به قرض.",
+    "en": "Self-rating on awareness of obligations and views on borrowing."
+   },
+   "status": "planned",
+   "version": 1,
+   "measure": {
+    "kind": "planned",
+    "package": "debt"
+   },
+   "covers": [
+    "obligations_mapped"
+   ]
+  },
+  {
+   "id": "debt_review_followthrough",
+   "domain": "debt_obligations",
+   "axis": "behavior",
+   "label": {
+    "fa": "بازبینی بدهی",
+    "en": "Debt review"
+   },
+   "definition": {
+    "fa": "ثبت بازبینی تعهدها و برنامه‌ی بازپرداخت در کارهای من.",
+    "en": "Debt/repayment reviews logged in My actions."
+   },
+   "status": "planned",
+   "version": 1,
+   "measure": {
+    "kind": "planned",
+    "package": "debt"
+   },
+   "covers": [
+    "repayment_plan_created",
+    "debt_review_followthrough"
+   ]
+  },
+  {
+   "id": "emergency_fund_knowledge",
+   "domain": "financial_resilience",
+   "axis": "knowledge",
+   "label": {
+    "fa": "دانش صندوق اضطراری و ریسک",
+    "en": "Emergency-fund and risk knowledge"
+   },
+   "definition": {
+    "fa": "درصد پاسخ‌های درست در درس‌های صندوق اضطراری، شوک درآمدی، بیمه و سیستم تاب‌آوری.",
+    "en": "Share of correct answers in the emergency-fund, income-shock, insurance and resilience-system lessons."
+   },
+   "status": "live",
+   "version": 1,
+   "measure": {
+    "kind": "ask",
+    "lessons": [
+     "resilience/emergency-fund",
+     "resilience/income-shock",
+     "resilience/insurance",
+     "resilience/resilience-system"
+    ]
+   },
+   "covers": [
+    "emergency_fund_concept"
+   ]
+  },
+  {
+   "id": "emergency_target_defined",
+   "domain": "financial_resilience",
+   "axis": "attitude",
+   "label": {
+    "fa": "تصور از اندازه‌ی صندوق",
+    "en": "Emergency-fund target"
+   },
+   "definition": {
+    "fa": "خودارزیابی تو از اینکه هدف صندوق اضطراری‌ات را می‌دانی.",
+    "en": "Your self-rating of knowing your emergency-fund target."
+   },
+   "status": "live",
+   "version": 1,
+   "measure": {
+    "kind": "baseline"
+   },
+   "covers": [
+    "emergency_target_defined"
+   ]
+  },
+  {
+   "id": "shock_scenario_decision",
+   "domain": "financial_resilience",
+   "axis": "attitude",
+   "label": {
+    "fa": "تصمیم در سناریوی شوک",
+    "en": "Shock-scenario decision"
+   },
+   "definition": {
+    "fa": "کیفیت انتخاب در سناریوی شوک درآمدی.",
+    "en": "Quality of choices in the income-shock scenario."
+   },
+   "status": "planned",
+   "version": 1,
+   "measure": {
+    "kind": "planned",
+    "package": "emergency-shocks"
+   },
+   "covers": [
+    "shock_scenario_decision"
+   ]
+  },
+  {
+   "id": "risk_review_followthrough",
+   "domain": "financial_resilience",
+   "axis": "behavior",
+   "label": {
+    "fa": "بازبینی ریسک و بیمه",
+    "en": "Risk and insurance review"
+   },
+   "definition": {
+    "fa": "ثبت بازبینی ریسک‌ها و بیمه‌ها در کارهای من.",
+    "en": "Risk/insurance reviews logged in My actions."
+   },
+   "status": "planned",
+   "version": 1,
+   "measure": {
+    "kind": "planned",
+    "package": "insurance-risk"
+   },
+   "covers": [
+    "risk_review_completed"
+   ]
+  },
+  {
+   "id": "risk_return_knowledge",
+   "domain": "investing_literacy",
+   "axis": "knowledge",
+   "label": {
+    "fa": "دانش ریسک و بازده",
+    "en": "Risk-return knowledge"
+   },
+   "definition": {
+    "fa": "درصد پاسخ‌های درست در درس‌های سرمایه‌گذاری.",
+    "en": "Share of correct answers in the investing lessons."
+   },
+   "status": "planned",
+   "version": 1,
+   "measure": {
+    "kind": "planned",
+    "package": "investing-foundations"
+   },
+   "covers": []
+  },
+  {
+   "id": "investing_stance_attitude",
+   "domain": "investing_literacy",
+   "axis": "attitude",
+   "label": {
+    "fa": "نگرش به ریسک سرمایه‌گذاری",
+    "en": "Attitude to investment risk"
+   },
+   "definition": {
+    "fa": "خودارزیابی درباره‌ی تحمل ریسک و افق زمانی.",
+    "en": "Self-rating on risk tolerance and time horizon."
+   },
+   "status": "planned",
+   "version": 1,
+   "measure": {
+    "kind": "planned",
+    "package": "investing-foundations"
+   },
+   "covers": []
+  },
+  {
+   "id": "investing_habit_followthrough",
+   "domain": "investing_literacy",
+   "axis": "behavior",
+   "label": {
+    "fa": "پیگیری برنامه‌ی سرمایه‌گذاری",
+    "en": "Investing follow-through"
+   },
+   "definition": {
+    "fa": "ثبت اقدام‌های سرمایه‌گذاری برنامه‌ریزی‌شده در کارهای من.",
+    "en": "Planned investing actions logged in My actions."
+   },
+   "status": "planned",
+   "version": 1,
+   "measure": {
+    "kind": "planned",
+    "package": "investing-foundations"
+   },
+   "covers": []
+  },
+  {
+   "id": "goal_clarity",
+   "domain": "life_design",
+   "axis": "attitude",
+   "label": {
+    "fa": "شفافیت هدف",
+    "en": "Goal clarity"
+   },
+   "definition": {
+    "fa": "خودارزیابی درباره‌ی روشن‌بودن هدف‌های بلندمدت.",
+    "en": "Self-rating of how clear your long-term goals are."
+   },
+   "status": "planned",
+   "version": 1,
+   "measure": {
+    "kind": "planned",
+    "package": "long-term-goals"
+   },
+   "covers": []
+  },
+  {
+   "id": "major_decision_knowledge",
+   "domain": "life_design",
+   "axis": "knowledge",
+   "label": {
+    "fa": "دانش تصمیم‌های بزرگ",
+    "en": "Major-decision knowledge"
+   },
+   "definition": {
+    "fa": "درصد پاسخ‌های درست درباره‌ی تصمیم‌های بزرگ (خرید، تحصیل، بازنشستگی).",
+    "en": "Share of correct answers on big decisions (purchase, education, retirement)."
+   },
+   "status": "planned",
+   "version": 1,
+   "measure": {
+    "kind": "planned",
+    "package": "big-decisions"
+   },
+   "covers": []
+  },
+  {
+   "id": "goal_plan_followthrough",
+   "domain": "life_design",
+   "axis": "behavior",
+   "label": {
+    "fa": "پیگیری برنامه‌ی هدف",
+    "en": "Goal-plan follow-through"
+   },
+   "definition": {
+    "fa": "ثبت بازبینی برنامه‌ی هدف در کارهای من.",
+    "en": "Goal-plan reviews logged in My actions."
+   },
+   "status": "planned",
+   "version": 1,
+   "measure": {
+    "kind": "planned",
+    "package": "long-term-goals"
+   },
+   "covers": []
+  },
+  {
+   "id": "scam_recognition_knowledge",
+   "domain": "digital_security",
+   "axis": "knowledge",
+   "label": {
+    "fa": "شناخت کلاهبرداری",
+    "en": "Scam recognition"
+   },
+   "definition": {
+    "fa": "درصد پاسخ‌های درست درباره‌ی نشانه‌های کلاهبرداری (پیامک، لینک، تماس).",
+    "en": "Share of correct answers on scam signs (SMS, links, calls)."
+   },
+   "status": "planned",
+   "version": 1,
+   "measure": {
+    "kind": "planned",
+    "package": "scams-security"
+   },
+   "covers": []
+  },
+  {
+   "id": "scam_caution_attitude",
+   "domain": "digital_security",
+   "axis": "attitude",
+   "label": {
+    "fa": "احتیاط در برابر کلاهبرداری",
+    "en": "Scam caution"
+   },
+   "definition": {
+    "fa": "انتخاب در سناریوهای پیامک و لینک مشکوک.",
+    "en": "Choices in suspicious SMS and link scenarios."
+   },
+   "status": "planned",
+   "version": 1,
+   "measure": {
+    "kind": "planned",
+    "package": "scams-security"
+   },
+   "covers": []
+  },
+  {
+   "id": "security_habit_followthrough",
+   "domain": "digital_security",
+   "axis": "behavior",
+   "label": {
+    "fa": "عادت‌های امنیتی",
+    "en": "Security habits"
+   },
+   "definition": {
+    "fa": "ثبت عادت‌های امنیتی (رمز دوم، بررسی لینک) در کارهای من.",
+    "en": "Security habits logged in My actions."
+   },
+   "status": "planned",
+   "version": 1,
+   "measure": {
+    "kind": "planned",
+    "package": "scams-security"
+   },
+   "covers": []
+  },
+  {
+   "id": "banking_credit_knowledge",
+   "domain": "banking_credit",
+   "axis": "knowledge",
+   "label": {
+    "fa": "دانش بانک و اعتبار",
+    "en": "Banking and credit knowledge"
+   },
+   "definition": {
+    "fa": "درصد پاسخ‌های درست درباره‌ی ابزارهای بانکی، چک و اعتبار.",
+    "en": "Share of correct answers on banking tools, cheques and credit."
+   },
+   "status": "planned",
+   "version": 1,
+   "measure": {
+    "kind": "planned",
+    "package": "banking-credit"
+   },
+   "covers": []
+  },
+  {
+   "id": "credit_stance_attitude",
+   "domain": "banking_credit",
+   "axis": "attitude",
+   "label": {
+    "fa": "نگرش به اعتبار",
+    "en": "Attitude to credit"
+   },
+   "definition": {
+    "fa": "خودارزیابی درباره‌ی استفاده‌ی آگاهانه از وام و کارت.",
+    "en": "Self-rating on careful use of loans and cards."
+   },
+   "status": "planned",
+   "version": 1,
+   "measure": {
+    "kind": "planned",
+    "package": "banking-credit"
+   },
+   "covers": []
+  },
+  {
+   "id": "credit_review_followthrough",
+   "domain": "banking_credit",
+   "axis": "behavior",
+   "label": {
+    "fa": "بازبینی حساب‌ها و اعتبار",
+    "en": "Account and credit review"
+   },
+   "definition": {
+    "fa": "ثبت بازبینی حساب‌ها و تعهدهای بانکی در کارهای من.",
+    "en": "Account/credit reviews logged in My actions."
+   },
+   "status": "planned",
+   "version": 1,
+   "measure": {
+    "kind": "planned",
+    "package": "banking-credit"
+   },
+   "covers": []
+  },
+  {
+   "id": "income_tax_knowledge",
+   "domain": "income_work",
+   "axis": "knowledge",
+   "label": {
+    "fa": "دانش درآمد و مالیات",
+    "en": "Income and tax knowledge"
+   },
+   "definition": {
+    "fa": "درصد پاسخ‌های درست درباره‌ی حقوق، بیمه، مالیات و درآمد متغیر.",
+    "en": "Share of correct answers on pay, insurance, tax and variable income."
+   },
+   "status": "planned",
+   "version": 1,
+   "measure": {
+    "kind": "planned",
+    "package": "income-work"
+   },
+   "covers": [
+    "job_income"
+   ]
+  },
+  {
+   "id": "income_stability_attitude",
+   "domain": "income_work",
+   "axis": "attitude",
+   "label": {
+    "fa": "نگرش به ثبات درآمد",
+    "en": "Income stability attitude"
+   },
+   "definition": {
+    "fa": "خودارزیابی درباره‌ی برنامه برای درآمد ناپایدار.",
+    "en": "Self-rating on planning for unstable income."
+   },
+   "status": "planned",
+   "version": 1,
+   "measure": {
+    "kind": "planned",
+    "package": "income-work"
+   },
+   "covers": []
+  },
+  {
+   "id": "income_buffer_followthrough",
+   "domain": "income_work",
+   "axis": "behavior",
+   "label": {
+    "fa": "پیگیری ذخیره‌ی نقدینگی",
+    "en": "Income-buffer follow-through"
+   },
+   "definition": {
+    "fa": "ثبت اقدام‌های نقدینگی برای درآمد متغیر در کارهای من.",
+    "en": "Liquidity actions for variable income logged in My actions."
+   },
+   "status": "planned",
+   "version": 1,
+   "measure": {
+    "kind": "planned",
+    "package": "income-work"
+   },
+   "covers": []
+  },
+  {
+   "id": "budgeting_stance_attitude",
+   "domain": "cashflow_management",
+   "axis": "attitude",
+   "label": {
+    "fa": "نگرش به بودجه و پس‌انداز",
+    "en": "Stance toward budgeting and saving"
+   },
+   "definition": {
+    "fa": "توصیف خودت از سقف گذاشتن، بازبینی و جدا کردن پول؛ نمره نیست.",
+    "en": "Your own description of capping, reviewing and setting money aside; not a score."
+   },
+   "status": "planned",
+   "version": 1,
+   "measure": {
+    "kind": "planned",
+    "package": "budgeting"
+   },
+   "covers": []
+  }
+ ],
+ "copy": {
+  "title": {
+   "fa": "نقشه‌ی شایستگی من",
+   "en": "My competency map"
+  },
+  "sub": {
+   "fa": "سه محور، نه حوزه. نمره‌ی کل نیست؛ فقط تصویر امروزت.",
+   "en": "Three axes, nine areas. Not a total score: just today's picture."
+  },
+  "none": {
+   "fa": "هنوز اندازه‌گیری نشده",
+   "en": "Not measured yet"
+  },
+  "soon": {
+   "fa": "به‌زودی",
+   "en": "Coming soon"
+  },
+  "measure": {
+   "fa": "اندازه بگیر",
+   "en": "Measure"
+  },
+  "open": {
+   "fa": "ادامه",
+   "en": "Continue"
+  },
+  "next": {
+   "fa": "قدم بعدی پیشنهادی",
+   "en": "Suggested next step"
+  },
+  "moreData": {
+   "fa": "برای اندازه‌گیری دانش، حداقل ۳ پرسش درس را جواب بده.",
+   "en": "Answer at least 3 lesson questions to measure knowledge."
+  },
+  "moreData2": {
+   "fa": "برای رفتار، حداقل ۳ یادآوری کارهای من را پاسخ بده.",
+   "en": "Answer at least 3 My-actions check-ins to measure behavior."
+  },
+  "since": {
+   "fa": "از آخرین دیدارت",
+   "en": "Since your last visit"
+  },
+  "up": {
+   "fa": "شاخص بهتر شد",
+   "en": "indicator(s) improved"
+  },
+  "same": {
+   "fa": "بدون تغییر؛ ادامه بده",
+   "en": "No change yet; keep going"
+  },
+  "first": {
+   "fa": "این اولین عکس از نقشه‌ی توست. برگرد و مقایسه کن.",
+   "en": "This is your first snapshot. Come back and compare."
+  },
+  "review": {
+   "fa": "بازبینی بعدی پیشنهادی",
+   "en": "Suggested next review"
+  },
+  "on": {
+   "fa": "در",
+   "en": "on"
+  },
+  "measured": {
+   "fa": "اندازه‌گیری‌شده",
+   "en": "measured"
+  },
+  "of": {
+   "fa": "از",
+   "en": "of"
+  },
+  "axisNone": {
+   "fa": "—",
+   "en": "—"
+  },
+  "limits": {
+   "fa": "این یک تصویر آموزشی است، نه ارزیابی مالی شما.",
+   "en": "This is a learning picture, not an assessment of your finances."
+  }
+ }
+}

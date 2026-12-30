@@ -1,0 +1,22 @@
+schema_version: 1
+id: investing.foundations.purpose
+version: 1
+order: 10
+status: planned
+title:
+  fa: هدف مالی و افق زمانی
+  en: Financial goals and time horizon
+description:
+  fa: پیوند هدف مالی با مدت و محدودیت تصمیم.
+  en: Connect financial goals with time and constraints.
+learning_objectives:
+- id: investing.foundations.purpose.objective.1
+  text:
+    fa: فرد بتواند پیوند هدف مالی با مدت و محدودیت تصمیم.
+    en: Learners can Connect financial goals with time and constraints.
+  status: draft_for_review
+lesson_ids:
+- investment-purpose
+activity_ids: []
+indicator_ids:
+- time_horizon_understanding

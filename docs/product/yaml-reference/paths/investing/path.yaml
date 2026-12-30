@@ -1,0 +1,28 @@
+id: investing
+order: 20
+status: planned
+title:
+  fa: سواد سرمایه‌گذاری
+  en: Investment Literacy
+tagline:
+  fa: منطق ریسک، بازده و تصمیم‌گیری را یاد بگیر.
+  en: Learn the logic of risk, return and decision-making.
+description:
+  fa: کمک به فرد برای فهم منطق سرمایه‌گذاری، ریسک، بازده و ارزیابی گزینه‌ها بدون ارائه سیگنال خریدوفروش.
+  en: Help people understand investing, risk, return and option evaluation without buy/sell signals.
+entry_requirements:
+  type: learning_readiness_review
+  hard_gate: false
+  note: این بررسی فقط نیازهای یادگیری را مشخص می‌کند و صلاحیت واقعی سرمایه‌گذاری را تعیین نمی‌کند.
+path_outcome:
+  fa: توانایی تحلیل آموزشی گزینه‌ها و ثبت منطق تصمیم، بدون توصیه خریدوفروش.
+  en: Ability to educationally analyse options and record decision rationale, without buy/sell advice.
+schema_version: 1
+package_order:
+- foundations
+- inflation-time-value
+- risk-uncertainty
+- markets-tools
+- diversification-allocation
+- evaluation-decisions
+- simulation-lab

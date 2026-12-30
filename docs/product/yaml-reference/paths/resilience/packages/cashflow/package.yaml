@@ -1,0 +1,45 @@
+schema_version: 1
+id: resilience.cashflow
+version: 1
+order: 20
+status: active
+title:
+  fa: شناخت جریان نقدی
+  en: Understanding Cash Flow
+description:
+  fa: فهم ورود و خروج پول و تشخیص الگوی واقعی جریان نقدی.
+  en: A structured learning package covering understanding cash flow.
+problem_statement:
+  fa: فهم ورود و خروج پول و تشخیص الگوی واقعی جریان نقدی.
+  en: A learner needs a structured way to understand and apply understanding cash flow.
+prerequisites: []
+learning_objectives:
+- id: resilience.cashflow.objective.1
+  text:
+    fa: فرد بتواند مفاهیم اصلی «شناخت جریان نقدی» را در یک موقعیت آموزشی توضیح دهد و به کار گیرد.
+    en: Learners can explain and apply the core ideas of understanding cash flow in a learning scenario.
+parts:
+- flows
+- expense-types
+- surplus-deficit
+- cashflow-review
+lesson_ids:
+- cashflow
+- expense-types
+- cashflow-variation
+- cashflow-review
+measurement_dimensions:
+- cashflow_management
+indicator_ids:
+- cashflow_mapping
+- expense_categorization
+activity_ids:
+- resilience.cashflow.worksheet
+completion:
+  required_parts: all
+  final_review: null
+  completion_does_not_imply_real_world_financial_improvement: true
+estimated_minutes: null
+content_quality:
+  evidence_review_required: true
+  expert_review_required_for_high_stakes_topics: true

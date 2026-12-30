@@ -1,0 +1,14 @@
+# Same domain for site + Studio + API (no CORS needed). TLS via certbot.
+server {
+  server_name example.com;
+  root /var/www/finance-city;
+  location / { try_files $uri $uri/ =404; }
+  location /studio-api/ { proxy_pass http://127.0.0.1:8787; client_max_body_size 25m; proxy_read_timeout 30s; }
+  # PocketBase API (site backend), rate limiting is also configured in PocketBase settings
+  location /api/ { proxy_pass http://127.0.0.1:8090; }
+  location /fc/ { proxy_pass http://127.0.0.1:8090; }
+  location /_/ { allow YOUR.IP.HERE; deny all; proxy_pass http://127.0.0.1:8090; }
+  # optional: limit the Studio page to your IP
+  location /studio/ { allow YOUR.IP.HERE; deny all; try_files $uri $uri/ =404; }
+}
+limit_req_zone $binary_remote_addr zone=studio:1m rate=30r/m;

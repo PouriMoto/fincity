@@ -1,0 +1,22 @@
+schema_version: 1
+id: investing.simulation-lab.returns-losses
+version: 1
+order: 10
+status: planned
+title:
+  fa: سناریوهای بازده و زیان
+  en: Return and loss scenarios
+description:
+  fa: تمرین اثر مسیرهای متفاوت بازده و زیان.
+  en: Explore different return and loss paths.
+learning_objectives:
+- id: investing.simulation-lab.returns-losses.objective.1
+  text:
+    fa: فرد بتواند تمرین اثر مسیرهای متفاوت بازده و زیان.
+    en: Learners can Explore different return and loss paths.
+  status: draft_for_review
+lesson_ids:
+- return-loss-lab
+activity_ids: []
+indicator_ids:
+- risk_return_understanding

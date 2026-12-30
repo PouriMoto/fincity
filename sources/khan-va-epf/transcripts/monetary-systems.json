@@ -1,0 +1,678 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/economics-personal-finance-va/x3ed8f3aede624754:u-s-financial-system/x3ed8f3aede624754:financial-markets-and-institutions/v/monetary-systems",
+  "slug": "monetary-systems",
+  "title": "Monetary systems",
+  "description": "The US monetary system, managed by the Federal Reserve, focuses on maintaining economic stability through the management of the money supply, using the US dollar as the national currency. In contrast, the international monetary system, overseen by the International Monetary Fund (IMF) with 190 member countries, aims to ensure global financial stability, facilitate international trade, and reduce poverty, while dealing with multiple currencies such as the dollar, euro, yen, and pound.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Instructor] In other videos,\nwe've talked about money."
+    },
+    {
+      "timestamp": "0:02",
+      "text": "In this video, we're gonna\ntalk about how that money"
+    },
+    {
+      "timestamp": "0:04",
+      "text": "is actually managed at a national"
+    },
+    {
+      "timestamp": "0:07",
+      "text": "or an international level."
+    },
+    {
+      "timestamp": "0:09",
+      "text": "And, generally speaking,\nwe can call these systems"
+    },
+    {
+      "timestamp": "0:11",
+      "text": "monetary systems, systems\nfor dealing with money."
+    },
+    {
+      "timestamp": "0:14",
+      "text": "And I'm gonna focus at the national level."
+    },
+    {
+      "timestamp": "0:16",
+      "text": "And in particular, I'm gonna\nfocus on the United States"
+    },
+    {
+      "timestamp": "0:19",
+      "text": "Federal Reserve, which is officially"
+    },
+    {
+      "timestamp": "0:22",
+      "text": "not part of the government."
+    },
+    {
+      "timestamp": "0:24",
+      "text": "It is a quasi-independent institution,"
+    },
+    {
+      "timestamp": "0:26",
+      "text": "although the government\nhas helped set it up."
+    },
+    {
+      "timestamp": "0:29",
+      "text": "And it definitely has\nelements of it that feel"
+    },
+    {
+      "timestamp": "0:32",
+      "text": "government-like, like the\nChairman of the Federal Reserve"
+    },
+    {
+      "timestamp": "0:35",
+      "text": "is appointed by the President\nof the United States."
+    },
+    {
+      "timestamp": "0:37",
+      "text": "But the US Federal Reserve is interesting,"
+    },
+    {
+      "timestamp": "0:39",
+      "text": "not just from a US point of view,"
+    },
+    {
+      "timestamp": "0:42",
+      "text": "but because the US is such a\nlarge economy in the world,"
+    },
+    {
+      "timestamp": "0:45",
+      "text": "and the dollar is so heavily\nused around the world"
+    },
+    {
+      "timestamp": "0:49",
+      "text": "that it's important to the entire globe."
+    },
+    {
+      "timestamp": "0:52",
+      "text": "So what does the Federal Reserve do"
+    },
+    {
+      "timestamp": "0:54",
+      "text": "to manage the US monetary system system?"
+    },
+    {
+      "timestamp": "0:57",
+      "text": "Well, first and foremost,\nthe most obvious thing is,"
+    },
+    {
+      "timestamp": "0:59",
+      "text": "is that they can print\nmoney, or issue money."
+    },
+    {
+      "timestamp": "1:02",
+      "text": "It's not always physically printed,"
+    },
+    {
+      "timestamp": "1:04",
+      "text": "you could have digital money as well."
+    },
+    {
+      "timestamp": "1:06",
+      "text": "But when you see a dollar bill,"
+    },
+    {
+      "timestamp": "1:09",
+      "text": "this is actually a Federal Reserve note."
+    },
+    {
+      "timestamp": "1:12",
+      "text": "It's issued by the Federal Reserve."
+    },
+    {
+      "timestamp": "1:14",
+      "text": "As they create money, they can print this."
+    },
+    {
+      "timestamp": "1:17",
+      "text": "And it's not them that\nactually do the printing,"
+    },
+    {
+      "timestamp": "1:19",
+      "text": "that is the treasury."
+    },
+    {
+      "timestamp": "1:20",
+      "text": "But they're the ones that\ndecide what is the quantity"
+    },
+    {
+      "timestamp": "1:22",
+      "text": "of money in the actual system,"
+    },
+    {
+      "timestamp": "1:24",
+      "text": "or at least the quantity of base money."
+    },
+    {
+      "timestamp": "1:27",
+      "text": "And I'm not going to go\ninto too much detail there,"
+    },
+    {
+      "timestamp": "1:30",
+      "text": "but let me just write that down."
+    },
+    {
+      "timestamp": "1:31",
+      "text": "They can print..."
+    },
+    {
+      "timestamp": "1:33",
+      "text": "Actually, maybe let me say create money"
+    },
+    {
+      "timestamp": "1:35",
+      "text": "'cause sometimes it's\nnot physically printed."
+    },
+    {
+      "timestamp": "1:37",
+      "text": "It could be digital."
+    },
+    {
+      "timestamp": "1:38",
+      "text": "They can create money."
+    },
+    {
+      "timestamp": "1:41",
+      "text": "Now, you might ask yourself,\nif they print this,"
+    },
+    {
+      "timestamp": "1:44",
+      "text": "or if they create this money,"
+    },
+    {
+      "timestamp": "1:45",
+      "text": "how do they put that into circulation?"
+    },
+    {
+      "timestamp": "1:47",
+      "text": "Do they just drop this from a helicopter?"
+    },
+    {
+      "timestamp": "1:49",
+      "text": "And you probably have\nnot seen a helicopter"
+    },
+    {
+      "timestamp": "1:52",
+      "text": "literally dropping cash."
+    },
+    {
+      "timestamp": "1:53",
+      "text": "So no, that is not how they do that,"
+    },
+    {
+      "timestamp": "1:55",
+      "text": "although sometimes people\nsay that figuratively."
+    },
+    {
+      "timestamp": "1:58",
+      "text": "What they will do is they\nwill go into markets,"
+    },
+    {
+      "timestamp": "2:02",
+      "text": "and usually bond markets,\nbonds are just a fancy way"
+    },
+    {
+      "timestamp": "2:05",
+      "text": "of saying people have borrowed money,"
+    },
+    {
+      "timestamp": "2:07",
+      "text": "including the US government."
+    },
+    {
+      "timestamp": "2:08",
+      "text": "The US government borrows money."
+    },
+    {
+      "timestamp": "2:10",
+      "text": "And they will say there's an\nIOU from the US government."
+    },
+    {
+      "timestamp": "2:16",
+      "text": "It doesn't have to only\nbe from the US government,"
+    },
+    {
+      "timestamp": "2:18",
+      "text": "but it typically is."
+    },
+    {
+      "timestamp": "2:19",
+      "text": "And they will buy this\nfrom other investors."
+    },
+    {
+      "timestamp": "2:22",
+      "text": "And so one way to think\nabout is they're creating"
+    },
+    {
+      "timestamp": "2:24",
+      "text": "that money, and by buying these\nIOUs they're lending money"
+    },
+    {
+      "timestamp": "2:27",
+      "text": "to the US government or\nsometimes other safe parties."
+    },
+    {
+      "timestamp": "2:31",
+      "text": "And then that money enters circulation"
+    },
+    {
+      "timestamp": "2:33",
+      "text": "for whoever owned this IOU before,"
+    },
+    {
+      "timestamp": "2:36",
+      "text": "whoever that the US\ngovernment owed that money to."
+    },
+    {
+      "timestamp": "2:38",
+      "text": "And these IOUs, they usually\ndon't call them IOUs,"
+    },
+    {
+      "timestamp": "2:41",
+      "text": "they usually call them bonds\nor T-bills or treasuries"
+    },
+    {
+      "timestamp": "2:45",
+      "text": "when we're talking\nabout the US government."
+    },
+    {
+      "timestamp": "2:48",
+      "text": "There's other Khan Academy videos"
+    },
+    {
+      "timestamp": "2:49",
+      "text": "that go into a lot more detail there."
+    },
+    {
+      "timestamp": "2:51",
+      "text": "Now, when they create money\nand they buy this type of debt,"
+    },
+    {
+      "timestamp": "2:54",
+      "text": "it can directly affect interest rates,"
+    },
+    {
+      "timestamp": "2:56",
+      "text": "especially short-term interest\nrates, most typically."
+    },
+    {
+      "timestamp": "2:59",
+      "text": "And so they set target interest rates."
+    },
+    {
+      "timestamp": "3:02",
+      "text": "A lot of times when you listen to the news"
+    },
+    {
+      "timestamp": "3:05",
+      "text": "or the financial press,\nthey're going to talk about"
+    },
+    {
+      "timestamp": "3:07",
+      "text": "where the Federal Reserve is\ngoing to set interest rates."
+    },
+    {
+      "timestamp": "3:10",
+      "text": "And these are target interest rates,"
+    },
+    {
+      "timestamp": "3:12",
+      "text": "and they can directly affect\nthat by printing money"
+    },
+    {
+      "timestamp": "3:15",
+      "text": "and going out there and\nbuying or selling things"
+    },
+    {
+      "timestamp": "3:19",
+      "text": "like government treasuries."
+    },
+    {
+      "timestamp": "3:21",
+      "text": "Once again, in other videos,"
+    },
+    {
+      "timestamp": "3:22",
+      "text": "I go into a lot more\ndetail on how they do that."
+    },
+    {
+      "timestamp": "3:24",
+      "text": "But here, you just have to\nknow that they can target it."
+    },
+    {
+      "timestamp": "3:26",
+      "text": "They can also, or another major function"
+    },
+    {
+      "timestamp": "3:29",
+      "text": "of the US Federal Reserve,"
+    },
+    {
+      "timestamp": "3:30",
+      "text": "is they provide banking stability."
+    },
+    {
+      "timestamp": "3:33",
+      "text": "So one of the problems with\nfractional reserve banking,"
+    },
+    {
+      "timestamp": "3:39",
+      "text": "in our banking system today,\nif you were to deposit $10,"
+    },
+    {
+      "timestamp": "3:43",
+      "text": "that bank can actually lend out"
+    },
+    {
+      "timestamp": "3:44",
+      "text": "a lot of that money to someone else."
+    },
+    {
+      "timestamp": "3:46",
+      "text": "Now, that might introduce a problem"
+    },
+    {
+      "timestamp": "3:48",
+      "text": "because what if they lend out $9"
+    },
+    {
+      "timestamp": "3:51",
+      "text": "and you show up the next day and say,"
+    },
+    {
+      "timestamp": "3:52",
+      "text": "\"Hey, I'd like to withdraw $2.\""
+    },
+    {
+      "timestamp": "3:54",
+      "text": "And if they can't give you the $2,"
+    },
+    {
+      "timestamp": "3:56",
+      "text": "they can only give you $1,"
+    },
+    {
+      "timestamp": "3:57",
+      "text": "you might be worried, you\nmight tell your friends,"
+    },
+    {
+      "timestamp": "3:59",
+      "text": "all your friends get worried,"
+    },
+    {
+      "timestamp": "4:00",
+      "text": "and you might have a run on\na bank where everyone goes"
+    },
+    {
+      "timestamp": "4:02",
+      "text": "and tries to get their\nmoney from the bank,"
+    },
+    {
+      "timestamp": "4:04",
+      "text": "and the bank might fail."
+    },
+    {
+      "timestamp": "4:06",
+      "text": "So the way that the Federal\nReserve provides banking"
+    },
+    {
+      "timestamp": "4:08",
+      "text": "stability is they can be\nthe lender of last resort."
+    },
+    {
+      "timestamp": "4:12",
+      "text": "Lender of last resort."
+    },
+    {
+      "timestamp": "4:14",
+      "text": "So banks that are members\nof the Federal Reserve,"
+    },
+    {
+      "timestamp": "4:17",
+      "text": "can go and borrow directly from them"
+    },
+    {
+      "timestamp": "4:20",
+      "text": "if they face this type of situation."
+    },
+    {
+      "timestamp": "4:22",
+      "text": "Lender of last resort."
+    },
+    {
+      "timestamp": "4:24",
+      "text": "They also provide insurance."
+    },
+    {
+      "timestamp": "4:26",
+      "text": "And the most famous one,\nwhen you walk into a bank,"
+    },
+    {
+      "timestamp": "4:29",
+      "text": "or even if you see a bank's website,"
+    },
+    {
+      "timestamp": "4:31",
+      "text": "you might see Federal Deposit\nInsurance Corporation, FDIC."
+    },
+    {
+      "timestamp": "4:34",
+      "text": "And if a bank is a member of that,"
+    },
+    {
+      "timestamp": "4:37",
+      "text": "that means even if that\nbank were to go under,"
+    },
+    {
+      "timestamp": "4:40",
+      "text": "that the Federal Reserve has ensured"
+    },
+    {
+      "timestamp": "4:42",
+      "text": "your deposits up to a certain amount."
+    },
+    {
+      "timestamp": "4:44",
+      "text": "So you don't have to go\nand run over to that bank"
+    },
+    {
+      "timestamp": "4:45",
+      "text": "and get all stressed out\nbecause the Federal Reserve"
+    },
+    {
+      "timestamp": "4:48",
+      "text": "will have your back there."
+    },
+    {
+      "timestamp": "4:50",
+      "text": "And that, once again, provides trust"
+    },
+    {
+      "timestamp": "4:51",
+      "text": "and stability in the banking system."
+    },
+    {
+      "timestamp": "4:54",
+      "text": "Now, I could go into a lot more detail,"
+    },
+    {
+      "timestamp": "4:56",
+      "text": "and there's a lot more detailed videos"
+    },
+    {
+      "timestamp": "4:58",
+      "text": "about the Federal Reserve\nin the United States,"
+    },
+    {
+      "timestamp": "5:00",
+      "text": "but most countries have\na similar institution"
+    },
+    {
+      "timestamp": "5:03",
+      "text": "to the Federal Reserve."
+    },
+    {
+      "timestamp": "5:04",
+      "text": "But the Federal Reserve\nin the United States"
+    },
+    {
+      "timestamp": "5:06",
+      "text": "has a lot of power because the dollar"
+    },
+    {
+      "timestamp": "5:08",
+      "text": "is such an important currency,"
+    },
+    {
+      "timestamp": "5:10",
+      "text": "and the US economy is\nsuch an important economy."
+    },
+    {
+      "timestamp": "5:13",
+      "text": "Now, at an international\nlevel, there are institutions"
+    },
+    {
+      "timestamp": "5:15",
+      "text": "that try to provide some\nstability, even at a country level."
+    },
+    {
+      "timestamp": "5:20",
+      "text": "The most famous is the\nInternational Monetary Fund."
+    },
+    {
+      "timestamp": "5:24",
+      "text": "But unlike, say, the US Federal Reserve"
+    },
+    {
+      "timestamp": "5:27",
+      "text": "or the central banks of other countries,"
+    },
+    {
+      "timestamp": "5:29",
+      "text": "the IMF, the International Monetary Fund,"
+    },
+    {
+      "timestamp": "5:31",
+      "text": "it does not directly print money."
+    },
+    {
+      "timestamp": "5:34",
+      "text": "It does not directly set interest rates."
+    },
+    {
+      "timestamp": "5:36",
+      "text": "That, once again, is from central banks."
+    },
+    {
+      "timestamp": "5:39",
+      "text": "But they might provide loans to countries."
+    },
+    {
+      "timestamp": "5:42",
+      "text": "And these aren't loans to\nbuild dams or to build roads,"
+    },
+    {
+      "timestamp": "5:46",
+      "text": "that might be more of the\nWorld Bank type of thing."
+    },
+    {
+      "timestamp": "5:48",
+      "text": "These are loans to ensure"
+    },
+    {
+      "timestamp": "5:49",
+      "text": "or to help with financial stability."
+    },
+    {
+      "timestamp": "5:52",
+      "text": "And I won't go into a lot of depth here,"
+    },
+    {
+      "timestamp": "5:55",
+      "text": "but you could imagine a\ngovernment that has borrowed"
+    },
+    {
+      "timestamp": "5:57",
+      "text": "a lot of money and now is\nhaving trouble paying it back."
+    },
+    {
+      "timestamp": "6:00",
+      "text": "If they were to default on their loans,"
+    },
+    {
+      "timestamp": "6:02",
+      "text": "it might create a financial crisis."
+    },
+    {
+      "timestamp": "6:04",
+      "text": "It might create a lot of\nhardship in that country,"
+    },
+    {
+      "timestamp": "6:06",
+      "text": "and maybe the IMF will provide\na loan to that country,"
+    },
+    {
+      "timestamp": "6:09",
+      "text": "or to that government\nsaying, \"Well, we'll give you"
+    },
+    {
+      "timestamp": "6:10",
+      "text": "this loan, but you've gotta clean up your"
+    },
+    {
+      "timestamp": "6:12",
+      "text": "house a little bit\nbecause we wanna believe"
+    },
+    {
+      "timestamp": "6:14",
+      "text": "that you're going to be\nable to pay this back,"
+    },
+    {
+      "timestamp": "6:15",
+      "text": "and we want you to become\na more efficient country"
+    },
+    {
+      "timestamp": "6:17",
+      "text": "or use your resources better.\""
+    },
+    {
+      "timestamp": "6:19",
+      "text": "But the IMF is an institution\nthat at least attempts"
+    },
+    {
+      "timestamp": "6:23",
+      "text": "to provide more financial\nstability when a government might"
+    },
+    {
+      "timestamp": "6:26",
+      "text": "default on their debt or a\ncurrency is looking really weak,"
+    },
+    {
+      "timestamp": "6:30",
+      "text": "and it looks like that\nmight lead to some type"
+    },
+    {
+      "timestamp": "6:32",
+      "text": "of a financial crisis in that\ncountry or in that region."
+    },
+    {
+      "timestamp": "6:36",
+      "text": "But like I said, most of the power sits"
+    },
+    {
+      "timestamp": "6:39",
+      "text": "with the central banks,\nbecause those are the ones"
+    },
+    {
+      "timestamp": "6:40",
+      "text": "that actually print the\nmoney and set interest rates,"
+    },
+    {
+      "timestamp": "6:43",
+      "text": "and especially the US Federal Reserve."
+    }
+  ],
+  "full_text": "- [Instructor] In other videos,\nwe've talked about money. In this video, we're gonna\ntalk about how that money is actually managed at a national or an international level. And, generally speaking,\nwe can call these systems monetary systems, systems\nfor dealing with money. And I'm gonna focus at the national level. And in particular, I'm gonna\nfocus on the United States Federal Reserve, which is officially not part of the government. It is a quasi-independent institution, although the government\nhas helped set it up. And it definitely has\nelements of it that feel government-like, like the\nChairman of the Federal Reserve is appointed by the President\nof the United States. But the US Federal Reserve is interesting, not just from a US point of view, but because the US is such a\nlarge economy in the world, and the dollar is so heavily\nused around the world that it's important to the entire globe. So what does the Federal Reserve do to manage the US monetary system system? Well, first and foremost,\nthe most obvious thing is, is that they can print\nmoney, or issue money. It's not always physically printed, you could have digital money as well. But when you see a dollar bill, this is actually a Federal Reserve note. It's issued by the Federal Reserve. As they create money, they can print this. And it's not them that\nactually do the printing, that is the treasury. But they're the ones that\ndecide what is the quantity of money in the actual system, or at least the quantity of base money. And I'm not going to go\ninto too much detail there, but let me just write that down. They can print... Actually, maybe let me say create money 'cause sometimes it's\nnot physically printed. It could be digital. They can create money. Now, you might ask yourself,\nif they print this, or if they create this money, how do they put that into circulation? Do they just drop this from a helicopter? And you probably have\nnot seen a helicopter literally dropping cash. So no, that is not how they do that, although sometimes people\nsay that figuratively. What they will do is they\nwill go into markets, and usually bond markets,\nbonds are just a fancy way of saying people have borrowed money, including the US government. The US government borrows money. And they will say there's an\nIOU from the US government. It doesn't have to only\nbe from the US government, but it typically is. And they will buy this\nfrom other investors. And so one way to think\nabout is they're creating that money, and by buying these\nIOUs they're lending money to the US government or\nsometimes other safe parties. And then that money enters circulation for whoever owned this IOU before, whoever that the US\ngovernment owed that money to. And these IOUs, they usually\ndon't call them IOUs, they usually call them bonds\nor T-bills or treasuries when we're talking\nabout the US government. There's other Khan Academy videos that go into a lot more detail there. Now, when they create money\nand they buy this type of debt, it can directly affect interest rates, especially short-term interest\nrates, most typically. And so they set target interest rates. A lot of times when you listen to the news or the financial press,\nthey're going to talk about where the Federal Reserve is\ngoing to set interest rates. And these are target interest rates, and they can directly affect\nthat by printing money and going out there and\nbuying or selling things like government treasuries. Once again, in other videos, I go into a lot more\ndetail on how they do that. But here, you just have to\nknow that they can target it. They can also, or another major function of the US Federal Reserve, is they provide banking stability. So one of the problems with\nfractional reserve banking, in our banking system today,\nif you were to deposit $10, that bank can actually lend out a lot of that money to someone else. Now, that might introduce a problem because what if they lend out $9 and you show up the next day and say, \"Hey, I'd like to withdraw $2.\" And if they can't give you the $2, they can only give you $1, you might be worried, you\nmight tell your friends, all your friends get worried, and you might have a run on\na bank where everyone goes and tries to get their\nmoney from the bank, and the bank might fail. So the way that the Federal\nReserve provides banking stability is they can be\nthe lender of last resort. Lender of last resort. So banks that are members\nof the Federal Reserve, can go and borrow directly from them if they face this type of situation. Lender of last resort. They also provide insurance. And the most famous one,\nwhen you walk into a bank, or even if you see a bank's website, you might see Federal Deposit\nInsurance Corporation, FDIC. And if a bank is a member of that, that means even if that\nbank were to go under, that the Federal Reserve has ensured your deposits up to a certain amount. So you don't have to go\nand run over to that bank and get all stressed out\nbecause the Federal Reserve will have your back there. And that, once again, provides trust and stability in the banking system. Now, I could go into a lot more detail, and there's a lot more detailed videos about the Federal Reserve\nin the United States, but most countries have\na similar institution to the Federal Reserve. But the Federal Reserve\nin the United States has a lot of power because the dollar is such an important currency, and the US economy is\nsuch an important economy. Now, at an international\nlevel, there are institutions that try to provide some\nstability, even at a country level. The most famous is the\nInternational Monetary Fund. But unlike, say, the US Federal Reserve or the central banks of other countries, the IMF, the International Monetary Fund, it does not directly print money. It does not directly set interest rates. That, once again, is from central banks. But they might provide loans to countries. And these aren't loans to\nbuild dams or to build roads, that might be more of the\nWorld Bank type of thing. These are loans to ensure or to help with financial stability. And I won't go into a lot of depth here, but you could imagine a\ngovernment that has borrowed a lot of money and now is\nhaving trouble paying it back. If they were to default on their loans, it might create a financial crisis. It might create a lot of\nhardship in that country, and maybe the IMF will provide\na loan to that country, or to that government\nsaying, \"Well, we'll give you this loan, but you've gotta clean up your house a little bit\nbecause we wanna believe that you're going to be\nable to pay this back, and we want you to become\na more efficient country or use your resources better.\" But the IMF is an institution\nthat at least attempts to provide more financial\nstability when a government might default on their debt or a\ncurrency is looking really weak, and it looks like that\nmight lead to some type of a financial crisis in that\ncountry or in that region. But like I said, most of the power sits with the central banks,\nbecause those are the ones that actually print the\nmoney and set interest rates, and especially the US Federal Reserve.",
+  "segment_count": 167
+}

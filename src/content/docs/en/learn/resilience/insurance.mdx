@@ -1,0 +1,171 @@
+---
+title: Insurance and risk, the answer to big risks
+description: "Map your big, low-probability risks, learn premium, deductible, coverage limit and exclusions, and read a policy properly before you buy it."
+---
+
+import Callout from '@fc/Callout.astro';
+import Say from '@fc/Say.astro';
+import Figure from '@fc/Figure.astro';
+import Spoiler from '@fc/Spoiler.astro';
+import Ask from '@fc/Ask.astro';
+import Think from '@fc/Think.astro';
+import Mission from '@fc/Mission.astro';
+import StudioCTA from '@fc/StudioCTA.astro';
+import Calc from '@fc/Calc.astro';
+import Cards from '@fc/Cards.astro';
+import Worksheet from '@fc/Worksheet.astro';
+import LessonCover from '@fc/LessonCover.astro';
+
+<LessonCover />
+
+This lesson's decision: **this week you list your four biggest life risks, see which have no cover, and read one of your policies (deductible, coverage limit, exclusions) from start to finish.** Insurance does not replace an emergency fund and a fund does not replace insurance; each was built for a different kind of risk.
+
+<Say who="teacher">If your family faced a long, expensive hospital stay tomorrow, how many days would your emergency fund last?</Say>
+<Say who="student">Maybe a few weeks… but not much more.</Say>
+
+<Ask id="ins-poll" type="poll" question="Which cover do you have right now?" options={[
+	{ text: 'Only basic health insurance', why: 'Basic cover usually pays part of the cost; check the amount covered and the exclusions.' },
+	{ text: 'Basic and supplementary health', why: 'A good combination. Know the limit and deductible, and see whether it is enough for a serious illness.' },
+	{ text: 'Car, home or something else', why: 'Each covers one specific asset; it does not replace health and liability cover.' },
+	{ text: 'Not sure', why: 'Start here: first learn what you hold, then see what is missing.' },
+]} />
+
+## Why is insurance different from an emergency fund?
+
+In the previous lesson we saw that an emergency fund answers **small and likely** risks. But a serious illness, a major accident or large damage to your home is beyond the capacity of any personal fund. Here you **transfer** the risk to an insurer: you pay a small amount each month or year (the premium) so that if a big, unlikely event happens, others pay most of the cost.
+
+<Callout type="myth" title="Common belief">
+“Insurance is wasted money, because if nothing happens I never get it back.”
+
+Insurance is not bought to get money back; it is bought so that one rare but devastating event does not knock your life off course. It is like a seat belt: you hope not to need it, but its absence at the bad moment cannot be repaired.
+</Callout>
+
+## The risk map: probability and severity
+
+Judge each risk with two questions: **how likely is it?** and **how heavy is it if it happens?** The answers point to the right tool.
+
+<Figure caption="Four risk boxes and the tool for each">
+<svg class="fc-svg" viewBox="0 0 360 330" role="img" aria-label="Probability and severity risk matrix"><rect class="a" x="10" y="10" width="165" height="120" rx="12"/><text class="t" x="92" y="40">Likely, light</text><text class="s" x="92" y="68">Small expenses</text><text class="s" x="92" y="96">Budget and fund</text><rect class="b" x="185" y="10" width="165" height="120" rx="12"/><text class="t" x="267" y="40">Likely, heavy</text><text class="s" x="267" y="68">Prevent, change habits</text><text class="s" x="267" y="96">Reduce it first</text><rect class="a" x="10" y="140" width="165" height="120" rx="12"/><text class="t" x="92" y="170">Rare, light</text><text class="s" x="92" y="198">Accept the risk</text><text class="s" x="92" y="226">No fuss needed</text><rect class="pb" x="185" y="140" width="165" height="120" rx="12"/><text class="w" x="267" y="170">Rare, heavy</text><text class="w" x="267" y="198">Insurance</text><text class="w" x="267" y="226">Transfer it</text><text class="foot" x="180" y="300">Probability rises left to right; severity rises bottom to top</text></svg>
+</Figure>
+
+Insurance is worth the most in the “**rare but heavy**” box. For the “likely and light” box (say a cracked phone screen) expensive insurance is usually no better than a fund.
+
+<Ask id="ins-quiz1" question="Which cost is better covered by insurance, not by the emergency fund?" options={[
+	{ text: 'A long hospital stay with major surgery', correct: true, why: 'Right: rare but very heavy; no ordinary personal fund can carry it.' },
+	{ text: 'Replacing a car tyre', why: 'Likely and light; the flexible budget or the fund handles it.' },
+	{ text: 'A small home appliance failure', why: 'Limited, bearable cost; the emergency fund.' },
+]} />
+
+## How insurance works: four terms
+
+| Term | Meaning | Why it matters |
+|---|---|---|
+| Premium | What you pay for the cover | A fixed cost in your budget |
+| Deductible | The share of a loss you pay yourself | A higher deductible usually lowers the premium |
+| Coverage limit | The most the insurer will pay | If low, the cover exists only on paper |
+| Exclusions | What the insurer does not pay | Where most bad surprises live |
+
+<Callout type="formula" title="Your share of one loss">
+Your cost = deductible + anything above the coverage limit + anything excluded
+</Callout>
+
+<Callout type="example">
+Two hypothetical policies. A: premium 12 million a year, deductible zero. B: premium 9 million a year, deductible 10 million. B is 3 million a year cheaper. If you take a claim once every 3 years and 4 months, the difference vanishes; so B pays off only if you hold a fund and can cover the 10 million deductible without borrowing. (Numbers are illustrative.)
+</Callout>
+
+Behavioural research shows many people choose very low deductibles and “over-insure” small risks; they pay more premium to cover losses they could carry themselves with a fund.
+
+## What to insure first
+
+The suggested order follows one principle: **first what would make your life or your dependants’ lives collapse if it were missing.**
+
+1. **Health:** basic and, if needed, supplementary, with a limit suited to serious illness.
+2. **Liability toward others:** for example third-party motor insurance, which is compulsory in Iran. Injury and damage to others can be very heavy.
+3. **Income of dependants:** if someone depends on your income, look at life and accident cover.
+4. **Core assets:** home and car, such as fire, flood or earthquake and car body damage.
+
+<Ask id="ins-quiz2" question="What does a higher deductible usually do in a policy?" options={[
+	{ text: 'Lowers the premium but raises your share of each loss', correct: true, why: 'Right: the insurer takes less risk so charges less; you carry more of each loss.' },
+	{ text: 'Raises the premium', why: 'It is the opposite; a higher deductible usually lowers the premium.' },
+	{ text: 'Makes the coverage limit unlimited', why: 'Unrelated; the limit is set separately.' },
+]} />
+
+## How to read a policy before buying
+
+Read every policy with these five questions and write the answers in the worksheet:
+
+- **What exactly does it cover?** (the list of perils)
+- **What does it not cover?** (exclusions, pre-existing conditions, waiting periods)
+- **What is the coverage limit?** (per claim and per year)
+- **What are the deductible and my share?**
+- **What must I do to claim?** (documents, notice deadline, partner centres)
+
+One sensitive point: incomplete or inaccurate information on the form can later lead to a rejected claim. Be honest and complete, and ask for the exact conditions from the policy text or the insurer itself; rules and rates change.
+
+<Think id="ins-think">
+What is the worst financial event for your family that is unlikely but would shape years if it happened? What cover does it have now?
+<Fragment slot="answer">Usually these: a serious illness or accident of the earner, a heavy hospital stay, a car accident that harms others, losing the home or main income. If for any of them you wrote “none” or “don’t know”, that is your first priority. Pick only one and check it this week.</Fragment>
+</Think>
+
+## Put insurance cost into the budget
+
+Premiums are often paid yearly or quarterly and shake the month’s budget. The fix: divide the yearly total by 12 and set that amount aside monthly in an “irregular costs” account.
+
+<Calc kind="sinking" />
+
+<Callout type="example">
+Yearly premiums total 18 million. With monthly income of 30 million, that is 360 million a year, so insurance takes 5% of income and 1.5 million a month must be set aside. (Numbers are illustrative.)
+</Callout>
+
+<Callout type="warning">
+This lesson does not recommend buying any particular policy or company and names no product. Terms, rates and obligations change; before deciding, read the official policy text or ask the insurer’s authorised agent. For legal consequences, ask a lawyer.
+</Callout>
+
+<Ask id="ins-quiz3" question="Which step matters most before buying a policy?" options={[
+	{ text: 'Reading the exclusions and the coverage limit', correct: true, why: 'Right: most disappointment comes from what was not covered or a limit that was too low.' },
+	{ text: 'Picking the cheapest premium', why: 'The cheapest usually comes with a high deductible or more exclusions.' },
+	{ text: 'Hiding a medical history to get a lower premium', why: 'Dangerous: incomplete information can lead to a rejected claim.' },
+]} />
+
+Practical tip: <Spoiler id="ins-spoiler">before signing, ask “give me an example: if this happens, exactly how much comes out of my own pocket?” and write the answer down.</Spoiler>
+
+## Common mistakes
+
+- You buy on a cheap premium but never read the exclusions and the coverage limit.
+- You insure small risks and leave the big risk uncovered.
+- You choose a deductible without knowing where you would get that money.
+- You buy once and never review as life changes (child, new home, new car).
+- You declare information incompletely or inaccurately.
+
+<Worksheet />
+
+<Mission id="ins-week1" items={[
+	'Write my family’s four biggest risks',
+	'Record the current cover or “none” for each',
+	'Read one of my policies with the five questions',
+	'Write the coverage limit and deductible in the worksheet',
+	'Calculate the yearly total of my premiums',
+	'Prepare one precise question for the insurer’s agent',
+]} />
+
+## Quick review
+
+<Cards id="ins-cards" items={[
+	{ front: 'Risk transfer', back: 'You pay a small premium so others pay the rare, heavy cost.' },
+	{ front: 'Rare but heavy', back: 'The core box for insurance; light, likely risks go to the fund.' },
+	{ front: 'Deductible', back: 'Your share of a loss; higher means a lower premium.' },
+	{ front: 'Coverage limit', back: 'The most the insurer pays; if low, cover exists only on paper.' },
+	{ front: 'Exclusions', back: 'Where the worst surprises hide; read before signing.' },
+]} />
+
+<StudioCTA />
+
+## Sources
+
+- Mossin, J. (1968). Aspects of Rational Insurance Purchasing. Journal of Political Economy, 76(4).
+- Sydnor, J. (2010). (Over)insuring Modest Risks. American Economic Journal: Applied Economics, 2(4).
+- Kunreuther, H., Pauly, M. and McMorrow, S. (2013). Insurance and Behavioral Economics: Improving Decisions in the Most Misunderstood Industry. Cambridge University Press.
+- Johnson, E. et al. (1993). Framing, Probability Distortions, and Insurance Decisions. Journal of Risk and Uncertainty, 7.
+- Rejda, G. and McNamara, M. Principles of Risk Management and Insurance. Pearson (multiple editions).
+
+Example numbers are illustrative and this lesson is not personal financial or legal advice; verify the references and your policy terms yourself before deciding or publishing.

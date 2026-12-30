@@ -1,0 +1,874 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/ap-macroeconomics/basic-economics-concepts-macro/scarcity-and-growth/v/comparative-advantage-and-absolute-advantage",
+  "slug": "comparative-advantage-and-absolute-advantage",
+  "title": "Comparative advantage and absolute advantage",
+  "description": "Learn about the difference between \"comparative advantage\" and \"absolute advantage\" in economics. See how two producers can benefit from specializing in different products and trading with each other - even if one producer has an absolute advantage in both products. This is because they have different comparative advantages, or opportunity costs, for producing each product.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "What I want to do in this video is"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "make sure we understand the difference between"
+    },
+    {
+      "timestamp": "0:04",
+      "text": "\"comparative advantage\" and \"absolute advantage\"."
+    },
+    {
+      "timestamp": "0:07",
+      "text": "What we saw in the last video is that"
+    },
+    {
+      "timestamp": "0:09",
+      "text": "Patty had a comparative advantage in plates"
+    },
+    {
+      "timestamp": "0:11",
+      "text": "relative to Charlie because"
+    },
+    {
+      "timestamp": "0:14",
+      "text": "her opportunity cost of producing one plate was"
+    },
+    {
+      "timestamp": "0:17",
+      "text": "lower than Charlie's opportunity cost of producing a plate."
+    },
+    {
+      "timestamp": "0:21",
+      "text": "Hers was one-third of a cup, his was three cups."
+    },
+    {
+      "timestamp": "0:24",
+      "text": "So, that's why it made sense for her to specialize in plates."
+    },
+    {
+      "timestamp": "0:27",
+      "text": "Charlie on the other hand had"
+    },
+    {
+      "timestamp": "0:29",
+      "text": "a comparative advantage in cups;"
+    },
+    {
+      "timestamp": "0:31",
+      "text": "his opportunity cost for producing a cup"
+    },
+    {
+      "timestamp": "0:33",
+      "text": "was only a third of a plate,"
+    },
+    {
+      "timestamp": "0:35",
+      "text": "while Patty's was three plates."
+    },
+    {
+      "timestamp": "0:37",
+      "text": "So that's why he specialized in cups."
+    },
+    {
+      "timestamp": "0:40",
+      "text": "Now, we can't confuse this with absolute advantage."
+    },
+    {
+      "timestamp": "0:43",
+      "text": "Absolute advantage in a given product just means that"
+    },
+    {
+      "timestamp": "0:47",
+      "text": "you are more productive"
+    },
+    {
+      "timestamp": "0:49",
+      "text": "at that thing given the same inputs."
+    },
+    {
+      "timestamp": "0:51",
+      "text": "And so if I were to just give you this graph,"
+    },
+    {
+      "timestamp": "0:53",
+      "text": "and you didn't know how many workers Charlie or Patty had"
+    },
+    {
+      "timestamp": "0:56",
+      "text": "and how many inputs they're using to produce"
+    },
+    {
+      "timestamp": "0:58",
+      "text": "either thirty cups in a day or thirty plates in a day,"
+    },
+    {
+      "timestamp": "1:01",
+      "text": "you actually could not make any statement"
+    },
+    {
+      "timestamp": "1:03",
+      "text": "about absolute advantage."
+    },
+    {
+      "timestamp": "1:05",
+      "text": "But if we assume that in all of these scenarios"
+    },
+    {
+      "timestamp": "1:07",
+      "text": "they have the same number of inputs,"
+    },
+    {
+      "timestamp": "1:09",
+      "text": "so if we think about plates . . ."
+    },
+    {
+      "timestamp": "1:10",
+      "text": "If we say they each have one employee,"
+    },
+    {
+      "timestamp": "1:13",
+      "text": "maybe it's themselves,"
+    },
+    {
+      "timestamp": "1:15",
+      "text": "and given that one input,"
+    },
+    {
+      "timestamp": "1:16",
+      "text": "or the same number of inputs,"
+    },
+    {
+      "timestamp": "1:18",
+      "text": "Patty is able to produce more plates than Charlie,"
+    },
+    {
+      "timestamp": "1:22",
+      "text": "then it is true that Patty would have"
+    },
+    {
+      "timestamp": "1:24",
+      "text": "an absolute advantage in plates."
+    },
+    {
+      "timestamp": "1:25",
+      "text": "And if given the same number of inputs,"
+    },
+    {
+      "timestamp": "1:28",
+      "text": "Charlie is able to produce more cups than Patty,"
+    },
+    {
+      "timestamp": "1:31",
+      "text": "then he would have an absolute advantage in cups."
+    },
+    {
+      "timestamp": "1:34",
+      "text": "But it is not because of that absolute advantage"
+    },
+    {
+      "timestamp": "1:36",
+      "text": "that he is specializing in it."
+    },
+    {
+      "timestamp": "1:38",
+      "text": "In fact, we don't even know what their inputs were."
+    },
+    {
+      "timestamp": "1:40",
+      "text": "It might be that he doesn't have an absolute advantage."
+    },
+    {
+      "timestamp": "1:42",
+      "text": "Maybe Charlie needs"
+    },
+    {
+      "timestamp": "1:44",
+      "text": "a hundred people to produce his thirty cups,"
+    },
+    {
+      "timestamp": "1:46",
+      "text": "while Patty can produce ten cups with one person."
+    },
+    {
+      "timestamp": "1:50",
+      "text": "So in that case,"
+    },
+    {
+      "timestamp": "1:51",
+      "text": "actually Patty would have an absolute advantage,"
+    },
+    {
+      "timestamp": "1:53",
+      "text": "but it just wouldn't be obvious from this right over here."
+    },
+    {
+      "timestamp": "1:56",
+      "text": "But to make everything clear,"
+    },
+    {
+      "timestamp": "1:58",
+      "text": "I want to do a scenario where"
+    },
+    {
+      "timestamp": "2:02",
+      "text": "Charlie improved his productivity in some way and"
+    },
+    {
+      "timestamp": "2:05",
+      "text": "he actually has the absolute advantage in both products,"
+    },
+    {
+      "timestamp": "2:09",
+      "text": "and still show that as long as"
+    },
+    {
+      "timestamp": "2:10",
+      "text": "they have different comparative advantages,"
+    },
+    {
+      "timestamp": "2:13",
+      "text": "then it still makes sense for them to specialize."
+    },
+    {
+      "timestamp": "2:16",
+      "text": "So let's do another scenario."
+    },
+    {
+      "timestamp": "2:19",
+      "text": "So Charlie has improved dramatically."
+    },
+    {
+      "timestamp": "2:23",
+      "text": "So let's draw our little graph here."
+    },
+    {
+      "timestamp": "2:26",
+      "text": "That's our cups axis, this is still our plates axis."
+    },
+    {
+      "timestamp": "2:30",
+      "text": "Cups and plates . . ."
+    },
+    {
+      "timestamp": "2:33",
+      "text": "and let's just put some more markers here..."
+    },
+    {
+      "timestamp": "2:35",
+      "text": "ten, twenty, thirty and forty."
+    },
+    {
+      "timestamp": "2:40",
+      "text": "And ten, twenty, thirty and forty, and"
+    },
+    {
+      "timestamp": "2:47",
+      "text": "let's still put Patty, let's assume Patty hasn't changed,"
+    },
+    {
+      "timestamp": "2:50",
+      "text": "so this is her PPF, so that is Patty's PPF, just like that."
+    },
+    {
+      "timestamp": "2:55",
+      "text": "But let's say that Charlie has improved dramatically."
+    },
+    {
+      "timestamp": "2:59",
+      "text": "And so Charlie's PPF looks like this."
+    },
+    {
+      "timestamp": "3:02",
+      "text": "So this is Charlie's PPF now looks like this."
+    },
+    {
+      "timestamp": "3:06",
+      "text": "So in a given day he can produce"
+    },
+    {
+      "timestamp": "3:08",
+      "text": "- and let's just assume"
+    },
+    {
+      "timestamp": "3:10",
+      "text": "they're using the same number of inputs-"
+    },
+    {
+      "timestamp": "3:11",
+      "text": "so using the same number of inputs in a given day"
+    },
+    {
+      "timestamp": "3:13",
+      "text": "he can produce forty cups"
+    },
+    {
+      "timestamp": "3:15",
+      "text": "when Patty can only produce ten."
+    },
+    {
+      "timestamp": "3:16",
+      "text": "So he has the absolute advantage in cups."
+    },
+    {
+      "timestamp": "3:18",
+      "text": "Or, in the same given day using the same inputs,"
+    },
+    {
+      "timestamp": "3:22",
+      "text": "he could produce forty plates"
+    },
+    {
+      "timestamp": "3:24",
+      "text": "while Patty can only produce thirty."
+    },
+    {
+      "timestamp": "3:26",
+      "text": "So now Charlie, all of a sudden,"
+    },
+    {
+      "timestamp": "3:29",
+      "text": "has an absolute advantage in both products."
+    },
+    {
+      "timestamp": "3:33",
+      "text": "But we'll see it still makes sense for them to specialize"
+    },
+    {
+      "timestamp": "3:34",
+      "text": "because they have different comparative advantages;"
+    },
+    {
+      "timestamp": "3:37",
+      "text": "they have different opportunity costs."
+    },
+    {
+      "timestamp": "3:39",
+      "text": "So let's figure this out."
+    },
+    {
+      "timestamp": "3:41",
+      "text": "So we have all the same numbers for Patty -"
+    },
+    {
+      "timestamp": "3:44",
+      "text": "actually, let me copy and paste Patty's numbers right here."
+    },
+    {
+      "timestamp": "3:48",
+      "text": "Actually we have access to her numbers right over here"
+    },
+    {
+      "timestamp": "3:50",
+      "text": "so I don't have to copy and paste it."
+    },
+    {
+      "timestamp": "3:51",
+      "text": "But let's think of Charlie's new numbers now."
+    },
+    {
+      "timestamp": "3:54",
+      "text": "So this is the PPF for Charlie."
+    },
+    {
+      "timestamp": "3:56",
+      "text": "So this is our new PPF for Charlie."
+    },
+    {
+      "timestamp": "3:59",
+      "text": "Maybe he did some investment or R&D"
+    },
+    {
+      "timestamp": "4:01",
+      "text": "to get this new, awesome, productive PPF."
+    },
+    {
+      "timestamp": "4:05",
+      "text": "So he's expanded his PPF."
+    },
+    {
+      "timestamp": "4:06",
+      "text": "So what is his opportunity costs?"
+    },
+    {
+      "timestamp": "4:09",
+      "text": "Say he's sitting here - so he's producing 40 cups -"
+    },
+    {
+      "timestamp": "4:16",
+      "text": "what would be his opportunity cost of producing 40 plates?"
+    },
+    {
+      "timestamp": "4:18",
+      "text": "Well to produce those forty plates,"
+    },
+    {
+      "timestamp": "4:20",
+      "text": "he would have to give up those forty cups."
+    },
+    {
+      "timestamp": "4:24",
+      "text": "So his opportunity cost of forty plates"
+    },
+    {
+      "timestamp": "4:26",
+      "text": "is equal to forty cups."
+    },
+    {
+      "timestamp": "4:29",
+      "text": "Or you divide both sides by forty:"
+    },
+    {
+      "timestamp": "4:31",
+      "text": "his opportunity costs for one plate is equal to one cup."
+    },
+    {
+      "timestamp": "4:37",
+      "text": "And this makes math very easy:"
+    },
+    {
+      "timestamp": "4:40",
+      "text": "his opportunity cost for one cup is equal to one plate."
+    },
+    {
+      "timestamp": "4:46",
+      "text": "Now given this new reality - so we've already established"
+    },
+    {
+      "timestamp": "4:49",
+      "text": "Charlie has an absolute advantage in both."
+    },
+    {
+      "timestamp": "4:52",
+      "text": "Using the same inputs he can do more of either of them."
+    },
+    {
+      "timestamp": "4:54",
+      "text": "And remember,"
+    },
+    {
+      "timestamp": "4:55",
+      "text": "when you're talking about absolute advantage"
+    },
+    {
+      "timestamp": "4:57",
+      "text": "you have to think about the amount of inputs you use."
+    },
+    {
+      "timestamp": "4:59",
+      "text": "Who's more productive in that way?"
+    },
+    {
+      "timestamp": "5:01",
+      "text": "But let's think about comparative advantage."
+    },
+    {
+      "timestamp": "5:03",
+      "text": "If we think about plates,"
+    },
+    {
+      "timestamp": "5:05",
+      "text": "who has a lower opportunity cost for producing a plate?"
+    },
+    {
+      "timestamp": "5:07",
+      "text": "Patty hasn't changed."
+    },
+    {
+      "timestamp": "5:09",
+      "text": "Her opportunity cost for producing a plate"
+    },
+    {
+      "timestamp": "5:11",
+      "text": "is one-third of a cup."
+    },
+    {
+      "timestamp": "5:13",
+      "text": "Charlie's opportunity cost for producing a plate"
+    },
+    {
+      "timestamp": "5:15",
+      "text": "has improved, but it's still worse than Patty's."
+    },
+    {
+      "timestamp": "5:20",
+      "text": "He has to spend one cup to make a plate,"
+    },
+    {
+      "timestamp": "5:22",
+      "text": "she only has to give up one-third of a cup to make a plate."
+    },
+    {
+      "timestamp": "5:25",
+      "text": "So Patty still has a comparative advantage in plates."
+    },
+    {
+      "timestamp": "5:29",
+      "text": "And if we look at the opportunity cost in cups,"
+    },
+    {
+      "timestamp": "5:33",
+      "text": "the opportunity cost for Charlie to make 1 cup is 1 plate."
+    },
+    {
+      "timestamp": "5:37",
+      "text": "So it's actually a little bit worse than it was before,"
+    },
+    {
+      "timestamp": "5:43",
+      "text": "but as we'll see it ends up being a good thing,"
+    },
+    {
+      "timestamp": "5:46",
+      "text": "he's just overall more productive."
+    },
+    {
+      "timestamp": "5:48",
+      "text": "But his opportunity cost for one cup,"
+    },
+    {
+      "timestamp": "5:51",
+      "text": "he's giving up one plate now,"
+    },
+    {
+      "timestamp": "5:53",
+      "text": "when before he was producing one third of a plate."
+    },
+    {
+      "timestamp": "5:55",
+      "text": "And that's because in the other scenario,"
+    },
+    {
+      "timestamp": "5:57",
+      "text": "he was more one-sided, I guess is one way to say it."
+    },
+    {
+      "timestamp": "6:02",
+      "text": "But his opportunity cost for producing a cup"
+    },
+    {
+      "timestamp": "6:04",
+      "text": "is still cheaper than Patty's."
+    },
+    {
+      "timestamp": "6:08",
+      "text": "Her opportunity cost of producing a cup is three plates:"
+    },
+    {
+      "timestamp": "6:11",
+      "text": "her opportunity cost."
+    },
+    {
+      "timestamp": "6:12",
+      "text": "While his is only one plate."
+    },
+    {
+      "timestamp": "6:14",
+      "text": "So he still has the comparative advantage in cups."
+    },
+    {
+      "timestamp": "6:18",
+      "text": "So Charlie should still specialize in cups . . ."
+    },
+    {
+      "timestamp": "6:26",
+      "text": "and Patty should still specialize in plates."
+    },
+    {
+      "timestamp": "6:29",
+      "text": "And to show that they can still get an outcome that"
+    },
+    {
+      "timestamp": "6:31",
+      "text": "is beyond even Charlie's Production Possibilities Frontier,"
+    },
+    {
+      "timestamp": "6:35",
+      "text": "let's think about how they could trade."
+    },
+    {
+      "timestamp": "6:37",
+      "text": "So Charlie's going to specialize in cups;"
+    },
+    {
+      "timestamp": "6:38",
+      "text": "he's going to sit right over there producing forty cups a day."
+    },
+    {
+      "timestamp": "6:42",
+      "text": "And Patty's going to specialize in plates,"
+    },
+    {
+      "timestamp": "6:47",
+      "text": "and she's going to sit right there"
+    },
+    {
+      "timestamp": "6:48",
+      "text": "- let me use a different color, I don't want to use this color -"
+    },
+    {
+      "timestamp": "6:51",
+      "text": "she's going to sit right there and produce thirty plates a day."
+    },
+    {
+      "timestamp": "6:54",
+      "text": "So how could they trade for mutual benefit?"
+    },
+    {
+      "timestamp": "6:57",
+      "text": "Well any trade that is -"
+    },
+    {
+      "timestamp": "7:00",
+      "text": "assuming that they don't want to have only plates"
+    },
+    {
+      "timestamp": "7:03",
+      "text": "or they don't only want to have cups."
+    },
+    {
+      "timestamp": "7:04",
+      "text": "Any trade that is cheaper"
+    },
+    {
+      "timestamp": "7:06",
+      "text": "than their opportunity cost will be a good one."
+    },
+    {
+      "timestamp": "7:09",
+      "text": "So for example, Patty is sitting here producing only plates."
+    },
+    {
+      "timestamp": "7:12",
+      "text": "Her opportunity cost for a cup is three plates."
+    },
+    {
+      "timestamp": "7:18",
+      "text": "So she would be willing to trade"
+    },
+    {
+      "timestamp": "7:21",
+      "text": "anything less than three plates for a cup,"
+    },
+    {
+      "timestamp": "7:23",
+      "text": "assuming that she wants it."
+    },
+    {
+      "timestamp": "7:25",
+      "text": "Because, if she had to make the cups herself,"
+    },
+    {
+      "timestamp": "7:27",
+      "text": "she would have to give up three plates."
+    },
+    {
+      "timestamp": "7:29",
+      "text": "So let's say that Patty would be willing to trade one cup"
+    },
+    {
+      "timestamp": "7:42",
+      "text": "sorry, one plate -"
+    },
+    {
+      "timestamp": "7:45",
+      "text": "actually she'd be willing to trade two plates for one cup."
+    },
+    {
+      "timestamp": "7:52",
+      "text": "She's be willing to trade that,"
+    },
+    {
+      "timestamp": "7:53",
+      "text": "because if she had to make the cups herself,"
+    },
+    {
+      "timestamp": "7:57",
+      "text": "she'd have to give up three plates for one cup."
+    },
+    {
+      "timestamp": "7:59",
+      "text": "So she's willing to trade two plates for one cup."
+    },
+    {
+      "timestamp": "8:02",
+      "text": "And let's see if Charlie would be willing"
+    },
+    {
+      "timestamp": "8:04",
+      "text": "to trade two plates for one cup."
+    },
+    {
+      "timestamp": "8:05",
+      "text": "So he has all of these cups -"
+    },
+    {
+      "timestamp": "8:07",
+      "text": "how many cups does he have to give away for a plate?"
+    },
+    {
+      "timestamp": "8:10",
+      "text": "Well he has to give away one cup for a plate."
+    },
+    {
+      "timestamp": "8:13",
+      "text": "Now he would have to give away one cup for two plates,"
+    },
+    {
+      "timestamp": "8:17",
+      "text": "or he would have to give up half a cup for a plate."
+    },
+    {
+      "timestamp": "8:19",
+      "text": "Either way, this is better than his opportunity cost of"
+    },
+    {
+      "timestamp": "8:24",
+      "text": "trying to get that incremental plate."
+    },
+    {
+      "timestamp": "8:27",
+      "text": "So he would be willing to do that too:"
+    },
+    {
+      "timestamp": "8:28",
+      "text": "two plates for one cup."
+    },
+    {
+      "timestamp": "8:30",
+      "text": "He'd be willing to do one cup for two plates."
+    },
+    {
+      "timestamp": "8:32",
+      "text": "And to see how that would improve,"
+    },
+    {
+      "timestamp": "8:36",
+      "text": "he could have forty cups"
+    },
+    {
+      "timestamp": "8:38",
+      "text": "or he could trade one of them away -"
+    },
+    {
+      "timestamp": "8:42",
+      "text": "Actually, let's do a scenario"
+    },
+    {
+      "timestamp": "8:43",
+      "text": "where he trades ten of the cups away."
+    },
+    {
+      "timestamp": "8:48",
+      "text": "So now he only has twenty cups,"
+    },
+    {
+      "timestamp": "8:51",
+      "text": "but for those twenty cups he traded away -"
+    },
+    {
+      "timestamp": "8:55",
+      "text": "Actually, that's a bad example"
+    },
+    {
+      "timestamp": "8:56",
+      "text": "because Patty won't have enough cups."
+    },
+    {
+      "timestamp": "8:58",
+      "text": "So let's say he trades away ten cups."
+    },
+    {
+      "timestamp": "9:02",
+      "text": "Let's say he trades away ten cups for twenty plates."
+    },
+    {
+      "timestamp": "9:07",
+      "text": "So Charlie trades 10 cups for 20 plates."
+    },
+    {
+      "timestamp": "9:19",
+      "text": "So now he trades ten cups and he gets twenty plates."
+    },
+    {
+      "timestamp": "9:22",
+      "text": "So now he'll end up at this scenario over here,"
+    },
+    {
+      "timestamp": "9:26",
+      "text": "which was beyond, which was unattainable,"
+    },
+    {
+      "timestamp": "9:28",
+      "text": "when he was working by himself,"
+    },
+    {
+      "timestamp": "9:29",
+      "text": "when he didn't specialize and get gains from trade."
+    },
+    {
+      "timestamp": "9:32",
+      "text": "So this is a good scenario for him."
+    },
+    {
+      "timestamp": "9:34",
+      "text": "He's able to get outcomes he otherwise"
+    },
+    {
+      "timestamp": "9:35",
+      "text": "would not have been able to get."
+    },
+    {
+      "timestamp": "9:37",
+      "text": "He could, depending on how he trades,"
+    },
+    {
+      "timestamp": "9:38",
+      "text": "he could get outcomes, well up to a certain point,"
+    },
+    {
+      "timestamp": "9:42",
+      "text": "because Patty only has thirty cups."
+    },
+    {
+      "timestamp": "9:46",
+      "text": "So at best he can take all of Patty's cups."
+    },
+    {
+      "timestamp": "9:51",
+      "text": "So he can get something along that line over there."
+    },
+    {
+      "timestamp": "9:53",
+      "text": "But if we look at the same scenario,"
+    },
+    {
+      "timestamp": "9:55",
+      "text": "Patty traded twenty plates for ten cups:"
+    },
+    {
+      "timestamp": "9:59",
+      "text": "where does that put her?"
+    },
+    {
+      "timestamp": "10:00",
+      "text": "So she traded twenty plates, so she's down ten plates"
+    },
+    {
+      "timestamp": "10:03",
+      "text": "but she got ten cups, so that put her right over here."
+    },
+    {
+      "timestamp": "10:07",
+      "text": "Once again, beyond her Production Possibilities Frontier,"
+    },
+    {
+      "timestamp": "10:10",
+      "text": "so this would look like"
+    },
+    {
+      "timestamp": "10:12",
+      "text": "a pretty good situation for Patty as well."
+    }
+  ],
+  "full_text": "What I want to do in this video is make sure we understand the difference between \"comparative advantage\" and \"absolute advantage\". What we saw in the last video is that Patty had a comparative advantage in plates relative to Charlie because her opportunity cost of producing one plate was lower than Charlie's opportunity cost of producing a plate. Hers was one-third of a cup, his was three cups. So, that's why it made sense for her to specialize in plates. Charlie on the other hand had a comparative advantage in cups; his opportunity cost for producing a cup was only a third of a plate, while Patty's was three plates. So that's why he specialized in cups. Now, we can't confuse this with absolute advantage. Absolute advantage in a given product just means that you are more productive at that thing given the same inputs. And so if I were to just give you this graph, and you didn't know how many workers Charlie or Patty had and how many inputs they're using to produce either thirty cups in a day or thirty plates in a day, you actually could not make any statement about absolute advantage. But if we assume that in all of these scenarios they have the same number of inputs, so if we think about plates . . . If we say they each have one employee, maybe it's themselves, and given that one input, or the same number of inputs, Patty is able to produce more plates than Charlie, then it is true that Patty would have an absolute advantage in plates. And if given the same number of inputs, Charlie is able to produce more cups than Patty, then he would have an absolute advantage in cups. But it is not because of that absolute advantage that he is specializing in it. In fact, we don't even know what their inputs were. It might be that he doesn't have an absolute advantage. Maybe Charlie needs a hundred people to produce his thirty cups, while Patty can produce ten cups with one person. So in that case, actually Patty would have an absolute advantage, but it just wouldn't be obvious from this right over here. But to make everything clear, I want to do a scenario where Charlie improved his productivity in some way and he actually has the absolute advantage in both products, and still show that as long as they have different comparative advantages, then it still makes sense for them to specialize. So let's do another scenario. So Charlie has improved dramatically. So let's draw our little graph here. That's our cups axis, this is still our plates axis. Cups and plates . . . and let's just put some more markers here... ten, twenty, thirty and forty. And ten, twenty, thirty and forty, and let's still put Patty, let's assume Patty hasn't changed, so this is her PPF, so that is Patty's PPF, just like that. But let's say that Charlie has improved dramatically. And so Charlie's PPF looks like this. So this is Charlie's PPF now looks like this. So in a given day he can produce - and let's just assume they're using the same number of inputs- so using the same number of inputs in a given day he can produce forty cups when Patty can only produce ten. So he has the absolute advantage in cups. Or, in the same given day using the same inputs, he could produce forty plates while Patty can only produce thirty. So now Charlie, all of a sudden, has an absolute advantage in both products. But we'll see it still makes sense for them to specialize because they have different comparative advantages; they have different opportunity costs. So let's figure this out. So we have all the same numbers for Patty - actually, let me copy and paste Patty's numbers right here. Actually we have access to her numbers right over here so I don't have to copy and paste it. But let's think of Charlie's new numbers now. So this is the PPF for Charlie. So this is our new PPF for Charlie. Maybe he did some investment or R&D to get this new, awesome, productive PPF. So he's expanded his PPF. So what is his opportunity costs? Say he's sitting here - so he's producing 40 cups - what would be his opportunity cost of producing 40 plates? Well to produce those forty plates, he would have to give up those forty cups. So his opportunity cost of forty plates is equal to forty cups. Or you divide both sides by forty: his opportunity costs for one plate is equal to one cup. And this makes math very easy: his opportunity cost for one cup is equal to one plate. Now given this new reality - so we've already established Charlie has an absolute advantage in both. Using the same inputs he can do more of either of them. And remember, when you're talking about absolute advantage you have to think about the amount of inputs you use. Who's more productive in that way? But let's think about comparative advantage. If we think about plates, who has a lower opportunity cost for producing a plate? Patty hasn't changed. Her opportunity cost for producing a plate is one-third of a cup. Charlie's opportunity cost for producing a plate has improved, but it's still worse than Patty's. He has to spend one cup to make a plate, she only has to give up one-third of a cup to make a plate. So Patty still has a comparative advantage in plates. And if we look at the opportunity cost in cups, the opportunity cost for Charlie to make 1 cup is 1 plate. So it's actually a little bit worse than it was before, but as we'll see it ends up being a good thing, he's just overall more productive. But his opportunity cost for one cup, he's giving up one plate now, when before he was producing one third of a plate. And that's because in the other scenario, he was more one-sided, I guess is one way to say it. But his opportunity cost for producing a cup is still cheaper than Patty's. Her opportunity cost of producing a cup is three plates: her opportunity cost. While his is only one plate. So he still has the comparative advantage in cups. So Charlie should still specialize in cups . . . and Patty should still specialize in plates. And to show that they can still get an outcome that is beyond even Charlie's Production Possibilities Frontier, let's think about how they could trade. So Charlie's going to specialize in cups; he's going to sit right over there producing forty cups a day. And Patty's going to specialize in plates, and she's going to sit right there - let me use a different color, I don't want to use this color - she's going to sit right there and produce thirty plates a day. So how could they trade for mutual benefit? Well any trade that is - assuming that they don't want to have only plates or they don't only want to have cups. Any trade that is cheaper than their opportunity cost will be a good one. So for example, Patty is sitting here producing only plates. Her opportunity cost for a cup is three plates. So she would be willing to trade anything less than three plates for a cup, assuming that she wants it. Because, if she had to make the cups herself, she would have to give up three plates. So let's say that Patty would be willing to trade one cup sorry, one plate - actually she'd be willing to trade two plates for one cup. She's be willing to trade that, because if she had to make the cups herself, she'd have to give up three plates for one cup. So she's willing to trade two plates for one cup. And let's see if Charlie would be willing to trade two plates for one cup. So he has all of these cups - how many cups does he have to give away for a plate? Well he has to give away one cup for a plate. Now he would have to give away one cup for two plates, or he would have to give up half a cup for a plate. Either way, this is better than his opportunity cost of trying to get that incremental plate. So he would be willing to do that too: two plates for one cup. He'd be willing to do one cup for two plates. And to see how that would improve, he could have forty cups or he could trade one of them away - Actually, let's do a scenario where he trades ten of the cups away. So now he only has twenty cups, but for those twenty cups he traded away - Actually, that's a bad example because Patty won't have enough cups. So let's say he trades away ten cups. Let's say he trades away ten cups for twenty plates. So Charlie trades 10 cups for 20 plates. So now he trades ten cups and he gets twenty plates. So now he'll end up at this scenario over here, which was beyond, which was unattainable, when he was working by himself, when he didn't specialize and get gains from trade. So this is a good scenario for him. He's able to get outcomes he otherwise would not have been able to get. He could, depending on how he trades, he could get outcomes, well up to a certain point, because Patty only has thirty cups. So at best he can take all of Patty's cups. So he can get something along that line over there. But if we look at the same scenario, Patty traded twenty plates for ten cups: where does that put her? So she traded twenty plates, so she's down ten plates but she got ten cups, so that put her right over here. Once again, beyond her Production Possibilities Frontier, so this would look like a pretty good situation for Patty as well.",
+  "segment_count": 216
+}

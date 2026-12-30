@@ -1,0 +1,45 @@
+{
+ "order": 31,
+ "title": {
+  "fa": "بودجه‌ی یک‌صفحه‌ای از عددهای واقعی",
+  "en": "A one-page budget from real numbers"
+ },
+ "icon": "report-money",
+ "desc": {
+  "fa": "بودجه‌ی ماه آینده را از ۳۰ روز واقعی بساز؛ هر تومان یک کار.",
+  "en": "Build next month’s budget from 30 real days; every toman gets a job."
+ },
+ "access": "public",
+ "minutes": 20,
+ "hasExercise": true,
+ "engineLink": "budgeting",
+ "concepts": [
+  "one-page-budget",
+  "zero-rule",
+  "weekly-envelope"
+ ],
+ "tags": {
+  "fa": [
+   "بودجه",
+   "سه سطل",
+   "پاکت"
+  ],
+  "en": [
+   "Budget",
+   "Three buckets",
+   "Envelope"
+  ]
+ },
+ "cta": {
+  "fa": "بودجه‌ی ماه آینده‌ات را روی کاربرگ بچین",
+  "en": "Lay out next month’s budget on the worksheet"
+ },
+ "cover": {
+  "alt": {
+   "fa": "صفحه‌ی بودجه با سه سطل و پاکت هفتگی",
+   "en": "A budget page with three buckets and a weekly envelope"
+  },
+  "desc": "صفحه‌ی بودجه‌ای که درآمد به سه سطل و یک پاکت هفتگی تقسیم می‌شود؛ پهن و کشیده.",
+  "prompt": "wide flat vector illustration, a one-page budget sheet with three buckets and a small weekly envelope, navy and teal palette with amber accents, no text, 16:7 banner"
+ }
+}

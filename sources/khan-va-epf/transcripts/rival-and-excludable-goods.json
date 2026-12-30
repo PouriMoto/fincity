@@ -1,0 +1,966 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/ap-microeconomics/ap-consumer-producer-surplus/public-and-private-goods/v/rival-and-excludable-goods",
+  "slug": "rival-and-excludable-goods",
+  "title": "Rival and excludable goods",
+  "description": "Learn the difference between rivalry and excludability, and how these characteristics determine whether a good is a private good, public good, artificially scarce good, or common resource.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Instructor] In this video,\nwe're going to do a bit"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "of a deep dive in classifying\ndifferent types of goods."
+    },
+    {
+      "timestamp": "0:04",
+      "text": "And before we even get\ninto the thick of things,"
+    },
+    {
+      "timestamp": "0:07",
+      "text": "I'm gonna make some definitions."
+    },
+    {
+      "timestamp": "0:09",
+      "text": "So the first definition\nis that of a rival good."
+    },
+    {
+      "timestamp": "0:14",
+      "text": "Now, a rival good, one\nway to think about it is,"
+    },
+    {
+      "timestamp": "0:16",
+      "text": "if one person uses it,"
+    },
+    {
+      "timestamp": "0:17",
+      "text": "it impairs the possibility\nof another person using it"
+    },
+    {
+      "timestamp": "0:21",
+      "text": "or it impairs the ability\nof another person using it."
+    },
+    {
+      "timestamp": "0:23",
+      "text": "So one person,"
+    },
+    {
+      "timestamp": "0:25",
+      "text": "one person or party using it,"
+    },
+    {
+      "timestamp": "0:29",
+      "text": "using it"
+    },
+    {
+      "timestamp": "0:31",
+      "text": "impairs or oftentimes\nprevents another party,"
+    },
+    {
+      "timestamp": "0:36",
+      "text": "another person"
+    },
+    {
+      "timestamp": "0:39",
+      "text": "from using it or getting the benefit,"
+    },
+    {
+      "timestamp": "0:43",
+      "text": "using it."
+    },
+    {
+      "timestamp": "0:45",
+      "text": "And we're going to talk\na lot about some goods"
+    },
+    {
+      "timestamp": "0:47",
+      "text": "that are rival goods\nversus non-rival goods."
+    },
+    {
+      "timestamp": "0:50",
+      "text": "Now, another related idea\nis that of excludability."
+    },
+    {
+      "timestamp": "0:55",
+      "text": "And as we'll see, sometimes\nthese things go together,"
+    },
+    {
+      "timestamp": "0:57",
+      "text": "but sometimes they aren't."
+    },
+    {
+      "timestamp": "0:59",
+      "text": "So excludable,"
+    },
+    {
+      "timestamp": "1:02",
+      "text": "excludable means that you could\nstop someone from using it,"
+    },
+    {
+      "timestamp": "1:06",
+      "text": "can stop someone,"
+    },
+    {
+      "timestamp": "1:10",
+      "text": "someone from using it,"
+    },
+    {
+      "timestamp": "1:14",
+      "text": "you can exclude them,"
+    },
+    {
+      "timestamp": "1:15",
+      "text": "using it."
+    },
+    {
+      "timestamp": "1:17",
+      "text": "So what I'm gonna do is I'm\ngonna set up a bit of a matrix"
+    },
+    {
+      "timestamp": "1:20",
+      "text": "where, on one axis, I'm gonna think about"
+    },
+    {
+      "timestamp": "1:22",
+      "text": "whether something is a rival good or not,"
+    },
+    {
+      "timestamp": "1:23",
+      "text": "and then, on another axis,\nI'm going to think about"
+    },
+    {
+      "timestamp": "1:25",
+      "text": "whether it's excludable or not."
+    },
+    {
+      "timestamp": "1:26",
+      "text": "So let me just do a big\ntwo-by-two matrix here."
+    },
+    {
+      "timestamp": "1:31",
+      "text": "So,"
+    },
+    {
+      "timestamp": "1:33",
+      "text": "that it looks big enough for me."
+    },
+    {
+      "timestamp": "1:37",
+      "text": "Then I said I would do two by two."
+    },
+    {
+      "timestamp": "1:38",
+      "text": "That looks like about halfway."
+    },
+    {
+      "timestamp": "1:41",
+      "text": "I always underestimate."
+    },
+    {
+      "timestamp": "1:42",
+      "text": "Okay, that looks about halfway,"
+    },
+    {
+      "timestamp": "1:44",
+      "text": "and now we'll do it here as well."
+    },
+    {
+      "timestamp": "1:47",
+      "text": "And so on this axis, I'm gonna think about"
+    },
+    {
+      "timestamp": "1:49",
+      "text": "whether something is a rival good or not."
+    },
+    {
+      "timestamp": "1:52",
+      "text": "So rival good,"
+    },
+    {
+      "timestamp": "1:55",
+      "text": "question mark."
+    },
+    {
+      "timestamp": "1:56",
+      "text": "This row is it is a rival good."
+    },
+    {
+      "timestamp": "1:59",
+      "text": "This row is it is not a rival good."
+    },
+    {
+      "timestamp": "2:03",
+      "text": "And then for the columns,\nI'm going to think about"
+    },
+    {
+      "timestamp": "2:05",
+      "text": "whether something is an excludable good,"
+    },
+    {
+      "timestamp": "2:08",
+      "text": "so excludable."
+    },
+    {
+      "timestamp": "2:12",
+      "text": "Excludable, question mark."
+    },
+    {
+      "timestamp": "2:14",
+      "text": "Yes and no."
+    },
+    {
+      "timestamp": "2:17",
+      "text": "So let's start in this\nfirst top-left cell."
+    },
+    {
+      "timestamp": "2:20",
+      "text": "So what are examples of things"
+    },
+    {
+      "timestamp": "2:22",
+      "text": "that are both excludable"
+    },
+    {
+      "timestamp": "2:24",
+      "text": "and rival goods?"
+    },
+    {
+      "timestamp": "2:26",
+      "text": "Pause this video, and see\nif you can think of any."
+    },
+    {
+      "timestamp": "2:29",
+      "text": "Well, actually many of the\nthings that we imagine buying"
+    },
+    {
+      "timestamp": "2:33",
+      "text": "or using fall into this top-left category,"
+    },
+    {
+      "timestamp": "2:36",
+      "text": "things like a,"
+    },
+    {
+      "timestamp": "2:39",
+      "text": "so, let's say bananas."
+    },
+    {
+      "timestamp": "2:41",
+      "text": "Bananas are for sure excludable."
+    },
+    {
+      "timestamp": "2:44",
+      "text": "I could prevent someone\nfrom taking my banana."
+    },
+    {
+      "timestamp": "2:47",
+      "text": "You have to pay in order\nto have access to a banana."
+    },
+    {
+      "timestamp": "2:50",
+      "text": "And it for sure is a rival good."
+    },
+    {
+      "timestamp": "2:52",
+      "text": "If I have a banana, especially\nif I eat that banana,"
+    },
+    {
+      "timestamp": "2:55",
+      "text": "well, that's definitely\ngoing to impair your ability"
+    },
+    {
+      "timestamp": "2:57",
+      "text": "to eat that banana."
+    },
+    {
+      "timestamp": "2:59",
+      "text": "Another example is clothing."
+    },
+    {
+      "timestamp": "3:02",
+      "text": "It's definitely a rival good."
+    },
+    {
+      "timestamp": "3:04",
+      "text": "If I'm wearing this shirt,\nit's going to be very difficult"
+    },
+    {
+      "timestamp": "3:06",
+      "text": "for you to wear that shirt as well."
+    },
+    {
+      "timestamp": "3:07",
+      "text": "And like bananas, you can force someone"
+    },
+    {
+      "timestamp": "3:10",
+      "text": "to pay money for that clothing."
+    },
+    {
+      "timestamp": "3:11",
+      "text": "They're not just going\nto get as much clothing"
+    },
+    {
+      "timestamp": "3:13",
+      "text": "as they want for free."
+    },
+    {
+      "timestamp": "3:15",
+      "text": "You could think of housing."
+    },
+    {
+      "timestamp": "3:18",
+      "text": "You can exclude someone from your house"
+    },
+    {
+      "timestamp": "3:20",
+      "text": "or from an arbitrary house."
+    },
+    {
+      "timestamp": "3:21",
+      "text": "They have to pay for it or pay the rent."
+    },
+    {
+      "timestamp": "3:23",
+      "text": "And it's a rival good."
+    },
+    {
+      "timestamp": "3:25",
+      "text": "If one person or one\nfamily is using a house,"
+    },
+    {
+      "timestamp": "3:27",
+      "text": "it definitely impairs the ability"
+    },
+    {
+      "timestamp": "3:28",
+      "text": "for another family to use the house."
+    },
+    {
+      "timestamp": "3:30",
+      "text": "And we could keep thinking of more"
+    },
+    {
+      "timestamp": "3:31",
+      "text": "and more ideas in this top left."
+    },
+    {
+      "timestamp": "3:33",
+      "text": "In general, goods in this top\nleft are called private goods,"
+    },
+    {
+      "timestamp": "3:38",
+      "text": "private,"
+    },
+    {
+      "timestamp": "3:39",
+      "text": "private goods."
+    },
+    {
+      "timestamp": "3:42",
+      "text": "Now, let's imagine going to\nthings that are excludable"
+    },
+    {
+      "timestamp": "3:48",
+      "text": "but maybe not as rivalrous."
+    },
+    {
+      "timestamp": "3:51",
+      "text": "And there's really a\nlarge spectrum of things."
+    },
+    {
+      "timestamp": "3:54",
+      "text": "And as we'll see in the\nfuture and you could imagine,"
+    },
+    {
+      "timestamp": "3:56",
+      "text": "some things are kind of blurring the line"
+    },
+    {
+      "timestamp": "3:57",
+      "text": "or depends at what\ncontext you're using it."
+    },
+    {
+      "timestamp": "4:00",
+      "text": "But one example of\nsomething that is excludable"
+    },
+    {
+      "timestamp": "4:03",
+      "text": "but is not necessarily a rival good,"
+    },
+    {
+      "timestamp": "4:06",
+      "text": "that one person using it doesn't prevent"
+    },
+    {
+      "timestamp": "4:08",
+      "text": "the other person from using it in theory,"
+    },
+    {
+      "timestamp": "4:10",
+      "text": "something like satellite television,"
+    },
+    {
+      "timestamp": "4:13",
+      "text": "satellite,"
+    },
+    {
+      "timestamp": "4:15",
+      "text": "satellite TV."
+    },
+    {
+      "timestamp": "4:18",
+      "text": "Why is that excludable?"
+    },
+    {
+      "timestamp": "4:19",
+      "text": "Well, you can force someone to pay"
+    },
+    {
+      "timestamp": "4:20",
+      "text": "to access satellite television."
+    },
+    {
+      "timestamp": "4:22",
+      "text": "Only if you have access\nto some type of a device"
+    },
+    {
+      "timestamp": "4:25",
+      "text": "or some code, you might be\nable to watch the signal."
+    },
+    {
+      "timestamp": "4:28",
+      "text": "But the reason why it's\nnot a rival good is"
+    },
+    {
+      "timestamp": "4:31",
+      "text": "you have the satellites in space,"
+    },
+    {
+      "timestamp": "4:33",
+      "text": "here's my little satellite,\nand it's beaming,"
+    },
+    {
+      "timestamp": "4:36",
+      "text": "it's beaming the signal down to Earth."
+    },
+    {
+      "timestamp": "4:39",
+      "text": "And in theory, if I'm\nreceiving the signal here"
+    },
+    {
+      "timestamp": "4:42",
+      "text": "and I'm watching satellite television,"
+    },
+    {
+      "timestamp": "4:44",
+      "text": "it doesn't impair someone else ability"
+    },
+    {
+      "timestamp": "4:46",
+      "text": "to get to watch that satellite signal."
+    },
+    {
+      "timestamp": "4:49",
+      "text": "But we have artificially made it scarce"
+    },
+    {
+      "timestamp": "4:52",
+      "text": "by perhaps making people pay for that,"
+    },
+    {
+      "timestamp": "4:54",
+      "text": "even though everyone else,\neveryone could use it"
+    },
+    {
+      "timestamp": "4:56",
+      "text": "without impairing the ability\nfor anyone else to use it."
+    },
+    {
+      "timestamp": "4:59",
+      "text": "And so that's why this category of goods"
+    },
+    {
+      "timestamp": "5:01",
+      "text": "is often called artificially scarce good,"
+    },
+    {
+      "timestamp": "5:05",
+      "text": "artificially scarce."
+    },
+    {
+      "timestamp": "5:09",
+      "text": "The scarcity is artificially happening"
+    },
+    {
+      "timestamp": "5:11",
+      "text": "because you're making it excludable,"
+    },
+    {
+      "timestamp": "5:13",
+      "text": "but it doesn't necessarily have to."
+    },
+    {
+      "timestamp": "5:15",
+      "text": "Another example could be\nsomething like a private park."
+    },
+    {
+      "timestamp": "5:19",
+      "text": "If I go buy a bunch of land\nand I landscape it nicely,"
+    },
+    {
+      "timestamp": "5:23",
+      "text": "I might say that you have to spend $1,000"
+    },
+    {
+      "timestamp": "5:26",
+      "text": "to get entry to that park."
+    },
+    {
+      "timestamp": "5:27",
+      "text": "Well, that is very, that's very exclusive,"
+    },
+    {
+      "timestamp": "5:30",
+      "text": "and I'm clearly excluding\npeople from that park."
+    },
+    {
+      "timestamp": "5:33",
+      "text": "But in theory,"
+    },
+    {
+      "timestamp": "5:34",
+      "text": "if I go and enjoy that park\nand if it's large enough,"
+    },
+    {
+      "timestamp": "5:37",
+      "text": "well, it doesn't necessarily\nimpair the ability"
+    },
+    {
+      "timestamp": "5:39",
+      "text": "for someone else to\nenjoy the park as well."
+    },
+    {
+      "timestamp": "5:41",
+      "text": "Now, if all of a sudden thousands"
+    },
+    {
+      "timestamp": "5:43",
+      "text": "or millions of people\ntried to enjoy the park,"
+    },
+    {
+      "timestamp": "5:45",
+      "text": "then it might become a\nlittle bit more rivalrous."
+    },
+    {
+      "timestamp": "5:49",
+      "text": "Now let's go on the other side,"
+    },
+    {
+      "timestamp": "5:50",
+      "text": "things that are not so excludable."
+    },
+    {
+      "timestamp": "5:53",
+      "text": "Well, if we think about\nthings that are rival goods"
+    },
+    {
+      "timestamp": "5:56",
+      "text": "but not excludable, the classic\nexample here is fish stocks,"
+    },
+    {
+      "timestamp": "6:01",
+      "text": "fish stocks."
+    },
+    {
+      "timestamp": "6:03",
+      "text": "When we're talking about fish\nstocks, we're talking about,"
+    },
+    {
+      "timestamp": "6:05",
+      "text": "let's imagine some body of water here,"
+    },
+    {
+      "timestamp": "6:08",
+      "text": "and there are fish in this body of water."
+    },
+    {
+      "timestamp": "6:12",
+      "text": "And let's say that everyone could,"
+    },
+    {
+      "timestamp": "6:15",
+      "text": "you can't exclude people from it,"
+    },
+    {
+      "timestamp": "6:17",
+      "text": "so anyone can go and stick\ntheir fishing rod into this,"
+    },
+    {
+      "timestamp": "6:20",
+      "text": "into this pond or into\nthis lake and get fish."
+    },
+    {
+      "timestamp": "6:24",
+      "text": "But the problem is, is\nthat if I get a fish,"
+    },
+    {
+      "timestamp": "6:27",
+      "text": "that's going to make it hard\nfor someone else to get fish."
+    },
+    {
+      "timestamp": "6:29",
+      "text": "And you can imagine an extreme,"
+    },
+    {
+      "timestamp": "6:30",
+      "text": "if enough people are grabbing the fish,"
+    },
+    {
+      "timestamp": "6:32",
+      "text": "it is impairing the ability\nfor other folks to get fish."
+    },
+    {
+      "timestamp": "6:36",
+      "text": "And so this type of resource"
+    },
+    {
+      "timestamp": "6:39",
+      "text": "or I should say this type of good"
+    },
+    {
+      "timestamp": "6:41",
+      "text": "is known as a common resource,"
+    },
+    {
+      "timestamp": "6:44",
+      "text": "common,"
+    },
+    {
+      "timestamp": "6:46",
+      "text": "common resource."
+    },
+    {
+      "timestamp": "6:48",
+      "text": "And it's prone to what is known\nas tragedy of the commons,"
+    },
+    {
+      "timestamp": "6:52",
+      "text": "and we have a whole video\non tragedy of the commons."
+    },
+    {
+      "timestamp": "6:55",
+      "text": "But the tragedy of commons,"
+    },
+    {
+      "timestamp": "6:56",
+      "text": "which happens for common\nresources is when every"
+    },
+    {
+      "timestamp": "6:59",
+      "text": "individual person acts in\ntheir own best interest,"
+    },
+    {
+      "timestamp": "7:02",
+      "text": "they might say, hey, I'm just gonna get"
+    },
+    {
+      "timestamp": "7:03",
+      "text": "as much fish as I need\nto support my family,"
+    },
+    {
+      "timestamp": "7:05",
+      "text": "I could even make a business\nout of it, I can sell it."
+    },
+    {
+      "timestamp": "7:07",
+      "text": "At the end of the day, you\nmight do something that's not"
+    },
+    {
+      "timestamp": "7:09",
+      "text": "in the common interest,\nand it's actually not even"
+    },
+    {
+      "timestamp": "7:12",
+      "text": "in your own personal interest long term."
+    },
+    {
+      "timestamp": "7:14",
+      "text": "Because if enough people\nfish in the short term"
+    },
+    {
+      "timestamp": "7:16",
+      "text": "and get that benefit, you\nmight deplete all the fish,"
+    },
+    {
+      "timestamp": "7:19",
+      "text": "and they're not able to reproduce."
+    },
+    {
+      "timestamp": "7:20",
+      "text": "And then at some point,\nthere are no fish left."
+    },
+    {
+      "timestamp": "7:22",
+      "text": "So in the medium to long run,"
+    },
+    {
+      "timestamp": "7:24",
+      "text": "you have hurt everyone,\nincluding yourself."
+    },
+    {
+      "timestamp": "7:26",
+      "text": "So that would be the\ntragedy of the commons,"
+    },
+    {
+      "timestamp": "7:28",
+      "text": "which is typical for a lot of things"
+    },
+    {
+      "timestamp": "7:31",
+      "text": "that are common resources."
+    },
+    {
+      "timestamp": "7:32",
+      "text": "Another thing that you could view"
+    },
+    {
+      "timestamp": "7:33",
+      "text": "as a common resource is timber"
+    },
+    {
+      "timestamp": "7:37",
+      "text": "or wood that's on land\nthat anyone could access."
+    },
+    {
+      "timestamp": "7:41",
+      "text": "In a lot of cases, clean, clean water,"
+    },
+    {
+      "timestamp": "7:44",
+      "text": "fresh water I should say,\nnot salt water, fresh water."
+    },
+    {
+      "timestamp": "7:48",
+      "text": "Now, on some level, if there's\na lot of folks doing it,"
+    },
+    {
+      "timestamp": "7:52",
+      "text": "it's definitely going to be rivalrous."
+    },
+    {
+      "timestamp": "7:54",
+      "text": "But if there's only one or two people"
+    },
+    {
+      "timestamp": "7:56",
+      "text": "and your source of fresh water is huge,"
+    },
+    {
+      "timestamp": "8:00",
+      "text": "well, then it might feel\na little less rivalrous."
+    },
+    {
+      "timestamp": "8:02",
+      "text": "So once again, we can debate,"
+    },
+    {
+      "timestamp": "8:03",
+      "text": "it might be under different circumstances."
+    },
+    {
+      "timestamp": "8:06",
+      "text": "Now, last but not least, let's\nthink about what are examples"
+    },
+    {
+      "timestamp": "8:10",
+      "text": "of things that are neither\nrivalrous nor excludable?"
+    },
+    {
+      "timestamp": "8:14",
+      "text": "And that whole category\nis referred to as public,"
+    },
+    {
+      "timestamp": "8:18",
+      "text": "public goods."
+    },
+    {
+      "timestamp": "8:21",
+      "text": "Pause this video, and see\nif you can think of any."
+    },
+    {
+      "timestamp": "8:23",
+      "text": "Well, one thing that is often"
+    },
+    {
+      "timestamp": "8:25",
+      "text": "considered a public good is air."
+    },
+    {
+      "timestamp": "8:29",
+      "text": "Now, you could debate,\nat some extreme level,"
+    },
+    {
+      "timestamp": "8:31",
+      "text": "if the air is really used up or something,"
+    },
+    {
+      "timestamp": "8:34",
+      "text": "you might start to feel\nlike it's rivalrous."
+    },
+    {
+      "timestamp": "8:36",
+      "text": "But for most cases, when\none person is breathing air,"
+    },
+    {
+      "timestamp": "8:40",
+      "text": "it's not impairing the ability"
+    },
+    {
+      "timestamp": "8:42",
+      "text": "for someone else to use the air."
+    },
+    {
+      "timestamp": "8:44",
+      "text": "And it's very hard to exclude\nsomeone from breathing."
+    },
+    {
+      "timestamp": "8:47",
+      "text": "People just need to take a breath."
+    },
+    {
+      "timestamp": "8:49",
+      "text": "So it sits out here in public goods."
+    },
+    {
+      "timestamp": "8:52",
+      "text": "You can imagine something\nlike national defense,"
+    },
+    {
+      "timestamp": "8:55",
+      "text": "national defense."
+    },
+    {
+      "timestamp": "8:59",
+      "text": "If you are benefiting\nfrom national defense"
+    },
+    {
+      "timestamp": "9:01",
+      "text": "because of aircraft\ncarriers and missile systems"
+    },
+    {
+      "timestamp": "9:03",
+      "text": "and planes and the military\nthat the nation has,"
+    },
+    {
+      "timestamp": "9:07",
+      "text": "does that exclude me, your neighbor,"
+    },
+    {
+      "timestamp": "9:09",
+      "text": "from also benefiting from it?"
+    },
+    {
+      "timestamp": "9:10",
+      "text": "No, and in fact, it would be\nvery difficult to exclude."
+    },
+    {
+      "timestamp": "9:12",
+      "text": "You would have to kick\nme out of the country"
+    },
+    {
+      "timestamp": "9:14",
+      "text": "for me to not benefit\nfrom the national defense."
+    },
+    {
+      "timestamp": "9:16",
+      "text": "So in general, we would consider\nit to be non-excludable."
+    },
+    {
+      "timestamp": "9:19",
+      "text": "And then is it a rival good?"
+    },
+    {
+      "timestamp": "9:21",
+      "text": "Well, if you are feeling safe\nbecause of national defense,"
+    },
+    {
+      "timestamp": "9:25",
+      "text": "that doesn't impair my ability"
+    },
+    {
+      "timestamp": "9:26",
+      "text": "to feel safe from national defense."
+    },
+    {
+      "timestamp": "9:29",
+      "text": "So it's also a non-rival good,"
+    },
+    {
+      "timestamp": "9:30",
+      "text": "at least in most general circumstances."
+    },
+    {
+      "timestamp": "9:33",
+      "text": "So I would consider that\na public good as well."
+    },
+    {
+      "timestamp": "9:36",
+      "text": "Now, when we talk about public goods,"
+    },
+    {
+      "timestamp": "9:38",
+      "text": "there's the notion of\nthe free rider problem,"
+    },
+    {
+      "timestamp": "9:41",
+      "text": "free rider,"
+    },
+    {
+      "timestamp": "9:42",
+      "text": "and that's because you can't\nexclude folks from using it."
+    },
+    {
+      "timestamp": "9:47",
+      "text": "It's usually not in the\nincentive of any entrepreneur"
+    },
+    {
+      "timestamp": "9:50",
+      "text": "to try to make these public goods happen."
+    },
+    {
+      "timestamp": "9:53",
+      "text": "And so this is typically\nthe domain of government."
+    },
+    {
+      "timestamp": "9:57",
+      "text": "And in general, when thinking\nabout this whole column"
+    },
+    {
+      "timestamp": "9:59",
+      "text": "of things that are\nnon-excludable, this is a domain"
+    },
+    {
+      "timestamp": "10:02",
+      "text": "where the government\ntries to get involved."
+    },
+    {
+      "timestamp": "10:04",
+      "text": "So we don't have the\ntragedy of the commons"
+    },
+    {
+      "timestamp": "10:06",
+      "text": "with fish stocks or timber or fresh water,"
+    },
+    {
+      "timestamp": "10:09",
+      "text": "they might put some regulation in"
+    },
+    {
+      "timestamp": "10:11",
+      "text": "or some permitting process."
+    }
+  ],
+  "full_text": "- [Instructor] In this video,\nwe're going to do a bit of a deep dive in classifying\ndifferent types of goods. And before we even get\ninto the thick of things, I'm gonna make some definitions. So the first definition\nis that of a rival good. Now, a rival good, one\nway to think about it is, if one person uses it, it impairs the possibility\nof another person using it or it impairs the ability\nof another person using it. So one person, one person or party using it, using it impairs or oftentimes\nprevents another party, another person from using it or getting the benefit, using it. And we're going to talk\na lot about some goods that are rival goods\nversus non-rival goods. Now, another related idea\nis that of excludability. And as we'll see, sometimes\nthese things go together, but sometimes they aren't. So excludable, excludable means that you could\nstop someone from using it, can stop someone, someone from using it, you can exclude them, using it. So what I'm gonna do is I'm\ngonna set up a bit of a matrix where, on one axis, I'm gonna think about whether something is a rival good or not, and then, on another axis,\nI'm going to think about whether it's excludable or not. So let me just do a big\ntwo-by-two matrix here. So, that it looks big enough for me. Then I said I would do two by two. That looks like about halfway. I always underestimate. Okay, that looks about halfway, and now we'll do it here as well. And so on this axis, I'm gonna think about whether something is a rival good or not. So rival good, question mark. This row is it is a rival good. This row is it is not a rival good. And then for the columns,\nI'm going to think about whether something is an excludable good, so excludable. Excludable, question mark. Yes and no. So let's start in this\nfirst top-left cell. So what are examples of things that are both excludable and rival goods? Pause this video, and see\nif you can think of any. Well, actually many of the\nthings that we imagine buying or using fall into this top-left category, things like a, so, let's say bananas. Bananas are for sure excludable. I could prevent someone\nfrom taking my banana. You have to pay in order\nto have access to a banana. And it for sure is a rival good. If I have a banana, especially\nif I eat that banana, well, that's definitely\ngoing to impair your ability to eat that banana. Another example is clothing. It's definitely a rival good. If I'm wearing this shirt,\nit's going to be very difficult for you to wear that shirt as well. And like bananas, you can force someone to pay money for that clothing. They're not just going\nto get as much clothing as they want for free. You could think of housing. You can exclude someone from your house or from an arbitrary house. They have to pay for it or pay the rent. And it's a rival good. If one person or one\nfamily is using a house, it definitely impairs the ability for another family to use the house. And we could keep thinking of more and more ideas in this top left. In general, goods in this top\nleft are called private goods, private, private goods. Now, let's imagine going to\nthings that are excludable but maybe not as rivalrous. And there's really a\nlarge spectrum of things. And as we'll see in the\nfuture and you could imagine, some things are kind of blurring the line or depends at what\ncontext you're using it. But one example of\nsomething that is excludable but is not necessarily a rival good, that one person using it doesn't prevent the other person from using it in theory, something like satellite television, satellite, satellite TV. Why is that excludable? Well, you can force someone to pay to access satellite television. Only if you have access\nto some type of a device or some code, you might be\nable to watch the signal. But the reason why it's\nnot a rival good is you have the satellites in space, here's my little satellite,\nand it's beaming, it's beaming the signal down to Earth. And in theory, if I'm\nreceiving the signal here and I'm watching satellite television, it doesn't impair someone else ability to get to watch that satellite signal. But we have artificially made it scarce by perhaps making people pay for that, even though everyone else,\neveryone could use it without impairing the ability\nfor anyone else to use it. And so that's why this category of goods is often called artificially scarce good, artificially scarce. The scarcity is artificially happening because you're making it excludable, but it doesn't necessarily have to. Another example could be\nsomething like a private park. If I go buy a bunch of land\nand I landscape it nicely, I might say that you have to spend $1,000 to get entry to that park. Well, that is very, that's very exclusive, and I'm clearly excluding\npeople from that park. But in theory, if I go and enjoy that park\nand if it's large enough, well, it doesn't necessarily\nimpair the ability for someone else to\nenjoy the park as well. Now, if all of a sudden thousands or millions of people\ntried to enjoy the park, then it might become a\nlittle bit more rivalrous. Now let's go on the other side, things that are not so excludable. Well, if we think about\nthings that are rival goods but not excludable, the classic\nexample here is fish stocks, fish stocks. When we're talking about fish\nstocks, we're talking about, let's imagine some body of water here, and there are fish in this body of water. And let's say that everyone could, you can't exclude people from it, so anyone can go and stick\ntheir fishing rod into this, into this pond or into\nthis lake and get fish. But the problem is, is\nthat if I get a fish, that's going to make it hard\nfor someone else to get fish. And you can imagine an extreme, if enough people are grabbing the fish, it is impairing the ability\nfor other folks to get fish. And so this type of resource or I should say this type of good is known as a common resource, common, common resource. And it's prone to what is known\nas tragedy of the commons, and we have a whole video\non tragedy of the commons. But the tragedy of commons, which happens for common\nresources is when every individual person acts in\ntheir own best interest, they might say, hey, I'm just gonna get as much fish as I need\nto support my family, I could even make a business\nout of it, I can sell it. At the end of the day, you\nmight do something that's not in the common interest,\nand it's actually not even in your own personal interest long term. Because if enough people\nfish in the short term and get that benefit, you\nmight deplete all the fish, and they're not able to reproduce. And then at some point,\nthere are no fish left. So in the medium to long run, you have hurt everyone,\nincluding yourself. So that would be the\ntragedy of the commons, which is typical for a lot of things that are common resources. Another thing that you could view as a common resource is timber or wood that's on land\nthat anyone could access. In a lot of cases, clean, clean water, fresh water I should say,\nnot salt water, fresh water. Now, on some level, if there's\na lot of folks doing it, it's definitely going to be rivalrous. But if there's only one or two people and your source of fresh water is huge, well, then it might feel\na little less rivalrous. So once again, we can debate, it might be under different circumstances. Now, last but not least, let's\nthink about what are examples of things that are neither\nrivalrous nor excludable? And that whole category\nis referred to as public, public goods. Pause this video, and see\nif you can think of any. Well, one thing that is often considered a public good is air. Now, you could debate,\nat some extreme level, if the air is really used up or something, you might start to feel\nlike it's rivalrous. But for most cases, when\none person is breathing air, it's not impairing the ability for someone else to use the air. And it's very hard to exclude\nsomeone from breathing. People just need to take a breath. So it sits out here in public goods. You can imagine something\nlike national defense, national defense. If you are benefiting\nfrom national defense because of aircraft\ncarriers and missile systems and planes and the military\nthat the nation has, does that exclude me, your neighbor, from also benefiting from it? No, and in fact, it would be\nvery difficult to exclude. You would have to kick\nme out of the country for me to not benefit\nfrom the national defense. So in general, we would consider\nit to be non-excludable. And then is it a rival good? Well, if you are feeling safe\nbecause of national defense, that doesn't impair my ability to feel safe from national defense. So it's also a non-rival good, at least in most general circumstances. So I would consider that\na public good as well. Now, when we talk about public goods, there's the notion of\nthe free rider problem, free rider, and that's because you can't\nexclude folks from using it. It's usually not in the\nincentive of any entrepreneur to try to make these public goods happen. And so this is typically\nthe domain of government. And in general, when thinking\nabout this whole column of things that are\nnon-excludable, this is a domain where the government\ntries to get involved. So we don't have the\ntragedy of the commons with fish stocks or timber or fresh water, they might put some regulation in or some permitting process.",
+  "segment_count": 239
+}

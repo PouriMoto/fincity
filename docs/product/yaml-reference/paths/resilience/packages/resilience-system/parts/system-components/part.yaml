@@ -1,0 +1,25 @@
+schema_version: 1
+id: resilience.resilience-system.system-components
+version: 1
+order: 10
+status: active
+title:
+  fa: اتصال اجزای سیستم
+  en: Connecting system components
+description:
+  fa: دیدن ارتباط بین اجزای اصلی تاب‌آوری مالی.
+  en: See how core resilience components connect.
+learning_objectives:
+- id: resilience.resilience-system.system-components.objective.1
+  text:
+    fa: فرد بتواند دیدن ارتباط بین اجزای اصلی تاب‌آوری مالی.
+    en: Learners can See how core resilience components connect.
+  status: draft_for_review
+lesson_ids:
+- resilience-system
+activity_ids:
+- resilience.resilience-system.worksheet
+indicator_ids:
+- cashflow_mapping
+- budget_plan_created
+- risk_review_completed

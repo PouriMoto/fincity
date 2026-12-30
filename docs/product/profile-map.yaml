@@ -1,0 +1,10 @@
+# D1: new packages (planned). Package JSON is created by `npm run new:package` when the first lesson of the package is built.
+schema_version: 1
+packages:
+  - {id: scams-security, path: resilience, domain: digital_security, session: C1, indicators: [scam_recognition_knowledge, scam_caution_attitude, security_habit_followthrough], parts: [sms-and-links, fake-pages-and-calls, online-sales, contracts]}
+  - {id: banking-credit, path: resilience, domain: banking_credit, session: C2, indicators: [banking_credit_knowledge, credit_stance_attitude, credit_review_followthrough], parts: [accounts-and-payments, cheques, loans-and-cards, credit-record]}
+  - {id: income-work, path: resilience, domain: income_work, session: C3, indicators: [income_tax_knowledge, income_stability_attitude, income_buffer_followthrough], parts: [pay-and-insurance, tax-basics, variable-income, side-income], merges: [income]}
+  - {id: big-purchases, path: life-design, domain: life_design, session: C4, indicators: [major_decision_knowledge], parts: [rent-vs-buy, car-buying]}
+  - {id: education-career, path: life-design, domain: life_design, session: C4, indicators: [major_decision_knowledge], parts: [education-costs, career-choice]}
+  - {id: retirement, path: life-design, domain: life_design, session: C5, indicators: [major_decision_knowledge, goal_plan_followthrough], parts: [time-horizon, pension-systems, drawdown]}
+  - {id: investing-foundations, path: investing, domain: investing_literacy, session: C5, indicators: [risk_return_knowledge, investing_stance_attitude, investing_habit_followthrough], parts: [risk-return, inflation, diversification, claims]}

@@ -1,0 +1,20 @@
+تصویر: lessons/resilience/irregular-income-cover.webp
+مسیر دقیق فایل: public/images/lessons/resilience/irregular-income-cover.webp
+ابعاد: 1280 × 560 پیکسل (نسبت 1280:560) | فرمت: webp
+جای استفاده: بالای درس «درآمد ناپایدار: با «کف» برنامه بریز»
+
+توضیح تصویر:
+نمودار موج‌دار درآمد شش ماه با یک خط افقی «کف» که ماه‌های بد و خوب را از هم جدا می‌کند و پشت آن یک سپر کوچک. پهن و کشیده.
+
+متن جایگزین (alt) پیشنهادی:
+فارسی: «موج درآمد شش‌ماهه با خط کف» | English: "A six-month income wave with a floor line"
+
+پرامپت پیشنهادی برای تولید با هوش مصنوعی (انگلیسی):
+wide flat vector illustration, a wavy six-month income bar chart with a horizontal floor line and a small shield behind it, navy and teal palette with amber accents, no text, 16:7 banner
+
+سبک مشترک همه‌ی تصویرها (Finance City):
+- ایلاستریشن تخت (flat vector) با سایه‌های ملایم؛ بدون متن داخل تصویر (متن را سایت می‌گذارد، تا فارسی/انگلیسی یکی بماند).
+- پالت: سرمه‌ای #10233b، فیروزه‌ای #0e7c86، کهربایی #f2a900، مرجانی #e4572e، زمینه روشن #f3f6f8. (رنگ‌ها از src/data/design.json، پس از S8)
+- تم «شهر»: ساختمان‌ها، خیابان، سکه، نقشه، آدم‌های ساده و دوستانه (بدون چهره‌ی واقعی، بدون لوگوی برند).
+- لبه‌ها را نرم و گرد نگه دار؛ ۱۰٪ حاشیه‌ی امن در همه‌ی اطراف.
+- فرمت: webp (کیفیت ۸۰)، حجم هدف زیر ۱۵۰ کیلوبایت. اگر شفافیت لازم است webp با آلفا.

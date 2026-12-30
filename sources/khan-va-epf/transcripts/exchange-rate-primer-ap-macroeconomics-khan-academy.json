@@ -1,0 +1,598 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/ap-macroeconomics/ap-open-economy-international-trade-and-finance/exchange-rates/v/exchange-rate-primer-ap-macroeconomics-khan-academy",
+  "slug": "exchange-rate-primer-ap-macroeconomics-khan-academy",
+  "title": "Exchange rate primer",
+  "description": "Learn about what an exchange rate is and how to determine the cost of goods in another currency.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Instructor] You are\nalready likely familiar"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "with the notion that a dollar in the U.S.,"
+    },
+    {
+      "timestamp": "0:05",
+      "text": "a U.S. dollar is not\nnecessarily equivalent"
+    },
+    {
+      "timestamp": "0:08",
+      "text": "to one currency unit in\nanother country, say one Euro."
+    },
+    {
+      "timestamp": "0:13",
+      "text": "And so if you were\ntraveling to that country,"
+    },
+    {
+      "timestamp": "0:15",
+      "text": "and you are holding dollars,"
+    },
+    {
+      "timestamp": "0:16",
+      "text": "and you needed to exchange\nthose dollars into Euros,"
+    },
+    {
+      "timestamp": "0:19",
+      "text": "you'd say, well how many Euros"
+    },
+    {
+      "timestamp": "0:20",
+      "text": "am I going to get for my dollars?"
+    },
+    {
+      "timestamp": "0:22",
+      "text": "Or if you were European,"
+    },
+    {
+      "timestamp": "0:23",
+      "text": "and you had a certain number of Euro,"
+    },
+    {
+      "timestamp": "0:24",
+      "text": "and you said how many\ndollars am I going to get"
+    },
+    {
+      "timestamp": "0:26",
+      "text": "for my Euros, you would be\nthinking about the exchange rate."
+    },
+    {
+      "timestamp": "0:31",
+      "text": "And it's not just about\nif you're a tourist"
+    },
+    {
+      "timestamp": "0:33",
+      "text": "or you're traveling,\nit's also very important"
+    },
+    {
+      "timestamp": "0:35",
+      "text": "if you're an importer and exporter."
+    },
+    {
+      "timestamp": "0:37",
+      "text": "If you make, say cars,\nin the United States,"
+    },
+    {
+      "timestamp": "0:39",
+      "text": "where all of your costs are in dollars,"
+    },
+    {
+      "timestamp": "0:42",
+      "text": "but you're selling them in Europe"
+    },
+    {
+      "timestamp": "0:44",
+      "text": "where you're getting your\nmoney in terms of Euros,"
+    },
+    {
+      "timestamp": "0:46",
+      "text": "and then you have to convert them"
+    },
+    {
+      "timestamp": "0:47",
+      "text": "back to dollars to pay your costs,"
+    },
+    {
+      "timestamp": "0:49",
+      "text": "well the idea of an\nexchange rate matters a lot."
+    },
+    {
+      "timestamp": "0:52",
+      "text": "And so, first let's make tangible"
+    },
+    {
+      "timestamp": "0:54",
+      "text": "what an exchange rate even looks like."
+    },
+    {
+      "timestamp": "0:56",
+      "text": "And there's many different\nways of representing it."
+    },
+    {
+      "timestamp": "0:59",
+      "text": "The first thing to appreciate,"
+    },
+    {
+      "timestamp": "1:00",
+      "text": "if someone says what's the exchange rate"
+    },
+    {
+      "timestamp": "1:02",
+      "text": "for the U.S. dollar, your\nnext reaction should be,"
+    },
+    {
+      "timestamp": "1:05",
+      "text": "with regards to what other currency?"
+    },
+    {
+      "timestamp": "1:08",
+      "text": "So if I said, what's the exchange rate"
+    },
+    {
+      "timestamp": "1:09",
+      "text": "of the U.S. dollar with\nrespect to the Euro,"
+    },
+    {
+      "timestamp": "1:12",
+      "text": "you could express that as one U.S. dollar,"
+    },
+    {
+      "timestamp": "1:17",
+      "text": "U.S. dollar, is equal to how many Euros?"
+    },
+    {
+      "timestamp": "1:22",
+      "text": "And at the time of this video,"
+    },
+    {
+      "timestamp": "1:24",
+      "text": "it's actually 0.87 Euros."
+    },
+    {
+      "timestamp": "1:28",
+      "text": "Now another way to express this is"
+    },
+    {
+      "timestamp": "1:31",
+      "text": "one Euro, one Euro is equal\nto how many U.S. dollars?"
+    },
+    {
+      "timestamp": "1:39",
+      "text": "And if you know this first equation,"
+    },
+    {
+      "timestamp": "1:41",
+      "text": "you can figure out the second one."
+    },
+    {
+      "timestamp": "1:42",
+      "text": "You would essentially just\ndivide both sides by 0.87."
+    },
+    {
+      "timestamp": "1:46",
+      "text": "If you divide this by 0.87 you get one."
+    },
+    {
+      "timestamp": "1:49",
+      "text": "If you divide one by 0.87,"
+    },
+    {
+      "timestamp": "1:51",
+      "text": "you are going to get approximately 1.15."
+    },
+    {
+      "timestamp": "1:55",
+      "text": "And so at the time of this video,"
+    },
+    {
+      "timestamp": "1:57",
+      "text": "1.15 U.S. dollars is equal to one Euro."
+    },
+    {
+      "timestamp": "2:00",
+      "text": "Or another way to think about it is,"
+    },
+    {
+      "timestamp": "2:02",
+      "text": "if you took a dollar\nand 15 cents in the U.S."
+    },
+    {
+      "timestamp": "2:04",
+      "text": "and convert it to Euros,\nyou would get one Euro."
+    },
+    {
+      "timestamp": "2:08",
+      "text": "And there's other ways of expressing it."
+    },
+    {
+      "timestamp": "2:10",
+      "text": "You could say what is the\nprice of a U.S. dollar,"
+    },
+    {
+      "timestamp": "2:14",
+      "text": "so price of the U.S.\ndollar in terms of Euro,"
+    },
+    {
+      "timestamp": "2:21",
+      "text": "in terms of Euro."
+    },
+    {
+      "timestamp": "2:25",
+      "text": "So this is, how much would it cost"
+    },
+    {
+      "timestamp": "2:27",
+      "text": "to buy one U.S. dollar in terms of Euros?"
+    },
+    {
+      "timestamp": "2:30",
+      "text": "Well you could just\nlook at this over here,"
+    },
+    {
+      "timestamp": "2:32",
+      "text": "and you could say, well,"
+    },
+    {
+      "timestamp": "2:34",
+      "text": "one U.S. dollar is going\nto cost 0.87 Euros."
+    },
+    {
+      "timestamp": "2:37",
+      "text": "Or you could say 0.87 Euros,"
+    },
+    {
+      "timestamp": "2:42",
+      "text": "Euros per U.S., per U.S. dollar."
+    },
+    {
+      "timestamp": "2:47",
+      "text": "And if you were to go\nthe other way around,"
+    },
+    {
+      "timestamp": "2:49",
+      "text": "if you wanted the price of the Euro,"
+    },
+    {
+      "timestamp": "2:52",
+      "text": "price of the Euro in terms,"
+    },
+    {
+      "timestamp": "2:59",
+      "text": "terms of the U.S. dollar, U.S. dollar,"
+    },
+    {
+      "timestamp": "3:05",
+      "text": "well that would be the\nother right way around."
+    },
+    {
+      "timestamp": "3:07",
+      "text": "One Euro would cost $1.15."
+    },
+    {
+      "timestamp": "3:09",
+      "text": "So this would be 1.15 U.S. dollars,"
+    },
+    {
+      "timestamp": "3:14",
+      "text": "dollars per Euro."
+    },
+    {
+      "timestamp": "3:17",
+      "text": "Now with all of this out of the way,"
+    },
+    {
+      "timestamp": "3:19",
+      "text": "let's actually do some calculations."
+    },
+    {
+      "timestamp": "3:21",
+      "text": "Let's imagine that in the United States"
+    },
+    {
+      "timestamp": "3:23",
+      "text": "a yellow box goes for $20."
+    },
+    {
+      "timestamp": "3:26",
+      "text": "These yellow boxes are in high demand."
+    },
+    {
+      "timestamp": "3:28",
+      "text": "Someone from Europe wants to\nbuy one of these yellow boxes,"
+    },
+    {
+      "timestamp": "3:33",
+      "text": "and they need to buy\nit for 20 U.S. dollars,"
+    },
+    {
+      "timestamp": "3:35",
+      "text": "but they only have Euro."
+    },
+    {
+      "timestamp": "3:37",
+      "text": "How many Euro would they need in order"
+    },
+    {
+      "timestamp": "3:39",
+      "text": "to buy that box for 20 U.S. dollars."
+    },
+    {
+      "timestamp": "3:44",
+      "text": "Well if one U.S. dollar\nis equal 0.87 Euros,"
+    },
+    {
+      "timestamp": "3:48",
+      "text": "then 20 U.S. dollars is going\nto be 20 times as many Euros."
+    },
+    {
+      "timestamp": "3:51",
+      "text": "So we could say $20"
+    },
+    {
+      "timestamp": "3:54",
+      "text": "times 0.87 Euro per dollar."
+    },
+    {
+      "timestamp": "3:59",
+      "text": "This symbol right over\nhere is shorthand for Euro."
+    },
+    {
+      "timestamp": "4:03",
+      "text": "And so you are going to get, let's see,"
+    },
+    {
+      "timestamp": "4:06",
+      "text": "that would be 17, approximately,"
+    },
+    {
+      "timestamp": "4:09",
+      "text": "approximately 17.40 Euro."
+    },
+    {
+      "timestamp": "4:17",
+      "text": "And if it went the other way around."
+    },
+    {
+      "timestamp": "4:20",
+      "text": "Let's say that red boxes\nare available for purchase"
+    },
+    {
+      "timestamp": "4:23",
+      "text": "only in Europe for 20 Euro."
+    },
+    {
+      "timestamp": "4:26",
+      "text": "An American tourist goes there,"
+    },
+    {
+      "timestamp": "4:27",
+      "text": "and wants to figure out\nhow many U.S. dollars"
+    },
+    {
+      "timestamp": "4:29",
+      "text": "would they have to convert\nin order to be able"
+    },
+    {
+      "timestamp": "4:31",
+      "text": "to pay for one of these\nred boxes that are 20 Euro?"
+    },
+    {
+      "timestamp": "4:36",
+      "text": "Well here we see one Euro is\nequal to 1.15 U.S. dollars."
+    },
+    {
+      "timestamp": "4:40",
+      "text": "So here you would say 20\nEuro times 1.15 U.S. dollars,"
+    },
+    {
+      "timestamp": "4:48",
+      "text": "dollar per Euro, and so\nwhat is this going to be?"
+    },
+    {
+      "timestamp": "4:52",
+      "text": "This is going to be 20 times 1.15,"
+    },
+    {
+      "timestamp": "4:56",
+      "text": "which is going to be 23 U.S. dollars."
+    },
+    {
+      "timestamp": "4:59",
+      "text": "23 U.S. dollars."
+    },
+    {
+      "timestamp": "5:02",
+      "text": "Now another idea, a related idea to this,"
+    },
+    {
+      "timestamp": "5:05",
+      "text": "is this notion that currencies can"
+    },
+    {
+      "timestamp": "5:07",
+      "text": "appreciate and depreciate."
+    },
+    {
+      "timestamp": "5:10",
+      "text": "So let's say that the Euro\nappreciates, appreciates,"
+    },
+    {
+      "timestamp": "5:15",
+      "text": "and it always matters\nrelative to something."
+    },
+    {
+      "timestamp": "5:17",
+      "text": "So you say relative to the dollar."
+    },
+    {
+      "timestamp": "5:24",
+      "text": "So the Euro appreciates\nrelative to the dollar."
+    },
+    {
+      "timestamp": "5:26",
+      "text": "Come up with an exchange rate"
+    },
+    {
+      "timestamp": "5:28",
+      "text": "that would show the Euro\nappreciating relative to the dollar"
+    },
+    {
+      "timestamp": "5:31",
+      "text": "with this as a starting point."
+    },
+    {
+      "timestamp": "5:34",
+      "text": "So one scenario where this is happening"
+    },
+    {
+      "timestamp": "5:36",
+      "text": "is if this was where you are starting,"
+    },
+    {
+      "timestamp": "5:38",
+      "text": "one Euro would now be more U.S. dollars,"
+    },
+    {
+      "timestamp": "5:41",
+      "text": "more than 1.15 U.S. dollars."
+    },
+    {
+      "timestamp": "5:43",
+      "text": "So you have one Euro,"
+    },
+    {
+      "timestamp": "5:45",
+      "text": "would now be equal to, maybe\nit's equal to $1.20 now."
+    },
+    {
+      "timestamp": "5:50",
+      "text": "So it's now equal to $1.20."
+    },
+    {
+      "timestamp": "5:56",
+      "text": "Now if someone said the\ndollar appreciates relative"
+    },
+    {
+      "timestamp": "5:59",
+      "text": "to the Euro, then it would\ngo the other way around."
+    },
+    {
+      "timestamp": "6:02",
+      "text": "That might be one U.S.\ndollars is now equivalent"
+    },
+    {
+      "timestamp": "6:05",
+      "text": "to .9 Euros, or maybe\none Euro, or 1.05 Euros."
+    },
+    {
+      "timestamp": "6:10",
+      "text": "And similarly, if someone\nsays that the Euro"
+    },
+    {
+      "timestamp": "6:14",
+      "text": "depreciates, depreciates relative,"
+    },
+    {
+      "timestamp": "6:19",
+      "text": "relative to the dollar."
+    },
+    {
+      "timestamp": "6:22",
+      "text": "That's another way of saying"
+    },
+    {
+      "timestamp": "6:23",
+      "text": "that the dollar has appreciated\nrelative to the Euro."
+    },
+    {
+      "timestamp": "6:26",
+      "text": "So this could be a situation where"
+    },
+    {
+      "timestamp": "6:28",
+      "text": "if the Euro's depreciating\nrelative to the dollar"
+    },
+    {
+      "timestamp": "6:31",
+      "text": "from this place right over here,"
+    },
+    {
+      "timestamp": "6:33",
+      "text": "one Euro, one Euro is now\nequal to fewer dollars."
+    },
+    {
+      "timestamp": "6:37",
+      "text": "And maybe it's now equal to $1.05."
+    },
+    {
+      "timestamp": "6:41",
+      "text": "And with this as a starting point,"
+    },
+    {
+      "timestamp": "6:43",
+      "text": "this would also be a\nsituation where the dollar"
+    },
+    {
+      "timestamp": "6:46",
+      "text": "has appreciated relative to the Euro."
+    },
+    {
+      "timestamp": "6:50",
+      "text": "So I'll leave you there."
+    },
+    {
+      "timestamp": "6:51",
+      "text": "This is a primer on exchange rates."
+    },
+    {
+      "timestamp": "6:53",
+      "text": "It can get a little bit confusing"
+    },
+    {
+      "timestamp": "6:55",
+      "text": "because you're talking for\nthe price of a currency"
+    },
+    {
+      "timestamp": "6:57",
+      "text": "in terms of another currency."
+    },
+    {
+      "timestamp": "6:59",
+      "text": "But I encourage you to\nkeep thinking about things."
+    },
+    {
+      "timestamp": "7:01",
+      "text": "Keep doing these little thought\nexperiments in your head,"
+    },
+    {
+      "timestamp": "7:03",
+      "text": "and thinking about, okay,"
+    },
+    {
+      "timestamp": "7:05",
+      "text": "if a Euro is equal to more than a dollar,"
+    },
+    {
+      "timestamp": "7:07",
+      "text": "if something's worth a\ncertain number of Euros,"
+    },
+    {
+      "timestamp": "7:10",
+      "text": "it should be a larger\nnumber in terms of dollars."
+    },
+    {
+      "timestamp": "7:14",
+      "text": "Similarly, if a dollar\nis less than one Euro,"
+    },
+    {
+      "timestamp": "7:17",
+      "text": "if something costs a\ncertain number of dollars,"
+    },
+    {
+      "timestamp": "7:20",
+      "text": "it should be a smaller\nnumber in terms of Euros."
+    }
+  ],
+  "full_text": "- [Instructor] You are\nalready likely familiar with the notion that a dollar in the U.S., a U.S. dollar is not\nnecessarily equivalent to one currency unit in\nanother country, say one Euro. And so if you were\ntraveling to that country, and you are holding dollars, and you needed to exchange\nthose dollars into Euros, you'd say, well how many Euros am I going to get for my dollars? Or if you were European, and you had a certain number of Euro, and you said how many\ndollars am I going to get for my Euros, you would be\nthinking about the exchange rate. And it's not just about\nif you're a tourist or you're traveling,\nit's also very important if you're an importer and exporter. If you make, say cars,\nin the United States, where all of your costs are in dollars, but you're selling them in Europe where you're getting your\nmoney in terms of Euros, and then you have to convert them back to dollars to pay your costs, well the idea of an\nexchange rate matters a lot. And so, first let's make tangible what an exchange rate even looks like. And there's many different\nways of representing it. The first thing to appreciate, if someone says what's the exchange rate for the U.S. dollar, your\nnext reaction should be, with regards to what other currency? So if I said, what's the exchange rate of the U.S. dollar with\nrespect to the Euro, you could express that as one U.S. dollar, U.S. dollar, is equal to how many Euros? And at the time of this video, it's actually 0.87 Euros. Now another way to express this is one Euro, one Euro is equal\nto how many U.S. dollars? And if you know this first equation, you can figure out the second one. You would essentially just\ndivide both sides by 0.87. If you divide this by 0.87 you get one. If you divide one by 0.87, you are going to get approximately 1.15. And so at the time of this video, 1.15 U.S. dollars is equal to one Euro. Or another way to think about it is, if you took a dollar\nand 15 cents in the U.S. and convert it to Euros,\nyou would get one Euro. And there's other ways of expressing it. You could say what is the\nprice of a U.S. dollar, so price of the U.S.\ndollar in terms of Euro, in terms of Euro. So this is, how much would it cost to buy one U.S. dollar in terms of Euros? Well you could just\nlook at this over here, and you could say, well, one U.S. dollar is going\nto cost 0.87 Euros. Or you could say 0.87 Euros, Euros per U.S., per U.S. dollar. And if you were to go\nthe other way around, if you wanted the price of the Euro, price of the Euro in terms, terms of the U.S. dollar, U.S. dollar, well that would be the\nother right way around. One Euro would cost $1.15. So this would be 1.15 U.S. dollars, dollars per Euro. Now with all of this out of the way, let's actually do some calculations. Let's imagine that in the United States a yellow box goes for $20. These yellow boxes are in high demand. Someone from Europe wants to\nbuy one of these yellow boxes, and they need to buy\nit for 20 U.S. dollars, but they only have Euro. How many Euro would they need in order to buy that box for 20 U.S. dollars. Well if one U.S. dollar\nis equal 0.87 Euros, then 20 U.S. dollars is going\nto be 20 times as many Euros. So we could say $20 times 0.87 Euro per dollar. This symbol right over\nhere is shorthand for Euro. And so you are going to get, let's see, that would be 17, approximately, approximately 17.40 Euro. And if it went the other way around. Let's say that red boxes\nare available for purchase only in Europe for 20 Euro. An American tourist goes there, and wants to figure out\nhow many U.S. dollars would they have to convert\nin order to be able to pay for one of these\nred boxes that are 20 Euro? Well here we see one Euro is\nequal to 1.15 U.S. dollars. So here you would say 20\nEuro times 1.15 U.S. dollars, dollar per Euro, and so\nwhat is this going to be? This is going to be 20 times 1.15, which is going to be 23 U.S. dollars. 23 U.S. dollars. Now another idea, a related idea to this, is this notion that currencies can appreciate and depreciate. So let's say that the Euro\nappreciates, appreciates, and it always matters\nrelative to something. So you say relative to the dollar. So the Euro appreciates\nrelative to the dollar. Come up with an exchange rate that would show the Euro\nappreciating relative to the dollar with this as a starting point. So one scenario where this is happening is if this was where you are starting, one Euro would now be more U.S. dollars, more than 1.15 U.S. dollars. So you have one Euro, would now be equal to, maybe\nit's equal to $1.20 now. So it's now equal to $1.20. Now if someone said the\ndollar appreciates relative to the Euro, then it would\ngo the other way around. That might be one U.S.\ndollars is now equivalent to .9 Euros, or maybe\none Euro, or 1.05 Euros. And similarly, if someone\nsays that the Euro depreciates, depreciates relative, relative to the dollar. That's another way of saying that the dollar has appreciated\nrelative to the Euro. So this could be a situation where if the Euro's depreciating\nrelative to the dollar from this place right over here, one Euro, one Euro is now\nequal to fewer dollars. And maybe it's now equal to $1.05. And with this as a starting point, this would also be a\nsituation where the dollar has appreciated relative to the Euro. So I'll leave you there. This is a primer on exchange rates. It can get a little bit confusing because you're talking for\nthe price of a currency in terms of another currency. But I encourage you to\nkeep thinking about things. Keep doing these little thought\nexperiments in your head, and thinking about, okay, if a Euro is equal to more than a dollar, if something's worth a\ncertain number of Euros, it should be a larger\nnumber in terms of dollars. Similarly, if a dollar\nis less than one Euro, if something costs a\ncertain number of dollars, it should be a smaller\nnumber in terms of Euros.",
+  "segment_count": 147
+}

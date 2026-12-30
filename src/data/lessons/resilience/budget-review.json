@@ -1,0 +1,45 @@
+{
+ "order": 34,
+ "title": {
+  "fa": "مرور ماهانه: بودجه‌ی زنده",
+  "en": "The monthly review: a living budget"
+ },
+ "icon": "calendar-check",
+ "desc": {
+  "fa": "مرور بیست‌دقیقه‌ای، انحراف، علت و یک تغییر کوچک.",
+  "en": "A twenty-minute review, deviation, cause and one small change."
+ },
+ "access": "public",
+ "minutes": 20,
+ "hasExercise": true,
+ "engineLink": "budgeting",
+ "concepts": [
+  "monthly-review",
+  "deviation",
+  "one-change"
+ ],
+ "tags": {
+  "fa": [
+   "مرور ماهانه",
+   "انحراف",
+   "تنظیم"
+  ],
+  "en": [
+   "Monthly review",
+   "Deviation",
+   "Adjustment"
+  ]
+ },
+ "cta": {
+  "fa": "برنامه و واقعی را مقایسه کن و انحراف را ببین",
+  "en": "Compare plan with real and see the deviation"
+ },
+ "cover": {
+  "alt": {
+   "fa": "میز کار با دفتر مرور ماهانه و تقویم",
+   "en": "A desk with a monthly review notebook and a calendar"
+  },
+  "desc": "میز کاری با یک دفتر باز و یک تقویم که روز آخر ماه در آن علامت خورده؛ پهن و کشیده.",
+  "prompt": "wide flat vector illustration, a desk with an open notebook and a calendar with the last day circled, navy and teal palette with amber accents, no text, 16:7 banner"
+ }
+}

@@ -1,0 +1,46 @@
+---
+// End-of-lesson "next lesson" card (S9). Next = next published lesson of the same path in lesson `order`.
+import Icon from '../Icon.astro';
+import { pathItems } from '../../lib/course';
+import { packagesOf, packageOfLesson } from '../../data';
+import { t } from '../../lib/i18n';
+interface Props { path: string; slug: string; lang: 'fa' | 'en' }
+const { path, slug, lang } = Astro.props;
+const items = pathItems(path, lang, slug);
+const idx = items.findIndex((i) => i.slug === slug);
+const pk = packageOfLesson(path, slug);
+// U2: next lesson of the same package first; when the package is finished, the first lesson of the next package
+const seq = pk ? pk.lessons.map((s) => items.find((i) => i.slug === s)!).filter(Boolean) : items; // package lesson order wins over path order
+let next = seq.slice(seq.findIndex((i) => i.slug === slug) + 1).find((i) => i.live);
+let nextPk: string | undefined;
+if (!next && pk) {
+	for (const p of packagesOf(path).filter((x) => x.order > pk.order)) {
+		const hit = items.find((i) => i.live && p.lessons.includes(i.slug));
+		if (hit) { next = hit; nextPk = p.title[lang]; break; }
+	}
+}
+const T = (k: string) => t(lang, k);
+const nf = (n: number) => n.toLocaleString(lang === 'en' ? 'en-US' : 'fa-IR');
+const arrow = lang === 'fa' ? 'arrow-left' : 'arrow-right';
+---
+<aside class="fc-next not-content" aria-label={T('nextLesson')}>
+	<small class="eyebrow">{T('nextLesson')}</small>
+	{next ? (
+		<>
+			{nextPk && <small class="pk-next">{T('nextPackage')}: {nextPk}</small>}
+			<h3>{next.title}</h3>
+			{next.desc && <p>{next.desc}</p>}
+			<ul class="badges">
+				{next.minutes && <li><Icon name="clock" size={14} />{nf(next.minutes)} {T('minShort')}</li>}
+				{next.member ? <li class="mem"><Icon name="lock" size={14} />{next.premium ? T('premium') : T('member')}</li> : <li class="free"><Icon name="gift" size={14} />{T('freeSample')}</li>}
+			</ul>
+			<a class="fc-btn amber" href={next.href!} data-next>{T('nextStartBtn')} <Icon name={arrow} size={18} /></a>
+		</>
+	) : (
+		<>
+			<h3>{T('nextEndTitle')}</h3>
+			<p>{T('nextEndText')}</p>
+			<a class="fc-btn amber" href={`/${lang}/paths/${path}/`}>{T('backToPath')} <Icon name={arrow} size={18} /></a>
+		</>
+	)}
+</aside>

@@ -1,0 +1,43 @@
+schema_version: 1
+id: life-design.major-decisions
+version: 1
+order: 30
+status: planned
+title:
+  fa: تصمیم‌های بزرگ زندگی
+  en: Major Life Decisions
+description:
+  fa: بررسی پیامدهای مالی تصمیم‌های بزرگ مانند مسکن، تحصیل، جابه‌جایی و تغییر شغل.
+  en: A structured learning package covering major life decisions.
+problem_statement:
+  fa: بررسی پیامدهای مالی تصمیم‌های بزرگ مانند مسکن، تحصیل، جابه‌جایی و تغییر شغل.
+  en: A learner needs a structured way to understand and apply major life decisions.
+prerequisites: []
+learning_objectives:
+- id: life-design.major-decisions.objective.1
+  text:
+    fa: فرد بتواند مفاهیم اصلی «تصمیم‌های بزرگ زندگی» را در یک موقعیت آموزشی توضیح دهد و به کار گیرد.
+    en: Learners can explain and apply the core ideas of major life decisions in a learning scenario.
+parts:
+- decision-map
+- scenario-analysis
+- decision-review
+lesson_ids:
+- big-decisions
+- major-decision-scenarios
+- decision-rationale
+measurement_dimensions:
+- financial_behavior
+- financial_life_design
+indicator_ids:
+- major_decision_scenario
+- reflection_quality
+activity_ids: []
+completion:
+  required_parts: all
+  final_review: null
+  completion_does_not_imply_real_world_financial_improvement: true
+estimated_minutes: null
+content_quality:
+  evidence_review_required: true
+  expert_review_required_for_high_stakes_topics: true

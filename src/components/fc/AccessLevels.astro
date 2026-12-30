@@ -1,0 +1,9 @@
+---
+// L1: the three access levels (public / member / premium), display only.
+import { plans } from '../../data';
+interface Props { lang: 'fa' | 'en' }
+const { lang } = Astro.props;
+---
+<ul class="fc-levels not-content" dir={lang === 'fa' ? 'rtl' : 'ltr'}>
+	{plans.levels.map((l) => <li><span class={`chip lv-${l.id}`}>{l.label[lang]}</span> {l.hint[lang]}</li>)}
+</ul>

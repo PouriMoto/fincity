@@ -1,0 +1,22 @@
+schema_version: 1
+id: investing.evaluation-decisions.opportunity-cost
+version: 1
+order: 30
+status: planned
+title:
+  fa: هزینه فرصت
+  en: Opportunity cost
+description:
+  fa: فهم هزینه فرصت در انتخاب بین گزینه‌ها.
+  en: Understand opportunity cost when choosing between options.
+learning_objectives:
+- id: investing.evaluation-decisions.opportunity-cost.objective.1
+  text:
+    fa: فرد بتواند فهم هزینه فرصت در انتخاب بین گزینه‌ها.
+    en: Learners can Understand opportunity cost when choosing between options.
+  status: draft_for_review
+lesson_ids:
+- opportunity-cost
+activity_ids: []
+indicator_ids:
+- risk_return_understanding

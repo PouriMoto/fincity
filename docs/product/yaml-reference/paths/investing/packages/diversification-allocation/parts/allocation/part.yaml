@@ -1,0 +1,23 @@
+schema_version: 1
+id: investing.diversification-allocation.allocation
+version: 1
+order: 20
+status: planned
+title:
+  fa: منطق تخصیص دارایی
+  en: Asset allocation logic
+description:
+  fa: شناخت عوامل اثرگذار بر تخصیص در مثال فرضی.
+  en: Understand factors affecting allocation in a hypothetical example.
+learning_objectives:
+- id: investing.diversification-allocation.allocation.objective.1
+  text:
+    fa: فرد بتواند شناخت عوامل اثرگذار بر تخصیص در مثال فرضی.
+    en: Learners can Understand factors affecting allocation in a hypothetical example.
+  status: draft_for_review
+lesson_ids:
+- horizon-allocation
+activity_ids: []
+indicator_ids:
+- time_horizon_understanding
+- diversification_understanding

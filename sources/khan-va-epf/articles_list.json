@@ -1,0 +1,660 @@
+[
+  {
+    "id": "x75fea13d9da53d2a",
+    "slug": "scarcity-article",
+    "title": "Scarcity",
+    "url": "/economics-finance-domain/ap-microeconomics/basic-economic-concepts/ap-economics-introduction/a/scarcity-article",
+    "description": "This article discusses the concept of scarcity in microeconomics. It covers the two types of scarcity (absolute and relative), and how scarcity informs the decisions we make. It also touches on key concepts like opportunity cost, supply and demand, and how different economic systems handle scarcity differently. "
+  },
+  {
+    "id": "x29cda90312796e06",
+    "slug": "lesson-summary-opportunity-cost-and-the-ppc",
+    "title": "Lesson summary: Opportunity cost and the PPC",
+    "url": "/economics-finance-domain/ap-macroeconomics/basic-economics-concepts-macro/production-possibilities-curve-scarcity-choice-and-opportunity-cost-macro/a/lesson-summary-opportunity-cost-and-the-ppc",
+    "description": "In this lesson summary, review the key concepts, key terms, and key graphs for understanding opportunity cost and the production possibilities curve."
+  },
+  {
+    "id": "xf835a626d52cd97c",
+    "slug": "economic-systems-the-role-of-incentives-and-the-circular-flow-model",
+    "title": "Lesson overview: economic systems, the role of incentives, and the circular flow model",
+    "url": "/economics-finance-domain/microeconomics/basic-economic-concepts-gen-micro/economic-systems/a/economic-systems-the-role-of-incentives-and-the-circular-flow-model",
+    "description": "A summary of the circular flow model which demonstrates the interdependence of households and firms in a market system"
+  },
+  {
+    "id": "x241d1087",
+    "slug": "what-factors-change-demand",
+    "title": "What factors change demand?",
+    "url": "/economics-finance-domain/microeconomics/supply-demand-equilibrium/demand-curve-tutorial/a/what-factors-change-demand",
+    "description": "Price isn't the only factor that affects quantity demanded."
+  },
+  {
+    "id": "x383111c0",
+    "slug": "what-factors-change-supply",
+    "title": "What factors change supply?",
+    "url": "/economics-finance-domain/microeconomics/supply-demand-equilibrium/supply-curve-tutorial/a/what-factors-change-supply",
+    "description": "Price isn't the only thing that affects the quantity supplied."
+  },
+  {
+    "id": "x9ab87a3c",
+    "slug": "market-equilibrium",
+    "title": "Market equilibrium",
+    "url": "/economics-finance-domain/microeconomics/supply-demand-equilibrium/market-equilibrium-tutorial/a/market-equilibrium",
+    "description": "The actual price you see in the world is a balancing act between supply and demand."
+  },
+  {
+    "id": "xa9196b9bf1367e23",
+    "slug": "lesson-summary-market-equilibrium-disequilibrium-and-changes-in-equilibrium",
+    "title": "Lesson summary: Market equilibrium, disequilibrium, and changes in equilibrium",
+    "url": "/economics-finance-domain/ap-macroeconomics/basic-economics-concepts-macro/market-equilibrium-disequilibrium-and-changes-in-equilibrium/a/lesson-summary-market-equilibrium-disequilibrium-and-changes-in-equilibrium",
+    "description": "In this lesson summary review and remind yourself of the key terms and graphs used in the analysis of markets. Topics include how to use a market model to predict how price and quantity change in a market when demand changes, supply changes, or both supply and demand change."
+  },
+  {
+    "id": "x32f9dad6",
+    "slug": "price-ceilings-and-price-floors-cnx",
+    "title": "Price ceilings and price floors",
+    "url": "/economics-finance-domain/microeconomics/consumer-producer-surplus/deadweight-loss-tutorial/a/price-ceilings-and-price-floors-cnx",
+    "description": "How does quantity demanded react to artificial constraints on price?"
+  },
+  {
+    "id": "xcd8e64dd",
+    "slug": "building-a-model-of-aggregate-demand-and-aggregate-supply-cnx",
+    "title": "Aggregate demand and aggregate supply curves",
+    "url": "/economics-finance-domain/macroeconomics/aggregate-supply-demand-topic/macro-equilibrium-in-the-ad-as-model/a/building-a-model-of-aggregate-demand-and-aggregate-supply-cnx",
+    "description": "The concepts of supply and demand can be applied to the economy as a whole."
+  },
+  {
+    "id": "xc00b0765",
+    "slug": "test-article-ii",
+    "title": "Interpreting the aggregate demand/aggregate supply model",
+    "url": "/economics-finance-domain/macroeconomics/aggregate-supply-demand-topic/macro-equilibrium-in-the-ad-as-model/a/test-article-ii",
+    "description": "The aggregate demand/aggregate supply (AD/AS) model is useful for analyzing fluctuations in a nation's overall economic output, price levels, and employment in the short and long run. It helps policymakers and economists understand the effects of fiscal and monetary policies on inflation, unemployment, and GDP."
+  },
+  {
+    "id": "xaa16e5c3ae3341fd",
+    "slug": "financial-institutions-and-markets",
+    "title": "The types and functions of financial institutions and markets ",
+    "url": "/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:investments-retirement/xa6995ea67a8e9fdd:saving-and-investing/a/financial-institutions-and-markets",
+    "description": "Financial institutions are organizations like banks, credit unions, and investment companies that help people manage and grow their money. Financial markets are places where people can buy and sell things like stocks, bonds, and commodities, in order to make investments and trade with each other."
+  },
+  {
+    "id": "xfb3372c311d34b6c",
+    "slug": "us-and-global-monetary-systems",
+    "title": "US and global monetary systems",
+    "url": "/economics-finance-domain/economics-personal-finance-va/x3ed8f3aede624754:u-s-financial-system/x3ed8f3aede624754:financial-markets-and-institutions/a/us-and-global-monetary-systems",
+    "description": "When comparing the U.S. monetary system with the international monetary system, it is useful to consider several key aspects: structure, influence, policies, and the role of currency. "
+  },
+  {
+    "id": "x7f130a2a91ffa7f0",
+    "slug": "lesson-summary-exchange-rates",
+    "title": "Lesson Summary: Exchange rates",
+    "url": "/economics-finance-domain/ap-macroeconomics/ap-open-economy-international-trade-and-finance/exchange-rates/a/lesson-summary-exchange-rates",
+    "description": "In this lesson summary review and remind yourself of the key terms and calculations related to exchange rates."
+  },
+  {
+    "id": "xf01e9b0666d685b3",
+    "slug": "educational-investment",
+    "title": "What is educational investment?",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:careers-and-education/x647545bbd61df4a7:education-and-earnings/a/educational-investment",
+    "description": "Investing isn't just about putting money into things like stocks or bonds. You can also invest in yourself by learning new skills and getting a better education, which can help you succeed in many ways."
+  },
+  {
+    "id": "xa0d859c987273984",
+    "slug": "how-to-estimate-your-educational-costs",
+    "title": "How to estimate your educational costs",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:careers-and-education/x647545bbd61df4a7:paying-for-education/a/how-to-estimate-your-educational-costs",
+    "description": "When planning for college, it's important to understand the different types of costs that can come up. College expenses can be divided into direct and indirect costs, as well as fixed and variable costs. This article will help you learn the difference between these costs, provide examples for different types of postsecondary options, and discuss how financial aid can affect the net cost of attending college. "
+  },
+  {
+    "id": "x648ca3a004048f1e",
+    "slug": "true-cost-of-education",
+    "title": "True cost of education",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:careers-and-education/x647545bbd61df4a7:paying-for-education/a/true-cost-of-education",
+    "description": "As you begin to explore your postsecondary education options, it's important to understand the difference between the cost of attendance (COA), and the net cost. Which one do you *actually* pay?"
+  },
+  {
+    "id": "xde1fa2d431a0da80",
+    "slug": "public-vs-private-vs-certification-vs-community-college-what-is-the-difference",
+    "title": "Public vs. private vs. certification vs. community college: What is the difference?",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:careers-and-education/x647545bbd61df4a7:paying-for-education/a/public-vs-private-vs-certification-vs-community-college-what-is-the-difference",
+    "description": "Knowing the difference between private and public universities, community colleges, and certification programs is important because they all offer unique learning experiences and opportunities. This helps you make a smart choice for your education, based on your needs,  goals, and finances."
+  },
+  {
+    "id": "x4bb9c4ef",
+    "slug": "sample-financial-aid-package",
+    "title": "Sample financial aid package",
+    "url": "/college-careers-more/personal-finance/pf-paying-for-college/pf-financial-aid-packages-tutorial/a/sample-financial-aid-package",
+    "description": "Now that we've discussed financial aid packages in general, let's take a look at a few example packages for students at Stanford University. "
+  },
+  {
+    "id": "x1a020f1d3f1afb3b",
+    "slug": "understanding-financial-aid-eligibility-requirements",
+    "title": " Understanding financial aid eligibility requirements",
+    "url": "/economics-finance-domain/economics-personal-finance-va/x3ed8f3aede624754:careers-and-education/x3ed8f3aede624754:financial-aid/a/understanding-financial-aid-eligibility-requirements",
+    "description": "To keep your financial aid, you must follow certain guidelines set by federal and state programs, as well as your college or university. Here’s a simple breakdown of the key requirements to help you stay eligible:"
+  },
+  {
+    "id": "x9923e5757dc95fee",
+    "slug": "terms-to-know-when-you-repay-student-loans",
+    "title": "Terms to know when you repay student loans ",
+    "url": "/college-careers-more/personal-finance/pf-paying-for-college/pf-college-loans-tutorial/a/terms-to-know-when-you-repay-student-loans",
+    "description": "Paying off student loans can be a challenge, and loan statements full of unfamiliar vocabulary can make the process seem intimidating. Understanding the terminology can help you get a better handle on your options."
+  },
+  {
+    "id": "x81fae0406421f7eb",
+    "slug": "public-service-loan-forgiveness",
+    "title": "Public Service Loan Forgiveness: a path out of student debt",
+    "url": "/college-careers-more/personal-finance/pf-paying-for-college/pf-college-loans-tutorial/a/public-service-loan-forgiveness",
+    "description": "If you're employed by the government or certain types of non-profits, you may qualify for student loan forgiveness through the Public Service Loan Forgiveness program. Learn more about what it takes to qualify and common pitfalls to avoid. "
+  },
+  {
+    "id": "x8754aa9c00177eda",
+    "slug": "navigating-the-benefits-landscape",
+    "title": "Navigating the benefits landscape",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:employment/x647545bbd61df4a7:compensation-more-than-a-salary/a/navigating-the-benefits-landscape",
+    "description": "When looking at jobs, how do you decide what a \"good\" job is? Well, it’s not always about the salary. Let’s talk about benefits, the silent and often ignored component of a job that may greatly affect your lifestyle and finances. "
+  },
+  {
+    "id": "x009353f6172a1e54",
+    "slug": "closer-look-at-benefits",
+    "title": "Closer look at benefits",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:employment/x647545bbd61df4a7:compensation-more-than-a-salary/a/closer-look-at-benefits",
+    "description": "A part of your overall job package includes benefits, which may consist of health insurance, retirement plans, paid time off (sick leave and vacation days), and even long term insurance options. Let's break down what these different benefits are and how they can directly impact your life."
+  },
+  {
+    "id": "x69118ac5d0a6db56",
+    "slug": "understanding-your-paystb",
+    "title": "Understanding your paystub",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:employment/x647545bbd61df4a7:paycheck/a/understanding-your-paystb",
+    "description": "Understanding your paycheck is important not only in financial planning but also in understanding where your money goes. When you receive your first paycheck, you may be shocked to see the difference between your gross earnings and what you actually take home. "
+  },
+  {
+    "id": "x206a0f3c0a76f2e6",
+    "slug": "contract-work-waitressing-babysitting-commission-pay",
+    "title": "Contract work, waitressing, babysitting, commission pay",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:employment/x647545bbd61df4a7:non-typical-pay-structures/a/contract-work-waitressing-babysitting-commission-pay",
+    "description": "People can earn money in many ways, not just with a regular paycheck. Some jobs pay by the hour, by the job, or with tips and commissions. Let's take a look at how different kinds of work lead to different ways of getting paid."
+  },
+  {
+    "id": "xe8787475a1633077",
+    "slug": "tax-responsibilities-for-self-employed-individuals",
+    "title": "Tax responsibilities for self-employed individuals",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:employment/x647545bbd61df4a7:non-typical-pay-structures/a/tax-responsibilities-for-self-employed-individuals",
+    "description": "Being self-employed has many benefits, but it also means you have to take care of some things yourself, like paying extra taxes and not getting benefits like health insurance. "
+  },
+  {
+    "id": "x2c307563068a0d25",
+    "slug": "understanding-w-4-and-i-9-forms",
+    "title": "Understanding W-4 and I-9 forms ",
+    "url": "/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:employment/xa6995ea67a8e9fdd:hiring-process-forms-and-documents/a/understanding-w-4-and-i-9-forms",
+    "description": "When you start a new job, you'll need to complete several forms. Many of these are for choosing benefits such as health insurance or retirement savings. But there are also two important tax forms - the W4 and I9 - that you need to complete before you can begin work and receive a paycheck."
+  },
+  {
+    "id": "x28753072e0ab65b4",
+    "slug": "where-to-bank",
+    "title": "Where to bank?",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:banking/x647545bbd61df4a7:banking-and-financial-institutions/a/where-to-bank",
+    "description": "Where you bank matters—it shapes how you save, spend, and manage your finances. Pick a spot that offers what you value, whether it's convenience, lower fees, or better returns on your savings."
+  },
+  {
+    "id": "x26f4a58e7b0fd3c2",
+    "slug": "account-types",
+    "title": "Account types",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:banking/x647545bbd61df4a7:understanding-bank-accounts/a/account-types",
+    "description": "When you start using a bank, you'll encounter different kinds of accounts. Each type of account offers you a way to save, spend, or grow your money. We'll cover the most common accounts: checking, savings, money markets, and certificates of deposit (CDs)."
+  },
+  {
+    "id": "x157995124f039310",
+    "slug": "opening-a-bank-account",
+    "title": "Opening a bank account",
+    "url": "/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:banking/xa6995ea67a8e9fdd:understanding-bank-accounts/a/opening-a-bank-account",
+    "description": "Joining the financial system with a bank account can be exciting. It’s a step into independence, security, and financial health. As you gear up to open a bank account, let’s walk through the steps you’ll need to take—whether in-person or online—and the essential things to consider so you can make the smartest choice for your money."
+  },
+  {
+    "id": "x7d90e18038f90090",
+    "slug": "effective-bank-account-management",
+    "title": "Effective bank account management",
+    "url": "/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:banking/xa6995ea67a8e9fdd:understanding-bank-accounts/a/effective-bank-account-management",
+    "description": "Efficiently managing your bank account is crucial for financial health. By firming up a few key practices, you can ensure smooth transactions and avoid potential pitfalls. Let's look at the essentials of account management and how to apply them to real-life scenarios."
+  },
+  {
+    "id": "x0d0cfb29463dad7e",
+    "slug": "keeping-your-bank-account-in-check",
+    "title": "Keeping your bank account in check",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:banking/x647545bbd61df4a7:tracking-reconciling-and-more/a/keeping-your-bank-account-in-check",
+    "description": "Maintaining a healthy bank account is essential for financial stability, but it can be challenging to keep track of all the activity within your account. Today, we'll look at a sample bank statement from Acme Bank and provide practical tips for staying on top of your finances."
+  },
+  {
+    "id": "x493da617dac6e868",
+    "slug": "compound-growth",
+    "title": "Compound growth",
+    "url": "/math/texas-success-initiative-assessment-2-0-tsia2/x09bb39bc7bac3fdf:ratios-proportions-and-percents/x09bb39bc7bac3fdf:financial-literacy/a/compound-growth",
+    "description": "When it comes to saving money, many people focus on how much they can set aside each month. While that's certainly important, there's another hero in the story of growing your wealth: compound growth. It's a bit like a secret ingredient in financial recipes that makes ordinary savings become extraordinary over time. Let's break down what compounding is, why it's beneficial, and where you can find this superpower at work in your own savings strategy."
+  },
+  {
+    "id": "xf60f593108e32fc3",
+    "slug": "how-rising-or-falling-interest-rates-might-affect-you",
+    "title": "How rising or falling interest rates might affect you",
+    "url": "/college-careers-more/personal-finance/pf-interest-and-debt/pf-interest-basics-tutorial/a/how-rising-or-falling-interest-rates-might-affect-you",
+    "description": "How will rising or falling interest rates affect your budget? Let's find out. \n\n"
+  },
+  {
+    "id": "xf2bb9e8bc1f1bea2",
+    "slug": "smart-goals",
+    "title": "SMART goals",
+    "url": "/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:financial-goals/xa6995ea67a8e9fdd:smart-goals/a/smart-goals",
+    "description": "SMART goals are a method to set specific, measurable, achievable, realistic, and time-bound objectives. They help you stay focused and organized, making it easier to track progress and accomplish your goals."
+  },
+  {
+    "id": "x6edff15af7b2a973",
+    "slug": "writing-your-own-smart-goals",
+    "title": "Writing your own SMART goals",
+    "url": "/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:financial-goals/xa6995ea67a8e9fdd:smart-goals/a/writing-your-own-smart-goals",
+    "description": "Writing your own SMART goals involves creating personalized objectives that are Specific, Measurable, Achievable, Realistic, and Time-bound. This process helps in setting clear and attainable targets, which ultimately improve your chances of personal and professional growth."
+  },
+  {
+    "id": "xac503dd05b3f23af",
+    "slug": "short-medium-and-long-term-goals",
+    "title": "Short, medium, and long term goals",
+    "url": "/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:financial-goals/xa6995ea67a8e9fdd:short-medium-and-long-term-goals/a/short-medium-and-long-term-goals",
+    "description": "Learn the secrets of managing your money by setting short, medium, and long-term financial goals. Achieving your dreams and securing your future becomes simple with this step-by-step guide to smart money planning and goal-setting."
+  },
+  {
+    "id": "xbfb1228c88822d1a",
+    "slug": "how-to-create-a-financial-plan-with-short-medium-and-long-term-goals",
+    "title": "How to create a financial plan with short, medium, and long term goals",
+    "url": "/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:financial-goals/xa6995ea67a8e9fdd:short-medium-and-long-term-goals/a/how-to-create-a-financial-plan-with-short-medium-and-long-term-goals",
+    "description": "Creating a solid financial plan is crucial for managing money effectively and achieving financial goals. Learn the essential steps to build a financial plan that works best for you, ensuring future stability and success."
+  },
+  {
+    "id": "xf46fd6d0de7a4d38",
+    "slug": "assets-liabilities-and-net-worth",
+    "title": "Assets, liabilities, and net worth",
+    "url": "/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:financial-goals/xa6995ea67a8e9fdd:net-worth/a/assets-liabilities-and-net-worth",
+    "description": "You may have heard someone say, \"So-and-so has a net worth of one million\". Does that mean they literally have a million dollars in cash? Not at all! \nUnderstanding net worth is all about knowing the difference between assets and liabilities. So, let's start by tackling those two terms so you can figure out your own net worth."
+  },
+  {
+    "id": "x53955db9f3460adb",
+    "slug": "what-is-a-budget",
+    "title": "What is a budget?",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:budgeting-and-saving/x647545bbd61df4a7:budgeting/a/what-is-a-budget",
+    "description": "Understanding personal finance begins with budgeting. But what exactly does that mean? Let's take a look at what a budget is and why it is so important."
+  },
+  {
+    "id": "xf9b178c27599dba3",
+    "slug": "planning-a-budget-start",
+    "title": "Planning a budget: How do you start?",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:budgeting-and-saving/x647545bbd61df4a7:budgeting/a/planning-a-budget-start",
+    "description": "Budgeting can be done using many tools: paper, printable sheet, spreadsheet, or app."
+  },
+  {
+    "id": "x636a27018d7967a0",
+    "slug": "building-a-budget",
+    "title": "How do you build a budget?",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:budgeting-and-saving/x647545bbd61df4a7:budgeting/a/building-a-budget",
+    "description": "Simply put, you build your budget by comparing your income against your spending. One way to build a budget is to use the 50/30/20 rule. "
+  },
+  {
+    "id": "xcdc0e647074bb2e9",
+    "slug": "balancing-your-budget",
+    "title": "How do you balance your budget?",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:budgeting-and-saving/x647545bbd61df4a7:budgeting/a/balancing-your-budget",
+    "description": "If you find any of your budgets (needs, wants, or savings) having a negative balance, do not panic. There are many different strategies that can help bring your budget from a negative to a positive. "
+  },
+  {
+    "id": "x1007b7a4df784009",
+    "slug": "why-and-how-should-i-save-money",
+    "title": "Why and how should I save money?",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:budgeting-and-saving/x647545bbd61df4a7:saving-money/a/why-and-how-should-i-save-money",
+    "description": "Learn the reasons and strategies for saving money."
+  },
+  {
+    "id": "xda8fb67180b85c6e",
+    "slug": "smart-saving-strategies",
+    "title": "Planned and unplanned expenses",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:budgeting-and-saving/x647545bbd61df4a7:saving-money/a/smart-saving-strategies",
+    "description": "Saving money can be hard, but it's one of the most important things you can do to ensure your financial stability. One of the first things you need to do when trying to save money is to understand the difference between planned and unplanned expenses."
+  },
+  {
+    "id": "x259983d9ee4708b1",
+    "slug": "how-do-i-save-wisely",
+    "title": "I am ready to save. What is the next step?",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:budgeting-and-saving/x647545bbd61df4a7:saving-money/a/how-do-i-save-wisely",
+    "description": "An emergency fund is one of the first things you should save for because it helps you handle surprise costs without going into debt. Even a small amount can make a big difference when something unexpected happens."
+  },
+  {
+    "id": "x095cf743b9decc11",
+    "slug": "unit-pricing-how-to-spend-less-by-paying-more",
+    "title": "Unit pricing: how to spend less by paying more",
+    "url": "/math/texas-success-initiative-assessment-2-0-tsia2/x09bb39bc7bac3fdf:ratios-proportions-and-percents/x09bb39bc7bac3fdf:financial-literacy/a/unit-pricing-how-to-spend-less-by-paying-more",
+    "description": "If you just read this title, you must be confused - how can you spend *less* by paying more? The answer is per unit pricing.  "
+  },
+  {
+    "id": "x79be92631f1aa639",
+    "slug": "how-do-i-lower-my-expenses",
+    "title": "How do I lower my expenses?",
+    "url": "/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:budgeting-and-saving/xa6995ea67a8e9fdd:reducing-expenses/a/how-do-i-lower-my-expenses",
+    "description": "Learn different strategies for lowering expenses."
+  },
+  {
+    "id": "x34ac76c01c218325",
+    "slug": "risk-return",
+    "title": "Investing: Risk and return",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:investments-and-retirement/x647545bbd61df4a7:risk-and-return-of-investment-options/a/risk-return",
+    "description": "Risk and return are two important concepts to understand when it comes to investing. Different types of investments have different levels of risk and return, and investors should choose options that match their goals and risk tolerance."
+  },
+  {
+    "id": "x0168afb17dc273c1",
+    "slug": "stocks-bonds-mutual-funds-and-diversification",
+    "title": "Stocks, bonds, mutual funds, and diversification",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:investments-and-retirement/x647545bbd61df4a7:risk-and-return-of-investment-options/a/stocks-bonds-mutual-funds-and-diversification",
+    "description": "When you start thinking about investing your money, you might hear about stocks, bonds, and mutual funds. These are some of the most common investment options available to you. But what are they, and how do they work? Let's explore these three investment options and how you can use them to grow your money and achieve your financial goals."
+  },
+  {
+    "id": "x946fe2be8325aa90",
+    "slug": "the-cost-of-retirement-and-how-to-estimate-them",
+    "title": "The costs of retirement and how to estimate them",
+    "url": "/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:investments-retirement/xa6995ea67a8e9fdd:planning-for-retirement/a/the-cost-of-retirement-and-how-to-estimate-them",
+    "description": "Planning for retirement is one of the most important steps you can take to ensure financial security and well-being in the later years of life. However, there are many challenges and uncertainties that can make retirement planning difficult. Let's look at the main challenges and uncertainties, and tips to reduce your expenses and increase your retirement income."
+  },
+  {
+    "id": "x208e1da986dc8f92",
+    "slug": "sources-of-retirement-income",
+    "title": "Sources of retirement income",
+    "url": "/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:investments-retirement/xa6995ea67a8e9fdd:planning-for-retirement/a/sources-of-retirement-income",
+    "description": "Knowing about the different sources of retirement income, like Social Security, employer-sponsored plans, and individual plans, is essential because it helps you make informed decisions about your financial future, ensuring you have enough money to support the lifestyle you want during your golden years."
+  },
+  {
+    "id": "xd26a63927ab13198",
+    "slug": "what-is-social-security",
+    "title": "What is Social Security?",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:investments-and-retirement/x647545bbd61df4a7:saving-for-retirement/a/what-is-social-security",
+    "description": "Social Security is a key part of retirement planning for most Americans, providing income to retirees, disabled individuals, and survivors of deceased workers. While it’s essential, Social Security alone is usually not enough to cover all expenses in retirement. Here’s a simplified look at how it works and its impact on retirement planning."
+  },
+  {
+    "id": "x005ae074e85ccc7c",
+    "slug": "what-is-a-credit-card",
+    "title": "What is a credit card?",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:consumer-credit/x647545bbd61df4a7:credit-cards/a/what-is-a-credit-card",
+    "description": "Learn the pros and cons of credit cards."
+  },
+  {
+    "id": "x6add316b987d8038",
+    "slug": "choosing-a-credit-card-credit-card-types",
+    "title": "Choosing a credit card: credit card types",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:consumer-credit/x647545bbd61df4a7:credit-cards/a/choosing-a-credit-card-credit-card-types",
+    "description": "Learn about how to choose the best credit card for your lifestyle."
+  },
+  {
+    "id": "x78fbf8c010705588",
+    "slug": "choosing-a-credit-card-what-to-look-for",
+    "title": "Choosing a credit card: what to look for",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:consumer-credit/x647545bbd61df4a7:credit-cards/a/choosing-a-credit-card-what-to-look-for",
+    "description": "At some point, you’ll most likely get a credit card—whether to build credit or handle certain types of purchases. Before you apply, it’s important to compare your options and understand key features so you can choose the card that best fits your needs."
+  },
+  {
+    "id": "x6f9ef691eb55f791",
+    "slug": "understanding-credit-card-terms",
+    "title": "Understanding credit card terms",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:consumer-credit/x647545bbd61df4a7:credit-cards/a/understanding-credit-card-terms",
+    "description": "The Schumer Box is a summary of key credit card terms that lenders must provide to consumers. It allows people to easily compare rates, fees, and other details in order to make informed decisions when choosing a credit card."
+  },
+  {
+    "id": "xf497350c3d57bf3c",
+    "slug": "credit-cards-the-good-and-the-bad",
+    "title": "Credit cards: the good and the bad",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:consumer-credit/x647545bbd61df4a7:credit-cards/a/credit-cards-the-good-and-the-bad",
+    "description": "Credit cards can be helpful for building credit and covering expenses in emergencies or when you don’t have cash on hand. However, if not used carefully, they can lead to high-interest debt and extra fees that are hard to pay off."
+  },
+  {
+    "id": "x4ff69a5d4f720703",
+    "slug": "what-is-a-credit-score",
+    "title": "What is a credit score?",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:consumer-credit/x647545bbd61df4a7:credit-score/a/what-is-a-credit-score",
+    "description": "Your credit score is the most important number when it comes to many things—it can affect things like getting a loan or renting a place. It takes a while to build up but can drop really fast if you’re not careful."
+  },
+  {
+    "id": "xf954c26996807b45",
+    "slug": "how-do-i-raise-my-credit-score",
+    "title": "How do I raise my credit score?",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:consumer-credit/x647545bbd61df4a7:credit-score/a/how-do-i-raise-my-credit-score",
+    "description": "Learn about the different behaviors that can raise or lower an individual's score, such as the length of credit history, frequency of credit inquiries, and overall debt-to-credit ratio."
+  },
+  {
+    "id": "xcdc05ee88b894ead",
+    "slug": "what-is-apr-and-why-does-it-matter",
+    "title": "What is APR and why does it matter?",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:loans-and-debt/x647545bbd61df4a7:terms-of-borrowing/a/what-is-apr-and-why-does-it-matter",
+    "description": "Knowing about Annual Percentage Rate (APR) and how it affects loans is really important for making smart choices when borrowing money. This helps people stay in control of their finances and avoid paying too much in interest."
+  },
+  {
+    "id": "x57fa61a31509c69f",
+    "slug": "loans-and-credit",
+    "title": "Loans and credit",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:loans-and-debt/x647545bbd61df4a7:borrowing-money/a/loans-and-credit",
+    "description": "Discovering various sources of credit can help you find the right option when you need to borrow money. Knowing where to look for credit helps people make better financial decisions and manage their money more effectively."
+  },
+  {
+    "id": "xe4d5e3e6f780be48",
+    "slug": "qualifications-needed-to-get-a-loan",
+    "title": "Qualifications needed to get a loan",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:loans-and-debt/x647545bbd61df4a7:borrowing-money/a/qualifications-needed-to-get-a-loan",
+    "description": "Whether you're planning to get a loan for a car or a mortgage for a house, there are several important factors to consider to increase your chances of getting approved. Lenders, for instance, place a lot of emphasis on your credit score and history. But what else do they look at?\n"
+  },
+  {
+    "id": "x1fac812677905ab5",
+    "slug": "fin-lit-predatory-lending",
+    "title": "Predatory lending",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:loans-and-debt/x647545bbd61df4a7:borrowing-money/a/fin-lit-predatory-lending",
+    "description": "People in dire need of money may be tempted by predatory lending, but it's important to remember the risks. High-interest rates and hidden fees can quickly trap borrowers in a cycle of debt. Always watch for red flags and explore safer borrowing options first."
+  },
+  {
+    "id": "x207f20333edbe460",
+    "slug": "understanding-your-rights-credit-and-loan-laws",
+    "title": "Understanding your rights: Credit and loan laws",
+    "url": "/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:loans-and-debt/xa6995ea67a8e9fdd:borrowing-money/a/understanding-your-rights-credit-and-loan-laws",
+    "description": "Dealing with credit and loans can be confusing, but it's important to know your rights. Several key laws are designed to protect you. "
+  },
+  {
+    "id": "xb0ef5438b089c40a",
+    "slug": "secured-vs-unsecured-credit-what-is-the-difference",
+    "title": "Secured vs unsecured credit: What is the difference?",
+    "url": "/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:loans-and-debt/xa6995ea67a8e9fdd:types-of-loans/a/secured-vs-unsecured-credit-what-is-the-difference",
+    "description": "When you need to borrow money, you have two main choices: secured loans and unsecured loans. Understanding the differences between them is important so you can choose the right loan for your needs."
+  },
+  {
+    "id": "xf34170e1a5941ea2",
+    "slug": "debt-repayment",
+    "title": "Debt and debt repayment",
+    "url": "/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:loans-and-debt/xa6995ea67a8e9fdd:debt/a/debt-repayment",
+    "description": "When you need to pay off debt, you have a few options. You can pay off the debt with the highest interest rate first, or you can pay off the smallest debt first. Each method has its pros and cons, so it's important to choose the one that will work best for you."
+  },
+  {
+    "id": "xc91415658ff44066",
+    "slug": "bankruptcy",
+    "title": "Bankruptcy",
+    "url": "/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:loans-and-debt/xa6995ea67a8e9fdd:bankruptcy/a/bankruptcy",
+    "description": "Bankruptcy is a legal process designed to help people or businesses who can't pay their bills. It's a way of getting a fresh start financially. In the United States, there are two main types of bankruptcy: Chapter 7 and Chapter 13. Each type of bankruptcy has different rules and requirements."
+  },
+  {
+    "id": "xb61bd2148c55d52f",
+    "slug": "how-taxes-work",
+    "title": "How taxes work",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:taxes-and-tax-forms/x647545bbd61df4a7:what-are-taxes/a/how-taxes-work",
+    "description": "Ever wonder why we pay so many different types of taxes, who collects them, and what they're used for? This article will help answer those questions. We’ll discuss common kinds of taxes, explain how they support public services, and make taxes easy to understand."
+  },
+  {
+    "id": "xa4998fc71f2920cf",
+    "slug": "tax-forms",
+    "title": "Tax forms",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:taxes-and-tax-forms/x647545bbd61df4a7:tax-forms/a/tax-forms",
+    "description": "Forms like W-2 and 1040 help you report your income and the taxes you’ve already paid. Others, like W-4 and I-9, show how much tax should come out of your paycheck and prove you’re allowed to work. Knowing how these forms fit together helps you pay the right amount and avoid problems with the IRS."
+  },
+  {
+    "id": "x1f51c070a80547a9",
+    "slug": "your-guide-to-key-tax-terms-brought-to-you-by-better-money-habits",
+    "title": "Your guide to key tax terms",
+    "url": "/college-careers-more/personal-finance/pf-taxes/tax-forms/a/your-guide-to-key-tax-terms-brought-to-you-by-better-money-habits",
+    "description": "Filing taxes can feel confusing with so many unfamiliar words on the forms. But once you understand key terms like gross income, deductions, and credits, everything starts to make more sense. Knowing these terms helps you read your tax forms confidently and see how they affect what you owe or get back.\n"
+  },
+  {
+    "id": "x908a4034c6d4279a",
+    "slug": "how-to-read-a-w-2-form",
+    "title": "How to read a W-2 form",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:taxes-and-tax-forms/x647545bbd61df4a7:tax-forms/a/how-to-read-a-w-2-form",
+    "description": "Think of a W-2 form as a year-end evaluation from your job. It shows how much money you earned and how much tax your employer sent to the IRS. In this lesson, you will learn what the form shows, why it matters, and how to read it with confidence."
+  },
+  {
+    "id": "xf9f8c773a8d8de1b",
+    "slug": "what-are-tax-brackets",
+    "title": "What are tax brackets?",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:taxes-and-tax-forms/x647545bbd61df4a7:personal-taxes/a/what-are-tax-brackets",
+    "description": "How often do you hear about tax brackets in everyday conversation or in the news, particularly around tax season? Phrases like, \"I'm in the 30% tax bracket\" might sound like a person pays 30% of their income in taxes, but it's not that straightforward. If it were, our tax returns would be a lot simpler! This article will break down what progressive taxation is and clarify what being in a particular tax bracket really means."
+  },
+  {
+    "id": "x3484a5b1679e990d",
+    "slug": "introduction-to-risk-and-risk-management",
+    "title": "Introduction to risk and risk management",
+    "url": "/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:insurance/xa6995ea67a8e9fdd:what-is-risk-and-how-to-manage-it/a/introduction-to-risk-and-risk-management",
+    "description": "Life is full of surprises, and sometimes those surprises come with risks for both our daily lives and our finances. Being aware of financial risks, like losing valuable assets or potential earnings, can help us make smarter decisions and protect our financial future."
+  },
+  {
+    "id": "x83719dde137e1a81",
+    "slug": "risk-management",
+    "title": "Risk management",
+    "url": "/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:insurance/xa6995ea67a8e9fdd:what-is-risk-and-how-to-manage-it/a/risk-management",
+    "description": "There are four main strategies for managing risk: avoiding, reducing, retaining, and transferring. Each of these strategies has its own advantages and disadvantages, and the best approach will depend on the specific situation. "
+  },
+  {
+    "id": "xc0b25750d638588d",
+    "slug": "introduction-to-insurance",
+    "title": "Introduction to insurance",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:insurance/x647545bbd61df4a7:insurance-basics-and-terminology/a/introduction-to-insurance",
+    "description": "Understanding different insurance options helps keep you and your family protected from life's surprises, giving everyone some extra comfort and peace of mind in our ever-changing world."
+  },
+  {
+    "id": "x176986e54c4ebd5c",
+    "slug": "car-insurance",
+    "title": "What is car insurance and why do you need it?",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:insurance/x647545bbd61df4a7:car-insurance-options-and-costs/a/car-insurance",
+    "description": "Car insurance provides financial protection for drivers in case of accidents, theft, or damage to their vehicles. It covers various expenses, including repairs, medical bills, and legal fees, depending on the type of coverage chosen."
+  },
+  {
+    "id": "xd1469107baa11045",
+    "slug": "introduction-to-health-insurance",
+    "title": "Introduction to health insurance",
+    "url": "/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:insurance/xa6995ea67a8e9fdd:health-insurance-options-and-costs/a/introduction-to-health-insurance",
+    "description": "Navigating the world of health insurance can be overwhelming, but being informed about different options and understanding the benefits of having coverage can protect you and your family from unexpected medical expenses, while promoting a healthier and worry-free life."
+  },
+  {
+    "id": "x5a1ba36b378387ad",
+    "slug": "cost-and-benefits-of-life-insurance",
+    "title": "Cost and benefits of life insurance",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:insurance/x647545bbd61df4a7:life-insurance-options-and-costs/a/cost-and-benefits-of-life-insurance",
+    "description": "Learning about life insurance can help you find the right coverage to ensure your family's financial security in case something happens to you. Knowing more about this insurance helps you make the best decision to safeguard your loved ones' future."
+  },
+  {
+    "id": "x77386bbd4eab0ac8",
+    "slug": "property-insurance-policies",
+    "title": "Property insurance policies",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:insurance/x647545bbd61df4a7:property-insurance-options-and-costs/a/property-insurance-policies",
+    "description": "Getting to know property insurance helps you choose the right coverage to protect your home or other belongings from damage or loss. Understanding this type of insurance can lead to better decision-making and peace of mind when it comes to safeguarding your valuable assets."
+  },
+  {
+    "id": "xd428df93f2a73643",
+    "slug": "estate-planning",
+    "title": "What is estate planning and why is it important?",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:insurance/x647545bbd61df4a7:estate-planning-and-legal-instruments/a/estate-planning",
+    "description": "Estate planning is making a plan for what happens to your belongings, like money and property, after you die. Without a plan, there can be confusion and problems for those left behind."
+  },
+  {
+    "id": "x96252de7cdad39fa",
+    "slug": "guardianship-of-minor-children-wills-and-beneficiary-designation",
+    "title": "What are guardianship of minor children, wills, and beneficiary designation and why are they important for estate planning?",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:insurance/x647545bbd61df4a7:estate-planning-and-legal-instruments/a/guardianship-of-minor-children-wills-and-beneficiary-designation",
+    "description": "Estate planning is making a plan for what happens to your stuff when you're not around anymore. You might have learned about why it's important, but now let's talk about how to come up with an estate plan. We'll learn about wills, beneficiary designation, and guardianship of minor children."
+  },
+  {
+    "id": "x30744a21bb0037e4",
+    "slug": "making-the-decision-lease-or-buy",
+    "title": "Making the decision: lease or buy",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:car-buying/x647545bbd61df4a7:owning-vs-leasing/a/making-the-decision-lease-or-buy",
+    "description": "When it comes to getting a vehicle, you typically have two main options: leasing or buying. Each choice comes with its own set of advantages and disadvantages. In this article, we'll explore what leasing and buying entail, comparing their costs and benefits to help you make an informed decision."
+  },
+  {
+    "id": "x2c2f5cb2fd1545b8",
+    "slug": "car-payment",
+    "title": "Car payment",
+    "url": "/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:car-buying/xa6995ea67a8e9fdd:car-loans/a/car-payment",
+    "description": "Calculating a car payment before making a purchase can save you a lot of surprises in the long run. Understanding this process can help you budget more efficiently and choose a car that fits within your financial means. In this lesson, we will explore how to calculate monthly car payments using online calculators and take a closer look at the variables that influence these calculations."
+  },
+  {
+    "id": "x0ff38aa6dc5ec925",
+    "slug": "monthly-payment-vs-total-price",
+    "title": "Monthly payment vs total price",
+    "url": "/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:car-buying/xa6995ea67a8e9fdd:car-loans/a/monthly-payment-vs-total-price",
+    "description": "When shopping for a car, it's tempting to focus on getting the lowest possible monthly payment. However, it's essential to understand that a lower monthly payment can often lead to a *higher* total cost for your car. Let's talk about how this happens."
+  },
+  {
+    "id": "x700e5ad5ff68af53",
+    "slug": "beyond-the-car-payment",
+    "title": "Beyond the car payment",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:car-buying/x647545bbd61df4a7:additional-costs-of-car-ownership/a/beyond-the-car-payment",
+    "description": "When you get a car, the price you pay at the start or your monthly payments are just the beginning. There are a lot of other costs that come with owning a car. Let's break these down with examples that are easy to understand."
+  },
+  {
+    "id": "x07fef04be411ce08",
+    "slug": "advantages-and-disadvantages-of-owning-vs-renting",
+    "title": "Advantages and disadvantages of owning vs renting",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:housing/x647545bbd61df4a7:renting-vs-homeownership/a/advantages-and-disadvantages-of-owning-vs-renting",
+    "description": "Buying or renting a place to live is a big deal. It impacts our daily lives and our future. Both buying a home and renting an apartment have their own processes, advantages, and disadvantages. "
+  },
+  {
+    "id": "x8793a8198ae4613e",
+    "slug": "requirements-for-renting-or-buying-a-home",
+    "title": "Requirements for renting or buying a home",
+    "url": "/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:housing24/xa6995ea67a8e9fdd:renting-vs-homeownership/a/requirements-for-renting-or-buying-a-home",
+    "description": "Figuring out how much you can afford to spend on housing can be a bit confusing. People often say you should spend around 30% of your income on housing costs, but some landlords ask for your income to be three times the rent. Let's break down these ideas and what they mean for you. "
+  },
+  {
+    "id": "x346241ddc0e47e79",
+    "slug": "renting-requirements",
+    "title": "Renting requirements",
+    "url": "/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:housing24/xa6995ea67a8e9fdd:renting-vs-homeownership/a/renting-requirements",
+    "description": "Renting a house or an apartment involves more than just paying the rent. The qualifications and upfront costs can seem overwhelming, especially if it's your first time. In this article, we're going to outline the common rental requirements that you'll come across and what you can expect."
+  },
+  {
+    "id": "xcdf920a9653664ef",
+    "slug": "buying-requirements",
+    "title": "Buying requirements",
+    "url": "/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:housing24/xa6995ea67a8e9fdd:renting-vs-homeownership/a/buying-requirements",
+    "description": "Buying a house is a significant financial decision. Just like renting, it requires preparing your budget, understanding the role of credit scores, and getting ready for various upfront costs and fees. In this article, we'll walk through the steps of buying a home, including some potential costs and requirements you'll encounter along the way."
+  },
+  {
+    "id": "xa914d735ee49fa2d",
+    "slug": "identity-theft",
+    "title": "Identity theft",
+    "url": "/math/financial-mathematics-tx-teks/x647545bbd61df4a7:scams-and-fraud/x647545bbd61df4a7:personal-information-and-identity/a/identity-theft",
+    "description": "Identity theft is a growing problem that can have devastating consequences. This article will help you understand the risks, recognize the warning signs, and take proactive measures to protect yourself. "
+  },
+  {
+    "id": "xbca31f1b1faec819",
+    "slug": "common-fraud-schemes",
+    "title": " Don't get scammed: how to spot and avoid common fraud schemes",
+    "url": "/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:scams-fraud/xa6995ea67a8e9fdd:common-scams/a/common-fraud-schemes",
+    "description": "Scams happen all the time, and they can target anyone, including you. It's important to be aware of the most common scams so you can protect yourself and your money. "
+  },
+  {
+    "id": "xb8a34943ef6106bf",
+    "slug": "understanding-contracts-what-they-are-and-why-they-matter",
+    "title": " Understanding contracts: What they are and why they matter",
+    "url": "/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:scams-fraud/xa6995ea67a8e9fdd:contracts/a/understanding-contracts-what-they-are-and-why-they-matter",
+    "description": "Contracts are a big part of our daily lives, even if we don't always realize it. But what exactly is a contract?"
+  },
+  {
+    "id": "x9d0f1df5b7c31ebe",
+    "slug": "how-to-file-a-consumer-complaint",
+    "title": "How to file a consumer complaint",
+    "url": "/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:scams-fraud/xa6995ea67a8e9fdd:consumer-protection/a/how-to-file-a-consumer-complaint",
+    "description": "When you buy a product or service, you expect it to work properly and meet your expectations. But what if it doesn't? You might need to file a consumer complaint to get the issue resolved. "
+  }
+]

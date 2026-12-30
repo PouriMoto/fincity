@@ -1,0 +1,23 @@
+schema_version: 1
+id: resilience.cashflow.cashflow-review
+version: 1
+order: 40
+status: planned
+title:
+  fa: مرور جریان نقدی شخصی
+  en: Personal cash-flow review
+description:
+  fa: جمع‌بندی تصویر جریان نقدی و تعیین نقطه فشار.
+  en: Summarise the cash-flow picture and identify pressure points.
+learning_objectives:
+- id: resilience.cashflow.cashflow-review.objective.1
+  text:
+    fa: فرد بتواند جمع‌بندی تصویر جریان نقدی و تعیین نقطه فشار.
+    en: Learners can Summarise the cash-flow picture and identify pressure points.
+  status: draft_for_review
+lesson_ids:
+- cashflow-review
+activity_ids:
+- resilience.cashflow.worksheet
+indicator_ids:
+- cashflow_mapping

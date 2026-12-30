@@ -1,0 +1,22 @@
+schema_version: 1
+id: investing.foundations.saving-investing
+version: 1
+order: 20
+status: planned
+title:
+  fa: تفاوت پس‌انداز، سرمایه‌گذاری و سفته‌بازی
+  en: Saving, investing and speculation
+description:
+  fa: تمایز مفاهیم و پیامدهای متفاوت آن‌ها.
+  en: Distinguish concepts and their different implications.
+learning_objectives:
+- id: investing.foundations.saving-investing.objective.1
+  text:
+    fa: فرد بتواند تمایز مفاهیم و پیامدهای متفاوت آن‌ها.
+    en: Learners can Distinguish concepts and their different implications.
+  status: draft_for_review
+lesson_ids:
+- saving-investing-speculation
+activity_ids: []
+indicator_ids:
+- risk_return_understanding

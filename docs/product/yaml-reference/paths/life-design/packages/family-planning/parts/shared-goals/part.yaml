@@ -1,0 +1,23 @@
+schema_version: 1
+id: life-design.family-planning.shared-goals
+version: 1
+order: 10
+status: planned
+title:
+  fa: اهداف مشترک
+  en: Shared goals
+description:
+  fa: شفاف‌سازی هدف‌های مشترک و تفاوت اولویت‌ها.
+  en: Clarify shared goals and differing priorities.
+learning_objectives:
+- id: life-design.family-planning.shared-goals.objective.1
+  text:
+    fa: فرد بتواند شفاف‌سازی هدف‌های مشترک و تفاوت اولویت‌ها.
+    en: Learners can Clarify shared goals and differing priorities.
+  status: draft_for_review
+lesson_ids:
+- family-planning
+activity_ids: []
+indicator_ids:
+- goal_clarity
+- goal_plan_created

@@ -1,0 +1,498 @@
+{
+  "url": "https://www.khanacademy.org/math/financial-mathematics-tx-teks/x647545bbd61df4a7:consumer-credit/x647545bbd61df4a7:credit-score/v/reading-a-credit-report",
+  "slug": "reading-a-credit-report",
+  "title": "Reading a credit report",
+  "description": "Reading a credit report reveals how financial behaviors, such as credit utilization, payment history, and hard inquiries, impact a credit score. Sal's walkthrough highlights critical factors for maintaining a healthy profile, including keeping utilization below 30% and understanding the difference between soft and hard credit inquiries.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Instructor] What we have\nhere is a mock credit report."
+    },
+    {
+      "timestamp": "0:03",
+      "text": "Khan Academy does not\nactually issue credit reports,"
+    },
+    {
+      "timestamp": "0:06",
+      "text": "but this will help us understand\nwhat's actually going on"
+    },
+    {
+      "timestamp": "0:08",
+      "text": "with the credit report."
+    },
+    {
+      "timestamp": "0:10",
+      "text": "Now, the most obvious thing\nthat might jump out at you"
+    },
+    {
+      "timestamp": "0:12",
+      "text": "is this big graphic showing\nthis credit score of a 660."
+    },
+    {
+      "timestamp": "0:18",
+      "text": "So this I would categorize\nas a decent credit score."
+    },
+    {
+      "timestamp": "0:23",
+      "text": "Some people would call it fair."
+    },
+    {
+      "timestamp": "0:24",
+      "text": "It can go as high as\n850 and as low as 300."
+    },
+    {
+      "timestamp": "0:30",
+      "text": "So this is right in between."
+    },
+    {
+      "timestamp": "0:32",
+      "text": "So you could get some credit,"
+    },
+    {
+      "timestamp": "0:36",
+      "text": "but you're probably going to get,"
+    },
+    {
+      "timestamp": "0:37",
+      "text": "have to pay higher interest rates"
+    },
+    {
+      "timestamp": "0:38",
+      "text": "than someone with exceptional\nor very good credit."
+    },
+    {
+      "timestamp": "0:42",
+      "text": "Now, beyond the credit score,"
+    },
+    {
+      "timestamp": "0:46",
+      "text": "there's gonna be a lot\nmore information here,"
+    },
+    {
+      "timestamp": "0:48",
+      "text": "and this is going to be used by people"
+    },
+    {
+      "timestamp": "0:50",
+      "text": "who you might actually be\nlooking to get a loan with."
+    },
+    {
+      "timestamp": "0:55",
+      "text": "And if they're looking to lend you money,"
+    },
+    {
+      "timestamp": "0:58",
+      "text": "they would do a hard\ninquiry on your credit."
+    },
+    {
+      "timestamp": "1:01",
+      "text": "If this is just you trying\nto look at your credit score"
+    },
+    {
+      "timestamp": "1:04",
+      "text": "or if someone else is\nlooking at it just to see"
+    },
+    {
+      "timestamp": "1:08",
+      "text": "how responsible you are,\nyou've been with your money,"
+    },
+    {
+      "timestamp": "1:11",
+      "text": "say an employer, that's a soft inquiry"
+    },
+    {
+      "timestamp": "1:14",
+      "text": "where it's not actually to borrow money."
+    },
+    {
+      "timestamp": "1:17",
+      "text": "And the reason why they\ndifferentiate that is"
+    },
+    {
+      "timestamp": "1:19",
+      "text": "if you're making a lot of hard inquiries"
+    },
+    {
+      "timestamp": "1:21",
+      "text": "or a lot of people are making\na lot of hard inquiries,"
+    },
+    {
+      "timestamp": "1:23",
+      "text": "it could be a sign that you're out"
+    },
+    {
+      "timestamp": "1:25",
+      "text": "to borrow a lot more money,"
+    },
+    {
+      "timestamp": "1:27",
+      "text": "which actually could ding your\ncredit score a little bit."
+    },
+    {
+      "timestamp": "1:29",
+      "text": "So be careful about too\nmany hard inquiries."
+    },
+    {
+      "timestamp": "1:33",
+      "text": "Now, there's a lot of information here."
+    },
+    {
+      "timestamp": "1:35",
+      "text": "How many open accounts?"
+    },
+    {
+      "timestamp": "1:36",
+      "text": "How many you closed, oldest account?"
+    },
+    {
+      "timestamp": "1:38",
+      "text": "Total current debt, $3,642."
+    },
+    {
+      "timestamp": "1:41",
+      "text": "And we're gonna have more detail later on."
+    },
+    {
+      "timestamp": "1:44",
+      "text": "It gives a summary of the\npositive and negative indicators."
+    },
+    {
+      "timestamp": "1:47",
+      "text": "So the open accounts are in good standing."
+    },
+    {
+      "timestamp": "1:50",
+      "text": "Negative indicators."
+    },
+    {
+      "timestamp": "1:51",
+      "text": "There's a 30-day late\npayment from January, 2026."
+    },
+    {
+      "timestamp": "1:56",
+      "text": "One paid charge-off account."
+    },
+    {
+      "timestamp": "1:59",
+      "text": "So a charge-off is essentially"
+    },
+    {
+      "timestamp": "2:01",
+      "text": "when something has become so overdue"
+    },
+    {
+      "timestamp": "2:04",
+      "text": "that the people who lent you\nthe money essentially says,"
+    },
+    {
+      "timestamp": "2:07",
+      "text": "we don't necessarily think"
+    },
+    {
+      "timestamp": "2:08",
+      "text": "we're gonna get this whole thing back,"
+    },
+    {
+      "timestamp": "2:09",
+      "text": "so we're marking it\ndown on our accounting."
+    },
+    {
+      "timestamp": "2:12",
+      "text": "Now that doesn't mean you\nstill don't owe the money."
+    },
+    {
+      "timestamp": "2:13",
+      "text": "You owe the money."
+    },
+    {
+      "timestamp": "2:15",
+      "text": "And this one, it looks like\nyou did eventually pay it off,"
+    },
+    {
+      "timestamp": "2:18",
+      "text": "and then there was a hard\ninquiry in the last 24 months."
+    },
+    {
+      "timestamp": "2:21",
+      "text": "Once again, that's an inquiry"
+    },
+    {
+      "timestamp": "2:23",
+      "text": "because you applied\nfor credit most likely."
+    },
+    {
+      "timestamp": "2:27",
+      "text": "Now, here's just a bunch\nof personal information,"
+    },
+    {
+      "timestamp": "2:31",
+      "text": "including the employers reported,"
+    },
+    {
+      "timestamp": "2:34",
+      "text": "and then we go into detail\non the active accounts"
+    },
+    {
+      "timestamp": "2:37",
+      "text": "that you have."
+    },
+    {
+      "timestamp": "2:39",
+      "text": "This one right over here,"
+    },
+    {
+      "timestamp": "2:40",
+      "text": "it looks like it is an\nauto loan of some kind."
+    },
+    {
+      "timestamp": "2:43",
+      "text": "And this was that\nJanuary 2026 late payment"
+    },
+    {
+      "timestamp": "2:47",
+      "text": "that we had here,"
+    },
+    {
+      "timestamp": "2:48",
+      "text": "which would ding your\ncredit score a little bit."
+    },
+    {
+      "timestamp": "2:50",
+      "text": "And the further you get from it,"
+    },
+    {
+      "timestamp": "2:52",
+      "text": "as long as you keep paying it off,"
+    },
+    {
+      "timestamp": "2:54",
+      "text": "the credit score will over\ntime hopefully get back"
+    },
+    {
+      "timestamp": "2:57",
+      "text": "to a reasonable level."
+    },
+    {
+      "timestamp": "2:59",
+      "text": "This one right over here\nlooks like it's a credit card,"
+    },
+    {
+      "timestamp": "3:02",
+      "text": "and we have a credit limit\nof a thousand dollars."
+    },
+    {
+      "timestamp": "3:06",
+      "text": "And we are using, let's see,\nthe balance we have on this."
+    },
+    {
+      "timestamp": "3:10",
+      "text": "It's varying between $295 and $620."
+    },
+    {
+      "timestamp": "3:16",
+      "text": "Now, one thing to think\nabout is credit utilization."
+    },
+    {
+      "timestamp": "3:20",
+      "text": "In general, you want to\nkeep your credit utilization"
+    },
+    {
+      "timestamp": "3:23",
+      "text": "below around 30%."
+    },
+    {
+      "timestamp": "3:26",
+      "text": "So if we just look at this account,"
+    },
+    {
+      "timestamp": "3:28",
+      "text": "30% credit utilization\nwould be about $300."
+    },
+    {
+      "timestamp": "3:31",
+      "text": "That means you're\nutilizing 30% of the credit"
+    },
+    {
+      "timestamp": "3:34",
+      "text": "that you have access to."
+    },
+    {
+      "timestamp": "3:36",
+      "text": "So here we're going a little\nbit higher than that 30%,"
+    },
+    {
+      "timestamp": "3:40",
+      "text": "and that's not our only,"
+    },
+    {
+      "timestamp": "3:42",
+      "text": "actually, we do have this third account,"
+    },
+    {
+      "timestamp": "3:43",
+      "text": "but this is the one\nthat was not only late,"
+    },
+    {
+      "timestamp": "3:46",
+      "text": "it was 30 days late, then 60\ndays late, then 90 days late,"
+    },
+    {
+      "timestamp": "3:50",
+      "text": "and then eventually the\npeople we owed the money to"
+    },
+    {
+      "timestamp": "3:53",
+      "text": "or this person owed the money to,"
+    },
+    {
+      "timestamp": "3:55",
+      "text": "the Riverline Credit Union,\nit was a credit card."
+    },
+    {
+      "timestamp": "3:58",
+      "text": "They charged it off."
+    },
+    {
+      "timestamp": "3:59",
+      "text": "This is really bad for your credit score."
+    },
+    {
+      "timestamp": "4:03",
+      "text": "Good that you, that this person\neventually did pay it off,"
+    },
+    {
+      "timestamp": "4:06",
+      "text": "but then it closed the actual account."
+    },
+    {
+      "timestamp": "4:08",
+      "text": "And this is an issue here"
+    },
+    {
+      "timestamp": "4:10",
+      "text": "because notice the balance is\nhigher than the credit limit."
+    },
+    {
+      "timestamp": "4:14",
+      "text": "So this was a really bad,"
+    },
+    {
+      "timestamp": "4:17",
+      "text": "a bad signal from a credit\nutilization point of view."
+    },
+    {
+      "timestamp": "4:20",
+      "text": "And actually, if you looked\nover here and you said,"
+    },
+    {
+      "timestamp": "4:22",
+      "text": "\"Hey, that's high credit utilization\","
+    },
+    {
+      "timestamp": "4:24",
+      "text": "that at least in this\nsituation was a predictor"
+    },
+    {
+      "timestamp": "4:28",
+      "text": "of this account eventually\ngoing bad in some way."
+    },
+    {
+      "timestamp": "4:31",
+      "text": "The person who this credit report is for"
+    },
+    {
+      "timestamp": "4:34",
+      "text": "eventually did pay it off,"
+    },
+    {
+      "timestamp": "4:35",
+      "text": "but it dinged their actual credit."
+    },
+    {
+      "timestamp": "4:38",
+      "text": "Now, last but not least,"
+    },
+    {
+      "timestamp": "4:40",
+      "text": "there's other things like\nlisting bankruptcies,"
+    },
+    {
+      "timestamp": "4:43",
+      "text": "civil judgments."
+    },
+    {
+      "timestamp": "4:44",
+      "text": "This is some..."
+    },
+    {
+      "timestamp": "4:45",
+      "text": "Say in the civil court,\nyou owe someone money."
+    },
+    {
+      "timestamp": "4:47",
+      "text": "Tax liens, this is,"
+    },
+    {
+      "timestamp": "4:49",
+      "text": "let's say you owe money to the government,"
+    },
+    {
+      "timestamp": "4:50",
+      "text": "you haven't paid it yet."
+    },
+    {
+      "timestamp": "4:52",
+      "text": "They might take a lien on\nsomething that you own,"
+    },
+    {
+      "timestamp": "4:54",
+      "text": "which means they have a stake on it."
+    },
+    {
+      "timestamp": "4:56",
+      "text": "So if you ever sell it,"
+    },
+    {
+      "timestamp": "4:57",
+      "text": "the government has to\nget their money first."
+    },
+    {
+      "timestamp": "4:59",
+      "text": "It lists things like soft inquiries"
+    },
+    {
+      "timestamp": "5:01",
+      "text": "and then later hard inquiries,"
+    },
+    {
+      "timestamp": "5:02",
+      "text": "which we already talked about."
+    },
+    {
+      "timestamp": "5:04",
+      "text": "So that is a general gist of\nhow to look at a credit report."
+    },
+    {
+      "timestamp": "5:08",
+      "text": "The bottom line is don't\nover-utilize your credit."
+    },
+    {
+      "timestamp": "5:11",
+      "text": "Pay things off in time."
+    },
+    {
+      "timestamp": "5:14",
+      "text": "Be careful about too many hard inquiries,"
+    },
+    {
+      "timestamp": "5:17",
+      "text": "and over time your credit score should get"
+    },
+    {
+      "timestamp": "5:20",
+      "text": "to a decent place."
+    }
+  ],
+  "full_text": "- [Instructor] What we have\nhere is a mock credit report. Khan Academy does not\nactually issue credit reports, but this will help us understand\nwhat's actually going on with the credit report. Now, the most obvious thing\nthat might jump out at you is this big graphic showing\nthis credit score of a 660. So this I would categorize\nas a decent credit score. Some people would call it fair. It can go as high as\n850 and as low as 300. So this is right in between. So you could get some credit, but you're probably going to get, have to pay higher interest rates than someone with exceptional\nor very good credit. Now, beyond the credit score, there's gonna be a lot\nmore information here, and this is going to be used by people who you might actually be\nlooking to get a loan with. And if they're looking to lend you money, they would do a hard\ninquiry on your credit. If this is just you trying\nto look at your credit score or if someone else is\nlooking at it just to see how responsible you are,\nyou've been with your money, say an employer, that's a soft inquiry where it's not actually to borrow money. And the reason why they\ndifferentiate that is if you're making a lot of hard inquiries or a lot of people are making\na lot of hard inquiries, it could be a sign that you're out to borrow a lot more money, which actually could ding your\ncredit score a little bit. So be careful about too\nmany hard inquiries. Now, there's a lot of information here. How many open accounts? How many you closed, oldest account? Total current debt, $3,642. And we're gonna have more detail later on. It gives a summary of the\npositive and negative indicators. So the open accounts are in good standing. Negative indicators. There's a 30-day late\npayment from January, 2026. One paid charge-off account. So a charge-off is essentially when something has become so overdue that the people who lent you\nthe money essentially says, we don't necessarily think we're gonna get this whole thing back, so we're marking it\ndown on our accounting. Now that doesn't mean you\nstill don't owe the money. You owe the money. And this one, it looks like\nyou did eventually pay it off, and then there was a hard\ninquiry in the last 24 months. Once again, that's an inquiry because you applied\nfor credit most likely. Now, here's just a bunch\nof personal information, including the employers reported, and then we go into detail\non the active accounts that you have. This one right over here, it looks like it is an\nauto loan of some kind. And this was that\nJanuary 2026 late payment that we had here, which would ding your\ncredit score a little bit. And the further you get from it, as long as you keep paying it off, the credit score will over\ntime hopefully get back to a reasonable level. This one right over here\nlooks like it's a credit card, and we have a credit limit\nof a thousand dollars. And we are using, let's see,\nthe balance we have on this. It's varying between $295 and $620. Now, one thing to think\nabout is credit utilization. In general, you want to\nkeep your credit utilization below around 30%. So if we just look at this account, 30% credit utilization\nwould be about $300. That means you're\nutilizing 30% of the credit that you have access to. So here we're going a little\nbit higher than that 30%, and that's not our only, actually, we do have this third account, but this is the one\nthat was not only late, it was 30 days late, then 60\ndays late, then 90 days late, and then eventually the\npeople we owed the money to or this person owed the money to, the Riverline Credit Union,\nit was a credit card. They charged it off. This is really bad for your credit score. Good that you, that this person\neventually did pay it off, but then it closed the actual account. And this is an issue here because notice the balance is\nhigher than the credit limit. So this was a really bad, a bad signal from a credit\nutilization point of view. And actually, if you looked\nover here and you said, \"Hey, that's high credit utilization\", that at least in this\nsituation was a predictor of this account eventually\ngoing bad in some way. The person who this credit report is for eventually did pay it off, but it dinged their actual credit. Now, last but not least, there's other things like\nlisting bankruptcies, civil judgments. This is some... Say in the civil court,\nyou owe someone money. Tax liens, this is, let's say you owe money to the government, you haven't paid it yet. They might take a lien on\nsomething that you own, which means they have a stake on it. So if you ever sell it, the government has to\nget their money first. It lists things like soft inquiries and then later hard inquiries, which we already talked about. So that is a general gist of\nhow to look at a credit report. The bottom line is don't\nover-utilize your credit. Pay things off in time. Be careful about too many hard inquiries, and over time your credit score should get to a decent place.",
+  "segment_count": 122
+}

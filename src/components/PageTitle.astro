@@ -1,0 +1,9 @@
+---
+// L1 override: default title + lesson intro block (lessons only).
+import Default from '@astrojs/starlight/components/PageTitle.astro';
+import LessonIntro from './fc/LessonIntro.astro';
+import { locate } from '../data';
+const hit = locate(Astro.locals.starlightRoute.entry.id);
+---
+<Default {...Astro.props}><slot /></Default>
+{hit && <LessonIntro />}

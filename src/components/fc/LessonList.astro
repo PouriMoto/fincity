@@ -1,0 +1,10 @@
+---
+// Path page = catalog (S9). Generated path MDX uses <LessonList path="..." />.
+import CourseView from './CourseView.astro';
+import ActivityFeed from './ActivityFeed.astro';
+import { locOf } from '../../lib/i18n';
+interface Props { path: string }
+const l = locOf(Astro.url, Astro.currentLocale);
+---
+<CourseView path={Astro.props.path} lang={l === 'en' ? 'en' : 'fa'} mode="catalog" />
+<ActivityFeed path={Astro.props.path} />

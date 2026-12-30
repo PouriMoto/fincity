@@ -1,0 +1,36 @@
+schema_version: 1
+id: path.package-id
+version: 1
+status: draft
+order: 10
+title:
+  fa: عنوان فارسی
+  en: English title
+description:
+  fa: توضیح کوتاه
+  en: Short description
+problem_statement:
+  fa: مسئله واقعی مخاطب
+  en: Real learner problem
+prerequisites: []
+learning_objectives:
+- id: objective-id
+  text:
+    fa: هدف قابل مشاهده
+    en: Observable objective
+parts:
+- part-id
+measurement_dimensions: []
+indicator_ids: []
+activity_ids: []
+completion:
+  required_parts: all
+  final_review: null
+  completion_does_not_imply_real_world_financial_improvement: true
+estimated_minutes: null
+evidence:
+  references: []
+  reviewed_at: null
+content_quality:
+  content_review_required: true
+  scientific_review_required: true

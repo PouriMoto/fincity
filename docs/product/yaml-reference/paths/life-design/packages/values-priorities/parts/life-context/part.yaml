@@ -1,0 +1,22 @@
+schema_version: 1
+id: life-design.values-priorities.life-context
+version: 1
+order: 30
+status: planned
+title:
+  fa: زمینه زندگی
+  en: Life context
+description:
+  fa: ثبت زمینه‌های تغییرپذیر زندگی با حداقل داده.
+  en: Capture changing life context with minimal data.
+learning_objectives:
+- id: life-design.values-priorities.life-context.objective.1
+  text:
+    fa: فرد بتواند ثبت زمینه‌های تغییرپذیر زندگی با حداقل داده.
+    en: Learners can Capture changing life context with minimal data.
+  status: draft_for_review
+lesson_ids:
+- life-context
+activity_ids: []
+indicator_ids:
+- goal_clarity

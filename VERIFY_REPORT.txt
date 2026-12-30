@@ -1,0 +1,33 @@
+Finance City verify 2026-12-19T05:09:08.832Z
+node v22.23.5 | linux 6.18.44-fc-v3140
+
+PASS  npm run build
+PASS  npm run check:content
+      warnings: 46
+PASS  npm run check:lessons
+PASS  npm run test:packages
+PASS  npm run test:courseui
+PASS  npm run test:uipolish
+PASS  npm run test:activity
+PASS  npm run test:profile
+PASS  npm run test:actions
+PASS  npm run test:h1
+PASS  npm run test:progress
+PASS  npm run test:authoring
+PASS  npm run test:l1
+PASS  npm run test:w1
+PASS  npm run test:q1
+PASS  npm run test:d1
+PASS  npm run test:cmap
+PASS  npm run premium:extract
+PASS  npm run test:b1
+PASS  npm run check:games
+PASS  npm run test:game
+PASS  npm run test:p1
+PASS  npm run test:plans
+PASS  npm run test:studio-server
+PASS  npm run test:studio
+
+built fa pages: account, actions, me, plans, profile, progress, quiz
+
+ALL PASSED

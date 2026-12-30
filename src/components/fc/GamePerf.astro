@@ -1,0 +1,32 @@
+---
+// P1: how I did in each live game (bands from this device's session history; the G1 contract stores only bands). No score, no ranking.
+import { activities, competency } from '../../data';
+import { locOf, t } from '../../lib/i18n';
+const lang = locOf(Astro.url, Astro.currentLocale) === 'en' ? 'en' : 'fa';
+const games = activities.filter((a) => a.type === 'game' && a.status === 'live' && a.entry).map((a) => ({ id: a.id, title: a.title[lang], href: `${a.entry[lang]}?lang=${lang}`, measures: a.measures.map((m) => competency.indicators.find((i) => i.id === m)?.label[lang] ?? m) }));
+const copy = Object.fromEntries(['gamesTitle', 'gamePlays', 'gameLast', 'gameBest', 'gamePerfPlay', 'gameNone', 'gamePerfNote', 'bandlow', 'bandmid', 'bandhigh'].map((k) => [k, t(lang, k)]));
+---
+<section class="fc-games not-content" data-games={JSON.stringify(games)} data-copy={JSON.stringify(copy)} dir={lang === 'fa' ? 'rtl' : 'ltr'}></section>
+<script>
+	import { load } from '../../lib/fc';
+	import { gameSummary, BAND_LEVEL } from '../../lib/timeline.mjs';
+	const root = document.querySelector<HTMLElement>('.fc-games')!, games = JSON.parse(root.dataset.games!), C = JSON.parse(root.dataset.copy!);
+	const el = (tag: string, cls = '', text = '') => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
+	const nf = (n: number) => n.toLocaleString(document.documentElement.lang === 'fa' ? 'fa-IR' : 'en-US');
+	function paint() {
+		root.replaceChildren(el('h3', '', C.gamesTitle));
+		const grid = el('div', 'gs');
+		games.forEach((g: any) => {
+			const s = gameSummary(load<any[]>('sessions:' + g.id, [])); const card = el('article', 'g');
+			card.append(el('b', '', g.title), el('small', 'mut', g.measures.join(' · ')));
+			if (!s.plays) card.append(el('p', 'mut', C.gameNone));
+			else {
+				const dots = el('div', 'dots'); s.series.forEach((b: string | null) => dots.append(el('i', `l${b ? BAND_LEVEL[b as 'low'] : 0}`)));
+				card.append(el('p', '', `${nf(s.plays)} ${C.gamePlays}`), dots, el('small', '', `${C.gameLast}: ${s.last ? C['band' + s.last] : '—'} · ${C.gameBest}: ${s.best ? C['band' + s.best] : '—'}`));
+			}
+			const a = el('a', 'fc-btn amber', C.gamePerfPlay) as HTMLAnchorElement; a.href = g.href; a.target = '_blank'; a.rel = 'noopener'; card.append(a); grid.append(card);
+		});
+		root.append(grid, el('small', 'mut', C.gamePerfNote));
+	}
+	paint(); window.addEventListener('fc:save', paint);
+</script>

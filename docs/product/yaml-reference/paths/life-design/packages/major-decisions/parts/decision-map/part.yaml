@@ -1,0 +1,22 @@
+schema_version: 1
+id: life-design.major-decisions.decision-map
+version: 1
+order: 10
+status: planned
+title:
+  fa: نقشه تصمیم
+  en: Decision map
+description:
+  fa: تعریف گزینه‌ها، محدودیت‌ها و پیامدها.
+  en: Define options, constraints and consequences.
+learning_objectives:
+- id: life-design.major-decisions.decision-map.objective.1
+  text:
+    fa: فرد بتواند تعریف گزینه‌ها، محدودیت‌ها و پیامدها.
+    en: Learners can Define options, constraints and consequences.
+  status: draft_for_review
+lesson_ids:
+- big-decisions
+activity_ids: []
+indicator_ids:
+- major_decision_scenario

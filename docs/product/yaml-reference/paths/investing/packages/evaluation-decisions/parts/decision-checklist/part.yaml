@@ -1,0 +1,22 @@
+schema_version: 1
+id: investing.evaluation-decisions.decision-checklist
+version: 1
+order: 10
+status: planned
+title:
+  fa: پرسش‌های ارزیابی گزینه
+  en: Questions for evaluating an option
+description:
+  fa: ساخت چک‌لیست پرسش‌های لازم پیش از تصمیم.
+  en: Build a checklist of questions before a decision.
+learning_objectives:
+- id: investing.evaluation-decisions.decision-checklist.objective.1
+  text:
+    fa: فرد بتواند ساخت چک‌لیست پرسش‌های لازم پیش از تصمیم.
+    en: Learners can Build a checklist of questions before a decision.
+  status: draft_for_review
+lesson_ids:
+- decision-framework
+activity_ids: []
+indicator_ids:
+- investment_claim_evaluation

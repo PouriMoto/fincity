@@ -1,0 +1,1110 @@
+{
+  "url": "https://www.khanacademy.org/college-careers-more/personal-finance/pf-paying-for-college/pf-college-loans-tutorial/v/paying-back-your-loans",
+  "slug": "paying-back-your-loans",
+  "title": "Paying back your loans",
+  "description": "Loans can help pay for college, but you need to pay them back. This video explains how to manage loan payments. It talks about different types of loans, how to consolidate them, and options if you can't pay right away. It also mentions tax breaks and loan forgiveness for public service jobs.\n\nFederal Loan Consolidation | Federal Loan Deferment or Forbearance | Federal Loan Repayment Estimator | Federal Loan Forgiveness\n",
+  "segments": [
+    {
+      "timestamp": "0:01",
+      "text": "- [Instructor] In previous videos,"
+    },
+    {
+      "timestamp": "0:02",
+      "text": "we've been talking about taking\nout loans to pay for college"
+    },
+    {
+      "timestamp": "0:04",
+      "text": "if you can't cover the cost\nthrough some combination"
+    },
+    {
+      "timestamp": "0:06",
+      "text": "of scholarships, Work-Study, and savings."
+    },
+    {
+      "timestamp": "0:09",
+      "text": "But if you do end up taking out loans,"
+    },
+    {
+      "timestamp": "0:11",
+      "text": "it's important to discuss what comes next."
+    },
+    {
+      "timestamp": "0:13",
+      "text": "Specifically, you have\nto pay these loans back"
+    },
+    {
+      "timestamp": "0:15",
+      "text": "at some point."
+    },
+    {
+      "timestamp": "0:16",
+      "text": "So today, we're going to talk\nabout that payback process"
+    },
+    {
+      "timestamp": "0:19",
+      "text": "and how you can make sure it's manageable."
+    },
+    {
+      "timestamp": "0:20",
+      "text": "On that note, we're very, very lucky"
+    },
+    {
+      "timestamp": "0:23",
+      "text": "to have personal finance\nexpert Beth Kobliner"
+    },
+    {
+      "timestamp": "0:25",
+      "text": "here with us today."
+    },
+    {
+      "timestamp": "0:27",
+      "text": "Beth is on the President's\nAdvisory Council"
+    },
+    {
+      "timestamp": "0:28",
+      "text": "on Financial Capability\nfor Young Americans,"
+    },
+    {
+      "timestamp": "0:31",
+      "text": "and she is also the author of the book,"
+    },
+    {
+      "timestamp": "0:32",
+      "text": "\"Get a Financial Life.\""
+    },
+    {
+      "timestamp": "0:34",
+      "text": "So Beth, thanks so much for\nbeing here with us today."
+    },
+    {
+      "timestamp": "0:36",
+      "text": "- [Beth] It's really great to be here."
+    },
+    {
+      "timestamp": "0:38",
+      "text": "- [Instructor] All right,\nBeth, let's dive right in."
+    },
+    {
+      "timestamp": "0:40",
+      "text": "Most students are worried"
+    },
+    {
+      "timestamp": "0:42",
+      "text": "about taking on too much debt for college."
+    },
+    {
+      "timestamp": "0:44",
+      "text": "Are students really\ntaking on that much debt,"
+    },
+    {
+      "timestamp": "0:46",
+      "text": "and if so, how can I\nas a student make sure"
+    },
+    {
+      "timestamp": "0:50",
+      "text": "that the debt I take on is manageable."
+    },
+    {
+      "timestamp": "0:52",
+      "text": "- [Beth] Right, well the\nnumbers can seem really scary."
+    },
+    {
+      "timestamp": "0:54",
+      "text": "Most kids are taking on debt."
+    },
+    {
+      "timestamp": "0:57",
+      "text": "70% of kids who graduate\nfrom college these days"
+    },
+    {
+      "timestamp": "0:59",
+      "text": "do have student loans,"
+    },
+    {
+      "timestamp": "1:01",
+      "text": "and they're leaving school\nwith about $30,000 in debt,"
+    },
+    {
+      "timestamp": "1:05",
+      "text": "both federal and private student loans."
+    },
+    {
+      "timestamp": "1:08",
+      "text": "To some extent, taking\non debt is unavoidable,"
+    },
+    {
+      "timestamp": "1:13",
+      "text": "but it's not an awful thing either"
+    },
+    {
+      "timestamp": "1:16",
+      "text": "because if you are able to\nget federal student loans,"
+    },
+    {
+      "timestamp": "1:19",
+      "text": "the interest rates are lower and you have"
+    },
+    {
+      "timestamp": "1:21",
+      "text": "more repayment options."
+    },
+    {
+      "timestamp": "1:23",
+      "text": "And I think that's a\nkey for a lot of people"
+    },
+    {
+      "timestamp": "1:26",
+      "text": "to be aware of."
+    },
+    {
+      "timestamp": "1:27",
+      "text": "- [Instructor] Great, so\nlet's talk about these loans,"
+    },
+    {
+      "timestamp": "1:30",
+      "text": "and if I'm a student\nwho's gone through college"
+    },
+    {
+      "timestamp": "1:34",
+      "text": "and I'm about to graduate,\nI've taken federal loans,"
+    },
+    {
+      "timestamp": "1:38",
+      "text": "what do I need to know\nabout the repayment process?"
+    },
+    {
+      "timestamp": "1:41",
+      "text": "- [Beth] The first thing you want to know"
+    },
+    {
+      "timestamp": "1:43",
+      "text": "is as you're about to repay your loans,"
+    },
+    {
+      "timestamp": "1:47",
+      "text": "when you have federal student loans,"
+    },
+    {
+      "timestamp": "1:50",
+      "text": "is you want to figure out how much you owe"
+    },
+    {
+      "timestamp": "1:52",
+      "text": "and to whom you owe it."
+    },
+    {
+      "timestamp": "1:55",
+      "text": "You probably got a new\nfederal loan each semester,"
+    },
+    {
+      "timestamp": "1:59",
+      "text": "and that interest rate is fixed,"
+    },
+    {
+      "timestamp": "2:01",
+      "text": "but then the next year\nwhen you get a new loan,"
+    },
+    {
+      "timestamp": "2:03",
+      "text": "that interest rate is also fixed."
+    },
+    {
+      "timestamp": "2:05",
+      "text": "So you have a bunch of loans out there"
+    },
+    {
+      "timestamp": "2:07",
+      "text": "from many different years,"
+    },
+    {
+      "timestamp": "2:09",
+      "text": "often at several different interest rates."
+    },
+    {
+      "timestamp": "2:11",
+      "text": "So, you want to see what's\nout there and see who you owe,"
+    },
+    {
+      "timestamp": "2:17",
+      "text": "and there's a good site,"
+    },
+    {
+      "timestamp": "2:18",
+      "text": "the National Student Loan\nData System, nslds.ed.gov."
+    },
+    {
+      "timestamp": "2:25",
+      "text": "You can click on financial aid review"
+    },
+    {
+      "timestamp": "2:27",
+      "text": "to find out what you owe and\nthe company you need to pay,"
+    },
+    {
+      "timestamp": "2:30",
+      "text": "which is known as the loan servicer."
+    },
+    {
+      "timestamp": "2:32",
+      "text": "- [Instructor] Got you,\nand that's because each"
+    },
+    {
+      "timestamp": "2:34",
+      "text": "of the times you take out a federal loan,"
+    },
+    {
+      "timestamp": "2:36",
+      "text": "it might not actually be\nfrom the same loan servicer?"
+    },
+    {
+      "timestamp": "2:38",
+      "text": "- [Beth] Correct, and the\ninterest rate will be different,"
+    },
+    {
+      "timestamp": "2:42",
+      "text": "and the amount will be different."
+    },
+    {
+      "timestamp": "2:43",
+      "text": "But one thing you can do is\nconsolidate all your loans"
+    },
+    {
+      "timestamp": "2:47",
+      "text": "at that point, which is\nbasically mush them all together"
+    },
+    {
+      "timestamp": "2:51",
+      "text": "through this program"
+    },
+    {
+      "timestamp": "2:52",
+      "text": "called Direct Consolidation Loan Program,"
+    },
+    {
+      "timestamp": "2:56",
+      "text": "and it allows you to make\none payment each month"
+    },
+    {
+      "timestamp": "3:00",
+      "text": "at a fixed interest rate."
+    },
+    {
+      "timestamp": "3:02",
+      "text": "And to get more information,"
+    },
+    {
+      "timestamp": "3:04",
+      "text": "you can go to\nstudentaid.gov/consolidation."
+    },
+    {
+      "timestamp": "3:08",
+      "text": "And the way consolidation loans work is,"
+    },
+    {
+      "timestamp": "3:10",
+      "text": "it's simply the average\nof the interest rate"
+    },
+    {
+      "timestamp": "3:13",
+      "text": "for the loans you're combining,\nrounded up a tiny bit."
+    },
+    {
+      "timestamp": "3:15",
+      "text": "- [Instructor] Great, so\nthe consolidation actually"
+    },
+    {
+      "timestamp": "3:17",
+      "text": "lets me take all of these\ndifferent federal loans"
+    },
+    {
+      "timestamp": "3:20",
+      "text": "that I've taken over the\ncourse of maybe four years,"
+    },
+    {
+      "timestamp": "3:23",
+      "text": "put them all together into one loan"
+    },
+    {
+      "timestamp": "3:25",
+      "text": "that has an average of the\ndifferent interest rates,"
+    },
+    {
+      "timestamp": "3:27",
+      "text": "and then I can pay that\nback with a single payment"
+    },
+    {
+      "timestamp": "3:30",
+      "text": "every month as opposed to making a bunch"
+    },
+    {
+      "timestamp": "3:31",
+      "text": "of different payments to different people."
+    },
+    {
+      "timestamp": "3:32",
+      "text": "Is that right?"
+    },
+    {
+      "timestamp": "3:33",
+      "text": "- [Beth] That's right."
+    },
+    {
+      "timestamp": "3:34",
+      "text": "And it's good because\nyou limit your chance"
+    },
+    {
+      "timestamp": "3:38",
+      "text": "of risking missing a payment"
+    },
+    {
+      "timestamp": "3:42",
+      "text": "and getting into deep financial trouble,"
+    },
+    {
+      "timestamp": "3:46",
+      "text": "which really is of all\nof this probably one"
+    },
+    {
+      "timestamp": "3:49",
+      "text": "of the most important thing is you want"
+    },
+    {
+      "timestamp": "3:50",
+      "text": "to make your payments in a timely way."
+    },
+    {
+      "timestamp": "3:54",
+      "text": "- [Instructor] All right,\nso we've been talking"
+    },
+    {
+      "timestamp": "3:56",
+      "text": "about repaying or consolidating loans,"
+    },
+    {
+      "timestamp": "3:58",
+      "text": "but I may graduate and not be\nable to find a job right away."
+    },
+    {
+      "timestamp": "4:01",
+      "text": "So if that's the case, is\nthere anything I can do,"
+    },
+    {
+      "timestamp": "4:04",
+      "text": "or am I out of luck?"
+    },
+    {
+      "timestamp": "4:05",
+      "text": "- [Beth] Well, the fact is,\nthis is a realistic problem"
+    },
+    {
+      "timestamp": "4:09",
+      "text": "for a lot of young people."
+    },
+    {
+      "timestamp": "4:11",
+      "text": "And the good news is for\nmost federal student loans,"
+    },
+    {
+      "timestamp": "4:14",
+      "text": "you don't have to start\npaying them back actually"
+    },
+    {
+      "timestamp": "4:17",
+      "text": "until at least six months after graduating"
+    },
+    {
+      "timestamp": "4:19",
+      "text": "or leaving school."
+    },
+    {
+      "timestamp": "4:21",
+      "text": "But even at that point, if\nyou can't make the payments,"
+    },
+    {
+      "timestamp": "4:23",
+      "text": "maybe you can't find a job,"
+    },
+    {
+      "timestamp": "4:26",
+      "text": "or you've gone back to\nschool, grad school,"
+    },
+    {
+      "timestamp": "4:29",
+      "text": "you should then apply for\nwhat's called a deferment,"
+    },
+    {
+      "timestamp": "4:31",
+      "text": "which lets you off the hook\nfrom paying back your loans"
+    },
+    {
+      "timestamp": "4:34",
+      "text": "for three years or more,"
+    },
+    {
+      "timestamp": "4:36",
+      "text": "among some other benefits it offers."
+    },
+    {
+      "timestamp": "4:39",
+      "text": "If you don't qualify for a deferment,"
+    },
+    {
+      "timestamp": "4:41",
+      "text": "you may still get a break by applying"
+    },
+    {
+      "timestamp": "4:43",
+      "text": "for something called forbearance,"
+    },
+    {
+      "timestamp": "4:45",
+      "text": "which allows you to reduce\nor stop making those payments"
+    },
+    {
+      "timestamp": "4:49",
+      "text": "for up to 12 months at a time."
+    },
+    {
+      "timestamp": "4:52",
+      "text": "That's less than deferment, but it's still"
+    },
+    {
+      "timestamp": "4:54",
+      "text": "a definitely helpful option."
+    },
+    {
+      "timestamp": "4:56",
+      "text": "You'll want to check out"
+    },
+    {
+      "timestamp": "4:57",
+      "text": "studentaid.gov/deferment-forbearance\nto get the details."
+    },
+    {
+      "timestamp": "5:03",
+      "text": "- [Instructor] Great, well\nit's wonderful to know"
+    },
+    {
+      "timestamp": "5:05",
+      "text": "that there is some flexibility out there"
+    },
+    {
+      "timestamp": "5:06",
+      "text": "if I can't begin immediately\npaying back those loans."
+    },
+    {
+      "timestamp": "5:09",
+      "text": "But when I am ready to\nstart paying them back,"
+    },
+    {
+      "timestamp": "5:12",
+      "text": "what exactly do I do?"
+    },
+    {
+      "timestamp": "5:14",
+      "text": "- [Beth] Right, so this is where it gets"
+    },
+    {
+      "timestamp": "5:15",
+      "text": "kind of interesting."
+    },
+    {
+      "timestamp": "5:16",
+      "text": "You're automatically enrolled"
+    },
+    {
+      "timestamp": "5:18",
+      "text": "in the standard repayment plan,"
+    },
+    {
+      "timestamp": "5:20",
+      "text": "which basically requires that\nyou make the same payment"
+    },
+    {
+      "timestamp": "5:23",
+      "text": "every month for 10 years until\nthe whole loan is paid off."
+    },
+    {
+      "timestamp": "5:27",
+      "text": "This is generally the\nleast expensive option"
+    },
+    {
+      "timestamp": "5:29",
+      "text": "when it comes to paying back loans."
+    },
+    {
+      "timestamp": "5:32",
+      "text": "But if you can't afford that,"
+    },
+    {
+      "timestamp": "5:33",
+      "text": "there are other repayment\nplans to choose from."
+    },
+    {
+      "timestamp": "5:37",
+      "text": "And the best place to go\nto figure this all out"
+    },
+    {
+      "timestamp": "5:41",
+      "text": "is studentaid.gov/repayment-estimator."
+    },
+    {
+      "timestamp": "5:47",
+      "text": "This is a really great source\nbecause you could just plug in"
+    },
+    {
+      "timestamp": "5:49",
+      "text": "your information to figure\nout which repayment plan"
+    },
+    {
+      "timestamp": "5:52",
+      "text": "really makes the most sense for you."
+    },
+    {
+      "timestamp": "5:54",
+      "text": "- [Instructor] Great, well can you tell us"
+    },
+    {
+      "timestamp": "5:56",
+      "text": "a little bit more, since\nthe standard plan is sort of"
+    },
+    {
+      "timestamp": "5:58",
+      "text": "the default that people are placed in,"
+    },
+    {
+      "timestamp": "6:00",
+      "text": "and as you said, if you\ncan afford to do it,"
+    },
+    {
+      "timestamp": "6:02",
+      "text": "it tends to be the\nleast expensive overall,"
+    },
+    {
+      "timestamp": "6:04",
+      "text": "can you kind of give us an\nexample of how it would work?"
+    },
+    {
+      "timestamp": "6:07",
+      "text": "- [Beth] Absolutely, so with\nthe standard repayment plan,"
+    },
+    {
+      "timestamp": "6:11",
+      "text": "you basically pay off\nyour loan over 10 years."
+    },
+    {
+      "timestamp": "6:14",
+      "text": "And let's take an example\nof a student named Gabe."
+    },
+    {
+      "timestamp": "6:18",
+      "text": "He's a recent graduate,\nand say he owes $30,000"
+    },
+    {
+      "timestamp": "6:22",
+      "text": "in Direct federal loans."
+    },
+    {
+      "timestamp": "6:23",
+      "text": "So let's assume, I'm just\nmaking some assumptions here,"
+    },
+    {
+      "timestamp": "6:27",
+      "text": "his interest rate is 4.7%,"
+    },
+    {
+      "timestamp": "6:29",
+      "text": "which is the current\nrate for Direct loans."
+    },
+    {
+      "timestamp": "6:33",
+      "text": "With the standard 10-year repayment plan,"
+    },
+    {
+      "timestamp": "6:35",
+      "text": "Gabe would owe $315 per month."
+    },
+    {
+      "timestamp": "6:39",
+      "text": "So over 10 years, he\nwould've had to pay back"
+    },
+    {
+      "timestamp": "6:42",
+      "text": "the $30,000 plus an\nadditional $8,000 in interest."
+    },
+    {
+      "timestamp": "6:46",
+      "text": "So his total cost of the loan is $38,000."
+    },
+    {
+      "timestamp": "6:50",
+      "text": "Now remember, these are\njust rounded up numbers"
+    },
+    {
+      "timestamp": "6:52",
+      "text": "that we figured out, but it\ngenerally gives you a good idea"
+    },
+    {
+      "timestamp": "6:56",
+      "text": "of what that standard\nrepayment plan would cost you."
+    },
+    {
+      "timestamp": "6:59",
+      "text": "- [Instructor] Great,\nso I can get this sort"
+    },
+    {
+      "timestamp": "7:01",
+      "text": "of information on the repayment estimator."
+    },
+    {
+      "timestamp": "7:03",
+      "text": "In addition to the\nstandard repayment plan,"
+    },
+    {
+      "timestamp": "7:05",
+      "text": "what are some other options for Gabe"
+    },
+    {
+      "timestamp": "7:07",
+      "text": "if that $315 a month\ndoesn't sound realistic,"
+    },
+    {
+      "timestamp": "7:11",
+      "text": "particularly right when he's\ngraduating from college."
+    },
+    {
+      "timestamp": "7:13",
+      "text": "- [Beth] Exactly, so\nthere's several others."
+    },
+    {
+      "timestamp": "7:14",
+      "text": "But remember, these are\nall for federal loans only."
+    },
+    {
+      "timestamp": "7:18",
+      "text": "But one's called the\ngraduated repayment plan,"
+    },
+    {
+      "timestamp": "7:21",
+      "text": "and this is good for\npeople who can't afford"
+    },
+    {
+      "timestamp": "7:24",
+      "text": "that monthly payment of 315 per month,"
+    },
+    {
+      "timestamp": "7:27",
+      "text": "but they're pretty sure that their income"
+    },
+    {
+      "timestamp": "7:30",
+      "text": "is gonna increase over time."
+    },
+    {
+      "timestamp": "7:32",
+      "text": "So with graduated repayment,\npayments start very low"
+    },
+    {
+      "timestamp": "7:35",
+      "text": "and manageable and then jump\nup a notch every two years"
+    },
+    {
+      "timestamp": "7:38",
+      "text": "until it's paid off in 10 years."
+    },
+    {
+      "timestamp": "7:40",
+      "text": "The downside is you're gonna pay"
+    },
+    {
+      "timestamp": "7:42",
+      "text": "a little bit more interest over time."
+    },
+    {
+      "timestamp": "7:44",
+      "text": "So in Gabe's case, with\ngraduated repayment,"
+    },
+    {
+      "timestamp": "7:47",
+      "text": "he'd pay just $180 a month\nfor the first two years,"
+    },
+    {
+      "timestamp": "7:51",
+      "text": "but $530 a month for\nthe years nine and 10."
+    },
+    {
+      "timestamp": "7:55",
+      "text": "So you compare that to the\n315 Gabe would pay every month"
+    },
+    {
+      "timestamp": "7:58",
+      "text": "with standard repayment,\nand clearly it's less"
+    },
+    {
+      "timestamp": "8:02",
+      "text": "at the beginning and more at the end."
+    },
+    {
+      "timestamp": "8:04",
+      "text": "So with graduated over 10 years,"
+    },
+    {
+      "timestamp": "8:06",
+      "text": "he'd pay back the $30,000\nplus an additional $10,000"
+    },
+    {
+      "timestamp": "8:10",
+      "text": "in interest, so his total\ncost for the graduated plan"
+    },
+    {
+      "timestamp": "8:13",
+      "text": "would be about $2,000 more\nthan standard repayment,"
+    },
+    {
+      "timestamp": "8:16",
+      "text": "or the total cost for the\ngraduated plan would be $40,000."
+    },
+    {
+      "timestamp": "8:20",
+      "text": "- [Instructor] Got ya,\nso for that $30,000 loan,"
+    },
+    {
+      "timestamp": "8:23",
+      "text": "for Gabe it sounds like if he can afford"
+    },
+    {
+      "timestamp": "8:25",
+      "text": "the standard repayment plan upfront,"
+    },
+    {
+      "timestamp": "8:27",
+      "text": "he can save a little bit of\nmoney over the long-term,"
+    },
+    {
+      "timestamp": "8:29",
+      "text": "but if he needs the\nflexibility of low payments"
+    },
+    {
+      "timestamp": "8:31",
+      "text": "in the beginning, he can\ntake the graduated plan"
+    },
+    {
+      "timestamp": "8:33",
+      "text": "and then pay a little bit more overall."
+    },
+    {
+      "timestamp": "8:35",
+      "text": "- [Beth] That's exactly right."
+    },
+    {
+      "timestamp": "8:36",
+      "text": "- [Instructor] Great, and\nare there any other options"
+    },
+    {
+      "timestamp": "8:39",
+      "text": "that Gabe should consider,\nparticularly if he doesn't have"
+    },
+    {
+      "timestamp": "8:42",
+      "text": "a very large income at\nthe start of his career"
+    },
+    {
+      "timestamp": "8:45",
+      "text": "after graduating from college?"
+    },
+    {
+      "timestamp": "8:46",
+      "text": "- [Beth] Right, well there are other plans"
+    },
+    {
+      "timestamp": "8:48",
+      "text": "called income-driven repayment plans,"
+    },
+    {
+      "timestamp": "8:50",
+      "text": "and they basically look at your income"
+    },
+    {
+      "timestamp": "8:52",
+      "text": "and how much money you owe\nto figure out whether you can"
+    },
+    {
+      "timestamp": "8:56",
+      "text": "make very, very low\nmonthly payments at first"
+    },
+    {
+      "timestamp": "9:00",
+      "text": "based on your income if\nyou have a low income."
+    },
+    {
+      "timestamp": "9:02",
+      "text": "The thing about these income-based,"
+    },
+    {
+      "timestamp": "9:05",
+      "text": "these income-driven plans is that"
+    },
+    {
+      "timestamp": "9:08",
+      "text": "after a set number of years,"
+    },
+    {
+      "timestamp": "9:11",
+      "text": "your debt is actually forgiven,\nwhich is a good thing."
+    },
+    {
+      "timestamp": "9:15",
+      "text": "But realistically, the best\nway to think about these plans"
+    },
+    {
+      "timestamp": "9:19",
+      "text": "is that they're a temporary\noption to help you"
+    },
+    {
+      "timestamp": "9:22",
+      "text": "while you're young and really\nnot making very much money,"
+    },
+    {
+      "timestamp": "9:25",
+      "text": "but as your salary grows over time,"
+    },
+    {
+      "timestamp": "9:27",
+      "text": "you're probably gonna have to switch back"
+    },
+    {
+      "timestamp": "9:28",
+      "text": "to the standard repayment plan."
+    },
+    {
+      "timestamp": "9:30",
+      "text": "- [Instructor] Great, and\nthat makes a lot of sense."
+    },
+    {
+      "timestamp": "9:32",
+      "text": "And so, speaking of\nincome, there are obviously"
+    },
+    {
+      "timestamp": "9:36",
+      "text": "some career paths,\nparticularly ones that focus"
+    },
+    {
+      "timestamp": "9:38",
+      "text": "on public service, that tend to pay less."
+    },
+    {
+      "timestamp": "9:41",
+      "text": "How does that factor in to\ntaking out college loans,"
+    },
+    {
+      "timestamp": "9:45",
+      "text": "and are there any options\nto sort of help people"
+    },
+    {
+      "timestamp": "9:47",
+      "text": "who decide to go into\nthose sort of professions?"
+    },
+    {
+      "timestamp": "9:50",
+      "text": "- [Beth] Right, so, if you are a do-gooder"
+    },
+    {
+      "timestamp": "9:54",
+      "text": "or somebody who just wants to help others,"
+    },
+    {
+      "timestamp": "9:56",
+      "text": "there's a program called\nPublic Service Loan Forgiveness"
+    },
+    {
+      "timestamp": "10:00",
+      "text": "that you have to look into."
+    },
+    {
+      "timestamp": "10:01",
+      "text": "Because it could be really advantageous"
+    },
+    {
+      "timestamp": "10:03",
+      "text": "in that it completely wipes\naway your remaining debt"
+    },
+    {
+      "timestamp": "10:07",
+      "text": "after 10 years."
+    },
+    {
+      "timestamp": "10:09",
+      "text": "But to be eligible, you need to commit"
+    },
+    {
+      "timestamp": "10:12",
+      "text": "to a long-term job or career in teaching,"
+    },
+    {
+      "timestamp": "10:16",
+      "text": "public health, law enforcement, military,"
+    },
+    {
+      "timestamp": "10:18",
+      "text": "and you have to do so for 10 years."
+    },
+    {
+      "timestamp": "10:22",
+      "text": "So with this plan, the strategy would be,"
+    },
+    {
+      "timestamp": "10:25",
+      "text": "if you're going into public service,"
+    },
+    {
+      "timestamp": "10:26",
+      "text": "you'd want your monthly\npayments for the first 10 years"
+    },
+    {
+      "timestamp": "10:29",
+      "text": "to be rather low so you're\nnot paying so much upfront,"
+    },
+    {
+      "timestamp": "10:34",
+      "text": "and then after the 10th year,"
+    },
+    {
+      "timestamp": "10:36",
+      "text": "if you owe a lot, the good news is,"
+    },
+    {
+      "timestamp": "10:39",
+      "text": "with this kind of program,\nthose debts are forgiven,"
+    },
+    {
+      "timestamp": "10:43",
+      "text": "which is really a great,\ngreat thing for somebody"
+    },
+    {
+      "timestamp": "10:47",
+      "text": "who has really committed\nthemselves to public service."
+    },
+    {
+      "timestamp": "10:51",
+      "text": "If you're doing public service\nbut you're not committing"
+    },
+    {
+      "timestamp": "10:55",
+      "text": "for 10 years, fewer than 10 years,"
+    },
+    {
+      "timestamp": "10:57",
+      "text": "say you're going to the\nPeace Corps or AmeriCorps"
+    },
+    {
+      "timestamp": "11:01",
+      "text": "or teaching in a low-income\narea or the military,"
+    },
+    {
+      "timestamp": "11:04",
+      "text": "there are other student\nloan forgiveness programs."
+    },
+    {
+      "timestamp": "11:08",
+      "text": "You can check out\nstudentaid.gov/forgiveness,"
+    },
+    {
+      "timestamp": "11:11",
+      "text": "and you can get a sense for\nwhat your options would be."
+    },
+    {
+      "timestamp": "11:15",
+      "text": "- [Instructor] Great, so it\nsounds like there really is"
+    },
+    {
+      "timestamp": "11:16",
+      "text": "some flexibility for folks\nwho decide to take paths"
+    },
+    {
+      "timestamp": "11:19",
+      "text": "that maybe don't pay as\nmuch as far as student loan"
+    },
+    {
+      "timestamp": "11:21",
+      "text": "repayment is concerned."
+    },
+    {
+      "timestamp": "11:22",
+      "text": "- [Beth] Right, don't pay\nas much and help others,"
+    },
+    {
+      "timestamp": "11:24",
+      "text": "which is sort of a nice thing"
+    },
+    {
+      "timestamp": "11:25",
+      "text": "that there's some payback there."
+    },
+    {
+      "timestamp": "11:28",
+      "text": "- [Instructor] Great, and\nBeth, the last question"
+    },
+    {
+      "timestamp": "11:30",
+      "text": "I want to ask you is I've heard"
+    },
+    {
+      "timestamp": "11:31",
+      "text": "that there are some potential tax breaks"
+    },
+    {
+      "timestamp": "11:34",
+      "text": "for students who are\npaying back their loans"
+    },
+    {
+      "timestamp": "11:37",
+      "text": "that I should be aware\nabout as I'm graduating"
+    },
+    {
+      "timestamp": "11:39",
+      "text": "from college and starting\nto repay my loans."
+    },
+    {
+      "timestamp": "11:41",
+      "text": "- [Beth] Right, well probably\nthe most important is"
+    },
+    {
+      "timestamp": "11:43",
+      "text": "you may be able to deduct up to $2,500"
+    },
+    {
+      "timestamp": "11:47",
+      "text": "of the interest you pay on\nyour student loans each year."
+    },
+    {
+      "timestamp": "11:51",
+      "text": "And that would be on your\ntaxes, on your tax return."
+    },
+    {
+      "timestamp": "11:54",
+      "text": "So it definitely is worth checking it out."
+    },
+    {
+      "timestamp": "11:57",
+      "text": "- [Instructor] Great, well\nBeth, thank you so much"
+    },
+    {
+      "timestamp": "11:59",
+      "text": "for taking the time with us today to talk"
+    },
+    {
+      "timestamp": "12:00",
+      "text": "about student loan repayments,"
+    },
+    {
+      "timestamp": "12:01",
+      "text": "and we really appreciate your time."
+    },
+    {
+      "timestamp": "12:03",
+      "text": "- [Beth] Oh, thank you so much."
+    }
+  ],
+  "full_text": "- [Instructor] In previous videos, we've been talking about taking\nout loans to pay for college if you can't cover the cost\nthrough some combination of scholarships, Work-Study, and savings. But if you do end up taking out loans, it's important to discuss what comes next. Specifically, you have\nto pay these loans back at some point. So today, we're going to talk\nabout that payback process and how you can make sure it's manageable. On that note, we're very, very lucky to have personal finance\nexpert Beth Kobliner here with us today. Beth is on the President's\nAdvisory Council on Financial Capability\nfor Young Americans, and she is also the author of the book, \"Get a Financial Life.\" So Beth, thanks so much for\nbeing here with us today. - [Beth] It's really great to be here. - [Instructor] All right,\nBeth, let's dive right in. Most students are worried about taking on too much debt for college. Are students really\ntaking on that much debt, and if so, how can I\nas a student make sure that the debt I take on is manageable. - [Beth] Right, well the\nnumbers can seem really scary. Most kids are taking on debt. 70% of kids who graduate\nfrom college these days do have student loans, and they're leaving school\nwith about $30,000 in debt, both federal and private student loans. To some extent, taking\non debt is unavoidable, but it's not an awful thing either because if you are able to\nget federal student loans, the interest rates are lower and you have more repayment options. And I think that's a\nkey for a lot of people to be aware of. - [Instructor] Great, so\nlet's talk about these loans, and if I'm a student\nwho's gone through college and I'm about to graduate,\nI've taken federal loans, what do I need to know\nabout the repayment process? - [Beth] The first thing you want to know is as you're about to repay your loans, when you have federal student loans, is you want to figure out how much you owe and to whom you owe it. You probably got a new\nfederal loan each semester, and that interest rate is fixed, but then the next year\nwhen you get a new loan, that interest rate is also fixed. So you have a bunch of loans out there from many different years, often at several different interest rates. So, you want to see what's\nout there and see who you owe, and there's a good site, the National Student Loan\nData System, nslds.ed.gov. You can click on financial aid review to find out what you owe and\nthe company you need to pay, which is known as the loan servicer. - [Instructor] Got you,\nand that's because each of the times you take out a federal loan, it might not actually be\nfrom the same loan servicer? - [Beth] Correct, and the\ninterest rate will be different, and the amount will be different. But one thing you can do is\nconsolidate all your loans at that point, which is\nbasically mush them all together through this program called Direct Consolidation Loan Program, and it allows you to make\none payment each month at a fixed interest rate. And to get more information, you can go to\nstudentaid.gov/consolidation. And the way consolidation loans work is, it's simply the average\nof the interest rate for the loans you're combining,\nrounded up a tiny bit. - [Instructor] Great, so\nthe consolidation actually lets me take all of these\ndifferent federal loans that I've taken over the\ncourse of maybe four years, put them all together into one loan that has an average of the\ndifferent interest rates, and then I can pay that\nback with a single payment every month as opposed to making a bunch of different payments to different people. Is that right? - [Beth] That's right. And it's good because\nyou limit your chance of risking missing a payment and getting into deep financial trouble, which really is of all\nof this probably one of the most important thing is you want to make your payments in a timely way. - [Instructor] All right,\nso we've been talking about repaying or consolidating loans, but I may graduate and not be\nable to find a job right away. So if that's the case, is\nthere anything I can do, or am I out of luck? - [Beth] Well, the fact is,\nthis is a realistic problem for a lot of young people. And the good news is for\nmost federal student loans, you don't have to start\npaying them back actually until at least six months after graduating or leaving school. But even at that point, if\nyou can't make the payments, maybe you can't find a job, or you've gone back to\nschool, grad school, you should then apply for\nwhat's called a deferment, which lets you off the hook\nfrom paying back your loans for three years or more, among some other benefits it offers. If you don't qualify for a deferment, you may still get a break by applying for something called forbearance, which allows you to reduce\nor stop making those payments for up to 12 months at a time. That's less than deferment, but it's still a definitely helpful option. You'll want to check out studentaid.gov/deferment-forbearance\nto get the details. - [Instructor] Great, well\nit's wonderful to know that there is some flexibility out there if I can't begin immediately\npaying back those loans. But when I am ready to\nstart paying them back, what exactly do I do? - [Beth] Right, so this is where it gets kind of interesting. You're automatically enrolled in the standard repayment plan, which basically requires that\nyou make the same payment every month for 10 years until\nthe whole loan is paid off. This is generally the\nleast expensive option when it comes to paying back loans. But if you can't afford that, there are other repayment\nplans to choose from. And the best place to go\nto figure this all out is studentaid.gov/repayment-estimator. This is a really great source\nbecause you could just plug in your information to figure\nout which repayment plan really makes the most sense for you. - [Instructor] Great, well can you tell us a little bit more, since\nthe standard plan is sort of the default that people are placed in, and as you said, if you\ncan afford to do it, it tends to be the\nleast expensive overall, can you kind of give us an\nexample of how it would work? - [Beth] Absolutely, so with\nthe standard repayment plan, you basically pay off\nyour loan over 10 years. And let's take an example\nof a student named Gabe. He's a recent graduate,\nand say he owes $30,000 in Direct federal loans. So let's assume, I'm just\nmaking some assumptions here, his interest rate is 4.7%, which is the current\nrate for Direct loans. With the standard 10-year repayment plan, Gabe would owe $315 per month. So over 10 years, he\nwould've had to pay back the $30,000 plus an\nadditional $8,000 in interest. So his total cost of the loan is $38,000. Now remember, these are\njust rounded up numbers that we figured out, but it\ngenerally gives you a good idea of what that standard\nrepayment plan would cost you. - [Instructor] Great,\nso I can get this sort of information on the repayment estimator. In addition to the\nstandard repayment plan, what are some other options for Gabe if that $315 a month\ndoesn't sound realistic, particularly right when he's\ngraduating from college. - [Beth] Exactly, so\nthere's several others. But remember, these are\nall for federal loans only. But one's called the\ngraduated repayment plan, and this is good for\npeople who can't afford that monthly payment of 315 per month, but they're pretty sure that their income is gonna increase over time. So with graduated repayment,\npayments start very low and manageable and then jump\nup a notch every two years until it's paid off in 10 years. The downside is you're gonna pay a little bit more interest over time. So in Gabe's case, with\ngraduated repayment, he'd pay just $180 a month\nfor the first two years, but $530 a month for\nthe years nine and 10. So you compare that to the\n315 Gabe would pay every month with standard repayment,\nand clearly it's less at the beginning and more at the end. So with graduated over 10 years, he'd pay back the $30,000\nplus an additional $10,000 in interest, so his total\ncost for the graduated plan would be about $2,000 more\nthan standard repayment, or the total cost for the\ngraduated plan would be $40,000. - [Instructor] Got ya,\nso for that $30,000 loan, for Gabe it sounds like if he can afford the standard repayment plan upfront, he can save a little bit of\nmoney over the long-term, but if he needs the\nflexibility of low payments in the beginning, he can\ntake the graduated plan and then pay a little bit more overall. - [Beth] That's exactly right. - [Instructor] Great, and\nare there any other options that Gabe should consider,\nparticularly if he doesn't have a very large income at\nthe start of his career after graduating from college? - [Beth] Right, well there are other plans called income-driven repayment plans, and they basically look at your income and how much money you owe\nto figure out whether you can make very, very low\nmonthly payments at first based on your income if\nyou have a low income. The thing about these income-based, these income-driven plans is that after a set number of years, your debt is actually forgiven,\nwhich is a good thing. But realistically, the best\nway to think about these plans is that they're a temporary\noption to help you while you're young and really\nnot making very much money, but as your salary grows over time, you're probably gonna have to switch back to the standard repayment plan. - [Instructor] Great, and\nthat makes a lot of sense. And so, speaking of\nincome, there are obviously some career paths,\nparticularly ones that focus on public service, that tend to pay less. How does that factor in to\ntaking out college loans, and are there any options\nto sort of help people who decide to go into\nthose sort of professions? - [Beth] Right, so, if you are a do-gooder or somebody who just wants to help others, there's a program called\nPublic Service Loan Forgiveness that you have to look into. Because it could be really advantageous in that it completely wipes\naway your remaining debt after 10 years. But to be eligible, you need to commit to a long-term job or career in teaching, public health, law enforcement, military, and you have to do so for 10 years. So with this plan, the strategy would be, if you're going into public service, you'd want your monthly\npayments for the first 10 years to be rather low so you're\nnot paying so much upfront, and then after the 10th year, if you owe a lot, the good news is, with this kind of program,\nthose debts are forgiven, which is really a great,\ngreat thing for somebody who has really committed\nthemselves to public service. If you're doing public service\nbut you're not committing for 10 years, fewer than 10 years, say you're going to the\nPeace Corps or AmeriCorps or teaching in a low-income\narea or the military, there are other student\nloan forgiveness programs. You can check out\nstudentaid.gov/forgiveness, and you can get a sense for\nwhat your options would be. - [Instructor] Great, so it\nsounds like there really is some flexibility for folks\nwho decide to take paths that maybe don't pay as\nmuch as far as student loan repayment is concerned. - [Beth] Right, don't pay\nas much and help others, which is sort of a nice thing that there's some payback there. - [Instructor] Great, and\nBeth, the last question I want to ask you is I've heard that there are some potential tax breaks for students who are\npaying back their loans that I should be aware\nabout as I'm graduating from college and starting\nto repay my loans. - [Beth] Right, well probably\nthe most important is you may be able to deduct up to $2,500 of the interest you pay on\nyour student loans each year. And that would be on your\ntaxes, on your tax return. So it definitely is worth checking it out. - [Instructor] Great, well\nBeth, thank you so much for taking the time with us today to talk about student loan repayments, and we really appreciate your time. - [Beth] Oh, thank you so much.",
+  "segment_count": 275
+}

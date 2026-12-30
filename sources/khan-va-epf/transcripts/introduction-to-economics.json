@@ -1,0 +1,606 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/ap-macroeconomics/basic-economics-concepts-macro/introduction-to-the-economic-way-of-thinking-macro/v/introduction-to-economics",
+  "slug": "introduction-to-economics",
+  "title": "Introduction to economics",
+  "description": "In this video, we introduce the field of economics using quotes from the person that many consider to be the \"father\" of economics: Adam Smith. Topics include the definition of economics, microeconomics, and macroeconomics as a field and the role of assumptions in economic decisionmaking.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "As we begin our journey into the world of economics,"
+    },
+    {
+      "timestamp": "0:03",
+      "text": "I thought I would begin with a quote from one of the most famous economists of all time,"
+    },
+    {
+      "timestamp": "0:08",
+      "text": "the Scottish philosopher Adam Smith."
+    },
+    {
+      "timestamp": "0:11",
+      "text": "And he really is kind of the first real economist"
+    },
+    {
+      "timestamp": "0:15",
+      "text": "in the way that we view it now."
+    },
+    {
+      "timestamp": "0:17",
+      "text": "And this is from his The Wealth of Nations,"
+    },
+    {
+      "timestamp": "0:19",
+      "text": "published in 1776, coincidentally, the same year as"
+    },
+    {
+      "timestamp": "0:24",
+      "text": "the American Declaration of Independence, and it's one of his most-famous excerpts."
+    },
+    {
+      "timestamp": "0:28",
+      "text": "He generally indeed, he being an economic actor, neither intends to promote the public interest,"
+    },
+    {
+      "timestamp": "0:34",
+      "text": "nor knows how much he is promoting it."
+    },
+    {
+      "timestamp": "0:36",
+      "text": "By directing that industry, so that the industry in control of that individual actor"
+    },
+    {
+      "timestamp": "0:39",
+      "text": "in such a manner, as its produce may be of the greatest value,"
+    },
+    {
+      "timestamp": "0:44",
+      "text": "he intends only his own gain."
+    },
+    {
+      "timestamp": "0:46",
+      "text": "'He intends only his own gain'."
+    },
+    {
+      "timestamp": "0:49",
+      "text": "And he is in this, as in many other cases, led by an invisible hand"
+    },
+    {
+      "timestamp": "0:53",
+      "text": "to promote an end which was no part of his intention."
+    },
+    {
+      "timestamp": "0:56",
+      "text": "And this term \"the invisible hand\" is famous."
+    },
+    {
+      "timestamp": "0:59",
+      "text": "Led by an invisible hand to promote an end which was no part of his intention."
+    },
+    {
+      "timestamp": "1:04",
+      "text": "He is saying, look, when individual actors just act in their own self-interest,"
+    },
+    {
+      "timestamp": "1:08",
+      "text": "that often in aggregate leads to things that each of those individual actors did not intend."
+    },
+    {
+      "timestamp": "1:12",
+      "text": "Then he says: nor is it always the worst for society"
+    },
+    {
+      "timestamp": "1:15",
+      "text": "that it was no part of it."
+    },
+    {
+      "timestamp": "1:17",
+      "text": "So, it was not necessarily a bad thing."
+    },
+    {
+      "timestamp": "1:18",
+      "text": "By pursuing his own interest, he frequently promotes"
+    },
+    {
+      "timestamp": "1:23",
+      "text": "that of the society more effectually than when he really intends to promote it."
+    },
+    {
+      "timestamp": "1:28",
+      "text": "So, this is really a pretty strong statement."
+    },
+    {
+      "timestamp": "1:30",
+      "text": "It's really at the core of capitalism."
+    },
+    {
+      "timestamp": "1:32",
+      "text": "And that's why I point out that it was published"
+    },
+    {
+      "timestamp": "1:35",
+      "text": "in the same year as the American Declaration of Independence,"
+    },
+    {
+      "timestamp": "1:36",
+      "text": "because obviously America, the Founding Fathers,"
+    },
+    {
+      "timestamp": "1:41",
+      "text": "they wrote the Declaration of Independence, the Constitution,"
+    },
+    {
+      "timestamp": "1:42",
+      "text": "that really talks about what it means to be a democratic country,"
+    },
+    {
+      "timestamp": "1:45",
+      "text": "what are the rights of its citizens."
+    },
+    {
+      "timestamp": "1:46",
+      "text": "But the United States, with its overall experience of an American,"
+    },
+    {
+      "timestamp": "1:52",
+      "text": "is at least as influenced by the work of Adam Smith,"
+    },
+    {
+      "timestamp": "1:54",
+      "text": "by this kind of foundational ideas of capitalism."
+    },
+    {
+      "timestamp": "1:58",
+      "text": "And they just both happened to happen around the same time."
+    },
+    {
+      "timestamp": "2:02",
+      "text": "But this idea is not always that intuitive. Individual actors, by essentially pursuing"
+    },
+    {
+      "timestamp": "2:08",
+      "text": "their own self-interested ends might be doing more for society than"
+    },
+    {
+      "timestamp": "2:12",
+      "text": "than if any of them actually tried to promote the overall well-being of society."
+    },
+    {
+      "timestamp": "2:18",
+      "text": "And I don't think that Adam Smith would say that it's always good"
+    },
+    {
+      "timestamp": "2:22",
+      "text": "for someone to act self-interested, or that it's never good for people to actually"
+    },
+    {
+      "timestamp": "2:24",
+      "text": "think about the implications of what they are doing in an aggregate sense,"
+    },
+    {
+      "timestamp": "2:29",
+      "text": "but he is saying that frequently .. frequently, this self-interested action"
+    },
+    {
+      "timestamp": "2:34",
+      "text": "*could* lead to the greater good. Could lead to more innovation."
+    },
+    {
+      "timestamp": "2:38",
+      "text": "Could lead to better investment. Could lead to more productivity. Could lead to more wealth,"
+    },
+    {
+      "timestamp": "2:44",
+      "text": "more, a larger pie for everyone."
+    },
+    {
+      "timestamp": "2:47",
+      "text": "And now Economics is frequently .. and when he makes a statement, he is actually making"
+    },
+    {
+      "timestamp": "2:53",
+      "text": "a mix of micro-economic and macro-economic statements."
+    },
+    {
+      "timestamp": "2:56",
+      "text": "Micro is that people, individual actors are acting out of their own self-interest."
+    },
+    {
+      "timestamp": "3:00",
+      "text": "And the macro is that it might be good for the economy, or the nation as a whole."
+    },
+    {
+      "timestamp": "3:04",
+      "text": "And so, now, modern economists tend to divide themselves into these two schools,"
+    },
+    {
+      "timestamp": "3:08",
+      "text": "or into these two subjects: microeconomics, which is the study of individual actors."
+    },
+    {
+      "timestamp": "3:16",
+      "text": "Microeconomics .. and those actors could be firms, could be people, it could be households."
+    },
+    {
+      "timestamp": "3:21",
+      "text": "And you have macro-economics, which is the study of the economy in aggregate."
+    },
+    {
+      "timestamp": "3:25",
+      "text": "Macro-economics. And you get it from the words."
+    },
+    {
+      "timestamp": "3:30",
+      "text": "Micro -- the prefix refers to very small things. Macro refers to the larger,"
+    },
+    {
+      "timestamp": "3:34",
+      "text": "to the bigger picture."
+    },
+    {
+      "timestamp": "3:36",
+      "text": "And so, micro-economics is essentially how actors .. actors make decisions"
+    },
+    {
+      "timestamp": "3:42",
+      "text": "or, you could actually say 'allocations', allocations .. decisions or allocations."
+    },
+    {
+      "timestamp": "3:49",
+      "text": "Allocation .."
+    },
+    {
+      "timestamp": "3:52",
+      "text": "of scarce resources. And you hear the words scarce resources a lot"
+    },
+    {
+      "timestamp": "3:55",
+      "text": "when people talk about economics."
+    },
+    {
+      "timestamp": "3:57",
+      "text": "And a scarce resource is one you don't have an infinite amount of."
+    },
+    {
+      "timestamp": "4:01",
+      "text": "For example, love might not be a scarce resource. You might have an infinite amount of love."
+    },
+    {
+      "timestamp": "4:06",
+      "text": "But a resource that would be scarce is something like food, or water, or money, or time, or labor."
+    },
+    {
+      "timestamp": "4:13",
+      "text": "These are all scarce resources. And so microeconomics is how do people decide"
+    },
+    {
+      "timestamp": "4:19",
+      "text": "where to put those scarce resource, how do they decide where to deploy them."
+    },
+    {
+      "timestamp": "4:23",
+      "text": "And how does that .. does that affect prices and markets, and whatever else."
+    },
+    {
+      "timestamp": "4:27",
+      "text": "Macro-economics is the study of what happens at the aggregate to an economy."
+    },
+    {
+      "timestamp": "4:32",
+      "text": "So, 'aggregate', what happens in aggregate to an economy, from the millions of individual actors."
+    },
+    {
+      "timestamp": "4:38",
+      "text": "Aggregate economy. We now have millions of actors."
+    },
+    {
+      "timestamp": "4:45",
+      "text": "And often focuses on policy-related questions."
+    },
+    {
+      "timestamp": "4:49",
+      "text": "SO, do you raise or lower taxes. Or, what's going to happen when you raise or lower taxes."
+    },
+    {
+      "timestamp": "4:54",
+      "text": "Do you regulate or de-regulate? How does that affect the overall productivity"
+    },
+    {
+      "timestamp": "5:00",
+      "text": "when you do this. So, it's policy, top-down .. 'top-down' questions."
+    },
+    {
+      "timestamp": "5:06",
+      "text": "And in both macro- and micro-economics, there is especially in the modern sense of it,"
+    },
+    {
+      "timestamp": "5:12",
+      "text": "there is an attempt to make them rigorous, to make them mathematical."
+    },
+    {
+      "timestamp": "5:16",
+      "text": "So, in either case you could start with some of the ideas, some of the philosophical ideas,"
+    },
+    {
+      "timestamp": "5:20",
+      "text": "so of the logical ideas, to say someone like Adam Smith might have."
+    },
+    {
+      "timestamp": "5:24",
+      "text": "So, you have these basic ideas about how people think, how people make decisions."
+    },
+    {
+      "timestamp": "5:31",
+      "text": "So, philosophy, 'philosophy' of people, of decision-making,"
+    },
+    {
+      "timestamp": "5:38",
+      "text": "in the case of micro-economics -- 'decision-making'"
+    },
+    {
+      "timestamp": "5:42",
+      "text": "And then you make some assumptions about it."
+    },
+    {
+      "timestamp": "5:45",
+      "text": "Or you simplify it .. let me write this .. you simplify it."
+    },
+    {
+      "timestamp": "5:49",
+      "text": "And you really are simplifying. You say \"oh, all people are rational\","
+    },
+    {
+      "timestamp": "5:53",
+      "text": "\"all people are gonna act in their own self-interest, or all people are going to maximize their gain\","
+    },
+    {
+      "timestamp": "5:57",
+      "text": "which isn't true -- human beings are motivated by a whole bunch of things."
+    },
+    {
+      "timestamp": "6:01",
+      "text": "We simplify things, so we can start to deal with it kind of a mathematical way."
+    },
+    {
+      "timestamp": "6:06",
+      "text": "SO you simplify it, so you can start dealing with it in a mathematical sense."
+    },
+    {
+      "timestamp": "6:11",
+      "text": "So, this is valuable to clarify your thinking."
+    },
+    {
+      "timestamp": "6:14",
+      "text": "It can allow you to prove things based on your assumptions."
+    },
+    {
+      "timestamp": "6:17",
+      "text": "And so, you can start to visualize things mathematically, with charts and graphs"
+    },
+    {
+      "timestamp": "6:21",
+      "text": "and think about what would actually happen with markets."
+    },
+    {
+      "timestamp": "6:23",
+      "text": "So it's very valuable to have this mathematical, rigorous, thinking."
+    },
+    {
+      "timestamp": "6:27",
+      "text": "But at the same time, it could be a little bit dangerous, because you are making"
+    },
+    {
+      "timestamp": "6:32",
+      "text": "these huge simplifications, and sometimes the math might lead you to some very strong conclusions."
+    },
+    {
+      "timestamp": "6:37",
+      "text": "Conclusions, which you might feel very strongly about, because it looks like you've proven them"
+    },
+    {
+      "timestamp": "6:43",
+      "text": "in the same way that you might prove relativity, but they were based"
+    },
+    {
+      "timestamp": "6:46",
+      "text": "on some assumptions that either might be wrong, or might be over-simplifications,"
+    },
+    {
+      "timestamp": "6:50",
+      "text": "or might not be relevant to the context that you're trying to make conclusions about."
+    },
+    {
+      "timestamp": "6:55",
+      "text": "So it's very very very important to take it all with a grain of salt,"
+    },
+    {
+      "timestamp": "6:59",
+      "text": "to remember that it's all based on some simplifying assumption."
+    },
+    {
+      "timestamp": "7:02",
+      "text": "And macro-economics is probably more guilty of it."
+    },
+    {
+      "timestamp": "7:05",
+      "text": "In micro-economics you are taking these deeply complicated things that are"
+    },
+    {
+      "timestamp": "7:09",
+      "text": "the human brain, how people act and respond to each other, and then"
+    },
+    {
+      "timestamp": "7:11",
+      "text": "you are aggregating it over millions of people, so it's ultra-complicated."
+    },
+    {
+      "timestamp": "7:17",
+      "text": "You've millions of these infinitely complicated people, all interacting with each other."
+    },
+    {
+      "timestamp": "7:21",
+      "text": "SO, it's very complicated. Many millions of interactions, and"
+    },
+    {
+      "timestamp": "7:25",
+      "text": "fundamentally unpredictable interactions, and then trying to make assumptions on those,"
+    },
+    {
+      "timestamp": "7:31",
+      "text": "trying to make assumptions and then doing math with that --"
+    },
+    {
+      "timestamp": "7:37",
+      "text": "that could lead you to some conclusions or might be leading you to some predictions."
+    },
+    {
+      "timestamp": "7:41",
+      "text": "And, once again, this is very important. This is valuable, it is valuable to make these mathematical models,"
+    },
+    {
+      "timestamp": "7:47",
+      "text": "with these mathematical assumptions for these mathematical conclusions,"
+    },
+    {
+      "timestamp": "7:50",
+      "text": "but it always need to be taken with a grain of salt."
+    },
+    {
+      "timestamp": "7:53",
+      "text": "So, then you have a proper grain of salt, so that you are always focused on the true intuition."
+    },
+    {
+      "timestamp": "7:58",
+      "text": "And that's really the most important thing to get from a course on economics."
+    },
+    {
+      "timestamp": "8:02",
+      "text": "So you can truly reason through what's likely to happen,"
+    },
+    {
+      "timestamp": "8:05",
+      "text": "maybe even without the mathematics."
+    },
+    {
+      "timestamp": "8:06",
+      "text": "I'll leave you with two quotes. And thse quotes are a little bit .. a little bit funny,"
+    },
+    {
+      "timestamp": "8:11",
+      "text": "but they're really I think helpful things to keep in mind,"
+    },
+    {
+      "timestamp": "8:15",
+      "text": "especially when you go deep into the mathematical side of economics."
+    },
+    {
+      "timestamp": "8:17",
+      "text": "So, this right over here is a quote by Aflred Knopf, who was publisher in the 1900s."
+    },
+    {
+      "timestamp": "8:24",
+      "text": "\"An economist is a man who states the obvious in terms of the incomprehensible.\""
+    },
+    {
+      "timestamp": "8:28",
+      "text": "And I'm assuming what he is talking about as the incomprehensible, he is referring to some of the 'mathy' stuff"
+    },
+    {
+      "timestamp": "8:34",
+      "text": "that you see in economics, and hopefully we're going to make this"
+    },
+    {
+      "timestamp": "8:37",
+      "text": "as comprehensible as possible."
+    },
+    {
+      "timestamp": "8:39",
+      "text": "You'll see there is value in this."
+    },
+    {
+      "timestamp": "8:41",
+      "text": "But it's a very important statement he is making."
+    },
+    {
+      "timestamp": "8:43",
+      "text": "Oftentimes, it's taking a common-sense thing."
+    },
+    {
+      "timestamp": "8:45",
+      "text": "It's taking something that's obvious .. that's obvious."
+    },
+    {
+      "timestamp": "8:49",
+      "text": "And it's very important to always keep that in mind, to always make sure that"
+    },
+    {
+      "timestamp": "8:53",
+      "text": "you have the intuition for what's happening in the math,"
+    },
+    {
+      "timestamp": "8:56",
+      "text": "or to know when the math is going into a direction that might be strange"
+    },
+    {
+      "timestamp": "8:59",
+      "text": "based on over-simplifications or wrong assumptions."
+    },
+    {
+      "timestamp": "9:02",
+      "text": "And then you have this quote here by Lawrence J. Peter,"
+    },
+    {
+      "timestamp": "9:05",
+      "text": "most famous for Peter's Principals, a professor at USC."
+    },
+    {
+      "timestamp": "9:08",
+      "text": "\"An economist is an expert know will know tomorrow why the things"
+    },
+    {
+      "timestamp": "9:12",
+      "text": "he predicted yesterday didn't happen today.\""
+    },
+    {
+      "timestamp": "9:14",
+      "text": "And once again -- important to keep in the back of one's mind,"
+    },
+    {
+      "timestamp": "9:17",
+      "text": "because especially relevant to macro-economics, because in macro-economics"
+    },
+    {
+      "timestamp": "9:21",
+      "text": "there is always all sorts of prediction about the state of the economy:"
+    },
+    {
+      "timestamp": "9:26",
+      "text": "about what need to be done, about how long the recession will last, what will be the economic growth next year,"
+    },
+    {
+      "timestamp": "9:30",
+      "text": "what will inflation do ... and they often prove to be wrong."
+    },
+    {
+      "timestamp": "9:34",
+      "text": "In fact, few economists even tend to agree on many of these things."
+    },
+    {
+      "timestamp": "9:38",
+      "text": "And it's very important to realize that, because oftentimes when you are deep"
+    },
+    {
+      "timestamp": "9:42",
+      "text": "in the mathematics, economics might *seem* to be a science, like physics,"
+    },
+    {
+      "timestamp": "9:46",
+      "text": "but it's not a science like physics. It is open .. it is open to subjectivity,"
+    },
+    {
+      "timestamp": "9:50",
+      "text": "and a lot of that subjectivity is all around the assumptions that you choose to make."
+    }
+  ],
+  "full_text": "As we begin our journey into the world of economics, I thought I would begin with a quote from one of the most famous economists of all time, the Scottish philosopher Adam Smith. And he really is kind of the first real economist in the way that we view it now. And this is from his The Wealth of Nations, published in 1776, coincidentally, the same year as the American Declaration of Independence, and it's one of his most-famous excerpts. He generally indeed, he being an economic actor, neither intends to promote the public interest, nor knows how much he is promoting it. By directing that industry, so that the industry in control of that individual actor in such a manner, as its produce may be of the greatest value, he intends only his own gain. 'He intends only his own gain'. And he is in this, as in many other cases, led by an invisible hand to promote an end which was no part of his intention. And this term \"the invisible hand\" is famous. Led by an invisible hand to promote an end which was no part of his intention. He is saying, look, when individual actors just act in their own self-interest, that often in aggregate leads to things that each of those individual actors did not intend. Then he says: nor is it always the worst for society that it was no part of it. So, it was not necessarily a bad thing. By pursuing his own interest, he frequently promotes that of the society more effectually than when he really intends to promote it. So, this is really a pretty strong statement. It's really at the core of capitalism. And that's why I point out that it was published in the same year as the American Declaration of Independence, because obviously America, the Founding Fathers, they wrote the Declaration of Independence, the Constitution, that really talks about what it means to be a democratic country, what are the rights of its citizens. But the United States, with its overall experience of an American, is at least as influenced by the work of Adam Smith, by this kind of foundational ideas of capitalism. And they just both happened to happen around the same time. But this idea is not always that intuitive. Individual actors, by essentially pursuing their own self-interested ends might be doing more for society than than if any of them actually tried to promote the overall well-being of society. And I don't think that Adam Smith would say that it's always good for someone to act self-interested, or that it's never good for people to actually think about the implications of what they are doing in an aggregate sense, but he is saying that frequently .. frequently, this self-interested action *could* lead to the greater good. Could lead to more innovation. Could lead to better investment. Could lead to more productivity. Could lead to more wealth, more, a larger pie for everyone. And now Economics is frequently .. and when he makes a statement, he is actually making a mix of micro-economic and macro-economic statements. Micro is that people, individual actors are acting out of their own self-interest. And the macro is that it might be good for the economy, or the nation as a whole. And so, now, modern economists tend to divide themselves into these two schools, or into these two subjects: microeconomics, which is the study of individual actors. Microeconomics .. and those actors could be firms, could be people, it could be households. And you have macro-economics, which is the study of the economy in aggregate. Macro-economics. And you get it from the words. Micro -- the prefix refers to very small things. Macro refers to the larger, to the bigger picture. And so, micro-economics is essentially how actors .. actors make decisions or, you could actually say 'allocations', allocations .. decisions or allocations. Allocation .. of scarce resources. And you hear the words scarce resources a lot when people talk about economics. And a scarce resource is one you don't have an infinite amount of. For example, love might not be a scarce resource. You might have an infinite amount of love. But a resource that would be scarce is something like food, or water, or money, or time, or labor. These are all scarce resources. And so microeconomics is how do people decide where to put those scarce resource, how do they decide where to deploy them. And how does that .. does that affect prices and markets, and whatever else. Macro-economics is the study of what happens at the aggregate to an economy. So, 'aggregate', what happens in aggregate to an economy, from the millions of individual actors. Aggregate economy. We now have millions of actors. And often focuses on policy-related questions. SO, do you raise or lower taxes. Or, what's going to happen when you raise or lower taxes. Do you regulate or de-regulate? How does that affect the overall productivity when you do this. So, it's policy, top-down .. 'top-down' questions. And in both macro- and micro-economics, there is especially in the modern sense of it, there is an attempt to make them rigorous, to make them mathematical. So, in either case you could start with some of the ideas, some of the philosophical ideas, so of the logical ideas, to say someone like Adam Smith might have. So, you have these basic ideas about how people think, how people make decisions. So, philosophy, 'philosophy' of people, of decision-making, in the case of micro-economics -- 'decision-making' And then you make some assumptions about it. Or you simplify it .. let me write this .. you simplify it. And you really are simplifying. You say \"oh, all people are rational\", \"all people are gonna act in their own self-interest, or all people are going to maximize their gain\", which isn't true -- human beings are motivated by a whole bunch of things. We simplify things, so we can start to deal with it kind of a mathematical way. SO you simplify it, so you can start dealing with it in a mathematical sense. So, this is valuable to clarify your thinking. It can allow you to prove things based on your assumptions. And so, you can start to visualize things mathematically, with charts and graphs and think about what would actually happen with markets. So it's very valuable to have this mathematical, rigorous, thinking. But at the same time, it could be a little bit dangerous, because you are making these huge simplifications, and sometimes the math might lead you to some very strong conclusions. Conclusions, which you might feel very strongly about, because it looks like you've proven them in the same way that you might prove relativity, but they were based on some assumptions that either might be wrong, or might be over-simplifications, or might not be relevant to the context that you're trying to make conclusions about. So it's very very very important to take it all with a grain of salt, to remember that it's all based on some simplifying assumption. And macro-economics is probably more guilty of it. In micro-economics you are taking these deeply complicated things that are the human brain, how people act and respond to each other, and then you are aggregating it over millions of people, so it's ultra-complicated. You've millions of these infinitely complicated people, all interacting with each other. SO, it's very complicated. Many millions of interactions, and fundamentally unpredictable interactions, and then trying to make assumptions on those, trying to make assumptions and then doing math with that -- that could lead you to some conclusions or might be leading you to some predictions. And, once again, this is very important. This is valuable, it is valuable to make these mathematical models, with these mathematical assumptions for these mathematical conclusions, but it always need to be taken with a grain of salt. So, then you have a proper grain of salt, so that you are always focused on the true intuition. And that's really the most important thing to get from a course on economics. So you can truly reason through what's likely to happen, maybe even without the mathematics. I'll leave you with two quotes. And thse quotes are a little bit .. a little bit funny, but they're really I think helpful things to keep in mind, especially when you go deep into the mathematical side of economics. So, this right over here is a quote by Aflred Knopf, who was publisher in the 1900s. \"An economist is a man who states the obvious in terms of the incomprehensible.\" And I'm assuming what he is talking about as the incomprehensible, he is referring to some of the 'mathy' stuff that you see in economics, and hopefully we're going to make this as comprehensible as possible. You'll see there is value in this. But it's a very important statement he is making. Oftentimes, it's taking a common-sense thing. It's taking something that's obvious .. that's obvious. And it's very important to always keep that in mind, to always make sure that you have the intuition for what's happening in the math, or to know when the math is going into a direction that might be strange based on over-simplifications or wrong assumptions. And then you have this quote here by Lawrence J. Peter, most famous for Peter's Principals, a professor at USC. \"An economist is an expert know will know tomorrow why the things he predicted yesterday didn't happen today.\" And once again -- important to keep in the back of one's mind, because especially relevant to macro-economics, because in macro-economics there is always all sorts of prediction about the state of the economy: about what need to be done, about how long the recession will last, what will be the economic growth next year, what will inflation do ... and they often prove to be wrong. In fact, few economists even tend to agree on many of these things. And it's very important to realize that, because oftentimes when you are deep in the mathematics, economics might *seem* to be a science, like physics, but it's not a science like physics. It is open .. it is open to subjectivity, and a lot of that subjectivity is all around the assumptions that you choose to make.",
+  "segment_count": 149
+}

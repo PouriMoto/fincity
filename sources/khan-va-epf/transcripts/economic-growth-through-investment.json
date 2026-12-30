@@ -1,0 +1,726 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/ap-macroeconomics/ap-long-run-consequences-of-stabilization-policies/economic-growth/v/economic-growth-through-investment",
+  "slug": "economic-growth-through-investment",
+  "title": "Economic growth through investment",
+  "description": "Economic growth is an expansion of the capacity to produce goods and services. Economists traditionally believed that expanding the stock of capital leads to economic growth. In this video, we explore the important link between investment and growth using the PPC model.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "In the last few\nvideos, we've been"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "talking about the\nproduction possibilities"
+    },
+    {
+      "timestamp": "0:04",
+      "text": "frontier as a relatively\nstatic thing, something"
+    },
+    {
+      "timestamp": "0:06",
+      "text": "that you couldn't change\nbut you could move along."
+    },
+    {
+      "timestamp": "0:08",
+      "text": "What I want to do in this\nvideo is think about,"
+    },
+    {
+      "timestamp": "0:10",
+      "text": "maybe there are ways\nto change or expand"
+    },
+    {
+      "timestamp": "0:13",
+      "text": "the production\npossibilities frontier."
+    },
+    {
+      "timestamp": "0:16",
+      "text": "And to do that let's assume that\nour little hunter-gatherer has"
+    },
+    {
+      "timestamp": "0:19",
+      "text": "decided to become\na strict carnivore."
+    },
+    {
+      "timestamp": "0:21",
+      "text": "So he's only focused\non rabbits now."
+    },
+    {
+      "timestamp": "0:24",
+      "text": "And his whole happiness in\nlife is optimizing the number"
+    },
+    {
+      "timestamp": "0:28",
+      "text": "of rabbits he can catch\nand eat in a given day."
+    },
+    {
+      "timestamp": "0:31",
+      "text": "And so let's-- on\none axis let's draw,"
+    },
+    {
+      "timestamp": "0:35",
+      "text": "let's say the number of rabbits\nthat he can catch in a given"
+    },
+    {
+      "timestamp": "0:38",
+      "text": "day."
+    },
+    {
+      "timestamp": "0:39",
+      "text": "Let's say it's 1,\n2, 3, 4, 5, 6, 7--"
+    },
+    {
+      "timestamp": "0:46",
+      "text": "I could keep going on and on."
+    },
+    {
+      "timestamp": "0:47",
+      "text": "So this right over\nhere is rabbits"
+    },
+    {
+      "timestamp": "0:51",
+      "text": "that he can catch in a\ngiven day, rabbits in a day."
+    },
+    {
+      "timestamp": "0:55",
+      "text": "But remember, he wants\nto optimize this."
+    },
+    {
+      "timestamp": "0:57",
+      "text": "He wants to think about how he\ncan increase his productivity"
+    },
+    {
+      "timestamp": "1:01",
+      "text": "in terms of the\nnumber of rabbits."
+    },
+    {
+      "timestamp": "1:03",
+      "text": "And he knows-- we'll\njust assume that he"
+    },
+    {
+      "timestamp": "1:05",
+      "text": "knows how to build rabbit traps."
+    },
+    {
+      "timestamp": "1:07",
+      "text": "So now we're going to do\na production possibilities"
+    },
+    {
+      "timestamp": "1:09",
+      "text": "frontier, not between\nrabbits and berries,"
+    },
+    {
+      "timestamp": "1:11",
+      "text": "but between rabbits and building\nrabbit traps, so rabbit traps."
+    },
+    {
+      "timestamp": "1:19",
+      "text": "So maybe he's able\nto get twigs together"
+    },
+    {
+      "timestamp": "1:22",
+      "text": "and he builds something."
+    },
+    {
+      "timestamp": "1:23",
+      "text": "Puts the twigs together\nin a little thing."
+    },
+    {
+      "timestamp": "1:25",
+      "text": "It's a little box that--\nmaybe he puts a little,"
+    },
+    {
+      "timestamp": "1:28",
+      "text": "I don't know some type of\ncarrot down over there."
+    },
+    {
+      "timestamp": "1:31",
+      "text": "And then if the rabbit comes\nthen takes the carrot then"
+    },
+    {
+      "timestamp": "1:34",
+      "text": "the box falls on the rabbit\nor something like that."
+    },
+    {
+      "timestamp": "1:37",
+      "text": "We don't have to go into the\nparticulars of the actual trap."
+    },
+    {
+      "timestamp": "1:41",
+      "text": "But he can also spends his\ntime building rabbit traps."
+    },
+    {
+      "timestamp": "1:45",
+      "text": "So let's say, 1 rabbit\ntrap, 2 rabbit traps,"
+    },
+    {
+      "timestamp": "1:48",
+      "text": "and 3 rabbit traps."
+    },
+    {
+      "timestamp": "1:51",
+      "text": "And let's say-- we're going to\nhold all other things equal,"
+    },
+    {
+      "timestamp": "1:54",
+      "text": "ceteris parabus."
+    },
+    {
+      "timestamp": "1:55",
+      "text": "So we're not worrying\nabout other things."
+    },
+    {
+      "timestamp": "1:57",
+      "text": "And as we'll see, in most\nintroductory economics class,"
+    },
+    {
+      "timestamp": "2:00",
+      "text": "whenever you do a production\npossibilities frontier"
+    },
+    {
+      "timestamp": "2:03",
+      "text": "you're only doing it\nwith two dimensions."
+    },
+    {
+      "timestamp": "2:04",
+      "text": "And so that's why you\nhave a regular curve."
+    },
+    {
+      "timestamp": "2:06",
+      "text": "You could have one with three\ndimensions, where you're"
+    },
+    {
+      "timestamp": "2:08",
+      "text": "doing the trade off\nbetween three things."
+    },
+    {
+      "timestamp": "2:10",
+      "text": "But then you would have to\nhave a three dimensional graph,"
+    },
+    {
+      "timestamp": "2:13",
+      "text": "and essentially the production\npossibilities frontier"
+    },
+    {
+      "timestamp": "2:15",
+      "text": "would be a surface."
+    },
+    {
+      "timestamp": "2:17",
+      "text": "But let's just focus\non this right now."
+    },
+    {
+      "timestamp": "2:19",
+      "text": "Maybe I'll do a surface in\nthe future, just for fun."
+    },
+    {
+      "timestamp": "2:22",
+      "text": "So these are the rabbit traps."
+    },
+    {
+      "timestamp": "2:24",
+      "text": "And let's say the production\npossibilities frontier"
+    },
+    {
+      "timestamp": "2:27",
+      "text": "between rabbit traps and rabbits\nlook something like this."
+    },
+    {
+      "timestamp": "2:30",
+      "text": "He could spend all his\ntime making rabbit traps,"
+    },
+    {
+      "timestamp": "2:33",
+      "text": "but in that case he\nwon't get any rabbits"
+    },
+    {
+      "timestamp": "2:35",
+      "text": "and he'll probably starve."
+    },
+    {
+      "timestamp": "2:36",
+      "text": "And that wouldn't\nbe a good scenario."
+    },
+    {
+      "timestamp": "2:38",
+      "text": "Or he could spend all of\nthis time hunting for rabbits"
+    },
+    {
+      "timestamp": "2:41",
+      "text": "and he would catch, on\naverage, 5 rabbits per day."
+    },
+    {
+      "timestamp": "2:44",
+      "text": "But that would leave him no\ntime to make rabbit traps."
+    },
+    {
+      "timestamp": "2:47",
+      "text": "So this is our\ncurrent production"
+    },
+    {
+      "timestamp": "2:49",
+      "text": "possibilities-- let\nme just draw it."
+    },
+    {
+      "timestamp": "2:54",
+      "text": "This is our current production\npossibilities frontier."
+    },
+    {
+      "timestamp": "2:58",
+      "text": "So I'll call this p, production\npossibilities frontier."
+    },
+    {
+      "timestamp": "3:03",
+      "text": "And I'll put a little\n0 subscript there."
+    },
+    {
+      "timestamp": "3:06",
+      "text": "That's our starting point."
+    },
+    {
+      "timestamp": "3:07",
+      "text": "So he can he can sit\nanywhere over here,"
+    },
+    {
+      "timestamp": "3:09",
+      "text": "and he would have achieved\nproductive efficiency anywhere"
+    },
+    {
+      "timestamp": "3:12",
+      "text": "on this curve."
+    },
+    {
+      "timestamp": "3:13",
+      "text": "But as we saw, if he just spent\nall of his time doing this"
+    },
+    {
+      "timestamp": "3:18",
+      "text": "over here, he'll never\nget any rabbit traps."
+    },
+    {
+      "timestamp": "3:20",
+      "text": "And so he won't\nbe able to change"
+    },
+    {
+      "timestamp": "3:22",
+      "text": "the productive\npossibility frontier."
+    },
+    {
+      "timestamp": "3:25",
+      "text": "But what happens if\ninstead he decides"
+    },
+    {
+      "timestamp": "3:27",
+      "text": "that he does want to\nbuild some rabbit traps?"
+    },
+    {
+      "timestamp": "3:29",
+      "text": "So he decreases the number\nof rabbits a day to 4"
+    },
+    {
+      "timestamp": "3:32",
+      "text": "and that allows him to\nmake 1 rabbit trap per day."
+    },
+    {
+      "timestamp": "3:36",
+      "text": "So he wants to hang\nout in this scenario."
+    },
+    {
+      "timestamp": "3:39",
+      "text": "So every day that\ngoes by, on average,"
+    },
+    {
+      "timestamp": "3:41",
+      "text": "he's going to make 4 rabbits."
+    },
+    {
+      "timestamp": "3:42",
+      "text": "And he's going to\nbuild a rabbit trap."
+    },
+    {
+      "timestamp": "3:45",
+      "text": "So what's going to happen?"
+    },
+    {
+      "timestamp": "3:47",
+      "text": "So as we go into, maybe\ninto the next period,"
+    },
+    {
+      "timestamp": "3:50",
+      "text": "he would now have a rabbit\ntrap after just one day"
+    },
+    {
+      "timestamp": "3:54",
+      "text": "that he can use to\nhelp catch rabbits."
+    },
+    {
+      "timestamp": "3:56",
+      "text": "So that will actually change\nthe production possibilities"
+    },
+    {
+      "timestamp": "4:00",
+      "text": "frontier."
+    },
+    {
+      "timestamp": "4:01",
+      "text": "So if he makes\nthis investment, it"
+    },
+    {
+      "timestamp": "4:03",
+      "text": "will actually allow him,\nin a given amount of time,"
+    },
+    {
+      "timestamp": "4:06",
+      "text": "to actually catch more rabbits."
+    },
+    {
+      "timestamp": "4:08",
+      "text": "So if he does that, the\nproduction possibilities"
+    },
+    {
+      "timestamp": "4:11",
+      "text": "frontier-- having a rabbit\ntrap won't make him that much,"
+    },
+    {
+      "timestamp": "4:14",
+      "text": "won't allow him to make\nmore rabbit traps in a day."
+    },
+    {
+      "timestamp": "4:16",
+      "text": "So the most rabbit traps\nhe can make in a day"
+    },
+    {
+      "timestamp": "4:19",
+      "text": "is still going to be 3."
+    },
+    {
+      "timestamp": "4:21",
+      "text": "But maybe now he can\ncatch 6 rabbits a day."
+    },
+    {
+      "timestamp": "4:24",
+      "text": "So now it might look\nsomething like that."
+    },
+    {
+      "timestamp": "4:30",
+      "text": "So now he could either\nstop making rabbit traps,"
+    },
+    {
+      "timestamp": "4:32",
+      "text": "and catch 6 a day just\nwith that 1 rabbit trap"
+    },
+    {
+      "timestamp": "4:35",
+      "text": "he has, or he could\ncontinue that."
+    },
+    {
+      "timestamp": "4:37",
+      "text": "And now actually he can\ncatch 5 rabbits a day"
+    },
+    {
+      "timestamp": "4:39",
+      "text": "and still make 1\nrabbit trap a day."
+    },
+    {
+      "timestamp": "4:42",
+      "text": "And maybe he decides to do that."
+    },
+    {
+      "timestamp": "4:43",
+      "text": "But it could be anywhere along\nthis production possibilities"
+    },
+    {
+      "timestamp": "4:46",
+      "text": "frontier."
+    },
+    {
+      "timestamp": "4:47",
+      "text": "Or he could say, hey, I'm happy\neating the 4 rabbits a day."
+    },
+    {
+      "timestamp": "4:51",
+      "text": "I'm going to make 2 rabbit\ntraps now every day."
+    },
+    {
+      "timestamp": "4:54",
+      "text": "And now after another period\nhe gets even more productive."
+    },
+    {
+      "timestamp": "4:57",
+      "text": "And so then the production--\nso let me call this one,"
+    },
+    {
+      "timestamp": "5:01",
+      "text": "this is after one day."
+    },
+    {
+      "timestamp": "5:02",
+      "text": "Production possibilities\nfrontier after one day,"
+    },
+    {
+      "timestamp": "5:07",
+      "text": "and then after two\ndays, let's say"
+    },
+    {
+      "timestamp": "5:08",
+      "text": "he did this scenario\nright over here."
+    },
+    {
+      "timestamp": "5:10",
+      "text": "Now he's produce 2 rabbit traps."
+    },
+    {
+      "timestamp": "5:12",
+      "text": "And obviously, maybe I'm\nexaggerating how quickly"
+    },
+    {
+      "timestamp": "5:15",
+      "text": "his productivity would grow."
+    },
+    {
+      "timestamp": "5:16",
+      "text": "But maybe now the new production\npossibilities frontier"
+    },
+    {
+      "timestamp": "5:19",
+      "text": "looks something like this."
+    },
+    {
+      "timestamp": "5:22",
+      "text": "He now has 2 rabbit traps."
+    },
+    {
+      "timestamp": "5:24",
+      "text": "Or he has 2 more rabbit\ntraps, he already had 1."
+    },
+    {
+      "timestamp": "5:27",
+      "text": "So now he has 3 rabbit\ntraps after two days."
+    },
+    {
+      "timestamp": "5:30",
+      "text": "And so now if he wanted to\ndevote themselves purely"
+    },
+    {
+      "timestamp": "5:32",
+      "text": "to rabbit trapping he\ncan get 8 rabbits a day."
+    },
+    {
+      "timestamp": "5:35",
+      "text": "Or he could do some\ncombination in between."
+    },
+    {
+      "timestamp": "5:37",
+      "text": "And actually this curve,\nit shouldn't go up at all."
+    },
+    {
+      "timestamp": "5:39",
+      "text": "I don't want to give\nyou the impression"
+    },
+    {
+      "timestamp": "5:40",
+      "text": "that it went up and then down."
+    },
+    {
+      "timestamp": "5:41",
+      "text": "It just goes kind of\nstraight and does something"
+    },
+    {
+      "timestamp": "5:44",
+      "text": "like that right over here."
+    },
+    {
+      "timestamp": "5:45",
+      "text": "So this right over\nhere, I'll call"
+    },
+    {
+      "timestamp": "5:47",
+      "text": "that the production\npossibilities frontier 2."
+    },
+    {
+      "timestamp": "5:51",
+      "text": "So what this hunter-gatherer\nis doing in this scenario"
+    },
+    {
+      "timestamp": "5:55",
+      "text": "right here is, he is\nmaking an investment."
+    },
+    {
+      "timestamp": "5:59",
+      "text": "He is accumulating capital."
+    },
+    {
+      "timestamp": "6:01",
+      "text": "This right over here,\nthis is capital."
+    },
+    {
+      "timestamp": "6:04",
+      "text": "He is choosing, instead of to\nconsume all of his resources--"
+    },
+    {
+      "timestamp": "6:09",
+      "text": "so there's two things he can do."
+    },
+    {
+      "timestamp": "6:11",
+      "text": "He can either spend all of\nhis time in pure consumption,"
+    },
+    {
+      "timestamp": "6:14",
+      "text": "getting as many rabbits\nas possible a day"
+    },
+    {
+      "timestamp": "6:17",
+      "text": "and then eating them\nall, pure consumption."
+    },
+    {
+      "timestamp": "6:19",
+      "text": "Or he could reduce\nhis consumption"
+    },
+    {
+      "timestamp": "6:22",
+      "text": "and then allocate\nsome of his resources"
+    },
+    {
+      "timestamp": "6:23",
+      "text": "towards and investment."
+    },
+    {
+      "timestamp": "6:25",
+      "text": "So this right over here,\nthis is an investment."
+    },
+    {
+      "timestamp": "6:29",
+      "text": "It makes him more productive."
+    },
+    {
+      "timestamp": "6:32",
+      "text": "This right over\nhere is consumption."
+    },
+    {
+      "timestamp": "6:34",
+      "text": "There's some base\nlevel of consumption"
+    },
+    {
+      "timestamp": "6:35",
+      "text": "he needs to survive."
+    },
+    {
+      "timestamp": "6:38",
+      "text": "But if he invests,\nthen it increases"
+    },
+    {
+      "timestamp": "6:40",
+      "text": "his overall productive capacity."
+    },
+    {
+      "timestamp": "6:42",
+      "text": "So if you viewed\nhim as an economy"
+    },
+    {
+      "timestamp": "6:44",
+      "text": "by himself, by investing\ninstead of consuming"
+    },
+    {
+      "timestamp": "6:47",
+      "text": "all of his resources,\nby investing"
+    },
+    {
+      "timestamp": "6:49",
+      "text": "some of his resources--\nand in this case,"
+    },
+    {
+      "timestamp": "6:50",
+      "text": "his resources are his\ntime and his expertise--"
+    },
+    {
+      "timestamp": "6:53",
+      "text": "by investing some of them\nhe's able to increase"
+    },
+    {
+      "timestamp": "6:56",
+      "text": "his productivity."
+    },
+    {
+      "timestamp": "6:57",
+      "text": "And if you viewed\nhim as an economy,"
+    },
+    {
+      "timestamp": "6:59",
+      "text": "he's experiencing\neconomic growth."
+    },
+    {
+      "timestamp": "7:05",
+      "text": "And so there's multiple\ntypes of investments."
+    },
+    {
+      "timestamp": "7:07",
+      "text": "And we'll talk about\nthese in multiple videos."
+    },
+    {
+      "timestamp": "7:10",
+      "text": "In this case, he is doing\ncapital accumulation."
+    },
+    {
+      "timestamp": "7:13",
+      "text": "He is building tools that\nwill make him more productive."
+    },
+    {
+      "timestamp": "7:16",
+      "text": "Another type of\ninvestment is essentially"
+    },
+    {
+      "timestamp": "7:20",
+      "text": "technological change,\ntechnological improvement,"
+    },
+    {
+      "timestamp": "7:23",
+      "text": "which would actually make\nhis tools even better."
+    },
+    {
+      "timestamp": "7:25",
+      "text": "So we could maybe draw another\nproduction possibilities"
+    },
+    {
+      "timestamp": "7:27",
+      "text": "frontier between\nmaking rabbit traps"
+    },
+    {
+      "timestamp": "7:30",
+      "text": "and then doing R&D on inventing\nnew types of rabbit traps."
+    },
+    {
+      "timestamp": "7:34",
+      "text": "And so he could decide\nwhich of those two things"
+    },
+    {
+      "timestamp": "7:36",
+      "text": "he wants to decide between."
+    },
+    {
+      "timestamp": "7:38",
+      "text": "But what I wanted you to\njust appreciate in this video"
+    },
+    {
+      "timestamp": "7:40",
+      "text": "is that the production\npossibilities"
+    },
+    {
+      "timestamp": "7:42",
+      "text": "frontier can change."
+    },
+    {
+      "timestamp": "7:44",
+      "text": "You can become more\nproductive if you"
+    },
+    {
+      "timestamp": "7:46",
+      "text": "do have investment in R&D\nor capital accumulation."
+    },
+    {
+      "timestamp": "7:50",
+      "text": "And in this case, that just\nhappened to be rabbit traps."
+    }
+  ],
+  "full_text": "In the last few\nvideos, we've been talking about the\nproduction possibilities frontier as a relatively\nstatic thing, something that you couldn't change\nbut you could move along. What I want to do in this\nvideo is think about, maybe there are ways\nto change or expand the production\npossibilities frontier. And to do that let's assume that\nour little hunter-gatherer has decided to become\na strict carnivore. So he's only focused\non rabbits now. And his whole happiness in\nlife is optimizing the number of rabbits he can catch\nand eat in a given day. And so let's-- on\none axis let's draw, let's say the number of rabbits\nthat he can catch in a given day. Let's say it's 1,\n2, 3, 4, 5, 6, 7-- I could keep going on and on. So this right over\nhere is rabbits that he can catch in a\ngiven day, rabbits in a day. But remember, he wants\nto optimize this. He wants to think about how he\ncan increase his productivity in terms of the\nnumber of rabbits. And he knows-- we'll\njust assume that he knows how to build rabbit traps. So now we're going to do\na production possibilities frontier, not between\nrabbits and berries, but between rabbits and building\nrabbit traps, so rabbit traps. So maybe he's able\nto get twigs together and he builds something. Puts the twigs together\nin a little thing. It's a little box that--\nmaybe he puts a little, I don't know some type of\ncarrot down over there. And then if the rabbit comes\nthen takes the carrot then the box falls on the rabbit\nor something like that. We don't have to go into the\nparticulars of the actual trap. But he can also spends his\ntime building rabbit traps. So let's say, 1 rabbit\ntrap, 2 rabbit traps, and 3 rabbit traps. And let's say-- we're going to\nhold all other things equal, ceteris parabus. So we're not worrying\nabout other things. And as we'll see, in most\nintroductory economics class, whenever you do a production\npossibilities frontier you're only doing it\nwith two dimensions. And so that's why you\nhave a regular curve. You could have one with three\ndimensions, where you're doing the trade off\nbetween three things. But then you would have to\nhave a three dimensional graph, and essentially the production\npossibilities frontier would be a surface. But let's just focus\non this right now. Maybe I'll do a surface in\nthe future, just for fun. So these are the rabbit traps. And let's say the production\npossibilities frontier between rabbit traps and rabbits\nlook something like this. He could spend all his\ntime making rabbit traps, but in that case he\nwon't get any rabbits and he'll probably starve. And that wouldn't\nbe a good scenario. Or he could spend all of\nthis time hunting for rabbits and he would catch, on\naverage, 5 rabbits per day. But that would leave him no\ntime to make rabbit traps. So this is our\ncurrent production possibilities-- let\nme just draw it. This is our current production\npossibilities frontier. So I'll call this p, production\npossibilities frontier. And I'll put a little\n0 subscript there. That's our starting point. So he can he can sit\nanywhere over here, and he would have achieved\nproductive efficiency anywhere on this curve. But as we saw, if he just spent\nall of his time doing this over here, he'll never\nget any rabbit traps. And so he won't\nbe able to change the productive\npossibility frontier. But what happens if\ninstead he decides that he does want to\nbuild some rabbit traps? So he decreases the number\nof rabbits a day to 4 and that allows him to\nmake 1 rabbit trap per day. So he wants to hang\nout in this scenario. So every day that\ngoes by, on average, he's going to make 4 rabbits. And he's going to\nbuild a rabbit trap. So what's going to happen? So as we go into, maybe\ninto the next period, he would now have a rabbit\ntrap after just one day that he can use to\nhelp catch rabbits. So that will actually change\nthe production possibilities frontier. So if he makes\nthis investment, it will actually allow him,\nin a given amount of time, to actually catch more rabbits. So if he does that, the\nproduction possibilities frontier-- having a rabbit\ntrap won't make him that much, won't allow him to make\nmore rabbit traps in a day. So the most rabbit traps\nhe can make in a day is still going to be 3. But maybe now he can\ncatch 6 rabbits a day. So now it might look\nsomething like that. So now he could either\nstop making rabbit traps, and catch 6 a day just\nwith that 1 rabbit trap he has, or he could\ncontinue that. And now actually he can\ncatch 5 rabbits a day and still make 1\nrabbit trap a day. And maybe he decides to do that. But it could be anywhere along\nthis production possibilities frontier. Or he could say, hey, I'm happy\neating the 4 rabbits a day. I'm going to make 2 rabbit\ntraps now every day. And now after another period\nhe gets even more productive. And so then the production--\nso let me call this one, this is after one day. Production possibilities\nfrontier after one day, and then after two\ndays, let's say he did this scenario\nright over here. Now he's produce 2 rabbit traps. And obviously, maybe I'm\nexaggerating how quickly his productivity would grow. But maybe now the new production\npossibilities frontier looks something like this. He now has 2 rabbit traps. Or he has 2 more rabbit\ntraps, he already had 1. So now he has 3 rabbit\ntraps after two days. And so now if he wanted to\ndevote themselves purely to rabbit trapping he\ncan get 8 rabbits a day. Or he could do some\ncombination in between. And actually this curve,\nit shouldn't go up at all. I don't want to give\nyou the impression that it went up and then down. It just goes kind of\nstraight and does something like that right over here. So this right over\nhere, I'll call that the production\npossibilities frontier 2. So what this hunter-gatherer\nis doing in this scenario right here is, he is\nmaking an investment. He is accumulating capital. This right over here,\nthis is capital. He is choosing, instead of to\nconsume all of his resources-- so there's two things he can do. He can either spend all of\nhis time in pure consumption, getting as many rabbits\nas possible a day and then eating them\nall, pure consumption. Or he could reduce\nhis consumption and then allocate\nsome of his resources towards and investment. So this right over here,\nthis is an investment. It makes him more productive. This right over\nhere is consumption. There's some base\nlevel of consumption he needs to survive. But if he invests,\nthen it increases his overall productive capacity. So if you viewed\nhim as an economy by himself, by investing\ninstead of consuming all of his resources,\nby investing some of his resources--\nand in this case, his resources are his\ntime and his expertise-- by investing some of them\nhe's able to increase his productivity. And if you viewed\nhim as an economy, he's experiencing\neconomic growth. And so there's multiple\ntypes of investments. And we'll talk about\nthese in multiple videos. In this case, he is doing\ncapital accumulation. He is building tools that\nwill make him more productive. Another type of\ninvestment is essentially technological change,\ntechnological improvement, which would actually make\nhis tools even better. So we could maybe draw another\nproduction possibilities frontier between\nmaking rabbit traps and then doing R&D on inventing\nnew types of rabbit traps. And so he could decide\nwhich of those two things he wants to decide between. But what I wanted you to\njust appreciate in this video is that the production\npossibilities frontier can change. You can become more\nproductive if you do have investment in R&D\nor capital accumulation. And in this case, that just\nhappened to be rabbit traps.",
+  "segment_count": 179
+}

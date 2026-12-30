@@ -1,0 +1,33 @@
+---
+// B1: a premium section inside a lesson. The slot is NEVER rendered: the body stays in the MDX source only and is extracted to
+// backend/premium/<lang>/<id>.md by `npm run premium:extract`, to be served to entitled members by the backend (needs fc_plans, see docs/ai/B1_PREMIUM_BACKEND.md).
+import { t, locOf } from '../../lib/i18n';
+import Icon from '../Icon.astro';
+interface Props { id: string }
+const { id } = Astro.props;
+const lang = locOf(Astro.url, Astro.currentLocale) === 'en' ? 'en' : 'fa';
+const key = Astro.url.pathname.split('/').filter(Boolean).slice(1).join('_'); // same key as scripts/extract-premium.mjs
+---
+<aside class="fc-premium not-content" data-premium-id={id} data-key={key} data-lang={lang} dir={lang === 'fa' ? 'rtl' : 'ltr'}>
+	<h4><Icon name="lock" size={16} /> {t(lang, 'premiumBlockTitle')}</h4>
+	<p>{t(lang, 'premiumBlockText')}</p>
+	<small>{t(lang, 'premiumSoon')}</small>
+	<a class="fc-btn amber" href={`/${lang}/plans/`}>{t(lang, 'premiumSee')}</a>
+</aside>
+<script>
+	import { cachedPlan, premiumText, syncPlan } from '../../lib/plan';
+	import { getAuth } from '../../lib/auth';
+	import { API } from '../../lib/fc';
+	// B1: premium members get the section body from the server (never from the HTML). Text only: paragraphs, no markup.
+	async function fill() {
+		if (!API || !getAuth()) return;
+		if (cachedPlan() !== 'premium' && (await syncPlan()) !== 'premium') return;
+		for (const box of document.querySelectorAll<HTMLElement>('.fc-premium[data-premium-id]')) {
+			if (box.dataset.filled) continue;
+			const text = await premiumText(box.dataset.lang!, box.dataset.key!, box.dataset.premiumId!); if (!text) continue;
+			box.dataset.filled = '1'; box.replaceChildren(...text.split(/\n{2,}/).map((p) => { const n = document.createElement('p'); n.textContent = p.trim(); return n; }));
+			box.classList.add('open');
+		}
+	}
+	void fill(); window.addEventListener('fc:plan', fill); window.addEventListener('fc:auth', fill);
+</script>

@@ -1,0 +1,46 @@
+{
+ "order": 60,
+ "title": {
+  "fa": "بیمه و مدیریت ریسک (ریسک‌های بزرگ)",
+  "en": "Insurance and risk (big risks)"
+ },
+ "icon": "heart-handshake",
+ "desc": {
+  "fa": "نقشه‌ی ریسک‌های بزرگ، واژه‌های بیمه (فرانشیز، سقف تعهد، استثنا) و خواندن درست بیمه‌نامه.",
+  "en": "Map big risks, learn insurance terms (deductible, limit, exclusions) and read a policy properly."
+ },
+ "minutes": 30,
+ "level": "beginner",
+ "hasExercise": true,
+ "tags": {
+  "fa": [
+   "بیمه",
+   "ریسک بزرگ",
+   "فرانشیز"
+  ],
+  "en": [
+   "Insurance",
+   "Big risks",
+   "Deductible"
+  ]
+ },
+ "engineLink": "insurance",
+ "concepts": [
+  "risk-transfer",
+  "deductible",
+  "coverage-limit",
+  "exclusions"
+ ],
+ "cta": {
+  "fa": "ریسک‌های بزرگ را روی برگه‌ی تمرین نقشه کن",
+  "en": "Map your big risks on the worksheet"
+ },
+ "cover": {
+  "alt": {
+   "fa": "سپر بزرگ در برابر طوفان ریسک‌های سنگین",
+   "en": "A large shield against a storm of heavy risks"
+  },
+  "desc": "یک سپر بزرگ سرمه‌ای جلوی یک خانواده‌ی ساده‌ی کارتونی بدون چهره؛ ابرهای طوفانی و صاعقه‌ی کوچک پشت سپر ولی خانواده در امان. پهن و کشیده.",
+  "prompt": "wide flat vector illustration, large navy shield protecting a simple faceless family from storm clouds and small lightning, navy teal amber palette, no text, 16:7 banner"
+ }
+}

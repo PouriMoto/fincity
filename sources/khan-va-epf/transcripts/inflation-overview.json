@@ -1,0 +1,866 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/core-finance/inflation-tutorial/inflation-basics-tutorial/v/inflation-overview",
+  "slug": "inflation-overview",
+  "title": "Inflation overview",
+  "description": "Gain a better understanding of what inflation is, including the definition of inflation.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "Voiceover: Let's say I am an economist,"
+    },
+    {
+      "timestamp": "0:02",
+      "text": "and I am curious about\nwhether, in general,"
+    },
+    {
+      "timestamp": "0:05",
+      "text": "things are getting more expensive or not,"
+    },
+    {
+      "timestamp": "0:07",
+      "text": "and if they are getting expensive,"
+    },
+    {
+      "timestamp": "0:09",
+      "text": "by how much?"
+    },
+    {
+      "timestamp": "0:10",
+      "text": "The way I'd approach that is,"
+    },
+    {
+      "timestamp": "0:12",
+      "text": "I'd think of, what are just\na bunch of goods and services"
+    },
+    {
+      "timestamp": "0:15",
+      "text": "that the average person would buy?"
+    },
+    {
+      "timestamp": "0:16",
+      "text": "I would think up some type"
+    },
+    {
+      "timestamp": "0:20",
+      "text": "of basket of goods and services,"
+    },
+    {
+      "timestamp": "0:26",
+      "text": "and I would try to weight that basket,"
+    },
+    {
+      "timestamp": "0:27",
+      "text": "based on how people\nactually spend their money,"
+    },
+    {
+      "timestamp": "0:30",
+      "text": "so I would say, \"Okay,\n40% of people's money"
+    },
+    {
+      "timestamp": "0:32",
+      "text": "\"on average are spent on housing;"
+    },
+    {
+      "timestamp": "0:34",
+      "text": "\"maybe another 10% is\nspent on transportation;"
+    },
+    {
+      "timestamp": "0:37",
+      "text": "\"maybe another 10% is spent on food,\""
+    },
+    {
+      "timestamp": "0:40",
+      "text": "and I would go out into the market,"
+    },
+    {
+      "timestamp": "0:41",
+      "text": "and I would try to take an average"
+    },
+    {
+      "timestamp": "0:43",
+      "text": "of what these things cost,"
+    },
+    {
+      "timestamp": "0:45",
+      "text": "and I would sample a bunch of products,"
+    },
+    {
+      "timestamp": "0:46",
+      "text": "a bunch of services,"
+    },
+    {
+      "timestamp": "0:47",
+      "text": "so I could get a decent average of that."
+    },
+    {
+      "timestamp": "0:49",
+      "text": "This is not a simple thing to do,"
+    },
+    {
+      "timestamp": "0:53",
+      "text": "but I am an economist,"
+    },
+    {
+      "timestamp": "0:54",
+      "text": "and I am serious about\ntrying to calculate it."
+    },
+    {
+      "timestamp": "0:56",
+      "text": "Let's say that when I\ntake that weighted average"
+    },
+    {
+      "timestamp": "0:58",
+      "text": "of all of the stuff, I\njust come up with a number."
+    },
+    {
+      "timestamp": "1:01",
+      "text": "I'm not giving you the details"
+    },
+    {
+      "timestamp": "1:02",
+      "text": "of how it's actually calculated,"
+    },
+    {
+      "timestamp": "1:04",
+      "text": "but to give you the idea"
+    },
+    {
+      "timestamp": "1:06",
+      "text": "of what they are doing."
+    },
+    {
+      "timestamp": "1:07",
+      "text": "I get a number."
+    },
+    {
+      "timestamp": "1:09",
+      "text": "To rent, to buy or lease\nyour average automobile;"
+    },
+    {
+      "timestamp": "1:14",
+      "text": "to lease your average apartment;"
+    },
+    {
+      "timestamp": "1:15",
+      "text": "to buy your average servings of food"
+    },
+    {
+      "timestamp": "1:18",
+      "text": "for a given family; all the rest;"
+    },
+    {
+      "timestamp": "1:20",
+      "text": "let's say I come up with, that costs,"
+    },
+    {
+      "timestamp": "1:23",
+      "text": "and I'm making up a number here,"
+    },
+    {
+      "timestamp": "1:25",
+      "text": "let's say that it costs $20,000."
+    },
+    {
+      "timestamp": "1:27",
+      "text": "My basket of goods and services."
+    },
+    {
+      "timestamp": "1:30",
+      "text": "Just based on the way\nthat I've weighted it."
+    },
+    {
+      "timestamp": "1:32",
+      "text": "This is all happening in year 1."
+    },
+    {
+      "timestamp": "1:35",
+      "text": "This is in year 1."
+    },
+    {
+      "timestamp": "1:39",
+      "text": "I'm curious whether between year 1"
+    },
+    {
+      "timestamp": "1:42",
+      "text": "and, let's say, year 5,"
+    },
+    {
+      "timestamp": "1:45",
+      "text": "and year 5,"
+    },
+    {
+      "timestamp": "1:47",
+      "text": "whether things got more expensive."
+    },
+    {
+      "timestamp": "1:49",
+      "text": "I'll take that same basket\nof goods and services,"
+    },
+    {
+      "timestamp": "1:52",
+      "text": "so, basket of goods and services,"
+    },
+    {
+      "timestamp": "1:58",
+      "text": "and I'll try to figure out"
+    },
+    {
+      "timestamp": "2:00",
+      "text": "what is their weighted\naverage cost in year 5?"
+    },
+    {
+      "timestamp": "2:02",
+      "text": "This is a lot harder than\nit might sound right now,"
+    },
+    {
+      "timestamp": "2:05",
+      "text": "because the baskets of\ngoods and services change."
+    },
+    {
+      "timestamp": "2:08",
+      "text": "If computers get faster,"
+    },
+    {
+      "timestamp": "2:09",
+      "text": "do you use the same computer,"
+    },
+    {
+      "timestamp": "2:11",
+      "text": "or do you think about what\nthe average computer is,"
+    },
+    {
+      "timestamp": "2:13",
+      "text": "which would now be a better computer?"
+    },
+    {
+      "timestamp": "2:15",
+      "text": "If most people's TVs got bigger,"
+    },
+    {
+      "timestamp": "2:17",
+      "text": "do you use the same TV\nin year 1 and year 5"
+    },
+    {
+      "timestamp": "2:20",
+      "text": "or do you adjust for what\nis now the average TV,"
+    },
+    {
+      "timestamp": "2:22",
+      "text": "which is now bigger?"
+    },
+    {
+      "timestamp": "2:23",
+      "text": "If houses have gotten bigger on average,"
+    },
+    {
+      "timestamp": "2:25",
+      "text": "do you use the same house,"
+    },
+    {
+      "timestamp": "2:26",
+      "text": "or would you use the average house?"
+    },
+    {
+      "timestamp": "2:28",
+      "text": "There's a whole bunch of areas here"
+    },
+    {
+      "timestamp": "2:29",
+      "text": "that you can really tweak,"
+    },
+    {
+      "timestamp": "2:31",
+      "text": "and these are actually\nhuge subjects of debate,"
+    },
+    {
+      "timestamp": "2:33",
+      "text": "on what is the actual increase in cost."
+    },
+    {
+      "timestamp": "2:36",
+      "text": "Let's say that you're able to do this"
+    },
+    {
+      "timestamp": "2:37",
+      "text": "in what you think is a\npretty reasonable way,"
+    },
+    {
+      "timestamp": "2:40",
+      "text": "and you find that the\nsame basket of goods,"
+    },
+    {
+      "timestamp": "2:43",
+      "text": "adjusted for things like\ntechnology and all of the rest,"
+    },
+    {
+      "timestamp": "2:45",
+      "text": "now costs $22,000."
+    },
+    {
+      "timestamp": "2:50",
+      "text": "Your takeaway from here"
+    },
+    {
+      "timestamp": "2:52",
+      "text": "is that the same things that cost $20,000,"
+    },
+    {
+      "timestamp": "2:54",
+      "text": "the things that gave you"
+    },
+    {
+      "timestamp": "2:56",
+      "text": "the same standard of living in year 1,"
+    },
+    {
+      "timestamp": "2:57",
+      "text": "to get that same standard\nof living in year 5,"
+    },
+    {
+      "timestamp": "3:00",
+      "text": "you now need to spend 10% more."
+    },
+    {
+      "timestamp": "3:03",
+      "text": "It's gotten $2,000 more\nexpensive off of $20,000,"
+    },
+    {
+      "timestamp": "3:07",
+      "text": "so it's gotten 10% more expensive."
+    },
+    {
+      "timestamp": "3:10",
+      "text": "You, as the economist,"
+    },
+    {
+      "timestamp": "3:11",
+      "text": "what you would say is, as\nthe way you've defined it,"
+    },
+    {
+      "timestamp": "3:14",
+      "text": "your consumer price index,"
+    },
+    {
+      "timestamp": "3:16",
+      "text": "and this is abbreviated with CPI,"
+    },
+    {
+      "timestamp": "3:18",
+      "text": "consumer price index,"
+    },
+    {
+      "timestamp": "3:20",
+      "text": "your consumer price index is up by 10%."
+    },
+    {
+      "timestamp": "3:26",
+      "text": "Or another way, based on\nthe way you measured it,"
+    },
+    {
+      "timestamp": "3:28",
+      "text": "and it changes from country to country,"
+    },
+    {
+      "timestamp": "3:30",
+      "text": "and even within countries,"
+    },
+    {
+      "timestamp": "3:31",
+      "text": "they change the way that they\ndo these basket of goods,"
+    },
+    {
+      "timestamp": "3:35",
+      "text": "but by the way you've measured it,"
+    },
+    {
+      "timestamp": "3:36",
+      "text": "you would say that price inflation,"
+    },
+    {
+      "timestamp": "3:42",
+      "text": "or, you would say that"
+    },
+    {
+      "timestamp": "3:43",
+      "text": "the price inflation has been 10%"
+    },
+    {
+      "timestamp": "3:47",
+      "text": "between year 1 and year 5,"
+    },
+    {
+      "timestamp": "3:50",
+      "text": "or in general everything\ngot 10% more expensive,"
+    },
+    {
+      "timestamp": "3:53",
+      "text": "or you would need 10% more money"
+    },
+    {
+      "timestamp": "3:55",
+      "text": "to have the same standard of living."
+    },
+    {
+      "timestamp": "3:58",
+      "text": "In general, when people are just referring"
+    },
+    {
+      "timestamp": "4:00",
+      "text": "to inflation, so if you just see"
+    },
+    {
+      "timestamp": "4:03",
+      "text": "the word \"inflation\" being referred to,"
+    },
+    {
+      "timestamp": "4:05",
+      "text": "especially in modern times,"
+    },
+    {
+      "timestamp": "4:07",
+      "text": "they are referring to price inflation."
+    },
+    {
+      "timestamp": "4:09",
+      "text": "This general increase in the\nprice of goods and services,"
+    },
+    {
+      "timestamp": "4:12",
+      "text": "measured by some type of basket of goods."
+    },
+    {
+      "timestamp": "4:15",
+      "text": "There is another type of inflation,"
+    },
+    {
+      "timestamp": "4:17",
+      "text": "and that is monetary inflation."
+    },
+    {
+      "timestamp": "4:20",
+      "text": "Monetary inflation; and they are related."
+    },
+    {
+      "timestamp": "4:22",
+      "text": "Monetary inflation is inflation due purely"
+    },
+    {
+      "timestamp": "4:26",
+      "text": "to an increase of the money supply."
+    },
+    {
+      "timestamp": "4:29",
+      "text": "This is increase in money supply."
+    },
+    {
+      "timestamp": "4:34",
+      "text": "In general, if this\nincrease in the money supply"
+    },
+    {
+      "timestamp": "4:39",
+      "text": "does outstrip the productive\ncapacity of the country,"
+    },
+    {
+      "timestamp": "4:42",
+      "text": "it could very well lead\nto price inflation,"
+    },
+    {
+      "timestamp": "4:46",
+      "text": "but in general what people measure,"
+    },
+    {
+      "timestamp": "4:48",
+      "text": "when they talk about inflation,"
+    },
+    {
+      "timestamp": "4:49",
+      "text": "from one year to the next,"
+    },
+    {
+      "timestamp": "4:50",
+      "text": "they're talking about\nthis basket of goods."
+    },
+    {
+      "timestamp": "4:52",
+      "text": "They're talking about price inflation."
+    },
+    {
+      "timestamp": "4:54",
+      "text": "The other thing that you'll sometimes see,"
+    },
+    {
+      "timestamp": "4:56",
+      "text": "maybe in year 5, someone says,"
+    },
+    {
+      "timestamp": "5:00",
+      "text": "\"Hey; I could sell you this house,\""
+    },
+    {
+      "timestamp": "5:02",
+      "text": "so this is in year 5,"
+    },
+    {
+      "timestamp": "5:05",
+      "text": "\"I could sell you a house,"
+    },
+    {
+      "timestamp": "5:06",
+      "text": "\"and this house in year 5 is $660,000.\""
+    },
+    {
+      "timestamp": "5:14",
+      "text": "Is $660,000."
+    },
+    {
+      "timestamp": "5:16",
+      "text": "Someone might ask, what\nwould be that price"
+    },
+    {
+      "timestamp": "5:19",
+      "text": "if we adjusted it for\ninflation in year 1 dollars?"
+    },
+    {
+      "timestamp": "5:24",
+      "text": "What they're saying is,"
+    },
+    {
+      "timestamp": "5:25",
+      "text": "if you adjust for how much\nvalue your money has lost,"
+    },
+    {
+      "timestamp": "5:30",
+      "text": "because if things are\ngetting more expensive,"
+    },
+    {
+      "timestamp": "5:32",
+      "text": "that means each dollar\nis being worth less."
+    },
+    {
+      "timestamp": "5:34",
+      "text": "You can buy less with each dollar."
+    },
+    {
+      "timestamp": "5:37",
+      "text": "When people say, \"How much is that,"
+    },
+    {
+      "timestamp": "5:38",
+      "text": "\"adjusted for inflation in year 1 money?\""
+    },
+    {
+      "timestamp": "5:42",
+      "text": "you're essentially saying,"
+    },
+    {
+      "timestamp": "5:43",
+      "text": "\"What amount of money would that house"
+    },
+    {
+      "timestamp": "5:45",
+      "text": "\"have had to cost in year 1,"
+    },
+    {
+      "timestamp": "5:47",
+      "text": "\"that when you adjust it for inflation,"
+    },
+    {
+      "timestamp": "5:49",
+      "text": "\"when you increase it by 10%,\""
+    },
+    {
+      "timestamp": "5:51",
+      "text": "so that's the same\nthing; increasing by 10%"
+    },
+    {
+      "timestamp": "5:53",
+      "text": "is the same thing as multiplying by 110%,"
+    },
+    {
+      "timestamp": "5:57",
+      "text": "or multiplying by 1.1,"
+    },
+    {
+      "timestamp": "6:00",
+      "text": "so, \"what amount of money would that house"
+    },
+    {
+      "timestamp": "6:02",
+      "text": "\"had to have cost in year 1,"
+    },
+    {
+      "timestamp": "6:04",
+      "text": "\"that if I multiply it by 1.1,"
+    },
+    {
+      "timestamp": "6:06",
+      "text": "\"I get $660,000?\""
+    },
+    {
+      "timestamp": "6:09",
+      "text": "We could do a little\nbit of quick math here,"
+    },
+    {
+      "timestamp": "6:10",
+      "text": "to figure that out."
+    },
+    {
+      "timestamp": "6:12",
+      "text": "If we say, let's say that, I don't know,"
+    },
+    {
+      "timestamp": "6:14",
+      "text": "let's call it P."
+    },
+    {
+      "timestamp": "6:16",
+      "text": "P is the price of the house in year 1."
+    },
+    {
+      "timestamp": "6:18",
+      "text": "I'll call it P1."
+    },
+    {
+      "timestamp": "6:19",
+      "text": "That x 1.1 ..."
+    },
+    {
+      "timestamp": "6:22",
+      "text": "x 1.1"
+    },
+    {
+      "timestamp": "6:24",
+      "text": "is going to be equal to $660,000,"
+    },
+    {
+      "timestamp": "6:28",
+      "text": "when you factor in the 10%\ninflation over these years."
+    },
+    {
+      "timestamp": "6:32",
+      "text": "This is simple algebra right here."
+    },
+    {
+      "timestamp": "6:33",
+      "text": "You can divide both sides by 1.1."
+    },
+    {
+      "timestamp": "6:36",
+      "text": "Divide both sides by 1.1,"
+    },
+    {
+      "timestamp": "6:40",
+      "text": "and we get, these cancel out,"
+    },
+    {
+      "timestamp": "6:44",
+      "text": "you get the price of that house in year 1;"
+    },
+    {
+      "timestamp": "6:48",
+      "text": "$66 divided by 11 would be 6."
+    },
+    {
+      "timestamp": "6:51",
+      "text": "You could work it out with a calculator,"
+    },
+    {
+      "timestamp": "6:52",
+      "text": "if you don't feel comfortable"
+    },
+    {
+      "timestamp": "6:54",
+      "text": "with what I'm about to do,"
+    },
+    {
+      "timestamp": "6:55",
+      "text": "but this would give you $600,000,"
+    },
+    {
+      "timestamp": "6:59",
+      "text": "if you work this math right out here,"
+    },
+    {
+      "timestamp": "7:01",
+      "text": "and you could figure out the decimals."
+    },
+    {
+      "timestamp": "7:03",
+      "text": "What we could do ..."
+    },
+    {
+      "timestamp": "7:04",
+      "text": "I think you get the general idea here."
+    },
+    {
+      "timestamp": "7:06",
+      "text": "You can use your calculator."
+    },
+    {
+      "timestamp": "7:07",
+      "text": "I did this one in my head,"
+    },
+    {
+      "timestamp": "7:09",
+      "text": "but the general idea is,"
+    },
+    {
+      "timestamp": "7:10",
+      "text": "a house in year 1 that is $600,000,"
+    },
+    {
+      "timestamp": "7:15",
+      "text": "$600,000,"
+    },
+    {
+      "timestamp": "7:16",
+      "text": "if you factor in the\ndevaluing of the currency,"
+    },
+    {
+      "timestamp": "7:19",
+      "text": "or how much more expensive everything got,"
+    },
+    {
+      "timestamp": "7:22",
+      "text": "in year 5 would cost $660,000."
+    },
+    {
+      "timestamp": "7:25",
+      "text": "You might hear someone say,"
+    },
+    {
+      "timestamp": "7:27",
+      "text": "when they're talking about inflation,"
+    },
+    {
+      "timestamp": "7:28",
+      "text": "or they're talking about price increases,"
+    },
+    {
+      "timestamp": "7:30",
+      "text": "\"This house in year 5 is $660,000,"
+    },
+    {
+      "timestamp": "7:33",
+      "text": "\"which is equal to\n$600,000 in year 1 money.\""
+    },
+    {
+      "timestamp": "7:46",
+      "text": "As an example of that,\nI live in a neighborhood"
+    },
+    {
+      "timestamp": "7:48",
+      "text": "where the houses have\ngotten all of a sudden,"
+    },
+    {
+      "timestamp": "7:51",
+      "text": "because I live in the\nheart of Silicon Valley,"
+    },
+    {
+      "timestamp": "7:54",
+      "text": "it's not a fancy neighborhood by\nany stretch of the imagination,"
+    },
+    {
+      "timestamp": "7:57",
+      "text": "but the houses now are quite expensive,"
+    },
+    {
+      "timestamp": "7:59",
+      "text": "and we have neighbors\nwho moved in in the '50s,"
+    },
+    {
+      "timestamp": "8:01",
+      "text": "and they say, \"My God; I bought our house"
+    },
+    {
+      "timestamp": "8:02",
+      "text": "\"for $10,000, and now people"
+    },
+    {
+      "timestamp": "8:04",
+      "text": "\"are selling these\nhouses for so much more.\""
+    },
+    {
+      "timestamp": "8:06",
+      "text": "The reality is, is that it is true;"
+    },
+    {
+      "timestamp": "8:08",
+      "text": "the house has appreciated,"
+    },
+    {
+      "timestamp": "8:10",
+      "text": "but $10,000 in 1950 was\nactually a lot, a lot, of money."
+    },
+    {
+      "timestamp": "8:15",
+      "text": "Doctors and engineers did\nnot make that much more"
+    },
+    {
+      "timestamp": "8:18",
+      "text": "than that much per year."
+    },
+    {
+      "timestamp": "8:20",
+      "text": "I don't know the exact amount."
+    },
+    {
+      "timestamp": "8:21",
+      "text": "The reality is that you\nactually have to adjust money"
+    },
+    {
+      "timestamp": "8:24",
+      "text": "for the year that you're talking about,"
+    },
+    {
+      "timestamp": "8:26",
+      "text": "and you have to adjust it for inflation."
+    },
+    {
+      "timestamp": "8:28",
+      "text": "If you believe this 10% inflation number,"
+    },
+    {
+      "timestamp": "8:31",
+      "text": "hopefully people's incomes also\nincreased by the same amount,"
+    },
+    {
+      "timestamp": "8:35",
+      "text": "so the same person with the\nsame skills and the same job,"
+    },
+    {
+      "timestamp": "8:38",
+      "text": "who could afford the house\nfor $600,000 in year 1"
+    },
+    {
+      "timestamp": "8:42",
+      "text": "could now pay $660,000 for it,"
+    },
+    {
+      "timestamp": "8:45",
+      "text": "and it won't take an unusually large chunk"
+    },
+    {
+      "timestamp": "8:48",
+      "text": "of their expenditure."
+    },
+    {
+      "timestamp": "8:49",
+      "text": "It would take the same\nchunk that it did in year 1."
+    },
+    {
+      "timestamp": "8:52",
+      "text": "Hopefully that clarifies\nthings a little bit,"
+    },
+    {
+      "timestamp": "8:54",
+      "text": "and I'll, in the future, do more videos,"
+    },
+    {
+      "timestamp": "8:57",
+      "text": "going into the details of inflation."
+    }
+  ],
+  "full_text": "Voiceover: Let's say I am an economist, and I am curious about\nwhether, in general, things are getting more expensive or not, and if they are getting expensive, by how much? The way I'd approach that is, I'd think of, what are just\na bunch of goods and services that the average person would buy? I would think up some type of basket of goods and services, and I would try to weight that basket, based on how people\nactually spend their money, so I would say, \"Okay,\n40% of people's money \"on average are spent on housing; \"maybe another 10% is\nspent on transportation; \"maybe another 10% is spent on food,\" and I would go out into the market, and I would try to take an average of what these things cost, and I would sample a bunch of products, a bunch of services, so I could get a decent average of that. This is not a simple thing to do, but I am an economist, and I am serious about\ntrying to calculate it. Let's say that when I\ntake that weighted average of all of the stuff, I\njust come up with a number. I'm not giving you the details of how it's actually calculated, but to give you the idea of what they are doing. I get a number. To rent, to buy or lease\nyour average automobile; to lease your average apartment; to buy your average servings of food for a given family; all the rest; let's say I come up with, that costs, and I'm making up a number here, let's say that it costs $20,000. My basket of goods and services. Just based on the way\nthat I've weighted it. This is all happening in year 1. This is in year 1. I'm curious whether between year 1 and, let's say, year 5, and year 5, whether things got more expensive. I'll take that same basket\nof goods and services, so, basket of goods and services, and I'll try to figure out what is their weighted\naverage cost in year 5? This is a lot harder than\nit might sound right now, because the baskets of\ngoods and services change. If computers get faster, do you use the same computer, or do you think about what\nthe average computer is, which would now be a better computer? If most people's TVs got bigger, do you use the same TV\nin year 1 and year 5 or do you adjust for what\nis now the average TV, which is now bigger? If houses have gotten bigger on average, do you use the same house, or would you use the average house? There's a whole bunch of areas here that you can really tweak, and these are actually\nhuge subjects of debate, on what is the actual increase in cost. Let's say that you're able to do this in what you think is a\npretty reasonable way, and you find that the\nsame basket of goods, adjusted for things like\ntechnology and all of the rest, now costs $22,000. Your takeaway from here is that the same things that cost $20,000, the things that gave you the same standard of living in year 1, to get that same standard\nof living in year 5, you now need to spend 10% more. It's gotten $2,000 more\nexpensive off of $20,000, so it's gotten 10% more expensive. You, as the economist, what you would say is, as\nthe way you've defined it, your consumer price index, and this is abbreviated with CPI, consumer price index, your consumer price index is up by 10%. Or another way, based on\nthe way you measured it, and it changes from country to country, and even within countries, they change the way that they\ndo these basket of goods, but by the way you've measured it, you would say that price inflation, or, you would say that the price inflation has been 10% between year 1 and year 5, or in general everything\ngot 10% more expensive, or you would need 10% more money to have the same standard of living. In general, when people are just referring to inflation, so if you just see the word \"inflation\" being referred to, especially in modern times, they are referring to price inflation. This general increase in the\nprice of goods and services, measured by some type of basket of goods. There is another type of inflation, and that is monetary inflation. Monetary inflation; and they are related. Monetary inflation is inflation due purely to an increase of the money supply. This is increase in money supply. In general, if this\nincrease in the money supply does outstrip the productive\ncapacity of the country, it could very well lead\nto price inflation, but in general what people measure, when they talk about inflation, from one year to the next, they're talking about\nthis basket of goods. They're talking about price inflation. The other thing that you'll sometimes see, maybe in year 5, someone says, \"Hey; I could sell you this house,\" so this is in year 5, \"I could sell you a house, \"and this house in year 5 is $660,000.\" Is $660,000. Someone might ask, what\nwould be that price if we adjusted it for\ninflation in year 1 dollars? What they're saying is, if you adjust for how much\nvalue your money has lost, because if things are\ngetting more expensive, that means each dollar\nis being worth less. You can buy less with each dollar. When people say, \"How much is that, \"adjusted for inflation in year 1 money?\" you're essentially saying, \"What amount of money would that house \"have had to cost in year 1, \"that when you adjust it for inflation, \"when you increase it by 10%,\" so that's the same\nthing; increasing by 10% is the same thing as multiplying by 110%, or multiplying by 1.1, so, \"what amount of money would that house \"had to have cost in year 1, \"that if I multiply it by 1.1, \"I get $660,000?\" We could do a little\nbit of quick math here, to figure that out. If we say, let's say that, I don't know, let's call it P. P is the price of the house in year 1. I'll call it P1. That x 1.1 ... x 1.1 is going to be equal to $660,000, when you factor in the 10%\ninflation over these years. This is simple algebra right here. You can divide both sides by 1.1. Divide both sides by 1.1, and we get, these cancel out, you get the price of that house in year 1; $66 divided by 11 would be 6. You could work it out with a calculator, if you don't feel comfortable with what I'm about to do, but this would give you $600,000, if you work this math right out here, and you could figure out the decimals. What we could do ... I think you get the general idea here. You can use your calculator. I did this one in my head, but the general idea is, a house in year 1 that is $600,000, $600,000, if you factor in the\ndevaluing of the currency, or how much more expensive everything got, in year 5 would cost $660,000. You might hear someone say, when they're talking about inflation, or they're talking about price increases, \"This house in year 5 is $660,000, \"which is equal to\n$600,000 in year 1 money.\" As an example of that,\nI live in a neighborhood where the houses have\ngotten all of a sudden, because I live in the\nheart of Silicon Valley, it's not a fancy neighborhood by\nany stretch of the imagination, but the houses now are quite expensive, and we have neighbors\nwho moved in in the '50s, and they say, \"My God; I bought our house \"for $10,000, and now people \"are selling these\nhouses for so much more.\" The reality is, is that it is true; the house has appreciated, but $10,000 in 1950 was\nactually a lot, a lot, of money. Doctors and engineers did\nnot make that much more than that much per year. I don't know the exact amount. The reality is that you\nactually have to adjust money for the year that you're talking about, and you have to adjust it for inflation. If you believe this 10% inflation number, hopefully people's incomes also\nincreased by the same amount, so the same person with the\nsame skills and the same job, who could afford the house\nfor $600,000 in year 1 could now pay $660,000 for it, and it won't take an unusually large chunk of their expenditure. It would take the same\nchunk that it did in year 1. Hopefully that clarifies\nthings a little bit, and I'll, in the future, do more videos, going into the details of inflation.",
+  "segment_count": 214
+}

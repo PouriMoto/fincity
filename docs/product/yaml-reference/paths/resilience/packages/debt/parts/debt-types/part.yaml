@@ -1,0 +1,24 @@
+schema_version: 1
+id: resilience.debt.debt-types
+version: 1
+order: 10
+status: active
+title:
+  fa: انواع بدهی و تعهد
+  en: Types of debt and obligations
+description:
+  fa: شناخت بدهی‌ها و تعهدات مالی.
+  en: Identify types of debt and financial obligations.
+learning_objectives:
+- id: resilience.debt.debt-types.objective.1
+  text:
+    fa: فرد بتواند شناخت بدهی‌ها و تعهدات مالی.
+    en: Learners can Identify types of debt and financial obligations.
+  status: draft_for_review
+lesson_ids:
+- debt
+activity_ids:
+- resilience.debt.worksheet
+indicator_ids:
+- debt_concepts_knowledge
+- obligations_mapped

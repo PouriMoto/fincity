@@ -1,0 +1,50 @@
+schema_version: 1
+id: resilience.resilience-system
+version: 1
+order: 70
+status: active
+title:
+  fa: یکپارچه‌سازی سیستم تاب‌آوری
+  en: Integrating a Resilience System
+description:
+  fa: ترکیب جریان نقدی، بودجه، بدهی، ذخیره و مدیریت ریسک در یک سیستم قابل نگهداری.
+  en: A structured learning package covering integrating a resilience system.
+problem_statement:
+  fa: ترکیب جریان نقدی، بودجه، بدهی، ذخیره و مدیریت ریسک در یک سیستم قابل نگهداری.
+  en: A learner needs a structured way to understand and apply integrating a resilience system.
+prerequisites: []
+learning_objectives:
+- id: resilience.resilience-system.objective.1
+  text:
+    fa: فرد بتواند مفاهیم اصلی «یکپارچه‌سازی سیستم تاب‌آوری» را در یک موقعیت آموزشی توضیح دهد و به کار گیرد.
+    en: Learners can explain and apply the core ideas of integrating a resilience system in a learning scenario.
+parts:
+- system-components
+- pressure-scenario
+- personal-plan
+- system-review
+lesson_ids:
+- resilience-system
+- resilience-pressure
+- resilience-plan
+- resilience-review
+measurement_dimensions:
+- cashflow_management
+- financial_behavior
+- financial_resilience
+indicator_ids:
+- cashflow_mapping
+- budget_plan_created
+- risk_review_completed
+- shock_scenario_decision
+- financial_habit_followthrough
+activity_ids:
+- resilience.resilience-system.worksheet
+completion:
+  required_parts: all
+  final_review: null
+  completion_does_not_imply_real_world_financial_improvement: true
+estimated_minutes: null
+content_quality:
+  evidence_review_required: true
+  expert_review_required_for_high_stakes_topics: true

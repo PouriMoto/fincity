@@ -1,0 +1,43 @@
+{
+ "order": 40,
+ "title": {
+  "fa": "صندوق اضطراری (ریسک‌های کوچک)",
+  "en": "Emergency fund (small risks)"
+ },
+ "icon": "umbrella",
+ "desc": {
+  "fa": "اندازه، جای نگهداری، ساختن و قاعده‌ی استفاده از صندوق اضطراری.",
+  "en": "Size, where to keep it, how to build it and the rule for using it."
+ },
+ "minutes": 25,
+ "tags": {
+  "fa": [
+   "صندوق اضطراری",
+   "ریسک"
+  ],
+  "en": [
+   "Emergency fund",
+   "Risk"
+  ]
+ },
+ "hasExercise": true,
+ "engineLink": "emergency-fund",
+ "concepts": [
+  "emergency-fund",
+  "small-risks",
+  "liquidity",
+  "inflation"
+ ],
+ "cta": {
+  "fa": "اندازه‌ی صندوق اضطراری‌ات را روی برگه‌ی تمرین حساب کن",
+  "en": "Size your emergency fund on the worksheet"
+ },
+ "cover": {
+  "alt": {
+   "fa": "چتر صندوق اضطراری در باران هزینه‌های ناگهانی",
+   "en": "An emergency-fund umbrella in a rain of surprise costs"
+  },
+  "desc": "یک چتر بزرگ سرمه‌ای باز، زیر آن یک قلک/گاوصندوق کوچک و خانواده‌ی ساده‌ی کارتونی بدون چهره؛ باران قطره‌های ریز (هزینه‌های ناگهانی) روی چتر می‌چکد. پهن و کشیده.",
+  "prompt": "wide flat vector illustration, large navy umbrella over a small piggy bank and a simple faceless family, raindrops as small bills falling on the umbrella, no text, 16:7 banner"
+ }
+}

@@ -1,0 +1,44 @@
+schema_version: 1
+id: investing.risk-uncertainty
+version: 1
+order: 30
+status: planned
+title:
+  fa: ریسک و عدم قطعیت
+  en: Risk and Uncertainty
+description:
+  fa: شناخت ریسک‌های متفاوت و محدودیت پیش‌بینی.
+  en: A structured learning package covering risk and uncertainty.
+problem_statement:
+  fa: شناخت ریسک‌های متفاوت و محدودیت پیش‌بینی.
+  en: A learner needs a structured way to understand and apply risk and uncertainty.
+prerequisites: []
+learning_objectives:
+- id: investing.risk-uncertainty.objective.1
+  text:
+    fa: فرد بتواند مفاهیم اصلی «ریسک و عدم قطعیت» را در یک موقعیت آموزشی توضیح دهد و به کار گیرد.
+    en: Learners can explain and apply the core ideas of risk and uncertainty in a learning scenario.
+parts:
+- risk-return
+- risk-types
+- risk-capacity
+- uncertainty
+lesson_ids:
+- return-risk
+- investment-risk-types
+- risk-capacity
+- uncertainty-scenarios
+measurement_dimensions:
+- investment_literacy
+indicator_ids:
+- risk_return_understanding
+- liquidity_understanding
+activity_ids: []
+completion:
+  required_parts: all
+  final_review: null
+  completion_does_not_imply_real_world_financial_improvement: true
+estimated_minutes: null
+content_quality:
+  evidence_review_required: true
+  expert_review_required_for_high_stakes_topics: true

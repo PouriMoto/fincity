@@ -1,0 +1,658 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/economics-personal-finance-va/x3ed8f3aede624754:producers-and-consumers-in-markets/x3ed8f3aede624754:incentives-and-marketing/v/understanding-incentives",
+  "slug": "understanding-incentives",
+  "title": "Understanding incentives",
+  "description": "Incentives are rewards or penalties that motivate economic players to act in certain ways. Consumers might respond to discounts by buying more goods, while businesses might increase production if they expect higher profits. Governments can use incentives like tax breaks to encourage investments in specific areas.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Narrator] So let's talk a\nlittle bit about incentives."
+    },
+    {
+      "timestamp": "0:03",
+      "text": "You might already know\nwhat this word means"
+    },
+    {
+      "timestamp": "0:06",
+      "text": "in everyday language."
+    },
+    {
+      "timestamp": "0:07",
+      "text": "If you give someone an incentive,"
+    },
+    {
+      "timestamp": "0:08",
+      "text": "you're giving them a\nreason to do something,"
+    },
+    {
+      "timestamp": "0:12",
+      "text": "and it could be a reward or\nit could be a punishment."
+    },
+    {
+      "timestamp": "0:15",
+      "text": "For example, if your parents said,"
+    },
+    {
+      "timestamp": "0:17",
+      "text": "if you don't clean your room,"
+    },
+    {
+      "timestamp": "0:19",
+      "text": "you are not going to go\nto that party tonight."
+    },
+    {
+      "timestamp": "0:22",
+      "text": "That is an incentive for\nyou to clean your room."
+    },
+    {
+      "timestamp": "0:25",
+      "text": "Or if your parents say, hey,\nif you get straight A's,"
+    },
+    {
+      "timestamp": "0:28",
+      "text": "then I will buy you that fancy, I dunno,"
+    },
+    {
+      "timestamp": "0:33",
+      "text": "technological gadget that you want."
+    },
+    {
+      "timestamp": "0:35",
+      "text": "That reward of that gadget\nis an incentive for you"
+    },
+    {
+      "timestamp": "0:40",
+      "text": "to get straight A's."
+    },
+    {
+      "timestamp": "0:42",
+      "text": "What we're gonna do in this video"
+    },
+    {
+      "timestamp": "0:43",
+      "text": "is think about incentives\nin terms of the economy"
+    },
+    {
+      "timestamp": "0:45",
+      "text": "and the different categories\nof folks or players"
+    },
+    {
+      "timestamp": "0:48",
+      "text": "or parties in the economy."
+    },
+    {
+      "timestamp": "0:50",
+      "text": "And oftentimes in one context\nyou might be a say consumer"
+    },
+    {
+      "timestamp": "0:54",
+      "text": "and then in another\ncontext you are a producer."
+    },
+    {
+      "timestamp": "0:56",
+      "text": "So it's not always\ndifferent groups of people,"
+    },
+    {
+      "timestamp": "0:59",
+      "text": "but let's separate them out right now."
+    },
+    {
+      "timestamp": "1:02",
+      "text": "So let's think about consumers."
+    },
+    {
+      "timestamp": "1:03",
+      "text": "So these are the people who buy things"
+    },
+    {
+      "timestamp": "1:06",
+      "text": "out in the market, oftentimes things"
+    },
+    {
+      "timestamp": "1:09",
+      "text": "that they will consume or use\nor enjoy in a certain way,"
+    },
+    {
+      "timestamp": "1:12",
+      "text": "and what tends to motivate consumers"
+    },
+    {
+      "timestamp": "1:16",
+      "text": "to buy something?"
+    },
+    {
+      "timestamp": "1:18",
+      "text": "Well, incentives could\ninclude lower price,"
+    },
+    {
+      "timestamp": "1:23",
+      "text": "lower price."
+    },
+    {
+      "timestamp": "1:25",
+      "text": "There could be some\nloyalty reward program."
+    },
+    {
+      "timestamp": "1:28",
+      "text": "I was just on a plane yesterday"
+    },
+    {
+      "timestamp": "1:30",
+      "text": "and I definitely make sure they\nknow my frequent flyer miles"
+    },
+    {
+      "timestamp": "1:34",
+      "text": "and when everything else is equal."
+    },
+    {
+      "timestamp": "1:36",
+      "text": "If I had to pick between two airlines,"
+    },
+    {
+      "timestamp": "1:38",
+      "text": "I tend to pick the airline"
+    },
+    {
+      "timestamp": "1:39",
+      "text": "that I already have more rewards on,"
+    },
+    {
+      "timestamp": "1:40",
+      "text": "more frequent flyer miles on"
+    },
+    {
+      "timestamp": "1:43",
+      "text": "because I want those to accumulate"
+    },
+    {
+      "timestamp": "1:44",
+      "text": "so that they have created\nan incentive for me to stick"
+    },
+    {
+      "timestamp": "1:48",
+      "text": "with that airlines in that example."
+    },
+    {
+      "timestamp": "1:53",
+      "text": "But they do that with hotels"
+    },
+    {
+      "timestamp": "1:54",
+      "text": "and all sorts of things,\neven stores, et cetera."
+    },
+    {
+      "timestamp": "1:57",
+      "text": "We can similarly think about producers"
+    },
+    {
+      "timestamp": "1:58",
+      "text": "and here we would think about\nhow do we think of incentives"
+    },
+    {
+      "timestamp": "2:02",
+      "text": "for them to produce one thing or another"
+    },
+    {
+      "timestamp": "2:05",
+      "text": "or not produce one thing or another."
+    },
+    {
+      "timestamp": "2:07",
+      "text": "Well, something that\ncan be a bit punitive."
+    },
+    {
+      "timestamp": "2:10",
+      "text": "Let's say they were producing\nsomething that produces"
+    },
+    {
+      "timestamp": "2:12",
+      "text": "a lot of harm somehow,\nmaybe it produces pollution"
+    },
+    {
+      "timestamp": "2:16",
+      "text": "or it's not good for people's health."
+    },
+    {
+      "timestamp": "2:18",
+      "text": "Well, maybe the government\nmight decide to tax"
+    },
+    {
+      "timestamp": "2:20",
+      "text": "or regulate it, which makes\nit a little bit more expensive"
+    },
+    {
+      "timestamp": "2:23",
+      "text": "to produce it or harder\nto generate profit."
+    },
+    {
+      "timestamp": "2:27",
+      "text": "So that would be incent"
+    },
+    {
+      "timestamp": "2:29",
+      "text": "or maybe let me write, motivate,"
+    },
+    {
+      "timestamp": "2:32",
+      "text": "motivate to not do"
+    },
+    {
+      "timestamp": "2:37",
+      "text": "or provide an incentive\nto do something else,"
+    },
+    {
+      "timestamp": "2:41",
+      "text": "to provide a cleaner product\nor one that is actually safer."
+    },
+    {
+      "timestamp": "2:44",
+      "text": "You could also have tax breaks."
+    },
+    {
+      "timestamp": "2:46",
+      "text": "If there is something that,"
+    },
+    {
+      "timestamp": "2:48",
+      "text": "let's say the government\nreally wants that producer"
+    },
+    {
+      "timestamp": "2:51",
+      "text": "to produce, they might\nsay, if you do that,"
+    },
+    {
+      "timestamp": "2:54",
+      "text": "let's say you invest in housing in an area"
+    },
+    {
+      "timestamp": "2:56",
+      "text": "people aren't investing in,"
+    },
+    {
+      "timestamp": "2:58",
+      "text": "or you produce that get higher\nmileage or that are electric"
+    },
+    {
+      "timestamp": "3:01",
+      "text": "or don't generate as much pollution,"
+    },
+    {
+      "timestamp": "3:03",
+      "text": "then maybe we'll give you some tax breaks."
+    },
+    {
+      "timestamp": "3:06",
+      "text": "Those would be incentives\nfor those producers to do"
+    },
+    {
+      "timestamp": "3:08",
+      "text": "in that case what the\ngovernment wants them to."
+    },
+    {
+      "timestamp": "3:11",
+      "text": "Now, there's other types of\nincentives, but I'll keep going."
+    },
+    {
+      "timestamp": "3:13",
+      "text": "So we could think about workers"
+    },
+    {
+      "timestamp": "3:15",
+      "text": "and workers in their everyday lives"
+    },
+    {
+      "timestamp": "3:17",
+      "text": "once they go home and they go to the mall,"
+    },
+    {
+      "timestamp": "3:20",
+      "text": "they become consumers"
+    },
+    {
+      "timestamp": "3:21",
+      "text": "and workers when they're working,"
+    },
+    {
+      "timestamp": "3:22",
+      "text": "they oftentimes will work for a producer"
+    },
+    {
+      "timestamp": "3:24",
+      "text": "or they could even be producers themselves"
+    },
+    {
+      "timestamp": "3:27",
+      "text": "if they are individually employed."
+    },
+    {
+      "timestamp": "3:30",
+      "text": "But one of the biggest\nincentives for workers"
+    },
+    {
+      "timestamp": "3:33",
+      "text": "is going to be wages,\nbut it's not just wages"
+    },
+    {
+      "timestamp": "3:36",
+      "text": "that the higher you get paid,"
+    },
+    {
+      "timestamp": "3:37",
+      "text": "the more that you're going\nto want to do that job."
+    },
+    {
+      "timestamp": "3:40",
+      "text": "It might be work conditions."
+    },
+    {
+      "timestamp": "3:43",
+      "text": "I think no matter how\nmuch you pay someone,"
+    },
+    {
+      "timestamp": "3:46",
+      "text": "if the conditions aren't safe,"
+    },
+    {
+      "timestamp": "3:47",
+      "text": "if they aren't healthy,\nif they're super hard"
+    },
+    {
+      "timestamp": "3:51",
+      "text": "or the hours are ridiculously long,"
+    },
+    {
+      "timestamp": "3:53",
+      "text": "no one is going to want that."
+    },
+    {
+      "timestamp": "3:54",
+      "text": "You could think about benefits."
+    },
+    {
+      "timestamp": "3:55",
+      "text": "Maybe they provide a pension\nplan or good health insurance."
+    },
+    {
+      "timestamp": "3:59",
+      "text": "These would all be incentives\nfor taking that job."
+    },
+    {
+      "timestamp": "4:03",
+      "text": "Now, throwing out another category,"
+    },
+    {
+      "timestamp": "4:05",
+      "text": "and once again these are not exclusive."
+    },
+    {
+      "timestamp": "4:08",
+      "text": "Someone can be a consumer,\na worker, a saver"
+    },
+    {
+      "timestamp": "4:12",
+      "text": "and actually in certain cases a producer."
+    },
+    {
+      "timestamp": "4:13",
+      "text": "But these are the different\nroles of their life."
+    },
+    {
+      "timestamp": "4:15",
+      "text": "Or they could be different\nparties, but a saver."
+    },
+    {
+      "timestamp": "4:18",
+      "text": "Why do you want to save your money?"
+    },
+    {
+      "timestamp": "4:21",
+      "text": "Or what would be incentives\nto save your money?"
+    },
+    {
+      "timestamp": "4:23",
+      "text": "Well, you could get a\nhigh return on your money,"
+    },
+    {
+      "timestamp": "4:28",
+      "text": "maybe a high interest rate"
+    },
+    {
+      "timestamp": "4:29",
+      "text": "or wherever you're investing\nit, you think you'll be able"
+    },
+    {
+      "timestamp": "4:32",
+      "text": "to get a lot of that\nback plus some interest"
+    },
+    {
+      "timestamp": "4:35",
+      "text": "or plus some return."
+    },
+    {
+      "timestamp": "4:37",
+      "text": "One incentive for saving"
+    },
+    {
+      "timestamp": "4:39",
+      "text": "is you might think the world is risky"
+    },
+    {
+      "timestamp": "4:43",
+      "text": "and you better save money."
+    },
+    {
+      "timestamp": "4:45",
+      "text": "Maybe you feel like\nyour job is in jeopardy"
+    },
+    {
+      "timestamp": "4:47",
+      "text": "and you need to keep some\nmoney saved for a rainy day."
+    },
+    {
+      "timestamp": "4:50",
+      "text": "So that would be an incentive\nfor you to save money."
+    },
+    {
+      "timestamp": "4:54",
+      "text": "Similarly, and investors\nand savers are similar"
+    },
+    {
+      "timestamp": "4:57",
+      "text": "because when you save money,"
+    },
+    {
+      "timestamp": "4:58",
+      "text": "and as long as you're not\nstuffing it into your mattress,"
+    },
+    {
+      "timestamp": "5:01",
+      "text": "if you're putting it into a bank,"
+    },
+    {
+      "timestamp": "5:02",
+      "text": "if you're putting your savings"
+    },
+    {
+      "timestamp": "5:03",
+      "text": "into something or another,\nusually that money is being used"
+    },
+    {
+      "timestamp": "5:08",
+      "text": "to invest in someplace."
+    },
+    {
+      "timestamp": "5:10",
+      "text": "That's how you are getting that interest."
+    },
+    {
+      "timestamp": "5:11",
+      "text": "But if we want to be a\nlittle bit more particular,"
+    },
+    {
+      "timestamp": "5:13",
+      "text": "we could also say investors."
+    },
+    {
+      "timestamp": "5:15",
+      "text": "And when we think of investors,\nwe might think someone"
+    },
+    {
+      "timestamp": "5:18",
+      "text": "who more explicitly will save money"
+    },
+    {
+      "timestamp": "5:19",
+      "text": "and put it into say something like stocks"
+    },
+    {
+      "timestamp": "5:21",
+      "text": "or put it into a business,\nbut it's the same idea."
+    },
+    {
+      "timestamp": "5:25",
+      "text": "They might see that\nthey have an opportunity"
+    },
+    {
+      "timestamp": "5:29",
+      "text": "for a high return."
+    },
+    {
+      "timestamp": "5:32",
+      "text": "There's usually more risk when\nyou're thinking about stocks"
+    },
+    {
+      "timestamp": "5:34",
+      "text": "or investing in a business,\nbut they might see a high risk"
+    },
+    {
+      "timestamp": "5:38",
+      "text": "or reward versus risk profile."
+    },
+    {
+      "timestamp": "5:42",
+      "text": "And then the last group I'll talk about,"
+    },
+    {
+      "timestamp": "5:43",
+      "text": "because we all live in a\nsociety with a government"
+    },
+    {
+      "timestamp": "5:45",
+      "text": "and we need to pass laws"
+    },
+    {
+      "timestamp": "5:47",
+      "text": "and regulations, is we all\nhave roles as citizens."
+    },
+    {
+      "timestamp": "5:52",
+      "text": "As citizens, and there are motivations"
+    },
+    {
+      "timestamp": "5:57",
+      "text": "for citizens to do certain things."
+    },
+    {
+      "timestamp": "5:59",
+      "text": "For example, you might have\nindividual tax policies."
+    },
+    {
+      "timestamp": "6:03",
+      "text": "And these individual tax policies,"
+    },
+    {
+      "timestamp": "6:05",
+      "text": "and this might be closely\nlinked with consumer."
+    },
+    {
+      "timestamp": "6:09",
+      "text": "They might motivate a citizen\nto do something or another."
+    },
+    {
+      "timestamp": "6:11",
+      "text": "For example, you get a tax\ncredit if you get solar panels,"
+    },
+    {
+      "timestamp": "6:15",
+      "text": "which happen to us a couple of years ago."
+    },
+    {
+      "timestamp": "6:18",
+      "text": "So that made us more likely\nas consumers to go out there"
+    },
+    {
+      "timestamp": "6:21",
+      "text": "and get some solar panels"
+    },
+    {
+      "timestamp": "6:22",
+      "text": "that effectively lowered the price."
+    },
+    {
+      "timestamp": "6:25",
+      "text": "In some ways it made\nus investors there too"
+    },
+    {
+      "timestamp": "6:26",
+      "text": "because we got a return\nby those tax breaks,"
+    },
+    {
+      "timestamp": "6:30",
+      "text": "lower price on the solar panels,"
+    },
+    {
+      "timestamp": "6:32",
+      "text": "the money we put into the solar panels."
+    },
+    {
+      "timestamp": "6:34",
+      "text": "We got a pretty good return on it"
+    },
+    {
+      "timestamp": "6:36",
+      "text": "in terms of the electricity that we saved."
+    },
+    {
+      "timestamp": "6:39",
+      "text": "But there's government policies\nthat also keep us in line,"
+    },
+    {
+      "timestamp": "6:42",
+      "text": "not just from a financial point of view."
+    },
+    {
+      "timestamp": "6:44",
+      "text": "You could have threat of\njail, of punishment, of fines."
+    },
+    {
+      "timestamp": "6:49",
+      "text": "These are incentives that keep\nus from say driving too fast"
+    },
+    {
+      "timestamp": "6:53",
+      "text": "or hurting each other or\nstealing from each other."
+    },
+    {
+      "timestamp": "6:55",
+      "text": "All of the rule of law in many\nways, these are incentives."
+    },
+    {
+      "timestamp": "6:59",
+      "text": "They're meant for us to\nbehave in certain ways,"
+    },
+    {
+      "timestamp": "7:02",
+      "text": "ideally these are last resorts."
+    },
+    {
+      "timestamp": "7:05",
+      "text": "But just the idea that\nthey exist is an incentive"
+    },
+    {
+      "timestamp": "7:08",
+      "text": "to not do what our society\nthinks are bad things."
+    }
+  ],
+  "full_text": "- [Narrator] So let's talk a\nlittle bit about incentives. You might already know\nwhat this word means in everyday language. If you give someone an incentive, you're giving them a\nreason to do something, and it could be a reward or\nit could be a punishment. For example, if your parents said, if you don't clean your room, you are not going to go\nto that party tonight. That is an incentive for\nyou to clean your room. Or if your parents say, hey,\nif you get straight A's, then I will buy you that fancy, I dunno, technological gadget that you want. That reward of that gadget\nis an incentive for you to get straight A's. What we're gonna do in this video is think about incentives\nin terms of the economy and the different categories\nof folks or players or parties in the economy. And oftentimes in one context\nyou might be a say consumer and then in another\ncontext you are a producer. So it's not always\ndifferent groups of people, but let's separate them out right now. So let's think about consumers. So these are the people who buy things out in the market, oftentimes things that they will consume or use\nor enjoy in a certain way, and what tends to motivate consumers to buy something? Well, incentives could\ninclude lower price, lower price. There could be some\nloyalty reward program. I was just on a plane yesterday and I definitely make sure they\nknow my frequent flyer miles and when everything else is equal. If I had to pick between two airlines, I tend to pick the airline that I already have more rewards on, more frequent flyer miles on because I want those to accumulate so that they have created\nan incentive for me to stick with that airlines in that example. But they do that with hotels and all sorts of things,\neven stores, et cetera. We can similarly think about producers and here we would think about\nhow do we think of incentives for them to produce one thing or another or not produce one thing or another. Well, something that\ncan be a bit punitive. Let's say they were producing\nsomething that produces a lot of harm somehow,\nmaybe it produces pollution or it's not good for people's health. Well, maybe the government\nmight decide to tax or regulate it, which makes\nit a little bit more expensive to produce it or harder\nto generate profit. So that would be incent or maybe let me write, motivate, motivate to not do or provide an incentive\nto do something else, to provide a cleaner product\nor one that is actually safer. You could also have tax breaks. If there is something that, let's say the government\nreally wants that producer to produce, they might\nsay, if you do that, let's say you invest in housing in an area people aren't investing in, or you produce that get higher\nmileage or that are electric or don't generate as much pollution, then maybe we'll give you some tax breaks. Those would be incentives\nfor those producers to do in that case what the\ngovernment wants them to. Now, there's other types of\nincentives, but I'll keep going. So we could think about workers and workers in their everyday lives once they go home and they go to the mall, they become consumers and workers when they're working, they oftentimes will work for a producer or they could even be producers themselves if they are individually employed. But one of the biggest\nincentives for workers is going to be wages,\nbut it's not just wages that the higher you get paid, the more that you're going\nto want to do that job. It might be work conditions. I think no matter how\nmuch you pay someone, if the conditions aren't safe, if they aren't healthy,\nif they're super hard or the hours are ridiculously long, no one is going to want that. You could think about benefits. Maybe they provide a pension\nplan or good health insurance. These would all be incentives\nfor taking that job. Now, throwing out another category, and once again these are not exclusive. Someone can be a consumer,\na worker, a saver and actually in certain cases a producer. But these are the different\nroles of their life. Or they could be different\nparties, but a saver. Why do you want to save your money? Or what would be incentives\nto save your money? Well, you could get a\nhigh return on your money, maybe a high interest rate or wherever you're investing\nit, you think you'll be able to get a lot of that\nback plus some interest or plus some return. One incentive for saving is you might think the world is risky and you better save money. Maybe you feel like\nyour job is in jeopardy and you need to keep some\nmoney saved for a rainy day. So that would be an incentive\nfor you to save money. Similarly, and investors\nand savers are similar because when you save money, and as long as you're not\nstuffing it into your mattress, if you're putting it into a bank, if you're putting your savings into something or another,\nusually that money is being used to invest in someplace. That's how you are getting that interest. But if we want to be a\nlittle bit more particular, we could also say investors. And when we think of investors,\nwe might think someone who more explicitly will save money and put it into say something like stocks or put it into a business,\nbut it's the same idea. They might see that\nthey have an opportunity for a high return. There's usually more risk when\nyou're thinking about stocks or investing in a business,\nbut they might see a high risk or reward versus risk profile. And then the last group I'll talk about, because we all live in a\nsociety with a government and we need to pass laws and regulations, is we all\nhave roles as citizens. As citizens, and there are motivations for citizens to do certain things. For example, you might have\nindividual tax policies. And these individual tax policies, and this might be closely\nlinked with consumer. They might motivate a citizen\nto do something or another. For example, you get a tax\ncredit if you get solar panels, which happen to us a couple of years ago. So that made us more likely\nas consumers to go out there and get some solar panels that effectively lowered the price. In some ways it made\nus investors there too because we got a return\nby those tax breaks, lower price on the solar panels, the money we put into the solar panels. We got a pretty good return on it in terms of the electricity that we saved. But there's government policies\nthat also keep us in line, not just from a financial point of view. You could have threat of\njail, of punishment, of fines. These are incentives that keep\nus from say driving too fast or hurting each other or\nstealing from each other. All of the rule of law in many\nways, these are incentives. They're meant for us to\nbehave in certain ways, ideally these are last resorts. But just the idea that\nthey exist is an incentive to not do what our society\nthinks are bad things.",
+  "segment_count": 162
+}

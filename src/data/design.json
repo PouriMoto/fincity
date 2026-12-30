@@ -1,0 +1,82 @@
+{
+ "font": {
+  "family": "Vazirmatn",
+  "stack": "'Vazirmatn', system-ui, sans-serif",
+  "bodySize": "1.0625rem",
+  "lineHeight": "1.95"
+ },
+ "radius": {
+  "sm": "8px",
+  "md": "12px",
+  "lg": "16px",
+  "xl": "22px",
+  "xxl": "28px",
+  "pill": "999px"
+ },
+ "shadow": {
+  "card": "0 14px 34px rgba(16,35,59,.18)",
+  "float": "0 4px 14px rgba(0,0,0,.3)",
+  "hero": "0 20px 50px rgba(0,0,0,.35)"
+ },
+ "gradients": {
+  "hero": "radial-gradient(circle at 85% 15%, rgba(242,169,0,.22), transparent 40%), linear-gradient(135deg, var(--fc-ink), var(--fc-ink-deep))",
+  "end": "linear-gradient(135deg, var(--fc-teal), var(--fc-teal-deep))",
+  "slot": "linear-gradient(135deg, var(--fc-teal-soft), var(--fc-amber-soft))"
+ },
+ "light": {
+  "ink": "#10233b",
+  "inkDeep": "#0b3a40",
+  "teal": "#0e7c86",
+  "tealSoft": "#d9eff0",
+  "tealDeep": "#0a5a63",
+  "amber": "#f2a900",
+  "amberSoft": "#fdf0cc",
+  "amberDeep": "#7a5600",
+  "amberInk": "#1a1405",
+  "coral": "#e4572e",
+  "coralSoft": "#fbe3da",
+  "success": "#2e9e5b",
+  "successSoft": "#d5f0df",
+  "muted": "#8a97a6",
+  "mutedSoft": "#e9edf1",
+  "mutedText": "#5d6b7b",
+  "paper": "#f3f6f8",
+  "card": "#ffffff",
+  "line": "#d5dde4",
+  "text": "#1a2b3f",
+  "onDark": "#eaf2f8",
+  "white": "#ffffff",
+  "slAccentLow": "var(--fc-teal-soft)",
+  "slAccent": "var(--fc-teal)",
+  "slAccentHigh": "#084b52",
+  "slBg": "var(--fc-paper)",
+  "slBgNav": "var(--fc-card)",
+  "slBgSidebar": "var(--fc-card)",
+  "slText": "var(--fc-text)",
+  "amberText": "#a87400"
+ },
+ "dark": {
+  "tealSoft": "#0f3a40",
+  "amberSoft": "#3a2e0c",
+  "coralSoft": "#3b1e17",
+  "card": "#132a45",
+  "successSoft": "#123a29",
+  "muted": "#6f839a",
+  "mutedSoft": "#1b3350",
+  "mutedText": "#9db0c4",
+  "line": "#2a415c",
+  "slAccentLow": "#0b3a40",
+  "slAccent": "#3fb6c0",
+  "slAccentHigh": "#b9e6ea",
+  "slBg": "#0c1a2b",
+  "slBgNav": "#10233b",
+  "slBgSidebar": "#10233b",
+  "slText": "#e6edf5",
+  "amberText": "#f2a900"
+ },
+ "pathColors": {
+  "teal": "var(--fc-teal)",
+  "amber": "var(--fc-amber)",
+  "coral": "var(--fc-coral)"
+ }
+}

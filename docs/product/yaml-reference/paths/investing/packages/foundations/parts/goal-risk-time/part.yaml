@@ -1,0 +1,23 @@
+schema_version: 1
+id: investing.foundations.goal-risk-time
+version: 1
+order: 40
+status: planned
+title:
+  fa: رابطه هدف، زمان و ریسک
+  en: Goals, time and risk
+description:
+  fa: بررسی ارتباط سه عامل در تصمیم فرضی.
+  en: Explore the relationship in a hypothetical decision.
+learning_objectives:
+- id: investing.foundations.goal-risk-time.objective.1
+  text:
+    fa: فرد بتواند بررسی ارتباط سه عامل در تصمیم فرضی.
+    en: Learners can Explore the relationship in a hypothetical decision.
+  status: draft_for_review
+lesson_ids:
+- goal-time-risk
+activity_ids: []
+indicator_ids:
+- time_horizon_understanding
+- risk_return_understanding

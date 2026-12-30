@@ -1,0 +1,22 @@
+schema_version: 1
+id: resilience.cashflow.surplus-deficit
+version: 1
+order: 30
+status: planned
+title:
+  fa: مازاد، کسری و نوسان ماهانه
+  en: Surplus, deficit and monthly variation
+description:
+  fa: تحلیل مازاد یا کسری و نوسان درآمد و هزینه.
+  en: Analyse surplus, deficit and income/expense variation.
+learning_objectives:
+- id: resilience.cashflow.surplus-deficit.objective.1
+  text:
+    fa: فرد بتواند تحلیل مازاد یا کسری و نوسان درآمد و هزینه.
+    en: Learners can Analyse surplus, deficit and income/expense variation.
+  status: draft_for_review
+lesson_ids:
+- cashflow-variation
+activity_ids: []
+indicator_ids:
+- cashflow_mapping

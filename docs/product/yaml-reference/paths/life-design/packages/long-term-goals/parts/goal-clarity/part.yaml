@@ -1,0 +1,23 @@
+schema_version: 1
+id: life-design.long-term-goals.goal-clarity
+version: 1
+order: 10
+status: planned
+title:
+  fa: شفاف‌سازی هدف
+  en: Clarifying goals
+description:
+  fa: تعریف هدف و دلیل اهمیت آن.
+  en: Define a goal and why it matters.
+learning_objectives:
+- id: life-design.long-term-goals.goal-clarity.objective.1
+  text:
+    fa: فرد بتواند تعریف هدف و دلیل اهمیت آن.
+    en: Learners can Define a goal and why it matters.
+  status: draft_for_review
+lesson_ids:
+- long-term-goals
+activity_ids: []
+indicator_ids:
+- goal_clarity
+- goal_plan_created

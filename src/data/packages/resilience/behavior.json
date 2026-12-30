@@ -1,0 +1,95 @@
+{
+ "order": 10,
+ "title": {
+  "fa": "شناخت رفتار مالی",
+  "en": "Understanding Financial Behaviour"
+ },
+ "status": "active",
+ "lessons": [
+  "behavior"
+ ],
+ "parts": [
+  {
+   "id": "why-is-knowing-not-enough",
+   "lesson": "behavior",
+   "title": {
+    "fa": "چرا دانستن کافی نیست؟",
+    "en": "Why is knowing not enough?"
+   },
+   "anchor": {
+    "fa": "چرا-دانستن-کافی-نیست",
+    "en": "why-is-knowing-not-enough"
+   }
+  },
+  {
+   "id": "three-biases-that-drain-your-wallet",
+   "lesson": "behavior",
+   "title": {
+    "fa": "سه سوگیری که کیف پول را خالی می‌کنند",
+    "en": "Three biases that drain your wallet"
+   },
+   "anchor": {
+    "fa": "سه-سوگیری-که-کیف-پول-را-خالی-میکنند",
+    "en": "three-biases-that-drain-your-wallet"
+   }
+  },
+  {
+   "id": "how-a-habit-works",
+   "lesson": "behavior",
+   "title": {
+    "fa": "عادت چطور کار می‌کند",
+    "en": "How a habit works"
+   },
+   "anchor": {
+    "fa": "عادت-چطور-کار-میکند",
+    "en": "how-a-habit-works"
+   }
+  },
+  {
+   "id": "friction-and-defaults-hand-the-work-to-a-system",
+   "lesson": "behavior",
+   "title": {
+    "fa": "اصطکاک و پیش‌فرض: کار را به سیستم بسپار",
+    "en": "Friction and defaults: hand the work to a system"
+   },
+   "anchor": {
+    "fa": "اصطکاک-و-پیشفرض-کار-را-به-سیستم-بسپار",
+    "en": "friction-and-defaults-hand-the-work-to-a-system"
+   }
+  },
+  {
+   "id": "the-if-then-rule-for-real-people",
+   "lesson": "behavior",
+   "title": {
+    "fa": "قاعده‌ی «اگر-آنگاه» برای آدم‌های واقعی",
+    "en": "The if-then rule for real people"
+   },
+   "anchor": {
+    "fa": "قاعدهی-اگر-آنگاه-برای-آدمهای-واقعی",
+    "en": "the-if-then-rule-for-real-people"
+   }
+  },
+  {
+   "id": "when-you-slip",
+   "lesson": "behavior",
+   "title": {
+    "fa": "وقتی شکست می‌خوری",
+    "en": "When you slip"
+   },
+   "anchor": {
+    "fa": "وقتی-شکست-میخوری",
+    "en": "when-you-slip"
+   }
+  }
+ ],
+ "activities": [
+  "resilience.behavior.worksheet",
+  "resilience.behavior.game"
+ ],
+ "indicators": [
+  "financial_behavior_awareness",
+  "reflection_quality",
+  "decision_bias_knowledge",
+  "financial_habit_followthrough"
+ ]
+}

@@ -1,0 +1,662 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/economics-personal-finance-va/x3ed8f3aede624754:global-economy/x3ed8f3aede624754:trade/v/trade-barriers",
+  "slug": "trade-barriers",
+  "title": "Trade barriers",
+  "description": "Free trade encourages exchanging goods without barriers, boosting efficiency and growth but needing protection for crucial industries. Trade barriers like tariffs and quotas help local industries and jobs but can lead to higher prices, fewer choices, and possible trade disputes.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Instructor] What we're gonna do"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "in this video is think a\nlittle bit about free trade,"
+    },
+    {
+      "timestamp": "0:04",
+      "text": "why, in theory, it could\nmake a lot of sense,"
+    },
+    {
+      "timestamp": "0:07",
+      "text": "but then we'll think about the edge cases,"
+    },
+    {
+      "timestamp": "0:10",
+      "text": "why that might not make sense,"
+    },
+    {
+      "timestamp": "0:11",
+      "text": "and what countries might want to do"
+    },
+    {
+      "timestamp": "0:13",
+      "text": "in order to make that trade\na little bit less free."
+    },
+    {
+      "timestamp": "0:16",
+      "text": "How they might try to erect barriers."
+    },
+    {
+      "timestamp": "0:19",
+      "text": "So let's start with a very simple example"
+    },
+    {
+      "timestamp": "0:21",
+      "text": "where we have two countries,"
+    },
+    {
+      "timestamp": "0:23",
+      "text": "Country A and Country B, and\nthey each produce two things."
+    },
+    {
+      "timestamp": "0:30",
+      "text": "So they each produce wheat"
+    },
+    {
+      "timestamp": "0:33",
+      "text": "and they each produce cars."
+    },
+    {
+      "timestamp": "0:36",
+      "text": "Now, Country A, if it\nonly focused on wheat,"
+    },
+    {
+      "timestamp": "0:39",
+      "text": "it could produce 10 tons per year."
+    },
+    {
+      "timestamp": "0:44",
+      "text": "And if it only focused on cars,"
+    },
+    {
+      "timestamp": "0:46",
+      "text": "it could produce five cars in a year."
+    },
+    {
+      "timestamp": "0:50",
+      "text": "Now, Country B is the other way around."
+    },
+    {
+      "timestamp": "0:52",
+      "text": "If it only focused on wheat,"
+    },
+    {
+      "timestamp": "0:54",
+      "text": "it could produce five tons per year."
+    },
+    {
+      "timestamp": "0:58",
+      "text": "And if it only focused on\ncars, it's pretty good."
+    },
+    {
+      "timestamp": "1:01",
+      "text": "It could produce 10 cars in a year."
+    },
+    {
+      "timestamp": "1:05",
+      "text": "Now let's take the situation\nwhere they don't trade,"
+    },
+    {
+      "timestamp": "1:09",
+      "text": "they don't trade,"
+    },
+    {
+      "timestamp": "1:12",
+      "text": "and just for simplicity, we\ncould make other assumptions."
+    },
+    {
+      "timestamp": "1:15",
+      "text": "Let's say they spend half\na year on each of them."
+    },
+    {
+      "timestamp": "1:18",
+      "text": "So they spend half a year on each."
+    },
+    {
+      "timestamp": "1:23",
+      "text": "Well, what are they going to produce?"
+    },
+    {
+      "timestamp": "1:25",
+      "text": "Well, they're gonna produce\nhalf a year's worth of wheat."
+    },
+    {
+      "timestamp": "1:28",
+      "text": "So they're going to produce five,"
+    },
+    {
+      "timestamp": "1:30",
+      "text": "Country A is going to\nproduce five tons of wheat"
+    },
+    {
+      "timestamp": "1:36",
+      "text": "and two and a half cars."
+    },
+    {
+      "timestamp": "1:38",
+      "text": "And you might say, \"How's\nit two and a half cars?\""
+    },
+    {
+      "timestamp": "1:40",
+      "text": "Well, they got halfway through one car"
+    },
+    {
+      "timestamp": "1:41",
+      "text": "and then the next year,\nthey'll finish that one up."
+    },
+    {
+      "timestamp": "1:44",
+      "text": "But let's see, two and a half cars."
+    },
+    {
+      "timestamp": "1:47",
+      "text": "And what would Country B do?"
+    },
+    {
+      "timestamp": "1:48",
+      "text": "Well, they would have two\nand a half tons of wheat"
+    },
+    {
+      "timestamp": "1:53",
+      "text": "if they spent half a year doing that."
+    },
+    {
+      "timestamp": "1:55",
+      "text": "And then they would produce five cars."
+    },
+    {
+      "timestamp": "1:58",
+      "text": "Total we have seven"
+    },
+    {
+      "timestamp": "2:01",
+      "text": "and a half tons of wheat"
+    },
+    {
+      "timestamp": "2:05",
+      "text": "and we have seven and a half cars."
+    },
+    {
+      "timestamp": "2:09",
+      "text": "Now let's imagine a\nworld where they do trade"
+    },
+    {
+      "timestamp": "2:13",
+      "text": "and in that trading world,"
+    },
+    {
+      "timestamp": "2:15",
+      "text": "each focuses on what they are better at."
+    },
+    {
+      "timestamp": "2:17",
+      "text": "What is their comparative advantage?"
+    },
+    {
+      "timestamp": "2:22",
+      "text": "Well, actually I think I\nhave enough space to this."
+    },
+    {
+      "timestamp": "2:24",
+      "text": "So let's say they trade."
+    },
+    {
+      "timestamp": "2:27",
+      "text": "Let me draw a little line here."
+    },
+    {
+      "timestamp": "2:29",
+      "text": "So in the trading world,\nCountry A only focuses on wheat"
+    },
+    {
+      "timestamp": "2:32",
+      "text": "'cause that's their\ncomparative advantage relative"
+    },
+    {
+      "timestamp": "2:34",
+      "text": "to country, I should say, to Country B."
+    },
+    {
+      "timestamp": "2:37",
+      "text": "So they produce 10 tons of wheat,"
+    },
+    {
+      "timestamp": "2:41",
+      "text": "and Country B produces 10 cars"
+    },
+    {
+      "timestamp": "2:47",
+      "text": "in that year."
+    },
+    {
+      "timestamp": "2:48",
+      "text": "And so you can already see, in total,"
+    },
+    {
+      "timestamp": "2:50",
+      "text": "they're producing both\nmore wheat and more cars."
+    },
+    {
+      "timestamp": "2:53",
+      "text": "And if they trade, they\ncan both be better off."
+    },
+    {
+      "timestamp": "2:56",
+      "text": "Let's say they just split\nthis down the middle."
+    },
+    {
+      "timestamp": "2:59",
+      "text": "You could see a world where\nthey each get five tons of wheat"
+    },
+    {
+      "timestamp": "3:03",
+      "text": "and five cars, and if they\neach get five tons of wheat"
+    },
+    {
+      "timestamp": "3:07",
+      "text": "and five cars,"
+    },
+    {
+      "timestamp": "3:08",
+      "text": "well, they're gonna be better off"
+    },
+    {
+      "timestamp": "3:10",
+      "text": "than in the don't trade scenario."
+    },
+    {
+      "timestamp": "3:12",
+      "text": "So I know what you're\nthinking, \"Trade is awesome."
+    },
+    {
+      "timestamp": "3:15",
+      "text": "You should have free trade.\""
+    },
+    {
+      "timestamp": "3:17",
+      "text": "But now let's think a little bit about"
+    },
+    {
+      "timestamp": "3:19",
+      "text": "when that trade might get\na little bit less free"
+    },
+    {
+      "timestamp": "3:22",
+      "text": "or why someone might wanna\nstop that trade from happening."
+    },
+    {
+      "timestamp": "3:27",
+      "text": "There are certain industries\nthat you might want"
+    },
+    {
+      "timestamp": "3:29",
+      "text": "to keep in your country."
+    },
+    {
+      "timestamp": "3:30",
+      "text": "For example, you might decide"
+    },
+    {
+      "timestamp": "3:32",
+      "text": "that wheat is really\nstrategically important"
+    },
+    {
+      "timestamp": "3:34",
+      "text": "to your country."
+    },
+    {
+      "timestamp": "3:35",
+      "text": "You don't wanna be dependent\non other folks for your food."
+    },
+    {
+      "timestamp": "3:38",
+      "text": "And so even though in\na free trade scenario,"
+    },
+    {
+      "timestamp": "3:41",
+      "text": "Country B would focus\non cars, they might say,"
+    },
+    {
+      "timestamp": "3:43",
+      "text": "\"Hey, you know what?"
+    },
+    {
+      "timestamp": "3:45",
+      "text": "We wanna make sure that we are producing"
+    },
+    {
+      "timestamp": "3:47",
+      "text": "some wheat ourselves in case\nsomething happens to Country A,"
+    },
+    {
+      "timestamp": "3:50",
+      "text": "in case we go to war with Country A,"
+    },
+    {
+      "timestamp": "3:52",
+      "text": "we need to be able to feed ourselves.\""
+    },
+    {
+      "timestamp": "3:54",
+      "text": "Similarly, Country A might say,"
+    },
+    {
+      "timestamp": "3:56",
+      "text": "\"Look, I know Country B is\nbetter at producing cars,"
+    },
+    {
+      "timestamp": "3:58",
+      "text": "but we don't wanna be\nonly farmers all the time."
+    },
+    {
+      "timestamp": "4:01",
+      "text": "We should build an industrial base"
+    },
+    {
+      "timestamp": "4:02",
+      "text": "and the ability to build cars,"
+    },
+    {
+      "timestamp": "4:04",
+      "text": "that might help our ability\nto build tanks and planes.\""
+    },
+    {
+      "timestamp": "4:07",
+      "text": "And once again,"
+    },
+    {
+      "timestamp": "4:08",
+      "text": "there might be a national\nsecurity issue here,"
+    },
+    {
+      "timestamp": "4:10",
+      "text": "or we wanna build other skills,"
+    },
+    {
+      "timestamp": "4:12",
+      "text": "become a more industrialized economy."
+    },
+    {
+      "timestamp": "4:14",
+      "text": "And so what might countries do"
+    },
+    {
+      "timestamp": "4:16",
+      "text": "in order to stop the free trade?"
+    },
+    {
+      "timestamp": "4:19",
+      "text": "Well, they have a lot of\ntools in their toolkit."
+    },
+    {
+      "timestamp": "4:22",
+      "text": "The most extreme is just\nan outright embargo."
+    },
+    {
+      "timestamp": "4:25",
+      "text": "And that's when one country says,"
+    },
+    {
+      "timestamp": "4:26",
+      "text": "\"I'm just not going to buy cars from you.\""
+    },
+    {
+      "timestamp": "4:30",
+      "text": "That sometimes happens."
+    },
+    {
+      "timestamp": "4:31",
+      "text": "It's usually when there's\na pretty serious problem"
+    },
+    {
+      "timestamp": "4:34",
+      "text": "between countries."
+    },
+    {
+      "timestamp": "4:36",
+      "text": "Another technique is\na quota where you say,"
+    },
+    {
+      "timestamp": "4:40",
+      "text": "\"Hey, I'm only gonna import so much"
+    },
+    {
+      "timestamp": "4:42",
+      "text": "from that other country."
+    },
+    {
+      "timestamp": "4:44",
+      "text": "So that allows us to\nprotect our industries.\""
+    },
+    {
+      "timestamp": "4:47",
+      "text": "Another very common\ntechnique is using tariffs."
+    },
+    {
+      "timestamp": "4:52",
+      "text": "Tariffs mean when an import\ncomes from another country"
+    },
+    {
+      "timestamp": "4:56",
+      "text": "that you put essentially a tax on it."
+    },
+    {
+      "timestamp": "4:58",
+      "text": "So you charge either the\nproducer a little bit more"
+    },
+    {
+      "timestamp": "5:01",
+      "text": "or more likely the person importing"
+    },
+    {
+      "timestamp": "5:03",
+      "text": "into your country a little bit more."
+    },
+    {
+      "timestamp": "5:06",
+      "text": "And so that makes your,"
+    },
+    {
+      "timestamp": "5:08",
+      "text": "domestically, the things you're producing"
+    },
+    {
+      "timestamp": "5:09",
+      "text": "in your country more competitive"
+    },
+    {
+      "timestamp": "5:12",
+      "text": "so that you could retain those."
+    },
+    {
+      "timestamp": "5:13",
+      "text": "There's other things."
+    },
+    {
+      "timestamp": "5:14",
+      "text": "You might have import licenses."
+    },
+    {
+      "timestamp": "5:18",
+      "text": "Licenses."
+    },
+    {
+      "timestamp": "5:19",
+      "text": "You could have licenses,"
+    },
+    {
+      "timestamp": "5:22",
+      "text": "you could have standards and regulations"
+    },
+    {
+      "timestamp": "5:24",
+      "text": "and standards and regulations\naren't necessarily"
+    },
+    {
+      "timestamp": "5:27",
+      "text": "just to protect trade."
+    },
+    {
+      "timestamp": "5:28",
+      "text": "It might just be because maybe Country A,"
+    },
+    {
+      "timestamp": "5:31",
+      "text": "when they produce that wheat,"
+    },
+    {
+      "timestamp": "5:33",
+      "text": "they do it in a way that pollutes a lot"
+    },
+    {
+      "timestamp": "5:35",
+      "text": "or maybe they don't make sure"
+    },
+    {
+      "timestamp": "5:37",
+      "text": "that there aren't\nchemicals in their wheat."
+    },
+    {
+      "timestamp": "5:39",
+      "text": "And so when you say, \"Hey,\nI can only import wheat"
+    },
+    {
+      "timestamp": "5:42",
+      "text": "from folks who are doing it in a way"
+    },
+    {
+      "timestamp": "5:44",
+      "text": "that doesn't pollute,"
+    },
+    {
+      "timestamp": "5:45",
+      "text": "in a way that I know\nthat the wheat is going"
+    },
+    {
+      "timestamp": "5:48",
+      "text": "to be safe to eat\","
+    },
+    {
+      "timestamp": "5:49",
+      "text": "that might keep Country B\nfrom importing from Country A."
+    },
+    {
+      "timestamp": "5:53",
+      "text": "So as we just talked about,"
+    },
+    {
+      "timestamp": "5:55",
+      "text": "free trade can be a very good thing"
+    },
+    {
+      "timestamp": "5:57",
+      "text": "and in general, most\neconomists are in favor of it"
+    },
+    {
+      "timestamp": "5:59",
+      "text": "and the general trend\nof the world has been,"
+    },
+    {
+      "timestamp": "6:02",
+      "text": "seems to be one towards more trade."
+    },
+    {
+      "timestamp": "6:05",
+      "text": "But there are reasons"
+    },
+    {
+      "timestamp": "6:06",
+      "text": "you might wanna protect\na domestic industry,"
+    },
+    {
+      "timestamp": "6:09",
+      "text": "both for strategic reasons\nor political reasons,"
+    },
+    {
+      "timestamp": "6:12",
+      "text": "or you might find"
+    },
+    {
+      "timestamp": "6:13",
+      "text": "that the other country is\nbeing unfair in some way."
+    },
+    {
+      "timestamp": "6:16",
+      "text": "Maybe they're doing some of these things"
+    },
+    {
+      "timestamp": "6:18",
+      "text": "or maybe they're subsidizing, subsidies,"
+    },
+    {
+      "timestamp": "6:22",
+      "text": "where they're making it really cheap"
+    },
+    {
+      "timestamp": "6:24",
+      "text": "to produce in their country"
+    },
+    {
+      "timestamp": "6:25",
+      "text": "so that they can get that industry"
+    },
+    {
+      "timestamp": "6:27",
+      "text": "and so that they can compete\nwith other countries."
+    },
+    {
+      "timestamp": "6:29",
+      "text": "And then because they're subsidies,"
+    },
+    {
+      "timestamp": "6:31",
+      "text": "they're the people producing\nin their countries,"
+    },
+    {
+      "timestamp": "6:34",
+      "text": "they can sell into your\ncountry really cheap"
+    },
+    {
+      "timestamp": "6:36",
+      "text": "and undermine your industry."
+    },
+    {
+      "timestamp": "6:38",
+      "text": "And that's known as dumping,"
+    },
+    {
+      "timestamp": "6:40",
+      "text": "where you sell at such a low price,"
+    },
+    {
+      "timestamp": "6:42",
+      "text": "you import into a country it's,"
+    },
+    {
+      "timestamp": "6:44",
+      "text": "or export into a country\nat such a low price"
+    },
+    {
+      "timestamp": "6:46",
+      "text": "that the local industry\ngoes outta business"
+    },
+    {
+      "timestamp": "6:50",
+      "text": "and then you're in control of it."
+    },
+    {
+      "timestamp": "6:52",
+      "text": "And then maybe you could jack\nup the price or whatever else,"
+    },
+    {
+      "timestamp": "6:54",
+      "text": "but you now have control of that industry"
+    },
+    {
+      "timestamp": "6:56",
+      "text": "or you have a lot of\nweight in that industry."
+    }
+  ],
+  "full_text": "- [Instructor] What we're gonna do in this video is think a\nlittle bit about free trade, why, in theory, it could\nmake a lot of sense, but then we'll think about the edge cases, why that might not make sense, and what countries might want to do in order to make that trade\na little bit less free. How they might try to erect barriers. So let's start with a very simple example where we have two countries, Country A and Country B, and\nthey each produce two things. So they each produce wheat and they each produce cars. Now, Country A, if it\nonly focused on wheat, it could produce 10 tons per year. And if it only focused on cars, it could produce five cars in a year. Now, Country B is the other way around. If it only focused on wheat, it could produce five tons per year. And if it only focused on\ncars, it's pretty good. It could produce 10 cars in a year. Now let's take the situation\nwhere they don't trade, they don't trade, and just for simplicity, we\ncould make other assumptions. Let's say they spend half\na year on each of them. So they spend half a year on each. Well, what are they going to produce? Well, they're gonna produce\nhalf a year's worth of wheat. So they're going to produce five, Country A is going to\nproduce five tons of wheat and two and a half cars. And you might say, \"How's\nit two and a half cars?\" Well, they got halfway through one car and then the next year,\nthey'll finish that one up. But let's see, two and a half cars. And what would Country B do? Well, they would have two\nand a half tons of wheat if they spent half a year doing that. And then they would produce five cars. Total we have seven and a half tons of wheat and we have seven and a half cars. Now let's imagine a\nworld where they do trade and in that trading world, each focuses on what they are better at. What is their comparative advantage? Well, actually I think I\nhave enough space to this. So let's say they trade. Let me draw a little line here. So in the trading world,\nCountry A only focuses on wheat 'cause that's their\ncomparative advantage relative to country, I should say, to Country B. So they produce 10 tons of wheat, and Country B produces 10 cars in that year. And so you can already see, in total, they're producing both\nmore wheat and more cars. And if they trade, they\ncan both be better off. Let's say they just split\nthis down the middle. You could see a world where\nthey each get five tons of wheat and five cars, and if they\neach get five tons of wheat and five cars, well, they're gonna be better off than in the don't trade scenario. So I know what you're\nthinking, \"Trade is awesome. You should have free trade.\" But now let's think a little bit about when that trade might get\na little bit less free or why someone might wanna\nstop that trade from happening. There are certain industries\nthat you might want to keep in your country. For example, you might decide that wheat is really\nstrategically important to your country. You don't wanna be dependent\non other folks for your food. And so even though in\na free trade scenario, Country B would focus\non cars, they might say, \"Hey, you know what? We wanna make sure that we are producing some wheat ourselves in case\nsomething happens to Country A, in case we go to war with Country A, we need to be able to feed ourselves.\" Similarly, Country A might say, \"Look, I know Country B is\nbetter at producing cars, but we don't wanna be\nonly farmers all the time. We should build an industrial base and the ability to build cars, that might help our ability\nto build tanks and planes.\" And once again, there might be a national\nsecurity issue here, or we wanna build other skills, become a more industrialized economy. And so what might countries do in order to stop the free trade? Well, they have a lot of\ntools in their toolkit. The most extreme is just\nan outright embargo. And that's when one country says, \"I'm just not going to buy cars from you.\" That sometimes happens. It's usually when there's\na pretty serious problem between countries. Another technique is\na quota where you say, \"Hey, I'm only gonna import so much from that other country. So that allows us to\nprotect our industries.\" Another very common\ntechnique is using tariffs. Tariffs mean when an import\ncomes from another country that you put essentially a tax on it. So you charge either the\nproducer a little bit more or more likely the person importing into your country a little bit more. And so that makes your, domestically, the things you're producing in your country more competitive so that you could retain those. There's other things. You might have import licenses. Licenses. You could have licenses, you could have standards and regulations and standards and regulations\naren't necessarily just to protect trade. It might just be because maybe Country A, when they produce that wheat, they do it in a way that pollutes a lot or maybe they don't make sure that there aren't\nchemicals in their wheat. And so when you say, \"Hey,\nI can only import wheat from folks who are doing it in a way that doesn't pollute, in a way that I know\nthat the wheat is going to be safe to eat\", that might keep Country B\nfrom importing from Country A. So as we just talked about, free trade can be a very good thing and in general, most\neconomists are in favor of it and the general trend\nof the world has been, seems to be one towards more trade. But there are reasons you might wanna protect\na domestic industry, both for strategic reasons\nor political reasons, or you might find that the other country is\nbeing unfair in some way. Maybe they're doing some of these things or maybe they're subsidizing, subsidies, where they're making it really cheap to produce in their country so that they can get that industry and so that they can compete\nwith other countries. And then because they're subsidies, they're the people producing\nin their countries, they can sell into your\ncountry really cheap and undermine your industry. And that's known as dumping, where you sell at such a low price, you import into a country it's, or export into a country\nat such a low price that the local industry\ngoes outta business and then you're in control of it. And then maybe you could jack\nup the price or whatever else, but you now have control of that industry or you have a lot of\nweight in that industry.",
+  "segment_count": 163
+}

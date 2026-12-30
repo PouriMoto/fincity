@@ -1,0 +1,45 @@
+{
+ "order": 22,
+ "title": {
+  "fa": "درآمد ناپایدار: با «کف» برنامه بریز",
+  "en": "Irregular income: plan on the floor"
+ },
+ "icon": "briefcase",
+ "desc": {
+  "fa": "اگر درآمدت از ماهی به ماه دیگر فرق می‌کند، با «کف» درآمد برنامه بریز.",
+  "en": "If income changes from month to month, plan on your income floor."
+ },
+ "access": "public",
+ "minutes": 25,
+ "hasExercise": true,
+ "engineLink": "cashflow",
+ "concepts": [
+  "income-floor",
+  "irregular-income",
+  "buffer-month"
+ ],
+ "tags": {
+  "fa": [
+   "درآمد ناپایدار",
+   "کف درآمد",
+   "فریلنسر"
+  ],
+  "en": [
+   "Irregular income",
+   "Income floor",
+   "Freelance"
+  ]
+ },
+ "cta": {
+  "fa": "کف درآمدت را در برگه‌ی تمرین حساب کن",
+  "en": "Work out your income floor on the worksheet"
+ },
+ "cover": {
+  "alt": {
+   "fa": "موج درآمد شش‌ماهه با خط کف",
+   "en": "A six-month income wave with a floor line"
+  },
+  "desc": "نمودار موج‌دار درآمد شش ماه با یک خط افقی «کف» که ماه‌های بد و خوب را از هم جدا می‌کند و پشت آن یک سپر کوچک. پهن و کشیده.",
+  "prompt": "wide flat vector illustration, a wavy six-month income bar chart with a horizontal floor line and a small shield behind it, navy and teal palette with amber accents, no text, 16:7 banner"
+ }
+}

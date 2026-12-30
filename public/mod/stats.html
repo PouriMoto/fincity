@@ -1,0 +1,47 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Finance City · stats</title>
+<style>body{font:15px/1.7 Vazirmatn,Tahoma,system-ui,sans-serif;max-width:64rem;margin:1rem auto;padding:0 1rem;color:#10233b}h1{color:#0e7c86;font-size:1.3rem}h2{font-size:1.05rem;color:#0e7c86;margin:1.4rem 0 .4rem}button,select,input{font:inherit;padding:.3rem .7rem;border-radius:8px;border:1px solid #9fb2c1}button{cursor:pointer;background:#10233b;color:#fff}a{color:#0e7c86}
+.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:.6rem}.k div{border:1px solid #cfdbe5;border-radius:12px;padding:.6rem .8rem}.k b{display:block;font-size:1.4rem}.k small{opacity:.75}
+table{width:100%;border-collapse:collapse}td,th{padding:.25rem .4rem;border-bottom:1px solid #e3ebf1;text-align:start}tr.c{cursor:pointer}tr.c:hover{background:#eef6f7}
+.bars{display:flex;align-items:flex-end;gap:2px;height:80px;border-bottom:1px solid #9fb2c1}.bars i{flex:1;background:#0e7c86;min-width:2px;border-radius:2px 2px 0 0}small.n{opacity:.7}
+@media(prefers-color-scheme:dark){body{background:#0d1b2a;color:#e6edf3}.k div,td,th{border-color:#27435e}input,select{background:#12263a;color:#e6edf3}tr.c:hover{background:#12304a}}</style></head>
+<body><h1>Finance City · آمار و رفتار کاربران <a href="index.html" style="font-size:.8rem">← moderation</a></h1>
+<div id="login" hidden>ابتدا در صفحه‌ی <a href="index.html">moderation</a> وارد شو (همان توکن استفاده می‌شود).</div>
+<div id="app" hidden>
+<div><select id="days"><option value="7">۷ روز</option><option value="30" selected>۳۰ روز</option><option value="90">۹۰ روز</option></select> <button id="go">بارگذاری</button> <small class="n" id="st"></small></div>
+<h2>خلاصه</h2><div class="k" id="kpi"></div>
+<h2>بازدیدکننده‌ی یکتا در روز</h2><div class="bars" id="bars"></div>
+<h2>صفحه‌ها (page_view، بر اساس مسیر)</h2><table id="pages"></table>
+<h2>رویدادها</h2><table id="evs"></table>
+<h2>درس‌ها: نمایش، پیمایش ≥۷۵٪، پاسخ، ماموریت، CTA</h2><table id="les"></table>
+<h2>کاربرگ‌ها و بازی‌ها</h2><table id="ws"></table>
+<h2>کاربران (مهمان و عضو)، برای دیدن جزئیات کلیک کن</h2><table id="usr"></table>
+<h2 id="dt" hidden>رویدادهای یک بازدیدکننده</h2><table id="det"></table>
+</div>
+<script>
+var $=function(i){return document.getElementById(i)},tok=sessionStorage.getItem('mod:t'),API=sessionStorage.getItem('mod:a')||'',E=[];
+if(!tok||!API)$('login').hidden=false;else{$('app').hidden=false;$('go').onclick=run;run()}
+function el(t,x){var e=document.createElement(t);if(x!=null)e.textContent=x;return e}
+function tbl(id,head,rows,click){var t=$(id);t.replaceChildren();var r=el('tr');head.forEach(function(x){r.append(el('th',x))});t.append(r);rows.forEach(function(row,i){var tr=el('tr');if(click){tr.className='c';tr.onclick=function(){click(i)}}row.forEach(function(x){tr.append(el('td',x))});t.append(tr)});if(!rows.length)t.append(el('tr','—'))}
+function cnt(a,f){var m={};a.forEach(function(e){var k=f(e);if(k!=null&&k!=='')m[k]=(m[k]||0)+1});return Object.keys(m).map(function(k){return[k,m[k]]}).sort(function(a,b){return b[1]-a[1]})}
+function uniq(a,f){var m={};a.forEach(function(e){m[f(e)]=1});return Object.keys(m).length}
+function lesson(p){var m=/\/learn\/([^\/]+\/[^\/]+)/.exec(p||'');return m?m[1]:null}
+function fetchAll(filter,max){var out=[],page=1;return(function next(){return fetch(API+'/api/collections/fc_events/records?perPage=500&page='+page+'&sort=-created&expand=user&filter='+encodeURIComponent(filter),{headers:{Authorization:tok}}).then(function(r){if(r.status===401){sessionStorage.clear();location.reload()}return r.json()}).then(function(j){out=out.concat(j.items||[]);$('st').textContent=out.length+' رویداد...';if(page>=(j.totalPages||1)||out.length>=max)return out;page++;return next()})})()}
+function run(){var d=parseInt($('days').value,10),since=new Date(Date.now()-d*864e5).toISOString().replace('T',' ');fetchAll("created>='"+since+"'",20000).then(function(a){E=a;$('st').textContent=a.length+' رویداد (حداکثر ۲۰٬۰۰۰)';paint(d)})}
+function paint(d){
+var pv=E.filter(function(e){return e.event==='page_view'});
+var reg={};E.forEach(function(e){if(e.user)reg[e.user]=1});
+var sess=uniq(E,function(e){return e.aid});
+var kp=[['رویداد',E.length],['بازدیدکننده‌ی یکتا',sess],['عضو فعال',Object.keys(reg).length],['بازدید صفحه',pv.length],['شروع کاربرگ',E.filter(function(e){return e.event==='worksheet_open'}).length],['تکمیل کاربرگ',E.filter(function(e){return e.event==='worksheet_complete'}).length],['کلیک CTA',E.filter(function(e){return e.event==='cta_click'}).length],['پاسخ پرسش',E.filter(function(e){return e.event==='ask_answer'}).length]];
+$('kpi').replaceChildren();kp.forEach(function(k){var x=el('div');x.append(el('b',k[1]),el('small',k[0]));$('kpi').append(x)});
+var day={};E.forEach(function(e){var k=String(e.created).slice(0,10);(day[k]=day[k]||{})[e.aid]=1});var ks=[];for(var i=d-1;i>=0;i--)ks.push(new Date(Date.now()-i*864e5).toISOString().slice(0,10));var mx=1;ks.forEach(function(k){mx=Math.max(mx,Object.keys(day[k]||{}).length)});$('bars').replaceChildren();ks.forEach(function(k){var n=Object.keys(day[k]||{}).length,b=el('i');b.style.height=Math.round(n/mx*100)+'%';b.title=k+': '+n;$('bars').append(b)});
+tbl('pages',['مسیر','بازدید','بازدیدکننده'],cnt(pv,function(e){return e.path}).slice(0,25).map(function(r){return[r[0],r[1],uniq(pv.filter(function(e){return e.path===r[0]}),function(e){return e.aid})]}));
+tbl('evs',['رویداد','تعداد'],cnt(E,function(e){return e.event}).slice(0,30));
+var L={};E.forEach(function(e){var l=lesson(e.path);if(!l)return;var o=L[l]=L[l]||{v:{},s:{},a:0,m:0,c:0};if(e.event==='page_view')o.v[e.aid]=1;if(e.event==='scroll_depth'&&e.data&&(e.data.pct>=75||e.data.depth>=75))o.s[e.aid]=1;if(e.event==='ask_answer')o.a++;if(e.event==='mission_complete'||e.event==='mission_done')o.m++;if(e.event==='cta_click')o.c++});
+tbl('les',['درس','بازدیدکننده','پیمایش ≥۷۵٪','پاسخ','ماموریت','CTA'],Object.keys(L).map(function(k){var o=L[k];return[k,Object.keys(o.v).length,Object.keys(o.s).length,o.a,o.m,o.c]}).sort(function(a,b){return b[1]-a[1]}));
+var W=E.filter(function(e){return /^(worksheet|game)_/.test(e.event)});var wm={};W.forEach(function(e){var k=(e.data&&(e.data.ws||e.data.game||e.data.id))||e.path||'?';var o=wm[k]=wm[k]||{o:0,c:0,p:0};if(/_open$|_start$/.test(e.event))o.o++;if(/_complete$|_end$/.test(e.event))o.c++;if(/_print$/.test(e.event))o.p++});
+tbl('ws',['کاربرگ/بازی','شروع','تکمیل','چاپ'],Object.keys(wm).map(function(k){return[k,wm[k].o,wm[k].c,wm[k].p]}).sort(function(a,b){return b[1]-a[1]}));
+var U={};E.forEach(function(e){var o=U[e.aid]=U[e.aid]||{n:0,u:'',pages:{},last:''};o.n++;if(e.user&&e.expand&&e.expand.user)o.u=(e.expand.user.name||'')+' <'+e.expand.user.email+'>';o.pages[e.path||'']=1;if(!o.last||e.created>o.last)o.last=e.created});
+var ur=Object.keys(U).map(function(k){var o=U[k];return[k,o.u||'مهمان',o.n,Object.keys(o.pages).length,String(o.last).slice(0,16)]}).sort(function(a,b){return b[2]-a[2]}).slice(0,50);
+tbl('usr',['شناسه‌ی ناشناس','عضو','رویداد','صفحه‌ی متفاوت','آخرین فعالیت'],ur,function(i){show(ur[i][0])})}
+function show(aid){$('dt').hidden=false;var ev=E.filter(function(e){return e.aid===aid}).sort(function(a,b){return a.created<b.created?-1:1}).slice(-200);tbl('det',['زمان','رویداد','مسیر','جزئیات'],ev.map(function(e){return[String(e.created).slice(0,19),e.event,e.path||'',JSON.stringify(e.data||{}).slice(0,80)]}));$('dt').scrollIntoView()}
+</script></body></html>

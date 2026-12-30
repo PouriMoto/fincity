@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "type": "worksheet",
+ "status": "live",
+ "title": {
+  "fa": "کاربرگ مرور رفتار مالی",
+  "en": "Financial behavior worksheet"
+ },
+ "entry": {
+  "fa": "/worksheets/resilience/behavior-fa.html",
+  "en": "/worksheets/resilience/behavior-en.html"
+ },
+ "measures": [
+  "financial_behavior_awareness"
+ ],
+ "completion": "all_required_fields",
+ "bands": [
+  "autolevel"
+ ],
+ "storage": "bands_only"
+}

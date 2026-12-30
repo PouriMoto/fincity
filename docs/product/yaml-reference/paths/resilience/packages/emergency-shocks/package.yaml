@@ -1,0 +1,50 @@
+schema_version: 1
+id: resilience.emergency-shocks
+version: 1
+order: 50
+status: active
+title:
+  fa: صندوق اضطراری و آمادگی در برابر شوک
+  en: Emergency Reserves and Shock Readiness
+description:
+  fa: فهم نقش ذخیره نقدشونده و طراحی هدف متناسب با شرایط فرد.
+  en: A structured learning package covering emergency reserves and shock readiness.
+problem_statement:
+  fa: فهم نقش ذخیره نقدشونده و طراحی هدف متناسب با شرایط فرد.
+  en: A learner needs a structured way to understand and apply emergency reserves and shock readiness.
+prerequisites: []
+learning_objectives:
+- id: resilience.emergency-shocks.objective.1
+  text:
+    fa: فرد بتواند مفاهیم اصلی «صندوق اضطراری و آمادگی در برابر شوک» را در یک موقعیت آموزشی توضیح دهد و به کار گیرد.
+    en: Learners can explain and apply the core ideas of emergency reserves and shock readiness in a learning scenario.
+parts:
+- shock-basics
+- essential-costs
+- reserve-target
+- reserve-review
+lesson_ids:
+- income-shock
+- essential-costs
+- emergency-fund
+- reserve-review
+measurement_dimensions:
+- financial_behavior
+- financial_resilience
+indicator_ids:
+- shock_scenario_decision
+- emergency_target_defined
+- emergency_fund_concept
+- financial_habit_followthrough
+activity_ids:
+- resilience.income-shock.worksheet
+- resilience.emergency-fund.simulation
+- resilience.emergency-fund.worksheet
+completion:
+  required_parts: all
+  final_review: null
+  completion_does_not_imply_real_world_financial_improvement: true
+estimated_minutes: null
+content_quality:
+  evidence_review_required: true
+  expert_review_required_for_high_stakes_topics: true

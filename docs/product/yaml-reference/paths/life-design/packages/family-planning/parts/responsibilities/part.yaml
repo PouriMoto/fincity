@@ -1,0 +1,22 @@
+schema_version: 1
+id: life-design.family-planning.responsibilities
+version: 1
+order: 30
+status: planned
+title:
+  fa: تقسیم مسئولیت‌ها
+  en: Sharing responsibilities
+description:
+  fa: شناخت مسئولیت‌ها و روش مرور توافق‌ها.
+  en: Understand responsibilities and review agreements.
+learning_objectives:
+- id: life-design.family-planning.responsibilities.objective.1
+  text:
+    fa: فرد بتواند شناخت مسئولیت‌ها و روش مرور توافق‌ها.
+    en: Learners can Understand responsibilities and review agreements.
+  status: draft_for_review
+lesson_ids:
+- shared-responsibilities
+activity_ids: []
+indicator_ids:
+- financial_plan_reviewed

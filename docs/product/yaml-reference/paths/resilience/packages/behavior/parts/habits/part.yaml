@@ -1,0 +1,22 @@
+schema_version: 1
+id: resilience.behavior.habits
+version: 1
+order: 30
+status: planned
+title:
+  fa: عادت‌ها، محرک‌ها و رفتار مالی
+  en: Habits, triggers and money behaviour
+description:
+  fa: شناخت محرک‌ها و طراحی تغییر کوچک و واقع‌بینانه.
+  en: Identify triggers and design a small, realistic change.
+learning_objectives:
+- id: resilience.behavior.habits.objective.1
+  text:
+    fa: فرد بتواند شناخت محرک‌ها و طراحی تغییر کوچک و واقع‌بینانه.
+    en: Learners can Identify triggers and design a small, realistic change.
+  status: draft_for_review
+lesson_ids:
+- money-habits
+activity_ids: []
+indicator_ids:
+- financial_habit_followthrough

@@ -1,0 +1,65 @@
+---
+// S10: lazy, sandboxed game iframe with fullscreen + postMessage bridge. Default file: /games/<path>/<slug>/index.html (current lesson).
+// Foreign HTML games need no SDK: they may post {fc:1, type:'track'|'result'|'save'|'load', ...} to window.parent (see docs/ai/MEASUREMENT.md).
+import Icon from '../Icon.astro';
+import { locate } from '../../data';
+import { t, locOf } from '../../lib/i18n';
+interface Props { src?: string; name?: string; title?: string; ratio?: string; trusted?: boolean }
+const { src, name, title, ratio = '16 / 10', trusted = false } = Astro.props;
+const l = locOf(Astro.url, Astro.currentLocale);
+const lang = l === 'en' ? 'en' : 'fa';
+const hit = locate(Astro.url.pathname);
+const base = src ?? (hit ? `/games/${hit.path}/${hit.slug}/index.html` : undefined);
+if (!base) throw new Error('Game: pass `src` when used outside a lesson');
+const ref = name ?? (hit ? `${hit.path}/${hit.slug}` : base.replace(/[^a-z0-9]+/gi, '-'));
+const url = base + (base.includes('?') ? '&' : '?') + `lang=${lang}`;
+---
+<figure class="fc-game not-content" data-ref={ref} data-src={url} data-trusted={trusted ? '1' : undefined} style={`--ratio:${ratio}`}>
+	<div class="stage">
+		<button type="button" class="poster" data-play><Icon name="player-play" size={34} /><b>{title ?? t(l, 'gamePlay')}</b></button>
+	</div>
+	<figcaption><small>{t(l, 'gameNote')}</small><button type="button" class="fc-btn ghost sm" data-fs hidden><Icon name="arrows-maximize" size={16} /> {t(l, 'gameFullscreen')}</button></figcaption>
+</figure>
+<script>
+	import { track, recordResult, load, save } from '../../lib/fc';
+	import { safe, acceptMessage } from '../../lib/bridge.mjs'; // U3: source + origin + shape + size checks
+
+	document.querySelectorAll<HTMLElement>('.fc-game').forEach((root) => {
+		const ref = root.dataset.ref!; const stage = root.querySelector<HTMLElement>('.stage')!;
+		const fs = root.querySelector<HTMLButtonElement>('[data-fs]')!;
+		let frame: HTMLIFrameElement | null = null, sent = 0, windowStart = Date.now();
+		const reply = (id: number, value?: unknown) => frame?.contentWindow?.postMessage({ fc: 1, reply: id, value }, '*');
+
+		window.addEventListener('message', (e) => {
+			if (!frame) return;
+			// sandboxed frame = opaque origin "null"; trusted frame (allow-same-origin) = our own origin
+			const m = acceptMessage(e, { frameWindow: frame.contentWindow, origin: root.dataset.trusted ? location.origin : 'null' }); if (!m) return;
+			if (Date.now() - windowStart > 60000) { windowStart = Date.now(); sent = 0; }
+			if (++sent > 60) return; // flood guard: at most 60 messages a minute per game
+			if (m.type === 'track') {
+				const n = String(m.name || '').toLowerCase().replace(/[^a-z0-9_]/g, '_').slice(0, 30);
+				if (n) track(n.startsWith('game_') ? n : 'game_' + n, { ...((safe(m.data) as object) ?? {}), game: ref });
+			} else if (m.type === 'result') {
+				const d = (safe(m.data) as object) ?? {}; recordResult('game', ref, d); save('game:' + ref, d); track('game_result', { game: ref });
+			} else if (m.type === 'save') {
+				const k = 'game:' + ref + ':' + m.key.slice(0, 40); const v = JSON.stringify(m.value ?? null);
+				if (v.length <= 4000) save(k, m.value ?? null);
+				reply(m.id!, true);
+			} else if (m.type === 'load') {
+				reply(m.id!, load('game:' + ref + ':' + m.key!.slice(0, 40), null));
+			}
+		});
+
+		root.querySelector('[data-play]')!.addEventListener('click', () => {
+			if (frame) return;
+			frame = document.createElement('iframe');
+			frame.loading = 'lazy'; frame.title = ref; frame.src = root.dataset.src!;
+			// opaque origin: the game cannot read the site's storage or cookies; it talks to us only through postMessage
+			frame.setAttribute('sandbox', 'allow-scripts allow-forms' + (root.dataset.trusted ? ' allow-same-origin' : ''));
+			frame.allow = 'fullscreen'; frame.allowFullscreen = true;
+			stage.replaceChildren(frame); fs.hidden = false;
+			track('game_open', { game: ref });
+		});
+		fs.addEventListener('click', () => { track('game_fullscreen', { game: ref }); (root.requestFullscreen?.() ?? Promise.resolve()).catch(() => {}); });
+	});
+</script>

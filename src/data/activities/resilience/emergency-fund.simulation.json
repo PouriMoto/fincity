@@ -1,0 +1,9 @@
+{
+ "version": 1,
+ "type": "simulation",
+ "status": "planned",
+ "title": { "fa": "شبیه‌سازی ۱۲ ماهه‌ی صندوق اضطراری", "en": "12-month emergency fund simulation" },
+ "measures": ["emergency_fund_concept"],
+ "completion": "game_end",
+ "storage": "bands_only"
+}

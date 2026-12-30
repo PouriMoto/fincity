@@ -1,0 +1,22 @@
+schema_version: 1
+id: investing.inflation-time-value.nominal-real
+version: 1
+order: 20
+status: planned
+title:
+  fa: بازده اسمی و واقعی
+  en: Nominal and real returns
+description:
+  fa: تمایز بازده اسمی و واقعی در مثال‌ها.
+  en: Distinguish nominal and real returns in examples.
+learning_objectives:
+- id: investing.inflation-time-value.nominal-real.objective.1
+  text:
+    fa: فرد بتواند تمایز بازده اسمی و واقعی در مثال‌ها.
+    en: Learners can Distinguish nominal and real returns in examples.
+  status: draft_for_review
+lesson_ids:
+- nominal-real-return
+activity_ids: []
+indicator_ids:
+- inflation_real_return_knowledge

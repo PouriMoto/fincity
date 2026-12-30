@@ -1,0 +1,49 @@
+schema_version: 1
+id: resilience.insurance.worksheet
+version: 1
+activity_schema_version: 1
+status: manifest_draft
+type: worksheet
+locale: fa
+locales:
+- fa
+- en
+title:
+  fa: کاربرگ بررسی ریسک و بیمه
+  en: Risk and Insurance Worksheet
+entry:
+  fa: /worksheets/resilience/insurance-fa.html
+  en: /worksheets/resilience/insurance-en.html
+standalone: true
+printable: true
+measures:
+- risk_review_completed
+inputs:
+- id: risk_and_coverage_notes
+  kind: structured_answers
+  sensitivity: sensitive
+  storage: local_only
+outputs:
+- id: risk_review_completed
+  kind: boolean
+  sensitivity: personal
+  storage: sync_optional
+- id: review_questions
+  kind: enum_list
+  sensitivity: personal
+  storage: local_only
+completion:
+  rule: user_submitted
+  required: true
+creates_actions: true
+privacy:
+  default_storage: local_first
+  server_sync: allowlisted_fields_only
+  free_text: local_only
+  exact_financial_values: local_only
+integration:
+  legacy_asset_exists: true
+  manifest_verified_against_html: false
+  requires_adapter_migration: true
+  note: Asset path was found in the uploaded ZIP. Inspect actual HTML fields and existing SDK behaviour before implementing
+    this manifest.

@@ -1,0 +1,25 @@
+---
+// Practice call-to-action. Name and props are kept because lessons import it (D1: no external studio; the target is this site's own worksheet).
+import fs from 'node:fs';
+import { t, locOf } from '../../lib/i18n';
+import { locate } from '../../data';
+interface Props { lesson?: string; title?: string; text?: string }
+const hit = locate(Astro.url.pathname);
+const lesson = Astro.props.lesson ?? hit?.topic.engineLink ?? hit?.slug ?? '';
+const { title } = Astro.props;
+const text = Astro.props.text ?? hit?.topic.cta?.[hit.lang];
+const l = locOf(Astro.url, Astro.currentLocale);
+// Default target: /worksheets/<path>/<slug>-<lang>.html (same convention as Worksheet.astro). No file yet = "coming soon", no dead link.
+const rel = hit ? `worksheets/${hit.path}/${hit.slug}-${hit.lang}.html` : '';
+const href = rel && fs.existsSync(`public/${rel}`) ? `/${rel}` : '';
+---
+<aside class="fc-cta">
+	<p>{title ?? t(l, 'studio')}{text && <small>{text}</small>}</p>
+	{href
+		? <a class="fc-btn" href={href} target="_blank" rel="noopener" data-cta={lesson}>{l === 'en' ? 'Start the exercise' : 'شروع تمرین'}</a>
+		: <span class="fc-btn ghost" aria-disabled="true">{l === 'en' ? 'Coming soon' : 'به‌زودی'}</span>}
+</aside>
+<script>
+	import { track } from '../../lib/fc';
+	document.querySelectorAll<HTMLAnchorElement>('a[data-cta]').forEach((a) => a.addEventListener('click', () => track('cta_click', { lesson: a.dataset.cta })));
+</script>

@@ -1,0 +1,22 @@
+schema_version: 1
+id: resilience.debt.debt-cost
+version: 1
+order: 20
+status: planned
+title:
+  fa: هزینه واقعی و زمان بدهی
+  en: Debt cost and timing
+description:
+  fa: درک هزینه، زمان‌بندی و پیامد تعهدات.
+  en: Understand cost, timing and implications of obligations.
+learning_objectives:
+- id: resilience.debt.debt-cost.objective.1
+  text:
+    fa: فرد بتواند درک هزینه، زمان‌بندی و پیامد تعهدات.
+    en: Learners can Understand cost, timing and implications of obligations.
+  status: draft_for_review
+lesson_ids:
+- debt-cost
+activity_ids: []
+indicator_ids:
+- debt_concepts_knowledge

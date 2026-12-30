@@ -1,0 +1,23 @@
+schema_version: 1
+id: resilience.insurance-risk.risk-periodic-review
+version: 1
+order: 40
+status: planned
+title:
+  fa: مرور دوره‌ای ریسک‌ها
+  en: Periodic risk review
+description:
+  fa: ثبت بازبینی ریسک‌ها بدون توصیه خرید محصول.
+  en: Record a risk review without recommending a product purchase.
+learning_objectives:
+- id: resilience.insurance-risk.risk-periodic-review.objective.1
+  text:
+    fa: فرد بتواند ثبت بازبینی ریسک‌ها بدون توصیه خرید محصول.
+    en: Learners can Record a risk review without recommending a product purchase.
+  status: draft_for_review
+lesson_ids:
+- risk-review
+activity_ids:
+- resilience.insurance.worksheet
+indicator_ids:
+- risk_review_completed

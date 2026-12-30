@@ -1,0 +1,44 @@
+schema_version: 1
+id: resilience.insurance-risk
+version: 1
+order: 60
+status: active
+title:
+  fa: بیمه و مدیریت ریسک زندگی
+  en: Insurance and Life Risk
+description:
+  fa: شناخت ریسک‌های مهم، مفهوم انتقال ریسک و پرسش‌های لازم برای ارزیابی پوشش.
+  en: A structured learning package covering insurance and life risk.
+problem_statement:
+  fa: شناخت ریسک‌های مهم، مفهوم انتقال ریسک و پرسش‌های لازم برای ارزیابی پوشش.
+  en: A learner needs a structured way to understand and apply insurance and life risk.
+prerequisites: []
+learning_objectives:
+- id: resilience.insurance-risk.objective.1
+  text:
+    fa: فرد بتواند مفاهیم اصلی «بیمه و مدیریت ریسک زندگی» را در یک موقعیت آموزشی توضیح دهد و به کار گیرد.
+    en: Learners can explain and apply the core ideas of insurance and life risk in a learning scenario.
+parts:
+- risk-concepts
+- insurance-role
+- coverage-review
+- risk-periodic-review
+lesson_ids:
+- insurance
+- insurance-coverage
+- coverage-checklist
+- risk-review
+measurement_dimensions:
+- financial_resilience
+indicator_ids:
+- risk_review_completed
+activity_ids:
+- resilience.insurance.worksheet
+completion:
+  required_parts: all
+  final_review: null
+  completion_does_not_imply_real_world_financial_improvement: true
+estimated_minutes: null
+content_quality:
+  evidence_review_required: true
+  expert_review_required_for_high_stakes_topics: true

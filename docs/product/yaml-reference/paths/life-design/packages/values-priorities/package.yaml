@@ -1,0 +1,41 @@
+schema_version: 1
+id: life-design.values-priorities
+version: 1
+order: 10
+status: planned
+title:
+  fa: ارزش‌ها و اولویت‌های زندگی
+  en: Life Values and Priorities
+description:
+  fa: شفاف‌سازی ارزش‌ها و اولویت‌هایی که بر تصمیم‌های مالی اثر می‌گذارند.
+  en: A structured learning package covering life values and priorities.
+problem_statement:
+  fa: شفاف‌سازی ارزش‌ها و اولویت‌هایی که بر تصمیم‌های مالی اثر می‌گذارند.
+  en: A learner needs a structured way to understand and apply life values and priorities.
+prerequisites: []
+learning_objectives:
+- id: life-design.values-priorities.objective.1
+  text:
+    fa: فرد بتواند مفاهیم اصلی «ارزش‌ها و اولویت‌های زندگی» را در یک موقعیت آموزشی توضیح دهد و به کار گیرد.
+    en: Learners can explain and apply the core ideas of life values and priorities in a learning scenario.
+parts:
+- values
+- tradeoffs
+- life-context
+lesson_ids:
+- life-values
+- life-priorities
+- life-context
+measurement_dimensions:
+- financial_life_design
+indicator_ids:
+- goal_clarity
+activity_ids: []
+completion:
+  required_parts: all
+  final_review: null
+  completion_does_not_imply_real_world_financial_improvement: true
+estimated_minutes: null
+content_quality:
+  evidence_review_required: true
+  expert_review_required_for_high_stakes_topics: true

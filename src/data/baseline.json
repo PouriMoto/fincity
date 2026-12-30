@@ -1,0 +1,278 @@
+{
+ "id": "baseline",
+ "version": 1,
+ "minutes": 2,
+ "goals": [
+  {
+   "id": "build_buffer",
+   "label": {
+    "fa": "ساختن صندوق اضطراری",
+    "en": "Build an emergency buffer"
+   }
+  },
+  {
+   "id": "control_spending",
+   "label": {
+    "fa": "کنترل هزینه‌ها",
+    "en": "Get control of spending"
+   }
+  },
+  {
+   "id": "manage_debt",
+   "label": {
+    "fa": "مدیریت بدهی‌ها",
+    "en": "Manage debts"
+   }
+  },
+  {
+   "id": "understand_investing",
+   "label": {
+    "fa": "فهم سرمایه‌گذاری",
+    "en": "Understand investing"
+   }
+  },
+  {
+   "id": "plan_life",
+   "label": {
+    "fa": "برنامه‌ریزی زندگی مالی",
+    "en": "Plan my financial life"
+   }
+  }
+ ],
+ "incomePatterns": [
+  {
+   "id": "fixed",
+   "label": {
+    "fa": "ثابت",
+    "en": "Fixed"
+   }
+  },
+  {
+   "id": "variable",
+   "label": {
+    "fa": "متغیر",
+    "en": "Variable"
+   }
+  },
+  {
+   "id": "mixed",
+   "label": {
+    "fa": "ترکیبی",
+    "en": "Mixed"
+   }
+  },
+  {
+   "id": "none_now",
+   "label": {
+    "fa": "فعلاً درآمدی ندارم",
+    "en": "No income right now"
+   }
+  }
+ ],
+ "scale": [
+  {
+   "v": 1,
+   "label": {
+    "fa": "اصلاً",
+    "en": "Not at all"
+   }
+  },
+  {
+   "v": 2,
+   "label": {
+    "fa": "کمی",
+    "en": "A little"
+   }
+  },
+  {
+   "v": 3,
+   "label": {
+    "fa": "تا حد زیادی",
+    "en": "Mostly"
+   }
+  },
+  {
+   "v": 4,
+   "label": {
+    "fa": "کاملاً",
+    "en": "Completely"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "q_cashflow",
+   "indicator": "cashflow_mapping",
+   "text": {
+    "fa": "تقریباً می‌دانم پولم هر ماه کجا خرج می‌شود.",
+    "en": "I roughly know where my money goes each month."
+   }
+  },
+  {
+   "id": "q_target",
+   "indicator": "emergency_target_defined",
+   "text": {
+    "fa": "برایم روشن است چند ماه هزینه باید کنار بگذارم.",
+    "en": "It is clear to me how many months of expenses I should keep aside."
+   }
+  },
+  {
+   "id": "q_follow",
+   "indicator": "financial_habit_followthrough",
+   "text": {
+    "fa": "برنامه‌های مالی‌ای که می‌چینم را معمولاً دنبال می‌کنم.",
+    "en": "I usually follow through on the money plans I make."
+   }
+  }
+ ],
+ "copy": {
+  "title": {
+   "fa": "نقطه‌ی شروع من",
+   "en": "My starting point"
+  },
+  "intro": {
+   "fa": "یک ارزیابی کوتاه و اختیاری (حدود ۲ دقیقه). فقط پاسخ‌های خودت ثبت می‌شود؛ هیچ مبلغی نمی‌پرسیم و نمره‌ی کلی نداریم.",
+   "en": "A short, optional check (about 2 minutes). Only your own answers are recorded; we ask for no amounts and give no overall score."
+  },
+  "start": {
+   "fa": "شروع ارزیابی پایه",
+   "en": "Start the baseline"
+  },
+  "goalQ": {
+   "fa": "الان بیشتر دنبال چه هستی؟",
+   "en": "What do you mainly want to work on now?"
+  },
+  "incomeQ": {
+   "fa": "الگوی درآمدت (اختیاری)",
+   "en": "Your income pattern (optional)"
+  },
+  "focusQ": {
+   "fa": "اول روی کدام موضوع کار کنی؟",
+   "en": "Which topic do you want to start with?"
+  },
+  "agreeQ": {
+   "fa": "هر جمله چقدر درباره‌ی تو درست است؟",
+   "en": "How true is each statement for you?"
+  },
+  "save": {
+   "fa": "ثبت این نقطه‌ی شروع",
+   "en": "Save this starting point"
+  },
+  "again": {
+   "fa": "ارزیابی دوباره (قبلی‌ها می‌مانند)",
+   "en": "Re-assess (earlier ones are kept)"
+  },
+  "needAll": {
+   "fa": "همه‌ی پرسش‌های اصلی را پاسخ بده.",
+   "en": "Please answer the main questions."
+  },
+  "indicators": {
+   "fa": "شاخص‌ها (جدا از هم)",
+   "en": "Indicators (shown separately)"
+  },
+  "source": {
+   "fa": "خودارزیابی",
+   "en": "Self-report"
+  },
+  "assessment": {
+   "fa": "ارزیابی پایه",
+   "en": "Baseline"
+  },
+  "version": {
+   "fa": "نسخه",
+   "en": "version"
+  },
+  "limits": {
+   "fa": "محدودیت",
+   "en": "Limit"
+  },
+  "noScore": {
+   "fa": "نمره‌ی کلی یا رتبه‌بندی وجود ندارد. این‌ها برداشت خودت در همان روز است، نه وضعیت مالی واقعی.",
+   "en": "There is no overall score or ranking. These are your own impressions that day, not your real financial situation."
+  },
+  "history": {
+   "fa": "نقطه‌های شروع قبلی",
+   "en": "Earlier snapshots"
+  },
+  "changed": {
+   "fa": "تغییر نسبت به دفعه‌ی قبل",
+   "en": "Change since last time"
+  },
+  "up": {
+   "fa": "بالاتر",
+   "en": "higher"
+  },
+  "down": {
+   "fa": "پایین‌تر",
+   "en": "lower"
+  },
+  "same": {
+   "fa": "بدون تغییر",
+   "en": "no change"
+  },
+  "versionWarn": {
+   "fa": "نسخه‌ی ارزیابی عوض شده؛ مقایسه‌ی مستقیم محدود است.",
+   "en": "The assessment version changed; direct comparison is limited."
+  },
+  "device": {
+   "fa": "فقط روی این دستگاه ذخیره شده.",
+   "en": "Stored on this device only."
+  },
+  "saveAccount": {
+   "fa": "ذخیره در حساب من",
+   "en": "Save to my account"
+  },
+  "saved": {
+   "fa": "در حساب ذخیره شد.",
+   "en": "Saved to your account."
+  },
+  "signup": {
+   "fa": "برای ذخیره در حساب و مقایسه روی چند دستگاه، وارد شو یا ثبت‌نام کن.",
+   "en": "Log in or sign up to save to your account and compare across devices."
+  },
+  "account": {
+   "fa": "ورود / ثبت‌نام",
+   "en": "Log in / sign up"
+  },
+  "consent": {
+   "fa": "با زدن «ذخیره در حساب»، فقط همین پاسخ‌های دسته‌ای (بدون مبلغ و متن آزاد) به سرور می‌رود. هر وقت خواستی از حسابت پاک می‌شود.",
+   "en": "By saving, only these categorical answers (no amounts, no free text) are sent to the server."
+  },
+  "activities": {
+   "fa": "فعالیت‌های انجام‌شده روی این دستگاه",
+   "en": "Activities completed on this device"
+  },
+  "noActivities": {
+   "fa": "هنوز فعالیتی کامل نکرده‌ای.",
+   "en": "No activity completed yet."
+  },
+  "openActivity": {
+   "fa": "باز کردن",
+   "en": "Open"
+  },
+  "on": {
+   "fa": "در",
+   "en": "on"
+  },
+  "ago": {
+   "fa": "تاریخ",
+   "en": "date"
+  },
+  "goal": {
+   "fa": "هدف",
+   "en": "Goal"
+  },
+  "income": {
+   "fa": "درآمد",
+   "en": "Income"
+  },
+  "focus": {
+   "fa": "موضوع شروع",
+   "en": "Starting topic"
+  },
+  "skip": {
+   "fa": "نمی‌خواهم بگویم",
+   "en": "Prefer not to say"
+  }
+ }
+}

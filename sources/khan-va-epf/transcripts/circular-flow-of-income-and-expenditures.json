@@ -1,0 +1,806 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/ap-macroeconomics/economic-iondicators-and-the-business-cycle/21/v/circular-flow-of-income-and-expenditures",
+  "slug": "circular-flow-of-income-and-expenditures",
+  "title": "Circular flow of income and expenditures",
+  "description": "Let's explore GDP through a hypothetical island economy with just one inhabitant. The islander sets up a firm to manage his resources, including land, a building, and his own labor. A circular flow of goods and services result from factors of production and goods and services received. GDP can be measured as total expenditures, total income, or total revenue.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "Let's say, that there's a\ncountry that's made up only of"
+    },
+    {
+      "timestamp": "0:03",
+      "text": "this island that that's sitting\nin the middle of the lake"
+    },
+    {
+      "timestamp": "0:05",
+      "text": "and on that island there\nis only one dude here."
+    },
+    {
+      "timestamp": "0:08",
+      "text": "He has one house and he has some land"
+    },
+    {
+      "timestamp": "0:10",
+      "text": "on which crops can be grown."
+    },
+    {
+      "timestamp": "0:12",
+      "text": "But he wants to think a\nlittle bit more formally"
+    },
+    {
+      "timestamp": "0:14",
+      "text": "about his economy and he\nstarts setting up some"
+    },
+    {
+      "timestamp": "0:17",
+      "text": "institutions that start to\nresemble things that we would"
+    },
+    {
+      "timestamp": "0:20",
+      "text": "see in more complex economies."
+    },
+    {
+      "timestamp": "0:22",
+      "text": "So what he decides to do is,"
+    },
+    {
+      "timestamp": "0:24",
+      "text": "he decides to set up a firm."
+    },
+    {
+      "timestamp": "0:26",
+      "text": "So let me put the firm right over here."
+    },
+    {
+      "timestamp": "0:30",
+      "text": "He decides to create a legal entity called"
+    },
+    {
+      "timestamp": "0:31",
+      "text": "some firm over here, some corporation"
+    },
+    {
+      "timestamp": "0:34",
+      "text": "and he's sitting here. He's the household."
+    },
+    {
+      "timestamp": "0:37",
+      "text": "He's the household of exactly one person."
+    },
+    {
+      "timestamp": "0:39",
+      "text": "So this is him as a household"
+    },
+    {
+      "timestamp": "0:42",
+      "text": "and he decides to give multiple"
+    },
+    {
+      "timestamp": "0:44",
+      "text": "factors of production to the firm."
+    },
+    {
+      "timestamp": "0:46",
+      "text": "So he gives factors of\nproduction to the firm."
+    },
+    {
+      "timestamp": "0:49",
+      "text": "So he gives ... He essentially\nrents out his building,"
+    },
+    {
+      "timestamp": "0:53",
+      "text": "so he gives capital."
+    },
+    {
+      "timestamp": "0:54",
+      "text": "He rents out the land to the firm,"
+    },
+    {
+      "timestamp": "0:57",
+      "text": "so he gets ... He's giving land"
+    },
+    {
+      "timestamp": "1:00",
+      "text": "and he also works for the\nfirm, so he is giving labor"
+    },
+    {
+      "timestamp": "1:04",
+      "text": "and he is the owner of the firm\nand he's ... He was the guy"
+    },
+    {
+      "timestamp": "1:07",
+      "text": "who thought of this entrepreneurial\nactivity, so he's also"
+    },
+    {
+      "timestamp": "1:09",
+      "text": "giving the factor of\nproduction that's sometimes"
+    },
+    {
+      "timestamp": "1:11",
+      "text": "thrown in there as entrepreneurship."
+    },
+    {
+      "timestamp": "1:14",
+      "text": "Entrepreneurship. I'll just ... I'll\njust abbreviate it just like that."
+    },
+    {
+      "timestamp": "1:18",
+      "text": "And in return the firm\nwill essentially pay rents"
+    },
+    {
+      "timestamp": "1:21",
+      "text": "for these factors of production."
+    },
+    {
+      "timestamp": "1:23",
+      "text": "So the firm will pay him ...\nwill pay him money in exchange"
+    },
+    {
+      "timestamp": "1:27",
+      "text": "for being allowed to\nuse all of these things."
+    },
+    {
+      "timestamp": "1:30",
+      "text": "So for the rent on the capital,\non the building itself,"
+    },
+    {
+      "timestamp": "1:34",
+      "text": "so for the building ... the\nbuilding and we'll talk about"
+    },
+    {
+      "timestamp": "1:37",
+      "text": "let's say this is all in a given year."
+    },
+    {
+      "timestamp": "1:39",
+      "text": "For the building, the\nfirm is going to pay him,"
+    },
+    {
+      "timestamp": "1:42",
+      "text": "the firm that he owns is going\nto pay him $1000 per year."
+    },
+    {
+      "timestamp": "1:47",
+      "text": "$1,000, so this is the building rent."
+    },
+    {
+      "timestamp": "1:50",
+      "text": "Let me make it clear that this is"
+    },
+    {
+      "timestamp": "1:51",
+      "text": "building rent or building lease."
+    },
+    {
+      "timestamp": "1:54",
+      "text": "Building rent is going to pay him $1,000."
+    },
+    {
+      "timestamp": "1:58",
+      "text": "For the land ... For the land\nrent, he's also going to get paid"
+    },
+    {
+      "timestamp": "2:03",
+      "text": "another $1,000 and then for his wages,"
+    },
+    {
+      "timestamp": "2:08",
+      "text": "essentially the rent on his labor,"
+    },
+    {
+      "timestamp": "2:11",
+      "text": "so his wages, you could view\nthat as a rent on labor."
+    },
+    {
+      "timestamp": "2:13",
+      "text": "They're renting his ...\nhis energy and his time."
+    },
+    {
+      "timestamp": "2:16",
+      "text": "His wages, he's also going\nto get $1,000 per year."
+    },
+    {
+      "timestamp": "2:19",
+      "text": "Did I say a $1,000 per month?"
+    },
+    {
+      "timestamp": "2:20",
+      "text": "It should be $1,000 per year."
+    },
+    {
+      "timestamp": "2:22",
+      "text": "So he's getting $1,000 a\nmonth in building rent,"
+    },
+    {
+      "timestamp": "2:24",
+      "text": "$1,000 a month in land and\n$1,000 a month in wages"
+    },
+    {
+      "timestamp": "2:29",
+      "text": "and he gets whatever profit\n... whatever profit comes"
+    },
+    {
+      "timestamp": "2:32",
+      "text": "from the firm because he is the\nowner of the ... of the firm"
+    },
+    {
+      "timestamp": "2:36",
+      "text": "and you could say that\nthat's the compensation"
+    },
+    {
+      "timestamp": "2:38",
+      "text": "in exchange for his entrepreneurship."
+    },
+    {
+      "timestamp": "2:40",
+      "text": "So in this ... in the ...\nLooking at only this part"
+    },
+    {
+      "timestamp": "2:43",
+      "text": "or these two lines, the\nhousehold ... He is providing"
+    },
+    {
+      "timestamp": "2:47",
+      "text": "all of the factors of\nproduction for the firm,"
+    },
+    {
+      "timestamp": "2:48",
+      "text": "so the firm can produce useful things."
+    },
+    {
+      "timestamp": "2:51",
+      "text": "So the firm can produce goods and services"
+    },
+    {
+      "timestamp": "2:54",
+      "text": "and it's good that the firm\nwill produce goods and services"
+    },
+    {
+      "timestamp": "2:56",
+      "text": "because this household needs to survive."
+    },
+    {
+      "timestamp": "2:58",
+      "text": "He needs a place to stay\nand he needs food to eat."
+    },
+    {
+      "timestamp": "3:02",
+      "text": "And so let's say, with the labor\nand this land and you know,"
+    },
+    {
+      "timestamp": "3:06",
+      "text": "so this guy is working at\nthis firm and it has this land"
+    },
+    {
+      "timestamp": "3:08",
+      "text": "and all of the rest, it's\nable to produce some food."
+    },
+    {
+      "timestamp": "3:12",
+      "text": "And so it sells ... It sells\nhim goods and services."
+    },
+    {
+      "timestamp": "3:17",
+      "text": "So it sells ... It sells his\nhousehold goods and services and"
+    },
+    {
+      "timestamp": "3:21",
+      "text": "in particular, it sells him\nfood and it also rents out"
+    },
+    {
+      "timestamp": "3:25",
+      "text": "the property and I think you\ncould see this is already getting"
+    },
+    {
+      "timestamp": "3:27",
+      "text": "kind of circular here."
+    },
+    {
+      "timestamp": "3:29",
+      "text": "He's essentailly renting\nout his own property,"
+    },
+    {
+      "timestamp": "3:31",
+      "text": "but this is a nice simple example."
+    },
+    {
+      "timestamp": "3:33",
+      "text": "Obviously, once you expand\nbeyond one ... more than one"
+    },
+    {
+      "timestamp": "3:36",
+      "text": "person or more than one firm,\nthings get complicated fast."
+    },
+    {
+      "timestamp": "3:39",
+      "text": "So he's getting food and shelter"
+    },
+    {
+      "timestamp": "3:42",
+      "text": "and in exchange for the\nfood and the shelter,"
+    },
+    {
+      "timestamp": "3:44",
+      "text": "he's going to pay the firm."
+    },
+    {
+      "timestamp": "3:46",
+      "text": "In exchange for that he's\ngoing to pay the firm"
+    },
+    {
+      "timestamp": "3:49",
+      "text": "and so he's going to pay the firm."
+    },
+    {
+      "timestamp": "3:50",
+      "text": "Let's just say that he decides\nthere isn't much of a market"
+    },
+    {
+      "timestamp": "3:53",
+      "text": "right over here. He is the market."
+    },
+    {
+      "timestamp": "3:55",
+      "text": "But let's say for the food ...\nfor the food he decides to pay,"
+    },
+    {
+      "timestamp": "4:00",
+      "text": "he pays $2,300. $2,300 a year for the food"
+    },
+    {
+      "timestamp": "4:05",
+      "text": "and for the use of the building\nthat is ... that the firm"
+    },
+    {
+      "timestamp": "4:09",
+      "text": "is renting, he is paying ...\nlet's say he's paying $1,200."
+    },
+    {
+      "timestamp": "4:13",
+      "text": "Rent of $1,200."
+    },
+    {
+      "timestamp": "4:16",
+      "text": "So a couple of ways to think about it."
+    },
+    {
+      "timestamp": "4:18",
+      "text": "You can look at it from the\nhousehold's point of view."
+    },
+    {
+      "timestamp": "4:20",
+      "text": "What are his total expenditures?"
+    },
+    {
+      "timestamp": "4:22",
+      "text": "Well, total expenditures\ncome out to what? $3,500."
+    },
+    {
+      "timestamp": "4:26",
+      "text": "So this is total ... Let me\ndo this in a different color."
+    },
+    {
+      "timestamp": "4:29",
+      "text": "This is total ... total\nexpenditures for this household"
+    },
+    {
+      "timestamp": "4:34",
+      "text": "and what's his total income?"
+    },
+    {
+      "timestamp": "4:36",
+      "text": "Well, he gets $1,000 for the building,"
+    },
+    {
+      "timestamp": "4:38",
+      "text": "$1,000 for land, $1,000\nfor wages and he gets"
+    },
+    {
+      "timestamp": "4:41",
+      "text": "some profit from that firm."
+    },
+    {
+      "timestamp": "4:43",
+      "text": "So we don't know what that profit is,"
+    },
+    {
+      "timestamp": "4:44",
+      "text": "so why don't we hold off a\nlittle bit on his total income."
+    },
+    {
+      "timestamp": "4:48",
+      "text": "So I'll just write it here."
+    },
+    {
+      "timestamp": "4:49",
+      "text": "Total ... total income."
+    },
+    {
+      "timestamp": "4:51",
+      "text": "We don't quite know what that is yet"
+    },
+    {
+      "timestamp": "4:53",
+      "text": "because we have to figure\nout how much profit"
+    },
+    {
+      "timestamp": "4:55",
+      "text": "he's getting from the firm."
+    },
+    {
+      "timestamp": "4:56",
+      "text": "So let's look at the firm's point of view."
+    },
+    {
+      "timestamp": "4:58",
+      "text": "What is the total revenue\nthat they're getting?"
+    },
+    {
+      "timestamp": "5:00",
+      "text": "For the firm, the total\nrevenue ... total revenue."
+    },
+    {
+      "timestamp": "5:06",
+      "text": "Well, he's getting 20 ...\nThe firm is getting $2,300"
+    },
+    {
+      "timestamp": "5:09",
+      "text": "for the food, $1,200 for the rent,"
+    },
+    {
+      "timestamp": "5:11",
+      "text": "getting total revenue of $3,500 per year."
+    },
+    {
+      "timestamp": "5:14",
+      "text": "Everything here is on an annual basis."
+    },
+    {
+      "timestamp": "5:16",
+      "text": "I have a feeling I said per\nmonth by accident a few times."
+    },
+    {
+      "timestamp": "5:18",
+      "text": "Everything here is on an annual basis."
+    },
+    {
+      "timestamp": "5:20",
+      "text": "Getting $3,500 per year"
+    },
+    {
+      "timestamp": "5:22",
+      "text": "and what are the firm's expenditures?"
+    },
+    {
+      "timestamp": "5:24",
+      "text": "Well, the firm has to has\n... So this is expenses"
+    },
+    {
+      "timestamp": "5:28",
+      "text": "and here we're going to be thinking"
+    },
+    {
+      "timestamp": "5:28",
+      "text": "in terms of economic profit"
+    },
+    {
+      "timestamp": "5:30",
+      "text": "because we're really just thinking about"
+    },
+    {
+      "timestamp": "5:31",
+      "text": "how much money is coming out of this firm,"
+    },
+    {
+      "timestamp": "5:33",
+      "text": "out of this business."
+    },
+    {
+      "timestamp": "5:35",
+      "text": "So, expenses ... So, for the\nbuilding ... the building,"
+    },
+    {
+      "timestamp": "5:38",
+      "text": "the firm has to pay $1,000."
+    },
+    {
+      "timestamp": "5:41",
+      "text": "For the land, the firm has to pay $1,000"
+    },
+    {
+      "timestamp": "5:46",
+      "text": "and for the labor ... and\nfor the labor, the firm also"
+    },
+    {
+      "timestamp": "5:50",
+      "text": "has to pay $1,000 and so\nwhat's left over is the profit."
+    },
+    {
+      "timestamp": "5:54",
+      "text": "We're assuming that\nthere's no taxes over here."
+    },
+    {
+      "timestamp": "5:57",
+      "text": "This is the profit for the owners,"
+    },
+    {
+      "timestamp": "5:58",
+      "text": "$3,500 minus 3,000 gives\nus a profit of $500"
+    },
+    {
+      "timestamp": "6:04",
+      "text": "and that's going to go\nto the owner of the firm,"
+    },
+    {
+      "timestamp": "6:06",
+      "text": "who happens to be this\nguy right over here."
+    },
+    {
+      "timestamp": "6:09",
+      "text": "So the profit is $500 and so\nhis total income is $3,500,"
+    },
+    {
+      "timestamp": "6:15",
+      "text": "$3,500 and it's good that his income"
+    },
+    {
+      "timestamp": "6:17",
+      "text": "is at least $3,500 because\nthat's how much he's"
+    },
+    {
+      "timestamp": "6:20",
+      "text": "spending it per month, spending per month."
+    },
+    {
+      "timestamp": "6:23",
+      "text": "Now the whole reason why I did\nthis is to kind of show you"
+    },
+    {
+      "timestamp": "6:26",
+      "text": "the circular flow of goods and services."
+    },
+    {
+      "timestamp": "6:28",
+      "text": "These are the goods and services up here."
+    },
+    {
+      "timestamp": "6:31",
+      "text": "Let me show ... These are\nthe goods and services."
+    },
+    {
+      "timestamp": "6:33",
+      "text": "Goods and services."
+    },
+    {
+      "timestamp": "6:37",
+      "text": "The firms provide the\nhouseholds goods and services"
+    },
+    {
+      "timestamp": "6:40",
+      "text": "and then the households\nare providing the firms,"
+    },
+    {
+      "timestamp": "6:42",
+      "text": "the factors of production."
+    },
+    {
+      "timestamp": "6:43",
+      "text": "And sometimes you might say,"
+    },
+    {
+      "timestamp": "6:44",
+      "text": "\"Well, aren't other firms also providing\""
+    },
+    {
+      "timestamp": "6:46",
+      "text": "\"the factors of production?\""
+    },
+    {
+      "timestamp": "6:47",
+      "text": "Yes, other firms could if\nthere were other firms but"
+    },
+    {
+      "timestamp": "6:49",
+      "text": "those firms at the end of\nthe day are owned by someone."
+    },
+    {
+      "timestamp": "6:52",
+      "text": "They are getting their\nfactors of production"
+    },
+    {
+      "timestamp": "6:53",
+      "text": "by some household or they\nare owned by some household."
+    },
+    {
+      "timestamp": "6:57",
+      "text": "So you can view it as\nat the end of the day,"
+    },
+    {
+      "timestamp": "6:59",
+      "text": "the households are really giving the firms"
+    },
+    {
+      "timestamp": "7:01",
+      "text": "the factors of production."
+    },
+    {
+      "timestamp": "7:03",
+      "text": "Factors ... Factors of production."
+    },
+    {
+      "timestamp": "7:08",
+      "text": "At an exchange for the\nfactors of production,"
+    },
+    {
+      "timestamp": "7:10",
+      "text": "the households in exchange\nfor giving these things,"
+    },
+    {
+      "timestamp": "7:13",
+      "text": "the firms give the households income,"
+    },
+    {
+      "timestamp": "7:15",
+      "text": "essentially rents on the\ndifferent factors of production"
+    },
+    {
+      "timestamp": "7:18",
+      "text": "that are being given to\nthe firm for the most part"
+    },
+    {
+      "timestamp": "7:21",
+      "text": "and over here in exchange\nfor the goods and services,"
+    },
+    {
+      "timestamp": "7:24",
+      "text": "the households are making expenditures"
+    },
+    {
+      "timestamp": "7:27",
+      "text": "that can also be considered\nrevenue of the firm."
+    },
+    {
+      "timestamp": "7:30",
+      "text": "Now, if you were an economist\nthat were to observe this"
+    },
+    {
+      "timestamp": "7:33",
+      "text": "and I guess if we're to\nfocus on this island maybe"
+    },
+    {
+      "timestamp": "7:35",
+      "text": "he would also have to\nbe the island economist"
+    },
+    {
+      "timestamp": "7:37",
+      "text": "and you would say, \"How\nwould you measure ... \""
+    },
+    {
+      "timestamp": "7:39",
+      "text": "\"How would you measure the\ntotal ... the total value of the"
+    },
+    {
+      "timestamp": "7:43",
+      "text": "\"product ... production\nof my country here?\","
+    },
+    {
+      "timestamp": "7:46",
+      "text": "maybe we could call it the\nGross Domestic Product."
+    },
+    {
+      "timestamp": "7:48",
+      "text": "How would we measure it?"
+    },
+    {
+      "timestamp": "7:50",
+      "text": "Would you count just the\ntotal expenditures or"
+    },
+    {
+      "timestamp": "7:52",
+      "text": "would you count the total\nexpenditures and the total income"
+    },
+    {
+      "timestamp": "7:56",
+      "text": "or would you even count\nthat and the revenue?"
+    },
+    {
+      "timestamp": "7:58",
+      "text": "Well if you counted all of that,"
+    },
+    {
+      "timestamp": "7:59",
+      "text": "you would be essentially triple counting."
+    },
+    {
+      "timestamp": "8:00",
+      "text": "If you counted the total\nrevenue, the total expenditures"
+    },
+    {
+      "timestamp": "8:02",
+      "text": "and the total income,\nthey are all about $3,500."
+    },
+    {
+      "timestamp": "8:05",
+      "text": "You would be triple counting."
+    },
+    {
+      "timestamp": "8:07",
+      "text": "So what you could do,\nyou could just measure"
+    },
+    {
+      "timestamp": "8:08",
+      "text": "only one of these things."
+    },
+    {
+      "timestamp": "8:10",
+      "text": "You could say your GDP,\nyour Gross Domestic Product,"
+    },
+    {
+      "timestamp": "8:13",
+      "text": "your Gross Domestic Product\nis the total expenditures"
+    },
+    {
+      "timestamp": "8:17",
+      "text": "by the households. So\nit would be the $3,500."
+    },
+    {
+      "timestamp": "8:21",
+      "text": "You could say it is the total\nincome by the households,"
+    },
+    {
+      "timestamp": "8:25",
+      "text": "so that would also be\n$3,500 and the total revenue"
+    },
+    {
+      "timestamp": "8:28",
+      "text": "really is the same thing\nas the total expenditures."
+    },
+    {
+      "timestamp": "8:30",
+      "text": "So the whole point of this\nvideo and this is, obviously,"
+    },
+    {
+      "timestamp": "8:32",
+      "text": "a very artificial case where\nwe're dealing with an island"
+    },
+    {
+      "timestamp": "8:35",
+      "text": "with only one person and he's\nessentially renting out his"
+    },
+    {
+      "timestamp": "8:38",
+      "text": "own labor by using this firm\nas some type of vehicle."
+    },
+    {
+      "timestamp": "8:41",
+      "text": "He's consuming his own labor."
+    },
+    {
+      "timestamp": "8:43",
+      "text": "He's renting out a house from a firm"
+    },
+    {
+      "timestamp": "8:45",
+      "text": "that he has rented his house to."
+    },
+    {
+      "timestamp": "8:47",
+      "text": "So it is very, very, very\ncircular but hopefully this"
+    },
+    {
+      "timestamp": "8:50",
+      "text": "appreciate ... you kind of appreciate"
+    },
+    {
+      "timestamp": "8:52",
+      "text": "how the resources are going around"
+    },
+    {
+      "timestamp": "8:54",
+      "text": "in this kind of a circular flow."
+    }
+  ],
+  "full_text": "Let's say, that there's a\ncountry that's made up only of this island that that's sitting\nin the middle of the lake and on that island there\nis only one dude here. He has one house and he has some land on which crops can be grown. But he wants to think a\nlittle bit more formally about his economy and he\nstarts setting up some institutions that start to\nresemble things that we would see in more complex economies. So what he decides to do is, he decides to set up a firm. So let me put the firm right over here. He decides to create a legal entity called some firm over here, some corporation and he's sitting here. He's the household. He's the household of exactly one person. So this is him as a household and he decides to give multiple factors of production to the firm. So he gives factors of\nproduction to the firm. So he gives ... He essentially\nrents out his building, so he gives capital. He rents out the land to the firm, so he gets ... He's giving land and he also works for the\nfirm, so he is giving labor and he is the owner of the firm\nand he's ... He was the guy who thought of this entrepreneurial\nactivity, so he's also giving the factor of\nproduction that's sometimes thrown in there as entrepreneurship. Entrepreneurship. I'll just ... I'll\njust abbreviate it just like that. And in return the firm\nwill essentially pay rents for these factors of production. So the firm will pay him ...\nwill pay him money in exchange for being allowed to\nuse all of these things. So for the rent on the capital,\non the building itself, so for the building ... the\nbuilding and we'll talk about let's say this is all in a given year. For the building, the\nfirm is going to pay him, the firm that he owns is going\nto pay him $1000 per year. $1,000, so this is the building rent. Let me make it clear that this is building rent or building lease. Building rent is going to pay him $1,000. For the land ... For the land\nrent, he's also going to get paid another $1,000 and then for his wages, essentially the rent on his labor, so his wages, you could view\nthat as a rent on labor. They're renting his ...\nhis energy and his time. His wages, he's also going\nto get $1,000 per year. Did I say a $1,000 per month? It should be $1,000 per year. So he's getting $1,000 a\nmonth in building rent, $1,000 a month in land and\n$1,000 a month in wages and he gets whatever profit\n... whatever profit comes from the firm because he is the\nowner of the ... of the firm and you could say that\nthat's the compensation in exchange for his entrepreneurship. So in this ... in the ...\nLooking at only this part or these two lines, the\nhousehold ... He is providing all of the factors of\nproduction for the firm, so the firm can produce useful things. So the firm can produce goods and services and it's good that the firm\nwill produce goods and services because this household needs to survive. He needs a place to stay\nand he needs food to eat. And so let's say, with the labor\nand this land and you know, so this guy is working at\nthis firm and it has this land and all of the rest, it's\nable to produce some food. And so it sells ... It sells\nhim goods and services. So it sells ... It sells his\nhousehold goods and services and in particular, it sells him\nfood and it also rents out the property and I think you\ncould see this is already getting kind of circular here. He's essentailly renting\nout his own property, but this is a nice simple example. Obviously, once you expand\nbeyond one ... more than one person or more than one firm,\nthings get complicated fast. So he's getting food and shelter and in exchange for the\nfood and the shelter, he's going to pay the firm. In exchange for that he's\ngoing to pay the firm and so he's going to pay the firm. Let's just say that he decides\nthere isn't much of a market right over here. He is the market. But let's say for the food ...\nfor the food he decides to pay, he pays $2,300. $2,300 a year for the food and for the use of the building\nthat is ... that the firm is renting, he is paying ...\nlet's say he's paying $1,200. Rent of $1,200. So a couple of ways to think about it. You can look at it from the\nhousehold's point of view. What are his total expenditures? Well, total expenditures\ncome out to what? $3,500. So this is total ... Let me\ndo this in a different color. This is total ... total\nexpenditures for this household and what's his total income? Well, he gets $1,000 for the building, $1,000 for land, $1,000\nfor wages and he gets some profit from that firm. So we don't know what that profit is, so why don't we hold off a\nlittle bit on his total income. So I'll just write it here. Total ... total income. We don't quite know what that is yet because we have to figure\nout how much profit he's getting from the firm. So let's look at the firm's point of view. What is the total revenue\nthat they're getting? For the firm, the total\nrevenue ... total revenue. Well, he's getting 20 ...\nThe firm is getting $2,300 for the food, $1,200 for the rent, getting total revenue of $3,500 per year. Everything here is on an annual basis. I have a feeling I said per\nmonth by accident a few times. Everything here is on an annual basis. Getting $3,500 per year and what are the firm's expenditures? Well, the firm has to has\n... So this is expenses and here we're going to be thinking in terms of economic profit because we're really just thinking about how much money is coming out of this firm, out of this business. So, expenses ... So, for the\nbuilding ... the building, the firm has to pay $1,000. For the land, the firm has to pay $1,000 and for the labor ... and\nfor the labor, the firm also has to pay $1,000 and so\nwhat's left over is the profit. We're assuming that\nthere's no taxes over here. This is the profit for the owners, $3,500 minus 3,000 gives\nus a profit of $500 and that's going to go\nto the owner of the firm, who happens to be this\nguy right over here. So the profit is $500 and so\nhis total income is $3,500, $3,500 and it's good that his income is at least $3,500 because\nthat's how much he's spending it per month, spending per month. Now the whole reason why I did\nthis is to kind of show you the circular flow of goods and services. These are the goods and services up here. Let me show ... These are\nthe goods and services. Goods and services. The firms provide the\nhouseholds goods and services and then the households\nare providing the firms, the factors of production. And sometimes you might say, \"Well, aren't other firms also providing\" \"the factors of production?\" Yes, other firms could if\nthere were other firms but those firms at the end of\nthe day are owned by someone. They are getting their\nfactors of production by some household or they\nare owned by some household. So you can view it as\nat the end of the day, the households are really giving the firms the factors of production. Factors ... Factors of production. At an exchange for the\nfactors of production, the households in exchange\nfor giving these things, the firms give the households income, essentially rents on the\ndifferent factors of production that are being given to\nthe firm for the most part and over here in exchange\nfor the goods and services, the households are making expenditures that can also be considered\nrevenue of the firm. Now, if you were an economist\nthat were to observe this and I guess if we're to\nfocus on this island maybe he would also have to\nbe the island economist and you would say, \"How\nwould you measure ... \" \"How would you measure the\ntotal ... the total value of the \"product ... production\nof my country here?\", maybe we could call it the\nGross Domestic Product. How would we measure it? Would you count just the\ntotal expenditures or would you count the total\nexpenditures and the total income or would you even count\nthat and the revenue? Well if you counted all of that, you would be essentially triple counting. If you counted the total\nrevenue, the total expenditures and the total income,\nthey are all about $3,500. You would be triple counting. So what you could do,\nyou could just measure only one of these things. You could say your GDP,\nyour Gross Domestic Product, your Gross Domestic Product\nis the total expenditures by the households. So\nit would be the $3,500. You could say it is the total\nincome by the households, so that would also be\n$3,500 and the total revenue really is the same thing\nas the total expenditures. So the whole point of this\nvideo and this is, obviously, a very artificial case where\nwe're dealing with an island with only one person and he's\nessentially renting out his own labor by using this firm\nas some type of vehicle. He's consuming his own labor. He's renting out a house from a firm that he has rented his house to. So it is very, very, very\ncircular but hopefully this appreciate ... you kind of appreciate how the resources are going around in this kind of a circular flow.",
+  "segment_count": 199
+}

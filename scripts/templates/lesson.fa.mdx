@@ -1,0 +1,130 @@
+---
+title: {{TITLE}}
+description: "TODO: یک جمله‌ی کامل درباره‌ی این درس (حداقل ۵۰ نویسه) که در صفحه‌ی مسیر، سئو و llms.txt دیده می‌شود."
+---
+
+import Callout from '@fc/Callout.astro';
+import Say from '@fc/Say.astro';
+import Figure from '@fc/Figure.astro';
+import Spoiler from '@fc/Spoiler.astro';
+import Ask from '@fc/Ask.astro';
+import Think from '@fc/Think.astro';
+import Mission from '@fc/Mission.astro';
+import StudioCTA from '@fc/StudioCTA.astro';
+import Calc from '@fc/Calc.astro';
+import Cards from '@fc/Cards.astro';
+import Worksheet from '@fc/Worksheet.astro';
+import LessonCover from '@fc/LessonCover.astro';
+
+<LessonCover />
+
+تصمیم این درس: **TODO یک تصمیم مشخص که یادگیرنده همین هفته می‌تواند بگیرد.**
+
+<Say who="teacher">TODO جمله‌ی قلاب معلم.</Say>
+<Say who="student">TODO پاسخ دانش‌آموز.</Say>
+
+<Ask id="{{P}}-poll" type="poll" question="TODO سؤال نظرسنجی؟" options={[
+	{ text: 'گزینه‌ی ۱', why: 'TODO توضیح.' },
+	{ text: 'گزینه‌ی ۲', why: 'TODO توضیح.' },
+	{ text: 'گزینه‌ی ۳', why: 'TODO توضیح.' },
+]} />
+
+## بخش ۱: چرا مهم است؟
+
+TODO متن.
+
+<Callout type="myth" title="باور رایج">
+«TODO باور غلط.»
+
+TODO اصلاح باور.
+</Callout>
+
+## بخش ۲: مفهوم اصلی
+
+<Figure caption="TODO توضیح نمودار">
+<svg class="fc-svg" viewBox="0 0 340 120" role="img" aria-label="TODO"><rect class="a" x="10" y="20" width="320" height="80" rx="12"/><text class="t" x="170" y="68">TODO</text></svg>
+</Figure>
+
+<Callout type="formula" title="فرمول">
+TODO فرمول
+</Callout>
+
+<Callout type="example">
+TODO مثال عددی اول: ۱۰ و ۲۰ میلیون. (عددها فرضی‌اند.)
+</Callout>
+
+<Callout type="example">
+TODO مثال عددی دوم: ۳۰ میلیون. (عددها فرضی‌اند.)
+</Callout>
+
+<Calc kind="fund" />
+
+## بخش ۳: روش عملی
+
+TODO گام‌ها.
+
+<Ask id="{{P}}-quiz1" question="TODO سؤال چهارگزینه‌ای؟" options={[
+	{ text: 'گزینه‌ی غلط ۱', why: 'TODO چرا غلط است.' },
+	{ text: 'گزینه‌ی درست', correct: true, why: 'TODO چرا درست است.' },
+	{ text: 'گزینه‌ی غلط ۲', why: 'TODO چرا غلط است.' },
+]} />
+
+<Think id="{{P}}-think">
+TODO پرسش تأمل‌برانگیز.
+<Fragment slot="answer">TODO پاسخ راهنما.</Fragment>
+</Think>
+
+<Ask id="{{P}}-quiz3" question="TODO سؤال سوم؟" options={[
+	{ text: 'گزینه‌ی غلط ۱', why: 'TODO چرا غلط است.' },
+	{ text: 'گزینه‌ی غلط ۲', why: 'TODO چرا غلط است.' },
+	{ text: 'گزینه‌ی درست', correct: true, why: 'TODO چرا درست است.' },
+]} />
+
+## بخش ۴: موردهای خاص
+
+TODO متن و <Spoiler id="{{P}}-spoiler">TODO نکته‌ی پنهان.</Spoiler>
+
+<Callout type="warning">
+TODO هشدار مهم.
+</Callout>
+
+<Ask id="{{P}}-quiz2" question="TODO سؤال دوم؟" options={[
+	{ text: 'گزینه‌ی درست', correct: true, why: 'TODO چرا درست است.' },
+	{ text: 'گزینه‌ی غلط ۱', why: 'TODO چرا غلط است.' },
+	{ text: 'گزینه‌ی غلط ۲', why: 'TODO چرا غلط است.' },
+]} />
+
+## خطاهای رایج
+
+- TODO خطای ۱
+- TODO خطای ۲
+- TODO خطای ۳
+
+<Worksheet />
+
+<Mission id="{{P}}-week1" items={[
+	'TODO اقدام ۱',
+	'TODO اقدام ۲',
+	'TODO اقدام ۳',
+	'TODO اقدام ۴',
+	'TODO اقدام ۵',
+]} />
+
+## مرور سریع
+
+<Cards id="{{P}}-cards" items={[
+	{ front: 'TODO مفهوم ۱', back: 'TODO توضیح.' },
+	{ front: 'TODO مفهوم ۲', back: 'TODO توضیح.' },
+	{ front: 'TODO مفهوم ۳', back: 'TODO توضیح.' },
+]} />
+
+<StudioCTA />
+
+## منابع
+
+- TODO منبع ۱ (قابل‌بررسی)
+- TODO منبع ۲
+- TODO منبع ۳
+- TODO منبع ۴
+
+عددهای مثال فرضی‌اند و این درس توصیه‌ی مالی شخصی نیست.

@@ -1,0 +1,658 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/ap-microeconomics/basic-economic-concepts/resource-allocation-and-economic-systems/v/property-rights-in-a-market-system",
+  "slug": "property-rights-in-a-market-system",
+  "title": "Property rights in a market system ",
+  "description": "Market systems only function well when property rights are well defined. Take a deeper dive into the role of property rights in a market system in this video.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Instructor] In this\nvideo we're going to"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "talk about an idea that's crucial"
+    },
+    {
+      "timestamp": "0:03",
+      "text": "to the proper functioning of an economy"
+    },
+    {
+      "timestamp": "0:06",
+      "text": "under a market-based system."
+    },
+    {
+      "timestamp": "0:08",
+      "text": "And that's the idea of property rights,"
+    },
+    {
+      "timestamp": "0:10",
+      "text": "and it's just the idea\nthat everyone agrees on"
+    },
+    {
+      "timestamp": "0:13",
+      "text": "who owns what and what can they do"
+    },
+    {
+      "timestamp": "0:15",
+      "text": "with that property?"
+    },
+    {
+      "timestamp": "0:16",
+      "text": "And for many of us who live in a part"
+    },
+    {
+      "timestamp": "0:18",
+      "text": "of the world with strong property rights,"
+    },
+    {
+      "timestamp": "0:20",
+      "text": "we take all of that for granted."
+    },
+    {
+      "timestamp": "0:22",
+      "text": "We know who owns that house"
+    },
+    {
+      "timestamp": "0:24",
+      "text": "and what they have the\nright to do with that house"
+    },
+    {
+      "timestamp": "0:26",
+      "text": "and if they were to sell that house,"
+    },
+    {
+      "timestamp": "0:28",
+      "text": "how that would occur,"
+    },
+    {
+      "timestamp": "0:29",
+      "text": "but in some parts of the world"
+    },
+    {
+      "timestamp": "0:31",
+      "text": "or in some parts of history,"
+    },
+    {
+      "timestamp": "0:32",
+      "text": "that wasn't so clear."
+    },
+    {
+      "timestamp": "0:33",
+      "text": "Someone might say they own the house,"
+    },
+    {
+      "timestamp": "0:35",
+      "text": "but then another person\nmight live in that house"
+    },
+    {
+      "timestamp": "0:37",
+      "text": "and they say well I've been\nliving here for 10 years,"
+    },
+    {
+      "timestamp": "0:39",
+      "text": "it's my house now, deal with it."
+    },
+    {
+      "timestamp": "0:41",
+      "text": "Or they might go hire some\nthugs to say hey owner"
+    },
+    {
+      "timestamp": "0:44",
+      "text": "sell me the house for\nless than the market value"
+    },
+    {
+      "timestamp": "0:48",
+      "text": "otherwise we're going\nto hurt you in some way"
+    },
+    {
+      "timestamp": "0:50",
+      "text": "and so in some ways they're infringing"
+    },
+    {
+      "timestamp": "0:51",
+      "text": "on those property rights"
+    },
+    {
+      "timestamp": "0:52",
+      "text": "or the government might\njust come in and say"
+    },
+    {
+      "timestamp": "0:54",
+      "text": "we're gonna take that property\nfrom you because we want it"
+    },
+    {
+      "timestamp": "0:57",
+      "text": "and in those situations property\nrights would be weakened,"
+    },
+    {
+      "timestamp": "1:00",
+      "text": "and what we're going to do"
+    },
+    {
+      "timestamp": "1:01",
+      "text": "is a little bit of a thought experiment"
+    },
+    {
+      "timestamp": "1:02",
+      "text": "to see why it's so crucial"
+    },
+    {
+      "timestamp": "1:04",
+      "text": "for the proper functioning\nof a market economy."
+    },
+    {
+      "timestamp": "1:07",
+      "text": "And so let's stick with the house analogy."
+    },
+    {
+      "timestamp": "1:10",
+      "text": "So let's say that we have some blue houses"
+    },
+    {
+      "timestamp": "1:12",
+      "text": "in our economy that look like that."
+    },
+    {
+      "timestamp": "1:16",
+      "text": "Let's say it's owned by\nthis person right over here."
+    },
+    {
+      "timestamp": "1:19",
+      "text": "Let's say we have some pink houses"
+    },
+    {
+      "timestamp": "1:22",
+      "text": "that look like that."
+    },
+    {
+      "timestamp": "1:23",
+      "text": "Let's say it's owned by\nthat person right over there"
+    },
+    {
+      "timestamp": "1:26",
+      "text": "and let's say that we\nhave some orange houses"
+    },
+    {
+      "timestamp": "1:29",
+      "text": "that look something like that."
+    },
+    {
+      "timestamp": "1:31",
+      "text": "They have some kind of arch on the top"
+    },
+    {
+      "timestamp": "1:33",
+      "text": "and let's say it's owned\nby something like this,"
+    },
+    {
+      "timestamp": "1:35",
+      "text": "and let's say these\npeople are all interested"
+    },
+    {
+      "timestamp": "1:37",
+      "text": "in selling their house."
+    },
+    {
+      "timestamp": "1:38",
+      "text": "Maybe they're downsizing\nor they're retiring"
+    },
+    {
+      "timestamp": "1:40",
+      "text": "or they're moving someplace else."
+    },
+    {
+      "timestamp": "1:41",
+      "text": "And so there's a market\nof potential buyers."
+    },
+    {
+      "timestamp": "1:44",
+      "text": "So let me draw the buyers right over here"
+    },
+    {
+      "timestamp": "1:49",
+      "text": "and so there might be some people"
+    },
+    {
+      "timestamp": "1:51",
+      "text": "and if we have properly\nfunctioning property rights,"
+    },
+    {
+      "timestamp": "1:54",
+      "text": "there might be some people"
+    },
+    {
+      "timestamp": "1:55",
+      "text": "who are really interested\nin the blue house"
+    },
+    {
+      "timestamp": "1:58",
+      "text": "and so whoever is willing"
+    },
+    {
+      "timestamp": "1:59",
+      "text": "to pay the most for that\nblue house will get it"
+    },
+    {
+      "timestamp": "2:02",
+      "text": "and so let's say that this person"
+    },
+    {
+      "timestamp": "2:04",
+      "text": "is willing to pay I\nwould say one dollar sign"
+    },
+    {
+      "timestamp": "2:06",
+      "text": "for the house and so the ownership"
+    },
+    {
+      "timestamp": "2:09",
+      "text": "of the house will go to that person."
+    },
+    {
+      "timestamp": "2:11",
+      "text": "Same thing for the pink houses."
+    },
+    {
+      "timestamp": "2:12",
+      "text": "Maybe this person right over here"
+    },
+    {
+      "timestamp": "2:13",
+      "text": "is the person who really\nlikes the pink houses."
+    },
+    {
+      "timestamp": "2:16",
+      "text": "They pay a different price,\nmaybe a little bit more."
+    },
+    {
+      "timestamp": "2:18",
+      "text": "I'll do two dollar\nsigns to represent that,"
+    },
+    {
+      "timestamp": "2:20",
+      "text": "and then they will get title to the house"
+    },
+    {
+      "timestamp": "2:24",
+      "text": "and maybe a ton of people\nare really interested"
+    },
+    {
+      "timestamp": "2:26",
+      "text": "in these arched houses"
+    },
+    {
+      "timestamp": "2:27",
+      "text": "and maybe they bid for it\nand the bidding keeps going"
+    },
+    {
+      "timestamp": "2:30",
+      "text": "higher and higher and higher"
+    },
+    {
+      "timestamp": "2:31",
+      "text": "and this person wins at the end"
+    },
+    {
+      "timestamp": "2:32",
+      "text": "and they have to pay up a lot"
+    },
+    {
+      "timestamp": "2:34",
+      "text": "for that orange house\nthat they get title for,"
+    },
+    {
+      "timestamp": "2:39",
+      "text": "and let's just assume\nthat for whatever reason,"
+    },
+    {
+      "timestamp": "2:42",
+      "text": "that they're all about\nthe same cost to build."
+    },
+    {
+      "timestamp": "2:44",
+      "text": "Well what would happen\nin this market then?"
+    },
+    {
+      "timestamp": "2:46",
+      "text": "Well home builders or\neven people in other types"
+    },
+    {
+      "timestamp": "2:49",
+      "text": "of houses will say wow,"
+    },
+    {
+      "timestamp": "2:50",
+      "text": "I can get a lot more for the orange house."
+    },
+    {
+      "timestamp": "2:53",
+      "text": "The market is giving us a price signal."
+    },
+    {
+      "timestamp": "2:55",
+      "text": "So this right over here,\nthis is a price signal."
+    },
+    {
+      "timestamp": "2:59",
+      "text": "In fact, they're all price signals,"
+    },
+    {
+      "timestamp": "3:01",
+      "text": "and when you take 'em together,"
+    },
+    {
+      "timestamp": "3:02",
+      "text": "you're saying, hey, I get more"
+    },
+    {
+      "timestamp": "3:03",
+      "text": "for an orange house than a blue house"
+    },
+    {
+      "timestamp": "3:04",
+      "text": "and so maybe if they all\ncost the same to build"
+    },
+    {
+      "timestamp": "3:07",
+      "text": "we'll start producing more\nof these orange houses."
+    },
+    {
+      "timestamp": "3:10",
+      "text": "So builders will produce\nmore of these orange houses"
+    },
+    {
+      "timestamp": "3:13",
+      "text": "and maybe some people might\nremodel their blue houses"
+    },
+    {
+      "timestamp": "3:16",
+      "text": "to have these orange arches on 'em,"
+    },
+    {
+      "timestamp": "3:18",
+      "text": "and so you could imagine that might happen"
+    },
+    {
+      "timestamp": "3:20",
+      "text": "from the price signal"
+    },
+    {
+      "timestamp": "3:21",
+      "text": "because it's clear that that's\nwhere users preferences are."
+    },
+    {
+      "timestamp": "3:24",
+      "text": "That's where the demand is,"
+    },
+    {
+      "timestamp": "3:26",
+      "text": "but now let's imagine a\nslightly more dystopian world"
+    },
+    {
+      "timestamp": "3:29",
+      "text": "and this actually is what\nmuch of human history was"
+    },
+    {
+      "timestamp": "3:32",
+      "text": "and even some significant\nparts of the world today"
+    },
+    {
+      "timestamp": "3:35",
+      "text": "where there aren't clear property rights."
+    },
+    {
+      "timestamp": "3:37",
+      "text": "When this person says that\nthey have this house for sale,"
+    },
+    {
+      "timestamp": "3:41",
+      "text": "these people are like\nis it really your house?"
+    },
+    {
+      "timestamp": "3:43",
+      "text": "And then this person comes\nalong and says no it's my house"
+    },
+    {
+      "timestamp": "3:46",
+      "text": "and I have this proof that\nmy grandfather owned it"
+    },
+    {
+      "timestamp": "3:48",
+      "text": "and he never sold it to your grandfather"
+    },
+    {
+      "timestamp": "3:50",
+      "text": "and then this person\nsays I have a lot of guns"
+    },
+    {
+      "timestamp": "3:53",
+      "text": "and I don't care what y'all say"
+    },
+    {
+      "timestamp": "3:55",
+      "text": "and what paperwork you have,\nbut I'm taking the house."
+    },
+    {
+      "timestamp": "3:58",
+      "text": "Well how much would this\nperson be willing to pay"
+    },
+    {
+      "timestamp": "4:00",
+      "text": "this person right over\nhere in that circumstance?"
+    },
+    {
+      "timestamp": "4:03",
+      "text": "And so this person is much less likely"
+    },
+    {
+      "timestamp": "4:05",
+      "text": "to get these three dollar signs"
+    },
+    {
+      "timestamp": "4:07",
+      "text": "This person said hey, this is\nkind of a risky investment."
+    },
+    {
+      "timestamp": "4:09",
+      "text": "I don't really know if I\ntake title from this person"
+    },
+    {
+      "timestamp": "4:12",
+      "text": "whether it's still my house."
+    },
+    {
+      "timestamp": "4:13",
+      "text": "So they're not willing to\ngive three dollar signs,"
+    },
+    {
+      "timestamp": "4:15",
+      "text": "they're only willing\nto give one dollar sign"
+    },
+    {
+      "timestamp": "4:17",
+      "text": "or maybe no dollar signs."
+    },
+    {
+      "timestamp": "4:18",
+      "text": "Maybe this house doesn't even sell."
+    },
+    {
+      "timestamp": "4:19",
+      "text": "Well then the price\nsignals have broken down,"
+    },
+    {
+      "timestamp": "4:22",
+      "text": "and so then in this\nmarket people will tell me"
+    },
+    {
+      "timestamp": "4:24",
+      "text": "maybe we'll build more of\nthe arched orange houses"
+    },
+    {
+      "timestamp": "4:27",
+      "text": "because that's what the market demands"
+    },
+    {
+      "timestamp": "4:29",
+      "text": "and so you can quickly see"
+    },
+    {
+      "timestamp": "4:30",
+      "text": "that when property rights break down,"
+    },
+    {
+      "timestamp": "4:33",
+      "text": "the market system breaks down"
+    },
+    {
+      "timestamp": "4:34",
+      "text": "'cause the market system\nis all about people using"
+    },
+    {
+      "timestamp": "4:37",
+      "text": "price to figure out how"
+    },
+    {
+      "timestamp": "4:39",
+      "text": "much they're willing to pay for things"
+    },
+    {
+      "timestamp": "4:41",
+      "text": "but that assumes that\nwhen you get something"
+    },
+    {
+      "timestamp": "4:43",
+      "text": "that it's really yours,"
+    },
+    {
+      "timestamp": "4:44",
+      "text": "that it's not going to be disputed"
+    },
+    {
+      "timestamp": "4:45",
+      "text": "and the person you're buying\nfrom really has ownership"
+    },
+    {
+      "timestamp": "4:49",
+      "text": "and this break down would often"
+    },
+    {
+      "timestamp": "4:50",
+      "text": "be characterized as a market failure."
+    },
+    {
+      "timestamp": "4:53",
+      "text": "Now you could say okay there's other types"
+    },
+    {
+      "timestamp": "4:55",
+      "text": "of systems that we've talked\nabout in other videos."
+    },
+    {
+      "timestamp": "4:57",
+      "text": "We talk about command economies"
+    },
+    {
+      "timestamp": "4:58",
+      "text": "and in the extreme in a command economy,"
+    },
+    {
+      "timestamp": "5:00",
+      "text": "you have no private ownership of things"
+    },
+    {
+      "timestamp": "5:05",
+      "text": "and so you might say\nmaybe that is a solution"
+    },
+    {
+      "timestamp": "5:08",
+      "text": "to this property rights problem,"
+    },
+    {
+      "timestamp": "5:10",
+      "text": "but command economies have"
+    },
+    {
+      "timestamp": "5:11",
+      "text": "significant problems of their own."
+    },
+    {
+      "timestamp": "5:14",
+      "text": "In fact, very few of them or\nreally none of them in history"
+    },
+    {
+      "timestamp": "5:16",
+      "text": "have proven to really work"
+    },
+    {
+      "timestamp": "5:18",
+      "text": "because they have a\nmajor incentive problem"
+    },
+    {
+      "timestamp": "5:21",
+      "text": "because if you're just being told"
+    },
+    {
+      "timestamp": "5:23",
+      "text": "what to build by the government,"
+    },
+    {
+      "timestamp": "5:25",
+      "text": "you're told how to build\nit by the government,"
+    },
+    {
+      "timestamp": "5:27",
+      "text": "you're told who that gets\nit by the government."
+    },
+    {
+      "timestamp": "5:30",
+      "text": "There's very little incentive"
+    },
+    {
+      "timestamp": "5:31",
+      "text": "to try to innovate, to try to build more,"
+    },
+    {
+      "timestamp": "5:33",
+      "text": "to invest, or whatever else,"
+    },
+    {
+      "timestamp": "5:35",
+      "text": "and we talk about that in other videos."
+    },
+    {
+      "timestamp": "5:37",
+      "text": "So I will let you go there."
+    },
+    {
+      "timestamp": "5:39",
+      "text": "This is just an\nintroduction to think about"
+    },
+    {
+      "timestamp": "5:41",
+      "text": "this idea of property rights"
+    },
+    {
+      "timestamp": "5:42",
+      "text": "and ask your parents or talk\naround or if you are a parent,"
+    },
+    {
+      "timestamp": "5:46",
+      "text": "look at the world of how\nmuch infrastructure we have"
+    },
+    {
+      "timestamp": "5:48",
+      "text": "in a society like the United States"
+    },
+    {
+      "timestamp": "5:50",
+      "text": "or in much of the world today"
+    },
+    {
+      "timestamp": "5:51",
+      "text": "to enforce property rights."
+    }
+  ],
+  "full_text": "- [Instructor] In this\nvideo we're going to talk about an idea that's crucial to the proper functioning of an economy under a market-based system. And that's the idea of property rights, and it's just the idea\nthat everyone agrees on who owns what and what can they do with that property? And for many of us who live in a part of the world with strong property rights, we take all of that for granted. We know who owns that house and what they have the\nright to do with that house and if they were to sell that house, how that would occur, but in some parts of the world or in some parts of history, that wasn't so clear. Someone might say they own the house, but then another person\nmight live in that house and they say well I've been\nliving here for 10 years, it's my house now, deal with it. Or they might go hire some\nthugs to say hey owner sell me the house for\nless than the market value otherwise we're going\nto hurt you in some way and so in some ways they're infringing on those property rights or the government might\njust come in and say we're gonna take that property\nfrom you because we want it and in those situations property\nrights would be weakened, and what we're going to do is a little bit of a thought experiment to see why it's so crucial for the proper functioning\nof a market economy. And so let's stick with the house analogy. So let's say that we have some blue houses in our economy that look like that. Let's say it's owned by\nthis person right over here. Let's say we have some pink houses that look like that. Let's say it's owned by\nthat person right over there and let's say that we\nhave some orange houses that look something like that. They have some kind of arch on the top and let's say it's owned\nby something like this, and let's say these\npeople are all interested in selling their house. Maybe they're downsizing\nor they're retiring or they're moving someplace else. And so there's a market\nof potential buyers. So let me draw the buyers right over here and so there might be some people and if we have properly\nfunctioning property rights, there might be some people who are really interested\nin the blue house and so whoever is willing to pay the most for that\nblue house will get it and so let's say that this person is willing to pay I\nwould say one dollar sign for the house and so the ownership of the house will go to that person. Same thing for the pink houses. Maybe this person right over here is the person who really\nlikes the pink houses. They pay a different price,\nmaybe a little bit more. I'll do two dollar\nsigns to represent that, and then they will get title to the house and maybe a ton of people\nare really interested in these arched houses and maybe they bid for it\nand the bidding keeps going higher and higher and higher and this person wins at the end and they have to pay up a lot for that orange house\nthat they get title for, and let's just assume\nthat for whatever reason, that they're all about\nthe same cost to build. Well what would happen\nin this market then? Well home builders or\neven people in other types of houses will say wow, I can get a lot more for the orange house. The market is giving us a price signal. So this right over here,\nthis is a price signal. In fact, they're all price signals, and when you take 'em together, you're saying, hey, I get more for an orange house than a blue house and so maybe if they all\ncost the same to build we'll start producing more\nof these orange houses. So builders will produce\nmore of these orange houses and maybe some people might\nremodel their blue houses to have these orange arches on 'em, and so you could imagine that might happen from the price signal because it's clear that that's\nwhere users preferences are. That's where the demand is, but now let's imagine a\nslightly more dystopian world and this actually is what\nmuch of human history was and even some significant\nparts of the world today where there aren't clear property rights. When this person says that\nthey have this house for sale, these people are like\nis it really your house? And then this person comes\nalong and says no it's my house and I have this proof that\nmy grandfather owned it and he never sold it to your grandfather and then this person\nsays I have a lot of guns and I don't care what y'all say and what paperwork you have,\nbut I'm taking the house. Well how much would this\nperson be willing to pay this person right over\nhere in that circumstance? And so this person is much less likely to get these three dollar signs This person said hey, this is\nkind of a risky investment. I don't really know if I\ntake title from this person whether it's still my house. So they're not willing to\ngive three dollar signs, they're only willing\nto give one dollar sign or maybe no dollar signs. Maybe this house doesn't even sell. Well then the price\nsignals have broken down, and so then in this\nmarket people will tell me maybe we'll build more of\nthe arched orange houses because that's what the market demands and so you can quickly see that when property rights break down, the market system breaks down 'cause the market system\nis all about people using price to figure out how much they're willing to pay for things but that assumes that\nwhen you get something that it's really yours, that it's not going to be disputed and the person you're buying\nfrom really has ownership and this break down would often be characterized as a market failure. Now you could say okay there's other types of systems that we've talked\nabout in other videos. We talk about command economies and in the extreme in a command economy, you have no private ownership of things and so you might say\nmaybe that is a solution to this property rights problem, but command economies have significant problems of their own. In fact, very few of them or\nreally none of them in history have proven to really work because they have a\nmajor incentive problem because if you're just being told what to build by the government, you're told how to build\nit by the government, you're told who that gets\nit by the government. There's very little incentive to try to innovate, to try to build more, to invest, or whatever else, and we talk about that in other videos. So I will let you go there. This is just an\nintroduction to think about this idea of property rights and ask your parents or talk\naround or if you are a parent, look at the world of how\nmuch infrastructure we have in a society like the United States or in much of the world today to enforce property rights.",
+  "segment_count": 162
+}

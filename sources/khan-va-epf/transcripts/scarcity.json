@@ -1,0 +1,586 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/ap-macroeconomics/basic-economics-concepts-macro/introduction-to-the-economic-way-of-thinking-macro/v/scarcity",
+  "slug": "scarcity",
+  "title": "Scarcity",
+  "description": "Learn about the concept of scarcity, a crucial concept in the field of economics. Examine various examples of scarce resources (e.g. caviar, labor, housing) as well as free resources (e.g. air, water in certain contexts) as you learn how economics is a study of how to allocate scarce resources.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Instructor] The\nentire field of economics"
+    },
+    {
+      "timestamp": "0:02",
+      "text": "is based on the idea of scarcity."
+    },
+    {
+      "timestamp": "0:05",
+      "text": "And, arguably, we wouldn't even need"
+    },
+    {
+      "timestamp": "0:06",
+      "text": "a field of economics, if there wasn't"
+    },
+    {
+      "timestamp": "0:08",
+      "text": "the notion of scarcity in the world."
+    },
+    {
+      "timestamp": "0:11",
+      "text": "So what does scarcity mean?"
+    },
+    {
+      "timestamp": "0:13",
+      "text": "Well, think about what does\nit mean in everyday life?"
+    },
+    {
+      "timestamp": "0:14",
+      "text": "It means that there's not enough"
+    },
+    {
+      "timestamp": "0:16",
+      "text": "of something to go around."
+    },
+    {
+      "timestamp": "0:18",
+      "text": "If we're talking about scarce goods,"
+    },
+    {
+      "timestamp": "0:20",
+      "text": "scarce services, scarce resources,"
+    },
+    {
+      "timestamp": "0:22",
+      "text": "we're talking about\nthings where if there was"
+    },
+    {
+      "timestamp": "0:24",
+      "text": "no cost associated with\nthem, people would use"
+    },
+    {
+      "timestamp": "0:27",
+      "text": "far more of that than\nthere actually is around."
+    },
+    {
+      "timestamp": "0:31",
+      "text": "And in this video we're gonna think"
+    },
+    {
+      "timestamp": "0:33",
+      "text": "about different types\nof goods and services"
+    },
+    {
+      "timestamp": "0:34",
+      "text": "or just resources and think about"
+    },
+    {
+      "timestamp": "0:36",
+      "text": "whether they are scarce or not."
+    },
+    {
+      "timestamp": "0:39",
+      "text": "So a related idea to scarce\nresources is it's opposite,"
+    },
+    {
+      "timestamp": "0:43",
+      "text": "which is the notion of a free resource."
+    },
+    {
+      "timestamp": "0:46",
+      "text": "So this is something\nthat, you could argue,"
+    },
+    {
+      "timestamp": "0:48",
+      "text": "is infinitely abundant or at least"
+    },
+    {
+      "timestamp": "0:50",
+      "text": "in a certain context is so abundant"
+    },
+    {
+      "timestamp": "0:52",
+      "text": "that it feels like people can have"
+    },
+    {
+      "timestamp": "0:53",
+      "text": "as much of it as they want."
+    },
+    {
+      "timestamp": "0:55",
+      "text": "The more that one person has of it,"
+    },
+    {
+      "timestamp": "0:57",
+      "text": "it doesn't take away from someone else."
+    },
+    {
+      "timestamp": "1:00",
+      "text": "And the reason why scarcity is essential"
+    },
+    {
+      "timestamp": "1:01",
+      "text": "to economics is because\neconomics is the study"
+    },
+    {
+      "timestamp": "1:04",
+      "text": "of how do you allocate\nthese scarce resources."
+    },
+    {
+      "timestamp": "1:07",
+      "text": "If there's more demand for it"
+    },
+    {
+      "timestamp": "1:09",
+      "text": "than the amount of thing that there is,"
+    },
+    {
+      "timestamp": "1:12",
+      "text": "well, who gets it, how\nmuch of it do they get,"
+    },
+    {
+      "timestamp": "1:14",
+      "text": "and what do they have to give up"
+    },
+    {
+      "timestamp": "1:16",
+      "text": "in exchange to get those scarce resources?"
+    },
+    {
+      "timestamp": "1:19",
+      "text": "But for the sake of this video,"
+    },
+    {
+      "timestamp": "1:21",
+      "text": "let's just first make sure we understand"
+    },
+    {
+      "timestamp": "1:23",
+      "text": "and have a good idea of what resources"
+    },
+    {
+      "timestamp": "1:25",
+      "text": "are scarce and which ones aren't, and why."
+    },
+    {
+      "timestamp": "1:29",
+      "text": "So this is a picture of caviar,"
+    },
+    {
+      "timestamp": "1:32",
+      "text": "which is essentially fish eggs,"
+    },
+    {
+      "timestamp": "1:34",
+      "text": "and it's not easy to get."
+    },
+    {
+      "timestamp": "1:36",
+      "text": "The fish eggs are deep in the water,"
+    },
+    {
+      "timestamp": "1:38",
+      "text": "someone has to get to them, and then"
+    },
+    {
+      "timestamp": "1:40",
+      "text": "they have to package it in some way,"
+    },
+    {
+      "timestamp": "1:42",
+      "text": "and they have to get it to your plate."
+    },
+    {
+      "timestamp": "1:43",
+      "text": "And so, do you think that caviar"
+    },
+    {
+      "timestamp": "1:45",
+      "text": "is a scarce resource or a free resource?"
+    },
+    {
+      "timestamp": "1:51",
+      "text": "Well, if it was a free\nresource, that means"
+    },
+    {
+      "timestamp": "1:52",
+      "text": "that we're just swimming in caviar,"
+    },
+    {
+      "timestamp": "1:54",
+      "text": "that it's so abundant\nthat I could just have"
+    },
+    {
+      "timestamp": "1:56",
+      "text": "as much caviar as I want and there's still"
+    },
+    {
+      "timestamp": "1:59",
+      "text": "as much as you want and that everyone gets"
+    },
+    {
+      "timestamp": "2:01",
+      "text": "as much caviar as they like."
+    },
+    {
+      "timestamp": "2:02",
+      "text": "Well, that's clearly not the case."
+    },
+    {
+      "timestamp": "2:04",
+      "text": "Caviar is a scarce resource."
+    },
+    {
+      "timestamp": "2:07",
+      "text": "In fact it is a quite scarce resource,"
+    },
+    {
+      "timestamp": "2:09",
+      "text": "and because of that, if you want it,"
+    },
+    {
+      "timestamp": "2:11",
+      "text": "you have to give up a good bit to get it."
+    },
+    {
+      "timestamp": "2:15",
+      "text": "This is a picture of some\npeople working in a factory,"
+    },
+    {
+      "timestamp": "2:19",
+      "text": "and the resource that jumps\nout here is that of labor."
+    },
+    {
+      "timestamp": "2:23",
+      "text": "And labor's interesting because it's not"
+    },
+    {
+      "timestamp": "2:25",
+      "text": "as tangible as something like caviar"
+    },
+    {
+      "timestamp": "2:27",
+      "text": "but it is a resource."
+    },
+    {
+      "timestamp": "2:29",
+      "text": "And one could even argue\nthat caviar on your plate,"
+    },
+    {
+      "timestamp": "2:32",
+      "text": "some of its scarcity comes\nfrom the labor involved"
+    },
+    {
+      "timestamp": "2:35",
+      "text": "of getting it to your plate."
+    },
+    {
+      "timestamp": "2:37",
+      "text": "But here these are clearly, it looks like"
+    },
+    {
+      "timestamp": "2:38",
+      "text": "these are gentlemen who\nare putting together"
+    },
+    {
+      "timestamp": "2:41",
+      "text": "some type of fabric."
+    },
+    {
+      "timestamp": "2:43",
+      "text": "And so, would you consider labor,"
+    },
+    {
+      "timestamp": "2:45",
+      "text": "would you consider that a scarce resource"
+    },
+    {
+      "timestamp": "2:48",
+      "text": "or a free resource?"
+    },
+    {
+      "timestamp": "2:50",
+      "text": "Well, it would be a\nfree resource if people"
+    },
+    {
+      "timestamp": "2:52",
+      "text": "were willing to just do as\nmuch work for other people,"
+    },
+    {
+      "timestamp": "2:56",
+      "text": "actually willing to do an\ninfinite amount of work"
+    },
+    {
+      "timestamp": "2:58",
+      "text": "for other people, which\nisn't even humanly possible."
+    },
+    {
+      "timestamp": "3:00",
+      "text": "And even is it was humanly possible,"
+    },
+    {
+      "timestamp": "3:02",
+      "text": "people aren't willing to do that."
+    },
+    {
+      "timestamp": "3:04",
+      "text": "They want something in return."
+    },
+    {
+      "timestamp": "3:06",
+      "text": "And so, once again, it\nis a scarce resource."
+    },
+    {
+      "timestamp": "3:10",
+      "text": "There's many resources that\nare pictured right here."
+    },
+    {
+      "timestamp": "3:12",
+      "text": "You have this beautiful town\nnext to this alpine lake."
+    },
+    {
+      "timestamp": "3:17",
+      "text": "And so, some clear scarce\nresources are here."
+    },
+    {
+      "timestamp": "3:20",
+      "text": "Many people would love to have a view"
+    },
+    {
+      "timestamp": "3:23",
+      "text": "like you would get from\nthis house or hotel"
+    },
+    {
+      "timestamp": "3:25",
+      "text": "right over here, but not everyone,"
+    },
+    {
+      "timestamp": "3:28",
+      "text": "and many people would love to live there"
+    },
+    {
+      "timestamp": "3:29",
+      "text": "because of the view, but\nnot everyone can live there."
+    },
+    {
+      "timestamp": "3:32",
+      "text": "So that is a scarce resource."
+    },
+    {
+      "timestamp": "3:34",
+      "text": "The water here is an interesting one."
+    },
+    {
+      "timestamp": "3:38",
+      "text": "I can imagine in earlier times,"
+    },
+    {
+      "timestamp": "3:40",
+      "text": "if before there was a town here,"
+    },
+    {
+      "timestamp": "3:42",
+      "text": "if there was just a primitive village"
+    },
+    {
+      "timestamp": "3:43",
+      "text": "living next to this fresh water,"
+    },
+    {
+      "timestamp": "3:45",
+      "text": "they would probably view\nit as a free resource."
+    },
+    {
+      "timestamp": "3:48",
+      "text": "If someone was thirsty,\nthey would just go up"
+    },
+    {
+      "timestamp": "3:50",
+      "text": "to the lake and they would\njust drink from the lake."
+    },
+    {
+      "timestamp": "3:52",
+      "text": "They would not have to give up\nanything to drink from that."
+    },
+    {
+      "timestamp": "3:55",
+      "text": "But now the town, it\nmight be a little bit more"
+    },
+    {
+      "timestamp": "3:58",
+      "text": "of a scarce resource."
+    },
+    {
+      "timestamp": "4:00",
+      "text": "They might want to preserve\nit for various reasons."
+    },
+    {
+      "timestamp": "4:02",
+      "text": "In order to get the water to your sink"
+    },
+    {
+      "timestamp": "4:05",
+      "text": "in your house, there\nmight be some services"
+    },
+    {
+      "timestamp": "4:08",
+      "text": "or goods or labor involved."
+    },
+    {
+      "timestamp": "4:10",
+      "text": "Someone has to set up the pipes,"
+    },
+    {
+      "timestamp": "4:11",
+      "text": "maybe it has to be cleaned in some way."
+    },
+    {
+      "timestamp": "4:13",
+      "text": "Well, then it might\nbecome a little bit more"
+    },
+    {
+      "timestamp": "4:15",
+      "text": "of a scarce resource."
+    },
+    {
+      "timestamp": "4:17",
+      "text": "Air for most of human history"
+    },
+    {
+      "timestamp": "4:19",
+      "text": "has been considered a free resource."
+    },
+    {
+      "timestamp": "4:22",
+      "text": "And even today I'd argue that something"
+    },
+    {
+      "timestamp": "4:24",
+      "text": "like oxygen, at least on our planet,"
+    },
+    {
+      "timestamp": "4:26",
+      "text": "is considered a free resource."
+    },
+    {
+      "timestamp": "4:27",
+      "text": "When I take a deep\nbreath (breathes deeply)"
+    },
+    {
+      "timestamp": "4:31",
+      "text": "it does not affect your\nability to take a deep breath."
+    },
+    {
+      "timestamp": "4:33",
+      "text": "It does not take oxygen away from you."
+    },
+    {
+      "timestamp": "4:36",
+      "text": "Now is there an infinite amount of oxygen"
+    },
+    {
+      "timestamp": "4:39",
+      "text": "in our atmosphere?"
+    },
+    {
+      "timestamp": "4:40",
+      "text": "No. But for our purposes it feels"
+    },
+    {
+      "timestamp": "4:43",
+      "text": "like there's an infinite amount."
+    },
+    {
+      "timestamp": "4:45",
+      "text": "Now if the photosynthetic\nplants were to disappear"
+    },
+    {
+      "timestamp": "4:49",
+      "text": "and all of a sudden oxygen\nstarted to get diminished,"
+    },
+    {
+      "timestamp": "4:51",
+      "text": "or if we were in a space\nstation where there isn't"
+    },
+    {
+      "timestamp": "4:53",
+      "text": "a seemingly infinite amount of oxygen,"
+    },
+    {
+      "timestamp": "4:56",
+      "text": "well then you could imagine a world"
+    },
+    {
+      "timestamp": "4:57",
+      "text": "where it could become a scarce resource."
+    },
+    {
+      "timestamp": "4:59",
+      "text": "You can imagine a colony on the Moon"
+    },
+    {
+      "timestamp": "5:02",
+      "text": "or on Mars or in the space station"
+    },
+    {
+      "timestamp": "5:03",
+      "text": "where it had some type of economic system"
+    },
+    {
+      "timestamp": "5:06",
+      "text": "to decide who gets how much oxygen."
+    },
+    {
+      "timestamp": "5:09",
+      "text": "So I will leave you there."
+    },
+    {
+      "timestamp": "5:11",
+      "text": "As already mentioned, scarcity"
+    },
+    {
+      "timestamp": "5:13",
+      "text": "is the central idea in all of economics."
+    },
+    {
+      "timestamp": "5:15",
+      "text": "It's the reason why we even need"
+    },
+    {
+      "timestamp": "5:17",
+      "text": "a field called economics."
+    },
+    {
+      "timestamp": "5:19",
+      "text": "And as you go forward\nin your study of both"
+    },
+    {
+      "timestamp": "5:20",
+      "text": "micro and macroeconomics, we'll be looking"
+    },
+    {
+      "timestamp": "5:24",
+      "text": "at ways to allocate\nthese scarce resources."
+    },
+    {
+      "timestamp": "5:27",
+      "text": "We'll try to study what\npeople have to give up"
+    },
+    {
+      "timestamp": "5:30",
+      "text": "in order to have access\nto these resources,"
+    },
+    {
+      "timestamp": "5:33",
+      "text": "and we will have models that will help us"
+    },
+    {
+      "timestamp": "5:35",
+      "text": "understand what are the implications"
+    },
+    {
+      "timestamp": "5:38",
+      "text": "for these different methods\nof allocating resources."
+    }
+  ],
+  "full_text": "- [Instructor] The\nentire field of economics is based on the idea of scarcity. And, arguably, we wouldn't even need a field of economics, if there wasn't the notion of scarcity in the world. So what does scarcity mean? Well, think about what does\nit mean in everyday life? It means that there's not enough of something to go around. If we're talking about scarce goods, scarce services, scarce resources, we're talking about\nthings where if there was no cost associated with\nthem, people would use far more of that than\nthere actually is around. And in this video we're gonna think about different types\nof goods and services or just resources and think about whether they are scarce or not. So a related idea to scarce\nresources is it's opposite, which is the notion of a free resource. So this is something\nthat, you could argue, is infinitely abundant or at least in a certain context is so abundant that it feels like people can have as much of it as they want. The more that one person has of it, it doesn't take away from someone else. And the reason why scarcity is essential to economics is because\neconomics is the study of how do you allocate\nthese scarce resources. If there's more demand for it than the amount of thing that there is, well, who gets it, how\nmuch of it do they get, and what do they have to give up in exchange to get those scarce resources? But for the sake of this video, let's just first make sure we understand and have a good idea of what resources are scarce and which ones aren't, and why. So this is a picture of caviar, which is essentially fish eggs, and it's not easy to get. The fish eggs are deep in the water, someone has to get to them, and then they have to package it in some way, and they have to get it to your plate. And so, do you think that caviar is a scarce resource or a free resource? Well, if it was a free\nresource, that means that we're just swimming in caviar, that it's so abundant\nthat I could just have as much caviar as I want and there's still as much as you want and that everyone gets as much caviar as they like. Well, that's clearly not the case. Caviar is a scarce resource. In fact it is a quite scarce resource, and because of that, if you want it, you have to give up a good bit to get it. This is a picture of some\npeople working in a factory, and the resource that jumps\nout here is that of labor. And labor's interesting because it's not as tangible as something like caviar but it is a resource. And one could even argue\nthat caviar on your plate, some of its scarcity comes\nfrom the labor involved of getting it to your plate. But here these are clearly, it looks like these are gentlemen who\nare putting together some type of fabric. And so, would you consider labor, would you consider that a scarce resource or a free resource? Well, it would be a\nfree resource if people were willing to just do as\nmuch work for other people, actually willing to do an\ninfinite amount of work for other people, which\nisn't even humanly possible. And even is it was humanly possible, people aren't willing to do that. They want something in return. And so, once again, it\nis a scarce resource. There's many resources that\nare pictured right here. You have this beautiful town\nnext to this alpine lake. And so, some clear scarce\nresources are here. Many people would love to have a view like you would get from\nthis house or hotel right over here, but not everyone, and many people would love to live there because of the view, but\nnot everyone can live there. So that is a scarce resource. The water here is an interesting one. I can imagine in earlier times, if before there was a town here, if there was just a primitive village living next to this fresh water, they would probably view\nit as a free resource. If someone was thirsty,\nthey would just go up to the lake and they would\njust drink from the lake. They would not have to give up\nanything to drink from that. But now the town, it\nmight be a little bit more of a scarce resource. They might want to preserve\nit for various reasons. In order to get the water to your sink in your house, there\nmight be some services or goods or labor involved. Someone has to set up the pipes, maybe it has to be cleaned in some way. Well, then it might\nbecome a little bit more of a scarce resource. Air for most of human history has been considered a free resource. And even today I'd argue that something like oxygen, at least on our planet, is considered a free resource. When I take a deep\nbreath (breathes deeply) it does not affect your\nability to take a deep breath. It does not take oxygen away from you. Now is there an infinite amount of oxygen in our atmosphere? No. But for our purposes it feels like there's an infinite amount. Now if the photosynthetic\nplants were to disappear and all of a sudden oxygen\nstarted to get diminished, or if we were in a space\nstation where there isn't a seemingly infinite amount of oxygen, well then you could imagine a world where it could become a scarce resource. You can imagine a colony on the Moon or on Mars or in the space station where it had some type of economic system to decide who gets how much oxygen. So I will leave you there. As already mentioned, scarcity is the central idea in all of economics. It's the reason why we even need a field called economics. And as you go forward\nin your study of both micro and macroeconomics, we'll be looking at ways to allocate\nthese scarce resources. We'll try to study what\npeople have to give up in order to have access\nto these resources, and we will have models that will help us understand what are the implications for these different methods\nof allocating resources.",
+  "segment_count": 144
+}

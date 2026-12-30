@@ -1,0 +1,22 @@
+schema_version: 1
+id: life-design.life-plan-review.plan-integration
+version: 1
+order: 10
+status: planned
+title:
+  fa: یکپارچه‌سازی نقشه مالی
+  en: Integrating the financial plan
+description:
+  fa: اتصال هدف‌ها، اقدام‌ها و محدودیت‌ها.
+  en: Connect goals, actions and constraints.
+learning_objectives:
+- id: life-design.life-plan-review.plan-integration.objective.1
+  text:
+    fa: فرد بتواند اتصال هدف‌ها، اقدام‌ها و محدودیت‌ها.
+    en: Learners can Connect goals, actions and constraints.
+  status: draft_for_review
+lesson_ids:
+- life-plan
+activity_ids: []
+indicator_ids:
+- goal_plan_created

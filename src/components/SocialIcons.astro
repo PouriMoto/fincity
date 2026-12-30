@@ -1,0 +1,49 @@
+---
+import Default from '@astrojs/starlight/components/SocialIcons.astro';
+import { locOf, labelsFor } from '../lib/i18n';
+import { site } from '../data';
+import Icon from './Icon.astro';
+const l = locOf(Astro.url, Astro.currentLocale);
+const labels = labelsFor(l, ['login', 'register', 'logout', 'email', 'password', 'name', 'haveAccount', 'noAccount', 'errCred', 'errExists', 'errNet', 'offline', 'myResults', 'hello']);
+---
+<Default {...Astro.props} />
+<nav class="fc-hnav" aria-label={site.name[l === 'en' ? 'en' : 'fa']}>
+	{site.nav.map((n) => <a href={n.href.replace('{lang}', l === 'en' ? 'en' : 'fa')}>{n.icon && <Icon name={n.icon} size={18} />}<span>{n.label[l === 'en' ? 'en' : 'fa']}</span></a>)}
+</nav>
+<template class="fc-ic-tpl"><span data-i="login"><Icon name="login" size={18} /></span><span data-i="logout"><Icon name="logout" size={18} /></span><span data-i="user"><Icon name="user-circle" size={18} /></span></template>
+<span class="fc-acct" data-labels={labels} data-base={l === 'en' ? '/en' : '/fa'}></span>
+<script>
+	import { getAuth, logout } from '../lib/auth';
+	import { openAuth } from '../lib/authui';
+	// U8.1: mobile = icon-only login, short user name, no register button (the dialog has a register tab)
+	const icon = (n: string) => document.querySelector<HTMLTemplateElement>('.fc-ic-tpl')?.content.querySelector(`[data-i="${n}"]`)?.cloneNode(true) as HTMLElement | undefined;
+	function paint() {
+		const a = getAuth();
+		document.querySelectorAll<HTMLElement>('.fc-acct').forEach((el) => {
+			const L = JSON.parse(el.dataset.labels!);
+			el.replaceChildren();
+			const mk = (tag: string, text: string, cls: string, ic: string, attrs: Record<string, string> = {}, short = false) => {
+				const n = document.createElement(tag); n.className = cls; n.setAttribute('aria-label', text);
+				const i = icon(ic); if (i) n.append(i);
+				const s = document.createElement('span'); s.className = short ? 'nm' : 't'; s.textContent = text; n.append(s);
+				Object.entries(attrs).forEach(([k, v]) => n.setAttribute(k, v)); el.append(n); return n;
+			};
+			if (a) {
+				mk('a', a.user.name || L.myResults, 'fc-btn ghost sm', 'user', { href: `${el.dataset.base}/account/` }, true);
+				mk('button', L.logout, 'fc-btn ghost sm', 'logout', { type: 'button', 'data-act': 'logout' });
+			} else {
+				mk('button', L.login, 'fc-btn ghost sm', 'login', { type: 'button', 'data-act': 'login' });
+				mk('button', L.register, 'fc-btn sm fc-reg', 'login', { type: 'button', 'data-act': 'register' }).querySelector('svg')?.remove();
+			}
+		});
+	}
+	paint();
+	window.addEventListener('fc:auth', paint);
+	document.addEventListener('click', (e) => {
+		const b = (e.target as HTMLElement).closest<HTMLElement>('.fc-acct [data-act]');
+		if (!b) return;
+		const L = JSON.parse(b.closest<HTMLElement>('.fc-acct')!.dataset.labels!);
+		if (b.dataset.act === 'logout') logout();
+		else openAuth(L, b.dataset.act as 'login' | 'register');
+	});
+</script>

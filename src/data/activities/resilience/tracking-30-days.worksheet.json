@@ -1,0 +1,20 @@
+{
+ "version": 1,
+ "type": "worksheet",
+ "status": "live",
+ "title": {
+  "fa": "کاربرگ مرور ثبت ۳۰ روزه",
+  "en": "30-day log review worksheet"
+ },
+ "entry": {
+  "fa": "/worksheets/resilience/tracking-30-days-fa.html",
+  "en": "/worksheets/resilience/tracking-30-days-en.html"
+ },
+ "measures": [
+  "cashflow_mapping"
+ ],
+ "completion": "user_submitted",
+ "mode": "api",
+ "bands": [],
+ "storage": "bands_only"
+}

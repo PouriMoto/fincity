@@ -1,0 +1,32 @@
+---
+// P1: profile v2 = three tabs: Map (competency radar + games), My path (timeline), Starting point (baseline form + history). Hash: #map | #path | #me | #fc-baseline.
+import { locOf, t } from '../../lib/i18n';
+import CompetencyMap from './CompetencyMap.astro';
+import GamePerf from './GamePerf.astro';
+import Timeline from './Timeline.astro';
+import Profile from './Profile.astro';
+const lang = locOf(Astro.url, Astro.currentLocale) === 'en' ? 'en' : 'fa';
+const tabs = [['map', 'tabMap'], ['path', 'tabTimeline'], ['me', 'tabMe']] as const;
+---
+<div class="fc-ptabs not-content" dir={lang === 'fa' ? 'rtl' : 'ltr'}>
+	<div role="tablist" class="tabs">
+		{tabs.map(([id, k], i) => <button type="button" role="tab" id={`tab-${id}`} aria-controls={`panel-${id}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1} data-tab={id}>{t(lang, k)}</button>)}
+	</div>
+	<div role="tabpanel" id="panel-map" aria-labelledby="tab-map"><CompetencyMap /><GamePerf /></div>
+	<div role="tabpanel" id="panel-path" aria-labelledby="tab-path" hidden><Timeline /></div>
+	<div role="tabpanel" id="panel-me" aria-labelledby="tab-me" hidden><Profile /></div>
+</div>
+<script>
+	const root = document.querySelector<HTMLElement>('.fc-ptabs')!;
+	const tabs = [...root.querySelectorAll<HTMLButtonElement>('[role=tab]')];
+	function show(id: string, push = true) {
+		tabs.forEach((b) => { const on = b.dataset.tab === id; b.setAttribute('aria-selected', String(on)); b.tabIndex = on ? 0 : -1; root.querySelector<HTMLElement>('#panel-' + b.dataset.tab)!.hidden = !on; });
+		if (push) history.replaceState(null, '', '#' + id);
+	}
+	const fromHash = () => { const h = location.hash.slice(1); if (h === 'fc-baseline') { show('me', false); document.getElementById('fc-baseline')?.scrollIntoView?.(); } else if (['map', 'path', 'me'].includes(h)) show(h, false); };
+	tabs.forEach((b, i) => {
+		b.addEventListener('click', () => show(b.dataset.tab!));
+		b.addEventListener('keydown', (e) => { const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!d) return; const rtl = getComputedStyle(root).direction === 'rtl'; const n = tabs[(i + (rtl ? -d : d) + tabs.length) % tabs.length]; n.focus(); show(n.dataset.tab!); e.preventDefault(); });
+	});
+	window.addEventListener('hashchange', fromHash); fromHash();
+</script>

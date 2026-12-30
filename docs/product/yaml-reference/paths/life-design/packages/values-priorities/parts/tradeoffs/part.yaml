@@ -1,0 +1,22 @@
+schema_version: 1
+id: life-design.values-priorities.tradeoffs
+version: 1
+order: 20
+status: planned
+title:
+  fa: اولویت‌ها و بده‌بستان‌ها
+  en: Priorities and trade-offs
+description:
+  fa: بررسی تعارض اهداف و محدودیت منابع.
+  en: Explore competing goals and limited resources.
+learning_objectives:
+- id: life-design.values-priorities.tradeoffs.objective.1
+  text:
+    fa: فرد بتواند بررسی تعارض اهداف و محدودیت منابع.
+    en: Learners can Explore competing goals and limited resources.
+  status: draft_for_review
+lesson_ids:
+- life-priorities
+activity_ids: []
+indicator_ids:
+- goal_clarity

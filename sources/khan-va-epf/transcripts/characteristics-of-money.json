@@ -1,0 +1,646 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/economics-personal-finance-va/x3ed8f3aede624754:u-s-financial-system/x3ed8f3aede624754:money/v/characteristics-of-money",
+  "slug": "characteristics-of-money",
+  "title": "Characteristics of money",
+  "description": "Money is anything that functions as a medium of exchange, a store of value, and a unit of account, and it can be physical, like coins and bills (currency), or digital, like bank account balances. Currency specifically refers to the physical forms of money used in transactions, like coins and bills. For something to be suitable as money, it should be durable, portable, uniform, widely accepted, divisible, and have a limited supply to maintain its value, ensuring it effectively supports economic activities.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Instructor] When you think of money,"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "you might have an image\nlike this in your head,"
+    },
+    {
+      "timestamp": "0:03",
+      "text": "but what we're gonna do in this video"
+    },
+    {
+      "timestamp": "0:04",
+      "text": "is dig a little bit deeper"
+    },
+    {
+      "timestamp": "0:05",
+      "text": "into what exactly is money"
+    },
+    {
+      "timestamp": "0:07",
+      "text": "and also related notions like currency."
+    },
+    {
+      "timestamp": "0:11",
+      "text": "When are these the same thing"
+    },
+    {
+      "timestamp": "0:13",
+      "text": "or what might have to be different"
+    },
+    {
+      "timestamp": "0:14",
+      "text": "or in what context are these words used?"
+    },
+    {
+      "timestamp": "0:17",
+      "text": "Well, let's just think about\nhow you might use money."
+    },
+    {
+      "timestamp": "0:20",
+      "text": "Well, one is, let's\nimagine this gentleman here"
+    },
+    {
+      "timestamp": "0:23",
+      "text": "who seems to be sitting\non a pile of money,"
+    },
+    {
+      "timestamp": "0:26",
+      "text": "he might take a few of these coins"
+    },
+    {
+      "timestamp": "0:29",
+      "text": "and he might give it to someone."
+    },
+    {
+      "timestamp": "0:33",
+      "text": "And in exchange, that someone might give"
+    },
+    {
+      "timestamp": "0:37",
+      "text": "this individual something nice."
+    },
+    {
+      "timestamp": "0:40",
+      "text": "Maybe a potted plant."
+    },
+    {
+      "timestamp": "0:43",
+      "text": "A two-coin potted plant right over here."
+    },
+    {
+      "timestamp": "0:46",
+      "text": "Or maybe if they gave 10,000\ncoins, it might be a car."
+    },
+    {
+      "timestamp": "0:50",
+      "text": "Or maybe if you gave 100,000\ncoins or 200,000 coins,"
+    },
+    {
+      "timestamp": "0:55",
+      "text": "maybe it's something bigger like a house."
+    },
+    {
+      "timestamp": "0:57",
+      "text": "But what we're seeing\nhere is that this money"
+    },
+    {
+      "timestamp": "0:59",
+      "text": "could be used to exchange\nfor other things."
+    },
+    {
+      "timestamp": "1:04",
+      "text": "So that's one of the uses of money."
+    },
+    {
+      "timestamp": "1:06",
+      "text": "It is a medium of exchange."
+    },
+    {
+      "timestamp": "1:10",
+      "text": "And when I say medium, I'm not talking"
+    },
+    {
+      "timestamp": "1:11",
+      "text": "about small, medium, large,"
+    },
+    {
+      "timestamp": "1:13",
+      "text": "I'm talking medium like it's a substance."
+    },
+    {
+      "timestamp": "1:15",
+      "text": "It's a thing that you can\nexchange for other things."
+    },
+    {
+      "timestamp": "1:19",
+      "text": "Now, related to that,\nwhen I'm not using it,"
+    },
+    {
+      "timestamp": "1:22",
+      "text": "when I'm not giving someone\nthis money in exchange"
+    },
+    {
+      "timestamp": "1:25",
+      "text": "for other things and I'm just\nsitting on a big pile of it,"
+    },
+    {
+      "timestamp": "1:28",
+      "text": "it really acts as a store of value."
+    },
+    {
+      "timestamp": "1:31",
+      "text": "Store of value."
+    },
+    {
+      "timestamp": "1:34",
+      "text": "And this picture makes that in some ways"
+    },
+    {
+      "timestamp": "1:37",
+      "text": "very, very explicit where this person"
+    },
+    {
+      "timestamp": "1:40",
+      "text": "is literally storing their money,"
+    },
+    {
+      "timestamp": "1:42",
+      "text": "but it's a store of value because,"
+    },
+    {
+      "timestamp": "1:43",
+      "text": "hopefully, this person got\ntheir money in legal ways."
+    },
+    {
+      "timestamp": "1:47",
+      "text": "They did things for other people,"
+    },
+    {
+      "timestamp": "1:48",
+      "text": "they sold things to other people."
+    },
+    {
+      "timestamp": "1:50",
+      "text": "And they didn't need to use,"
+    },
+    {
+      "timestamp": "1:51",
+      "text": "they didn't need to trade\nimmediately for something else,"
+    },
+    {
+      "timestamp": "1:53",
+      "text": "so they just stored that value"
+    },
+    {
+      "timestamp": "1:55",
+      "text": "and maybe they'll use it\nin the future in some way,"
+    },
+    {
+      "timestamp": "1:58",
+      "text": "and so money has to have that property."
+    },
+    {
+      "timestamp": "2:00",
+      "text": "Now, another property of money is you want"
+    },
+    {
+      "timestamp": "2:03",
+      "text": "to be able to measure\nhow much value there is."
+    },
+    {
+      "timestamp": "2:08",
+      "text": "So you could probably count this and say,"
+    },
+    {
+      "timestamp": "2:10",
+      "text": "there are a million dollars in this pile."
+    },
+    {
+      "timestamp": "2:13",
+      "text": "So that is a unit of account."
+    },
+    {
+      "timestamp": "2:17",
+      "text": "The same way it would be very hard"
+    },
+    {
+      "timestamp": "2:19",
+      "text": "to measure a football field\nif you didn't have yards"
+    },
+    {
+      "timestamp": "2:22",
+      "text": "and feet and inches, it would be very hard"
+    },
+    {
+      "timestamp": "2:25",
+      "text": "to measure the amount of value you have"
+    },
+    {
+      "timestamp": "2:27",
+      "text": "if you didn't have things\nlike dollars and cents,"
+    },
+    {
+      "timestamp": "2:30",
+      "text": "at least in the US."
+    },
+    {
+      "timestamp": "2:31",
+      "text": "In other countries, you\nhave other currencies."
+    },
+    {
+      "timestamp": "2:34",
+      "text": "And that gets us to the word currency."
+    },
+    {
+      "timestamp": "2:36",
+      "text": "How do these relate?"
+    },
+    {
+      "timestamp": "2:37",
+      "text": "Well, traditionally when\npeople talked about currency,"
+    },
+    {
+      "timestamp": "2:40",
+      "text": "they were talking about physical money."
+    },
+    {
+      "timestamp": "2:43",
+      "text": "So this picture is a lot of\ncurrency right over here."
+    },
+    {
+      "timestamp": "2:47",
+      "text": "And when people talked about money,"
+    },
+    {
+      "timestamp": "2:49",
+      "text": "they talked to you about\nit in broader terms."
+    },
+    {
+      "timestamp": "2:51",
+      "text": "That money could be what you have sitting"
+    },
+    {
+      "timestamp": "2:56",
+      "text": "in your bank account,\nand it might not even be"
+    },
+    {
+      "timestamp": "2:58",
+      "text": "in the form of physical money."
+    },
+    {
+      "timestamp": "3:00",
+      "text": "It could be numbers in\na database someplace"
+    },
+    {
+      "timestamp": "3:02",
+      "text": "that just says that this\nis how much value you have"
+    },
+    {
+      "timestamp": "3:05",
+      "text": "and we've measured it this much."
+    },
+    {
+      "timestamp": "3:07",
+      "text": "It's a million dollars, it's\njust in a database someplace,"
+    },
+    {
+      "timestamp": "3:10",
+      "text": "but it doesn't necessarily\nhave to be physical."
+    },
+    {
+      "timestamp": "3:13",
+      "text": "You could even use that\nmoney by writing a check."
+    },
+    {
+      "timestamp": "3:16",
+      "text": "And a check is physical,\nbut it's not physical money."
+    },
+    {
+      "timestamp": "3:19",
+      "text": "It's making reference to\nmoney in a bank account"
+    },
+    {
+      "timestamp": "3:22",
+      "text": "to essentially transfer that money"
+    },
+    {
+      "timestamp": "3:25",
+      "text": "to someone else's bank account."
+    },
+    {
+      "timestamp": "3:28",
+      "text": "And you could also have digital money."
+    },
+    {
+      "timestamp": "3:30",
+      "text": "You might have heard of debit cards."
+    },
+    {
+      "timestamp": "3:32",
+      "text": "We have other videos\nwhere we talk about that,"
+    },
+    {
+      "timestamp": "3:34",
+      "text": "but when you use your debit\naccount, the same thing happens."
+    },
+    {
+      "timestamp": "3:37",
+      "text": "The money gets transferred\nfrom one account"
+    },
+    {
+      "timestamp": "3:40",
+      "text": "to another account."
+    },
+    {
+      "timestamp": "3:41",
+      "text": "Now, these words are getting\na little bit blurrier"
+    },
+    {
+      "timestamp": "3:43",
+      "text": "as people start talking\nabout digital currency,"
+    },
+    {
+      "timestamp": "3:47",
+      "text": "so this traditional definition of physical"
+    },
+    {
+      "timestamp": "3:49",
+      "text": "is getting a little bit blurry,"
+    },
+    {
+      "timestamp": "3:51",
+      "text": "but that's how people have\nhistorically thought about it."
+    },
+    {
+      "timestamp": "3:54",
+      "text": "Now, let's think about some\nof the other properties"
+    },
+    {
+      "timestamp": "3:56",
+      "text": "that we want for money and/or currency."
+    },
+    {
+      "timestamp": "4:00",
+      "text": "Well, it would be a shame if some society,"
+    },
+    {
+      "timestamp": "4:04",
+      "text": "instead of using gold coins or\nvery durable paper over here,"
+    },
+    {
+      "timestamp": "4:08",
+      "text": "if they used, say, oranges for money."
+    },
+    {
+      "timestamp": "4:11",
+      "text": "What would be wrong with\nusing oranges for money?"
+    },
+    {
+      "timestamp": "4:14",
+      "text": "So these are, those look like gold coins."
+    },
+    {
+      "timestamp": "4:16",
+      "text": "Let me make it look more like oranges."
+    },
+    {
+      "timestamp": "4:18",
+      "text": "So if you had oranges for your money,"
+    },
+    {
+      "timestamp": "4:23",
+      "text": "well, this has the problem of\nit's not particularly durable."
+    },
+    {
+      "timestamp": "4:26",
+      "text": "You couldn't sit it and\nput it in a vault like this"
+    },
+    {
+      "timestamp": "4:28",
+      "text": "and then come back a year later"
+    },
+    {
+      "timestamp": "4:30",
+      "text": "and it would've stored your value."
+    },
+    {
+      "timestamp": "4:32",
+      "text": "These oranges probably would have rotted."
+    },
+    {
+      "timestamp": "4:34",
+      "text": "So this right over here is\nnot a good store of value"
+    },
+    {
+      "timestamp": "4:37",
+      "text": "because it is not durable."
+    },
+    {
+      "timestamp": "4:40",
+      "text": "So money needs to be\ndurable, the oranges are not."
+    },
+    {
+      "timestamp": "4:44",
+      "text": "And also, oranges might not\nbe particularly portable."
+    },
+    {
+      "timestamp": "4:48",
+      "text": "You might have to lug\naround a lot of oranges"
+    },
+    {
+      "timestamp": "4:50",
+      "text": "in order for you to get something."
+    },
+    {
+      "timestamp": "4:52",
+      "text": "Now, you might say, well,\ngold coins can be very heavy,"
+    },
+    {
+      "timestamp": "4:55",
+      "text": "but generally speaking,\none small gold coin"
+    },
+    {
+      "timestamp": "4:58",
+      "text": "has a lot of value in\nit, so you're not going"
+    },
+    {
+      "timestamp": "5:00",
+      "text": "to be carrying around\npounds and pounds of it."
+    },
+    {
+      "timestamp": "5:02",
+      "text": "And of course, as we go\ninto digital currency,"
+    },
+    {
+      "timestamp": "5:05",
+      "text": "that is durable."
+    },
+    {
+      "timestamp": "5:06",
+      "text": "The things that are in a database"
+    },
+    {
+      "timestamp": "5:07",
+      "text": "don't disappear overnight or don't go bad,"
+    },
+    {
+      "timestamp": "5:09",
+      "text": "like those oranges, and digital\ncurrency is very portable."
+    },
+    {
+      "timestamp": "5:13",
+      "text": "Now, another idea is that you\nneed that money to be uniform"
+    },
+    {
+      "timestamp": "5:18",
+      "text": "and maybe a related idea to uniform,"
+    },
+    {
+      "timestamp": "5:20",
+      "text": "it has to be known or generally accepted."
+    },
+    {
+      "timestamp": "5:24",
+      "text": "If money always looked different,"
+    },
+    {
+      "timestamp": "5:26",
+      "text": "if it was sometimes a\ngold coin, sometimes,"
+    },
+    {
+      "timestamp": "5:28",
+      "text": "I don't know, a blue coin, something else,"
+    },
+    {
+      "timestamp": "5:31",
+      "text": "sometimes an orange, then when\nyou go to one other place,"
+    },
+    {
+      "timestamp": "5:33",
+      "text": "people say, well, I'm\nnot sure what that is,"
+    },
+    {
+      "timestamp": "5:35",
+      "text": "or I'm not even sure what the\nvalue that that is storing,"
+    },
+    {
+      "timestamp": "5:37",
+      "text": "and I'm not necessarily\ngoing to accept this."
+    },
+    {
+      "timestamp": "5:39",
+      "text": "You're not going to be\nable to store your value"
+    },
+    {
+      "timestamp": "5:41",
+      "text": "and then exchange it for other things"
+    },
+    {
+      "timestamp": "5:43",
+      "text": "unless someone is willing to accept it."
+    },
+    {
+      "timestamp": "5:45",
+      "text": "So that money has to be accepted."
+    },
+    {
+      "timestamp": "5:48",
+      "text": "Now, it also has to be limited."
+    },
+    {
+      "timestamp": "5:52",
+      "text": "You don't want a world\nwhere people can just print"
+    },
+    {
+      "timestamp": "5:54",
+      "text": "as much money or counterfeit\nas much money as possible."
+    },
+    {
+      "timestamp": "5:57",
+      "text": "Then the money would lose its value."
+    },
+    {
+      "timestamp": "5:59",
+      "text": "It would not be a good\nstore of value then."
+    },
+    {
+      "timestamp": "6:02",
+      "text": "And then you also want it to be divisible"
+    },
+    {
+      "timestamp": "6:05",
+      "text": "because different things\ncost different amounts of,"
+    },
+    {
+      "timestamp": "6:08",
+      "text": "or have different amounts\nof value, I should say."
+    },
+    {
+      "timestamp": "6:12",
+      "text": "You could imagine a\nsociety that uses, say,"
+    },
+    {
+      "timestamp": "6:14",
+      "text": "a cow as money of some\nkind as their currency."
+    },
+    {
+      "timestamp": "6:19",
+      "text": "But how are you going to\nhave change for a cow?"
+    },
+    {
+      "timestamp": "6:22",
+      "text": "If I wanna use a cow\nto buy a potted plant,"
+    },
+    {
+      "timestamp": "6:25",
+      "text": "I'm guessing a cow is\nworth many potted plants."
+    },
+    {
+      "timestamp": "6:27",
+      "text": "But I just wanna get one,"
+    },
+    {
+      "timestamp": "6:28",
+      "text": "so how do they give you back change?"
+    },
+    {
+      "timestamp": "6:30",
+      "text": "They can't give you back part of a cow,"
+    },
+    {
+      "timestamp": "6:32",
+      "text": "and let's say it's only living cows"
+    },
+    {
+      "timestamp": "6:33",
+      "text": "that can be used for\nmoney in that society."
+    },
+    {
+      "timestamp": "6:36",
+      "text": "So you want some medium of\nexchange that is divisible,"
+    },
+    {
+      "timestamp": "6:39",
+      "text": "and that's why we have\nthings like dollars and cents"
+    },
+    {
+      "timestamp": "6:43",
+      "text": "and not just individual dollars."
+    },
+    {
+      "timestamp": "6:44",
+      "text": "You can have a hundred dollars bill,"
+    },
+    {
+      "timestamp": "6:45",
+      "text": "a $20 bill, a five, 10, five, $1 bill,"
+    },
+    {
+      "timestamp": "6:48",
+      "text": "and then you can have all\nof the different coinage"
+    },
+    {
+      "timestamp": "6:51",
+      "text": "all the way down to a\npenny so that you can get"
+    },
+    {
+      "timestamp": "6:53",
+      "text": "really specific and divide down exactly"
+    },
+    {
+      "timestamp": "6:56",
+      "text": "however much value you need."
+    }
+  ],
+  "full_text": "- [Instructor] When you think of money, you might have an image\nlike this in your head, but what we're gonna do in this video is dig a little bit deeper into what exactly is money and also related notions like currency. When are these the same thing or what might have to be different or in what context are these words used? Well, let's just think about\nhow you might use money. Well, one is, let's\nimagine this gentleman here who seems to be sitting\non a pile of money, he might take a few of these coins and he might give it to someone. And in exchange, that someone might give this individual something nice. Maybe a potted plant. A two-coin potted plant right over here. Or maybe if they gave 10,000\ncoins, it might be a car. Or maybe if you gave 100,000\ncoins or 200,000 coins, maybe it's something bigger like a house. But what we're seeing\nhere is that this money could be used to exchange\nfor other things. So that's one of the uses of money. It is a medium of exchange. And when I say medium, I'm not talking about small, medium, large, I'm talking medium like it's a substance. It's a thing that you can\nexchange for other things. Now, related to that,\nwhen I'm not using it, when I'm not giving someone\nthis money in exchange for other things and I'm just\nsitting on a big pile of it, it really acts as a store of value. Store of value. And this picture makes that in some ways very, very explicit where this person is literally storing their money, but it's a store of value because, hopefully, this person got\ntheir money in legal ways. They did things for other people, they sold things to other people. And they didn't need to use, they didn't need to trade\nimmediately for something else, so they just stored that value and maybe they'll use it\nin the future in some way, and so money has to have that property. Now, another property of money is you want to be able to measure\nhow much value there is. So you could probably count this and say, there are a million dollars in this pile. So that is a unit of account. The same way it would be very hard to measure a football field\nif you didn't have yards and feet and inches, it would be very hard to measure the amount of value you have if you didn't have things\nlike dollars and cents, at least in the US. In other countries, you\nhave other currencies. And that gets us to the word currency. How do these relate? Well, traditionally when\npeople talked about currency, they were talking about physical money. So this picture is a lot of\ncurrency right over here. And when people talked about money, they talked to you about\nit in broader terms. That money could be what you have sitting in your bank account,\nand it might not even be in the form of physical money. It could be numbers in\na database someplace that just says that this\nis how much value you have and we've measured it this much. It's a million dollars, it's\njust in a database someplace, but it doesn't necessarily\nhave to be physical. You could even use that\nmoney by writing a check. And a check is physical,\nbut it's not physical money. It's making reference to\nmoney in a bank account to essentially transfer that money to someone else's bank account. And you could also have digital money. You might have heard of debit cards. We have other videos\nwhere we talk about that, but when you use your debit\naccount, the same thing happens. The money gets transferred\nfrom one account to another account. Now, these words are getting\na little bit blurrier as people start talking\nabout digital currency, so this traditional definition of physical is getting a little bit blurry, but that's how people have\nhistorically thought about it. Now, let's think about some\nof the other properties that we want for money and/or currency. Well, it would be a shame if some society, instead of using gold coins or\nvery durable paper over here, if they used, say, oranges for money. What would be wrong with\nusing oranges for money? So these are, those look like gold coins. Let me make it look more like oranges. So if you had oranges for your money, well, this has the problem of\nit's not particularly durable. You couldn't sit it and\nput it in a vault like this and then come back a year later and it would've stored your value. These oranges probably would have rotted. So this right over here is\nnot a good store of value because it is not durable. So money needs to be\ndurable, the oranges are not. And also, oranges might not\nbe particularly portable. You might have to lug\naround a lot of oranges in order for you to get something. Now, you might say, well,\ngold coins can be very heavy, but generally speaking,\none small gold coin has a lot of value in\nit, so you're not going to be carrying around\npounds and pounds of it. And of course, as we go\ninto digital currency, that is durable. The things that are in a database don't disappear overnight or don't go bad, like those oranges, and digital\ncurrency is very portable. Now, another idea is that you\nneed that money to be uniform and maybe a related idea to uniform, it has to be known or generally accepted. If money always looked different, if it was sometimes a\ngold coin, sometimes, I don't know, a blue coin, something else, sometimes an orange, then when\nyou go to one other place, people say, well, I'm\nnot sure what that is, or I'm not even sure what the\nvalue that that is storing, and I'm not necessarily\ngoing to accept this. You're not going to be\nable to store your value and then exchange it for other things unless someone is willing to accept it. So that money has to be accepted. Now, it also has to be limited. You don't want a world\nwhere people can just print as much money or counterfeit\nas much money as possible. Then the money would lose its value. It would not be a good\nstore of value then. And then you also want it to be divisible because different things\ncost different amounts of, or have different amounts\nof value, I should say. You could imagine a\nsociety that uses, say, a cow as money of some\nkind as their currency. But how are you going to\nhave change for a cow? If I wanna use a cow\nto buy a potted plant, I'm guessing a cow is\nworth many potted plants. But I just wanna get one, so how do they give you back change? They can't give you back part of a cow, and let's say it's only living cows that can be used for\nmoney in that society. So you want some medium of\nexchange that is divisible, and that's why we have\nthings like dollars and cents and not just individual dollars. You can have a hundred dollars bill, a $20 bill, a five, 10, five, $1 bill, and then you can have all\nof the different coinage all the way down to a\npenny so that you can get really specific and divide down exactly however much value you need.",
+  "segment_count": 159
+}

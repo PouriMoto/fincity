@@ -1,0 +1,22 @@
+schema_version: 1
+id: life-design.future-scenarios.adaptation
+version: 1
+order: 20
+status: planned
+title:
+  fa: انعطاف‌پذیری برنامه
+  en: Plan flexibility
+description:
+  fa: شناخت فرض‌هایی که ممکن است تغییر کنند.
+  en: Identify assumptions that may change.
+learning_objectives:
+- id: life-design.future-scenarios.adaptation.objective.1
+  text:
+    fa: فرد بتواند شناخت فرض‌هایی که ممکن است تغییر کنند.
+    en: Learners can Identify assumptions that may change.
+  status: draft_for_review
+lesson_ids:
+- plan-flexibility
+activity_ids: []
+indicator_ids:
+- financial_plan_reviewed

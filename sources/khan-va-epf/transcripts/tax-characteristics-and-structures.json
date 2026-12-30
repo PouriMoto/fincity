@@ -1,0 +1,686 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/economics-personal-finance-va/x3ed8f3aede624754:economic-stabilization/x3ed8f3aede624754:government-budgets-revenue-and-expenditures/v/tax-characteristics-and-structures",
+  "slug": "tax-characteristics-and-structures",
+  "title": "Tax characteristics and structures",
+  "description": "A good tax should be efficient, simple, certain, and equitable. Tax structures include progressive, where rates increase with income; proportional (or flat), where everyone pays the same rate; and regressive, where the tax burden decreases as income increases. Regressive taxes like sales tax affect lower-income individuals more due to their spending patterns.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Narrator] In other videos,"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "we talk about how anything\nthat a government needs to do,"
+    },
+    {
+      "timestamp": "0:04",
+      "text": "it ideally needs to pay for it."
+    },
+    {
+      "timestamp": "0:06",
+      "text": "And the way that it tends to pay for it"
+    },
+    {
+      "timestamp": "0:08",
+      "text": "is with some form of tax."
+    },
+    {
+      "timestamp": "0:10",
+      "text": "Now, we're not gonna go\ninto detail on the tax code,"
+    },
+    {
+      "timestamp": "0:13",
+      "text": "but we're gonna talk\nabout the characteristics"
+    },
+    {
+      "timestamp": "0:15",
+      "text": "that we might want as\na society of our taxes"
+    },
+    {
+      "timestamp": "0:18",
+      "text": "and different ways we can\nthink about structuring them."
+    },
+    {
+      "timestamp": "0:21",
+      "text": "This right over here is\na picture I asked an AI"
+    },
+    {
+      "timestamp": "0:24",
+      "text": "to create an image, an abstract\nimage representing taxes,"
+    },
+    {
+      "timestamp": "0:27",
+      "text": "and this is what it did."
+    },
+    {
+      "timestamp": "0:28",
+      "text": "So I just thought it was\nkind of nice to look at."
+    },
+    {
+      "timestamp": "0:30",
+      "text": "As we think about tax\ncharacteristics and structures."
+    },
+    {
+      "timestamp": "0:34",
+      "text": "So what are the properties, first of all?"
+    },
+    {
+      "timestamp": "0:36",
+      "text": "Well, you want it to be efficient,"
+    },
+    {
+      "timestamp": "0:38",
+      "text": "and that means that the\nprocess of evaluating taxes"
+    },
+    {
+      "timestamp": "0:44",
+      "text": "and collecting taxes by the government"
+    },
+    {
+      "timestamp": "0:46",
+      "text": "should not take a lot of resources."
+    },
+    {
+      "timestamp": "0:48",
+      "text": "In fact, that would\nwaste some of those taxes"
+    },
+    {
+      "timestamp": "0:51",
+      "text": "that you're collecting if it did."
+    },
+    {
+      "timestamp": "0:53",
+      "text": "You also want it to be simple."
+    },
+    {
+      "timestamp": "0:55",
+      "text": "And unfortunately, taxes,"
+    },
+    {
+      "timestamp": "0:57",
+      "text": "especially things like income\ntaxes are not so simple,"
+    },
+    {
+      "timestamp": "1:00",
+      "text": "but you want, especially\nin the United States,"
+    },
+    {
+      "timestamp": "1:02",
+      "text": "but you want them to be\nas simple as possible,"
+    },
+    {
+      "timestamp": "1:04",
+      "text": "so that people don't have\nto spend a lot of time"
+    },
+    {
+      "timestamp": "1:07",
+      "text": "and energy figuring out\nwhat their taxes are."
+    },
+    {
+      "timestamp": "1:10",
+      "text": "And there's also an argument"
+    },
+    {
+      "timestamp": "1:12",
+      "text": "that the more complicated it becomes,"
+    },
+    {
+      "timestamp": "1:14",
+      "text": "the more ways that people\nmight try to game it,"
+    },
+    {
+      "timestamp": "1:16",
+      "text": "or there might be certain loopholes."
+    },
+    {
+      "timestamp": "1:19",
+      "text": "Now, you also want certainty."
+    },
+    {
+      "timestamp": "1:21",
+      "text": "You want people or\nentities like corporations"
+    },
+    {
+      "timestamp": "1:25",
+      "text": "to be able to understand what\ntheir taxes are likely to be."
+    },
+    {
+      "timestamp": "1:27",
+      "text": "If the tax code changed\ndramatically every year"
+    },
+    {
+      "timestamp": "1:31",
+      "text": "and you had no predictability,"
+    },
+    {
+      "timestamp": "1:32",
+      "text": "no certainty of what you\nmight pay the next year,"
+    },
+    {
+      "timestamp": "1:35",
+      "text": "it would hurt your ability\nto do things like invest"
+    },
+    {
+      "timestamp": "1:37",
+      "text": "or start a business or\njust plan for your finances"
+    },
+    {
+      "timestamp": "1:41",
+      "text": "if you didn't know what\nyour taxes are going to be."
+    },
+    {
+      "timestamp": "1:42",
+      "text": "So it's good to have certainty."
+    },
+    {
+      "timestamp": "1:45",
+      "text": "And then some would argue,"
+    },
+    {
+      "timestamp": "1:46",
+      "text": "or many would argue that equity"
+    },
+    {
+      "timestamp": "1:48",
+      "text": "is also a very important part of it."
+    },
+    {
+      "timestamp": "1:51",
+      "text": "Now, there's a lot of different\nways of interpreting equity,"
+    },
+    {
+      "timestamp": "1:54",
+      "text": "and this is why you have\ndebates in the public sphere."
+    },
+    {
+      "timestamp": "1:57",
+      "text": "Some people would argue that those"
+    },
+    {
+      "timestamp": "1:59",
+      "text": "with more resources should pay,"
+    },
+    {
+      "timestamp": "2:01",
+      "text": "not just more in absolute dollar terms,"
+    },
+    {
+      "timestamp": "2:03",
+      "text": "but maybe should pay a higher percentage."
+    },
+    {
+      "timestamp": "2:05",
+      "text": "And we'll talk about that."
+    },
+    {
+      "timestamp": "2:06",
+      "text": "While other folks would argue"
+    },
+    {
+      "timestamp": "2:08",
+      "text": "that everyone should\npay the same percentage,"
+    },
+    {
+      "timestamp": "2:11",
+      "text": "other people might even argue"
+    },
+    {
+      "timestamp": "2:12",
+      "text": "that people should pay for what they use,"
+    },
+    {
+      "timestamp": "2:16",
+      "text": "so to speak, from the government."
+    },
+    {
+      "timestamp": "2:18",
+      "text": "And then others would argue that, well,"
+    },
+    {
+      "timestamp": "2:21",
+      "text": "the taxes should never be so burdensome"
+    },
+    {
+      "timestamp": "2:23",
+      "text": "that they hold people back in some way."
+    },
+    {
+      "timestamp": "2:26",
+      "text": "So we could think more about what this is,"
+    },
+    {
+      "timestamp": "2:28",
+      "text": "maybe in other videos or it's\nactually an interesting thing"
+    },
+    {
+      "timestamp": "2:30",
+      "text": "to talk about with your\nfamily or with your friends."
+    },
+    {
+      "timestamp": "2:33",
+      "text": "Now, what are different ways\nof structuring the taxes?"
+    },
+    {
+      "timestamp": "2:37",
+      "text": "And that goes to this idea of equity."
+    },
+    {
+      "timestamp": "2:40",
+      "text": "And generally speaking,\nthere's three ways of doing it."
+    },
+    {
+      "timestamp": "2:44",
+      "text": "There's progressive taxation."
+    },
+    {
+      "timestamp": "2:48",
+      "text": "There is flat taxation."
+    },
+    {
+      "timestamp": "2:51",
+      "text": "And there is what people would\nconsider regressive taxation."
+    },
+    {
+      "timestamp": "2:56",
+      "text": "Now, in both progressive\nand flat taxation,"
+    },
+    {
+      "timestamp": "3:01",
+      "text": "if someone makes more money,"
+    },
+    {
+      "timestamp": "3:03",
+      "text": "they pay more in absolute dollar terms."
+    },
+    {
+      "timestamp": "3:06",
+      "text": "But in a progressive tax code,"
+    },
+    {
+      "timestamp": "3:08",
+      "text": "the more you make, the\nhigher percentage you pay."
+    },
+    {
+      "timestamp": "3:12",
+      "text": "So as your income goes up,"
+    },
+    {
+      "timestamp": "3:16",
+      "text": "well then that leads to\nnot just the dollar amount"
+    },
+    {
+      "timestamp": "3:19",
+      "text": "that leads to the percentage going up."
+    },
+    {
+      "timestamp": "3:22",
+      "text": "In a flat tax system, you\nhave a flat percentage."
+    },
+    {
+      "timestamp": "3:26",
+      "text": "So percentage is flat,"
+    },
+    {
+      "timestamp": "3:30",
+      "text": "but that still means, not flate, flat,"
+    },
+    {
+      "timestamp": "3:33",
+      "text": "but that still means that\nas your income goes up,"
+    },
+    {
+      "timestamp": "3:37",
+      "text": "your dollars that you're\npaying still go up."
+    },
+    {
+      "timestamp": "3:41",
+      "text": "They just won't go up as much"
+    },
+    {
+      "timestamp": "3:43",
+      "text": "as when you're thinking about\nthe percentage increasing."
+    },
+    {
+      "timestamp": "3:46",
+      "text": "And then an regressive\ntax code or tax structure,"
+    },
+    {
+      "timestamp": "3:52",
+      "text": "you have a situation where\nas your income goes up,"
+    },
+    {
+      "timestamp": "3:57",
+      "text": "it's not necessarily the case"
+    },
+    {
+      "timestamp": "3:58",
+      "text": "that you pay less in dollar terms,"
+    },
+    {
+      "timestamp": "4:01",
+      "text": "but you could pay less in percent terms."
+    },
+    {
+      "timestamp": "4:06",
+      "text": "So let's think about a few examples here."
+    },
+    {
+      "timestamp": "4:09",
+      "text": "Let's imagine that there\nis person A and person B,"
+    },
+    {
+      "timestamp": "4:14",
+      "text": "person A and person B."
+    },
+    {
+      "timestamp": "4:16",
+      "text": "Let's say that person A\nmakes $100,000 a year."
+    },
+    {
+      "timestamp": "4:22",
+      "text": "So this is income."
+    },
+    {
+      "timestamp": "4:24",
+      "text": "Person B makes $1 million\na year, 1 million."
+    },
+    {
+      "timestamp": "4:31",
+      "text": "Maybe I should write it as 1,000K,"
+    },
+    {
+      "timestamp": "4:33",
+      "text": "just to keep it consistent."
+    },
+    {
+      "timestamp": "4:35",
+      "text": "Makes 1,000K or a million dollars a year."
+    },
+    {
+      "timestamp": "4:38",
+      "text": "Actually, lemme just write 1\nmillion, $1 million a year."
+    },
+    {
+      "timestamp": "4:44",
+      "text": "Now if we had a, let's just\nstart with the flat tax,"
+    },
+    {
+      "timestamp": "4:48",
+      "text": "'cause that might be the\nsimplest to think about"
+    },
+    {
+      "timestamp": "4:50",
+      "text": "if you just had a say\n10% flat tax on income,"
+    },
+    {
+      "timestamp": "4:55",
+      "text": "well then you're going to have a situation"
+    },
+    {
+      "timestamp": "4:57",
+      "text": "where person A pays 10,000 a year in taxes"
+    },
+    {
+      "timestamp": "5:02",
+      "text": "and person B would pay 100,000."
+    },
+    {
+      "timestamp": "5:06",
+      "text": "So notice the flat tax\nis flat in percentage,"
+    },
+    {
+      "timestamp": "5:08",
+      "text": "but person B is still\npaying more absolute dollars"
+    },
+    {
+      "timestamp": "5:13",
+      "text": "in person A."
+    },
+    {
+      "timestamp": "5:14",
+      "text": "Now, if you had a progressive system"
+    },
+    {
+      "timestamp": "5:17",
+      "text": "and a progressive system tends"
+    },
+    {
+      "timestamp": "5:18",
+      "text": "to be a little bit more complicated"
+    },
+    {
+      "timestamp": "5:20",
+      "text": "than what I'm talking about."
+    },
+    {
+      "timestamp": "5:21",
+      "text": "A lot of people think that\nas your income goes higher,"
+    },
+    {
+      "timestamp": "5:25",
+      "text": "you pay a higher percentage\non all of the money,"
+    },
+    {
+      "timestamp": "5:27",
+      "text": "but it turns out in a progressive code,"
+    },
+    {
+      "timestamp": "5:30",
+      "text": "there's levels at which\nyou pay a higher percentage"
+    },
+    {
+      "timestamp": "5:32",
+      "text": "on each incremental amount."
+    },
+    {
+      "timestamp": "5:35",
+      "text": "So a progressive system,"
+    },
+    {
+      "timestamp": "5:36",
+      "text": "let's say you pay 10% on first 100K,"
+    },
+    {
+      "timestamp": "5:44",
+      "text": "and then you pay 20% on the rest."
+    },
+    {
+      "timestamp": "5:48",
+      "text": "This isn't the actual tax code,"
+    },
+    {
+      "timestamp": "5:50",
+      "text": "but this would be a progressive tax code."
+    },
+    {
+      "timestamp": "5:52",
+      "text": "So in this situation,"
+    },
+    {
+      "timestamp": "5:54",
+      "text": "person A is going to spend\n10,000 on the first 100K."
+    },
+    {
+      "timestamp": "5:58",
+      "text": "Well, they are making 100K,"
+    },
+    {
+      "timestamp": "5:59",
+      "text": "so they're going to spend\n$10,000 per year on their taxes."
+    },
+    {
+      "timestamp": "6:03",
+      "text": "And these are all income\ntaxes that I'm talking about."
+    },
+    {
+      "timestamp": "6:06",
+      "text": "While person B, they're going to spend"
+    },
+    {
+      "timestamp": "6:08",
+      "text": "that 10,000 on their first\n100,000 that they're making."
+    },
+    {
+      "timestamp": "6:11",
+      "text": "And then on the other 900,000,"
+    },
+    {
+      "timestamp": "6:14",
+      "text": "they're gonna be taxed at 20%."
+    },
+    {
+      "timestamp": "6:16",
+      "text": "So that's going to be\nplus another 180,000."
+    },
+    {
+      "timestamp": "6:19",
+      "text": "180K."
+    },
+    {
+      "timestamp": "6:21",
+      "text": "So this person is paying 190,000."
+    },
+    {
+      "timestamp": "6:26",
+      "text": "And so you can see even the\nway we've structured it here,"
+    },
+    {
+      "timestamp": "6:28",
+      "text": "this person's paying 10% of their income,"
+    },
+    {
+      "timestamp": "6:31",
+      "text": "this person is paying 19% of their income"
+    },
+    {
+      "timestamp": "6:33",
+      "text": "when you mix everything based\non the different brackets,"
+    },
+    {
+      "timestamp": "6:36",
+      "text": "and this is actually much closer"
+    },
+    {
+      "timestamp": "6:38",
+      "text": "to how our current\nincome tax system works."
+    },
+    {
+      "timestamp": "6:41",
+      "text": "It is a progressive tax code"
+    },
+    {
+      "timestamp": "6:43",
+      "text": "where as you cross certain thresholds,"
+    },
+    {
+      "timestamp": "6:45",
+      "text": "that increment of money gets taxed"
+    },
+    {
+      "timestamp": "6:47",
+      "text": "at a higher and higher rate."
+    },
+    {
+      "timestamp": "6:49",
+      "text": "So what would be a\nexample of regressive tax?"
+    },
+    {
+      "timestamp": "6:54",
+      "text": "Well, a regressive tax is\nusually not based on income."
+    },
+    {
+      "timestamp": "6:56",
+      "text": "It might be based on\nsomething like spending."
+    },
+    {
+      "timestamp": "6:59",
+      "text": "So let's say, it is a tax\nthat is, let me go over here."
+    },
+    {
+      "timestamp": "7:03",
+      "text": "So let me give a regressive example"
+    },
+    {
+      "timestamp": "7:05",
+      "text": "or what people would\nconsider regressive it..."
+    },
+    {
+      "timestamp": "7:09",
+      "text": "Let scroll up a little bit."
+    },
+    {
+      "timestamp": "7:10",
+      "text": "It could be say 10% on\nexpenditures, expenditures,"
+    },
+    {
+      "timestamp": "7:16",
+      "text": "things like a sales tax"
+    },
+    {
+      "timestamp": "7:18",
+      "text": "could be considered something like this."
+    },
+    {
+      "timestamp": "7:20",
+      "text": "And so then we wouldn't look\nat this person's income."
+    },
+    {
+      "timestamp": "7:22",
+      "text": "We would look at what they are spending."
+    },
+    {
+      "timestamp": "7:24",
+      "text": "And so let's say person A,"
+    },
+    {
+      "timestamp": "7:26",
+      "text": "let's say they both\nspend 100K, so to live,"
+    },
+    {
+      "timestamp": "7:29",
+      "text": "they both spend 100K, spend 100K a year."
+    },
+    {
+      "timestamp": "7:35",
+      "text": "So in that situation,\nthey both would be taxed."
+    },
+    {
+      "timestamp": "7:38",
+      "text": "Let's say this is a sales tax."
+    },
+    {
+      "timestamp": "7:40",
+      "text": "They both would pay $10,000\na year in sales tax,"
+    },
+    {
+      "timestamp": "7:43",
+      "text": "which is 10% of person A's income,"
+    },
+    {
+      "timestamp": "7:46",
+      "text": "and that's only 1% of person B's income."
+    },
+    {
+      "timestamp": "7:48",
+      "text": "So in this situation, person B\nis paying a lower percentage."
+    },
+    {
+      "timestamp": "7:53",
+      "text": "So I will leave you there."
+    },
+    {
+      "timestamp": "7:55",
+      "text": "You are now armed with\nat least high-level ways"
+    },
+    {
+      "timestamp": "7:58",
+      "text": "of thinking about taxes"
+    },
+    {
+      "timestamp": "8:00",
+      "text": "and ways that you can structure them."
+    }
+  ],
+  "full_text": "- [Narrator] In other videos, we talk about how anything\nthat a government needs to do, it ideally needs to pay for it. And the way that it tends to pay for it is with some form of tax. Now, we're not gonna go\ninto detail on the tax code, but we're gonna talk\nabout the characteristics that we might want as\na society of our taxes and different ways we can\nthink about structuring them. This right over here is\na picture I asked an AI to create an image, an abstract\nimage representing taxes, and this is what it did. So I just thought it was\nkind of nice to look at. As we think about tax\ncharacteristics and structures. So what are the properties, first of all? Well, you want it to be efficient, and that means that the\nprocess of evaluating taxes and collecting taxes by the government should not take a lot of resources. In fact, that would\nwaste some of those taxes that you're collecting if it did. You also want it to be simple. And unfortunately, taxes, especially things like income\ntaxes are not so simple, but you want, especially\nin the United States, but you want them to be\nas simple as possible, so that people don't have\nto spend a lot of time and energy figuring out\nwhat their taxes are. And there's also an argument that the more complicated it becomes, the more ways that people\nmight try to game it, or there might be certain loopholes. Now, you also want certainty. You want people or\nentities like corporations to be able to understand what\ntheir taxes are likely to be. If the tax code changed\ndramatically every year and you had no predictability, no certainty of what you\nmight pay the next year, it would hurt your ability\nto do things like invest or start a business or\njust plan for your finances if you didn't know what\nyour taxes are going to be. So it's good to have certainty. And then some would argue, or many would argue that equity is also a very important part of it. Now, there's a lot of different\nways of interpreting equity, and this is why you have\ndebates in the public sphere. Some people would argue that those with more resources should pay, not just more in absolute dollar terms, but maybe should pay a higher percentage. And we'll talk about that. While other folks would argue that everyone should\npay the same percentage, other people might even argue that people should pay for what they use, so to speak, from the government. And then others would argue that, well, the taxes should never be so burdensome that they hold people back in some way. So we could think more about what this is, maybe in other videos or it's\nactually an interesting thing to talk about with your\nfamily or with your friends. Now, what are different ways\nof structuring the taxes? And that goes to this idea of equity. And generally speaking,\nthere's three ways of doing it. There's progressive taxation. There is flat taxation. And there is what people would\nconsider regressive taxation. Now, in both progressive\nand flat taxation, if someone makes more money, they pay more in absolute dollar terms. But in a progressive tax code, the more you make, the\nhigher percentage you pay. So as your income goes up, well then that leads to\nnot just the dollar amount that leads to the percentage going up. In a flat tax system, you\nhave a flat percentage. So percentage is flat, but that still means, not flate, flat, but that still means that\nas your income goes up, your dollars that you're\npaying still go up. They just won't go up as much as when you're thinking about\nthe percentage increasing. And then an regressive\ntax code or tax structure, you have a situation where\nas your income goes up, it's not necessarily the case that you pay less in dollar terms, but you could pay less in percent terms. So let's think about a few examples here. Let's imagine that there\nis person A and person B, person A and person B. Let's say that person A\nmakes $100,000 a year. So this is income. Person B makes $1 million\na year, 1 million. Maybe I should write it as 1,000K, just to keep it consistent. Makes 1,000K or a million dollars a year. Actually, lemme just write 1\nmillion, $1 million a year. Now if we had a, let's just\nstart with the flat tax, 'cause that might be the\nsimplest to think about if you just had a say\n10% flat tax on income, well then you're going to have a situation where person A pays 10,000 a year in taxes and person B would pay 100,000. So notice the flat tax\nis flat in percentage, but person B is still\npaying more absolute dollars in person A. Now, if you had a progressive system and a progressive system tends to be a little bit more complicated than what I'm talking about. A lot of people think that\nas your income goes higher, you pay a higher percentage\non all of the money, but it turns out in a progressive code, there's levels at which\nyou pay a higher percentage on each incremental amount. So a progressive system, let's say you pay 10% on first 100K, and then you pay 20% on the rest. This isn't the actual tax code, but this would be a progressive tax code. So in this situation, person A is going to spend\n10,000 on the first 100K. Well, they are making 100K, so they're going to spend\n$10,000 per year on their taxes. And these are all income\ntaxes that I'm talking about. While person B, they're going to spend that 10,000 on their first\n100,000 that they're making. And then on the other 900,000, they're gonna be taxed at 20%. So that's going to be\nplus another 180,000. 180K. So this person is paying 190,000. And so you can see even the\nway we've structured it here, this person's paying 10% of their income, this person is paying 19% of their income when you mix everything based\non the different brackets, and this is actually much closer to how our current\nincome tax system works. It is a progressive tax code where as you cross certain thresholds, that increment of money gets taxed at a higher and higher rate. So what would be a\nexample of regressive tax? Well, a regressive tax is\nusually not based on income. It might be based on\nsomething like spending. So let's say, it is a tax\nthat is, let me go over here. So let me give a regressive example or what people would\nconsider regressive it... Let scroll up a little bit. It could be say 10% on\nexpenditures, expenditures, things like a sales tax could be considered something like this. And so then we wouldn't look\nat this person's income. We would look at what they are spending. And so let's say person A, let's say they both\nspend 100K, so to live, they both spend 100K, spend 100K a year. So in that situation,\nthey both would be taxed. Let's say this is a sales tax. They both would pay $10,000\na year in sales tax, which is 10% of person A's income, and that's only 1% of person B's income. So in this situation, person B\nis paying a lower percentage. So I will leave you there. You are now armed with\nat least high-level ways of thinking about taxes and ways that you can structure them.",
+  "segment_count": 169
+}

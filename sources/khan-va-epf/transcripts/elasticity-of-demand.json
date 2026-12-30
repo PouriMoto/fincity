@@ -1,0 +1,426 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/economics-personal-finance-va/x3ed8f3aede624754:the-microeconomy-and-price-systems/x3ed8f3aede624754:elasticity/v/elasticity-of-demand",
+  "slug": "elasticity-of-demand",
+  "title": "Elasticity of demand",
+  "description": "The coefficient of elasticity measures how responsive the quantity demanded of a good is to a change in price. If the coefficient is greater than 1, the good is elastic, meaning quantity changes significantly with price changes; if it is less than 1, the good is inelastic, meaning quantity is less responsive to price changes. If the coefficient is equal to 1, the good is unitary elastic, indicating that the percentage change in quantity is exactly equal to the percentage change in price.",
+  "segments": [
+    {
+      "timestamp": "0:01",
+      "text": "- [Instructor] Let's talk a little bit"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "about elasticity of demand."
+    },
+    {
+      "timestamp": "0:04",
+      "text": "So in everyday language,"
+    },
+    {
+      "timestamp": "0:05",
+      "text": "if we talk about something being elastic,"
+    },
+    {
+      "timestamp": "0:07",
+      "text": "you can imagine something like spandex"
+    },
+    {
+      "timestamp": "0:09",
+      "text": "or a rubber band,\nsomething that stretches,"
+    },
+    {
+      "timestamp": "0:11",
+      "text": "and this really is about how\nmuch does demand stretch,"
+    },
+    {
+      "timestamp": "0:15",
+      "text": "how much does it respond\nto changes in price?"
+    },
+    {
+      "timestamp": "0:19",
+      "text": "So let's look at an example here."
+    },
+    {
+      "timestamp": "0:21",
+      "text": "Suppose the price of a cereal\ndecreases from $4 to $3."
+    },
+    {
+      "timestamp": "0:26",
+      "text": "So let me underline that."
+    },
+    {
+      "timestamp": "0:27",
+      "text": "So price decreases from $4 to $3."
+    },
+    {
+      "timestamp": "0:31",
+      "text": "So we have price here,\nit goes from $4 to $3."
+    },
+    {
+      "timestamp": "0:39",
+      "text": "And so that means that the\npercent change in price,"
+    },
+    {
+      "timestamp": "0:43",
+      "text": "Greek letter delta, this triangle,"
+    },
+    {
+      "timestamp": "0:45",
+      "text": "shorthand for change in is going to be,"
+    },
+    {
+      "timestamp": "0:49",
+      "text": "we decreased $1."
+    },
+    {
+      "timestamp": "0:51",
+      "text": "So we're minus $1 over what\nwe started at, which is $4."
+    },
+    {
+      "timestamp": "0:57",
+      "text": "So we got a..."
+    },
+    {
+      "timestamp": "0:59",
+      "text": "1/4 is we got a negative 25% change"
+    },
+    {
+      "timestamp": "1:03",
+      "text": "in price."
+    },
+    {
+      "timestamp": "1:04",
+      "text": "Now, let's think about what's happening"
+    },
+    {
+      "timestamp": "1:06",
+      "text": "with the quantity when that happens."
+    },
+    {
+      "timestamp": "1:08",
+      "text": "Well, we go from 2,000\nboxes to 2,100 boxes,"
+    },
+    {
+      "timestamp": "1:11",
+      "text": "and it's always good to see\nwhether that makes sense."
+    },
+    {
+      "timestamp": "1:12",
+      "text": "If the price goes down,\nit does indeed make sense"
+    },
+    {
+      "timestamp": "1:15",
+      "text": "that the quantity demanded will increase"
+    },
+    {
+      "timestamp": "1:19",
+      "text": "if we're thinking about demand,"
+    },
+    {
+      "timestamp": "1:20",
+      "text": "remember, quantity demanded."
+    },
+    {
+      "timestamp": "1:22",
+      "text": "If we're talking about quantity of supply,"
+    },
+    {
+      "timestamp": "1:23",
+      "text": "that might be a different picture."
+    },
+    {
+      "timestamp": "1:25",
+      "text": "So if we think about quantity demanded,"
+    },
+    {
+      "timestamp": "1:30",
+      "text": "demanded, this is going\nfrom 2,000 to 2,100,"
+    },
+    {
+      "timestamp": "1:38",
+      "text": "which is equal to a,"
+    },
+    {
+      "timestamp": "1:41",
+      "text": "and if we said the percent\nchange, lemme do it this way."
+    },
+    {
+      "timestamp": "1:44",
+      "text": "So the percent change in quantity is equal"
+    },
+    {
+      "timestamp": "1:48",
+      "text": "to the changes, plus 100\nover a base of 2,000."
+    },
+    {
+      "timestamp": "1:54",
+      "text": "So that's 1/20 or that is equal to 5%."
+    },
+    {
+      "timestamp": "1:57",
+      "text": "And so when we wanna calculate\nthe elasticity of demand,"
+    },
+    {
+      "timestamp": "2:01",
+      "text": "what we think about is the\npercent change in quantity."
+    },
+    {
+      "timestamp": "2:06",
+      "text": "So percent change in quantity"
+    },
+    {
+      "timestamp": "2:10",
+      "text": "over the percent change in price,"
+    },
+    {
+      "timestamp": "2:13",
+      "text": "over the percent change in price,"
+    },
+    {
+      "timestamp": "2:16",
+      "text": "which is going to be equal to 5%"
+    },
+    {
+      "timestamp": "2:20",
+      "text": "over 25%."
+    },
+    {
+      "timestamp": "2:22",
+      "text": "And we just think about it\nin terms of absolute terms."
+    },
+    {
+      "timestamp": "2:25",
+      "text": "So this is going to be\nhere, 5/25, that's 1/5."
+    },
+    {
+      "timestamp": "2:30",
+      "text": "So we could say that this\nis going to be equal to 0.2,"
+    },
+    {
+      "timestamp": "2:37",
+      "text": "which is the same thing as,"
+    },
+    {
+      "timestamp": "2:38",
+      "text": "lemme use a different color, 0.2."
+    },
+    {
+      "timestamp": "2:42",
+      "text": "And this number right over here\nis known as the coefficient"
+    },
+    {
+      "timestamp": "2:46",
+      "text": "of elasticity, in this\ncase, elasticity of demand."
+    },
+    {
+      "timestamp": "2:51",
+      "text": "Now, how do we interpret this?"
+    },
+    {
+      "timestamp": "2:53",
+      "text": "Well, if this coefficient\nis less than one,"
+    },
+    {
+      "timestamp": "2:57",
+      "text": "as we see the case here,"
+    },
+    {
+      "timestamp": "2:59",
+      "text": "we say that the demand\nis relatively inelastic."
+    },
+    {
+      "timestamp": "3:03",
+      "text": "That means it's not changing."
+    },
+    {
+      "timestamp": "3:05",
+      "text": "It's percent change of\nquantity is not as much"
+    },
+    {
+      "timestamp": "3:10",
+      "text": "as a percent change in price."
+    },
+    {
+      "timestamp": "3:12",
+      "text": "If, on the other hand,"
+    },
+    {
+      "timestamp": "3:14",
+      "text": "this thing right over\nhere was greater than one,"
+    },
+    {
+      "timestamp": "3:17",
+      "text": "that means that the elasticity\nof demand is elastic"
+    },
+    {
+      "timestamp": "3:21",
+      "text": "or that we have elastic demand."
+    },
+    {
+      "timestamp": "3:22",
+      "text": "That means that demand responds a lot."
+    },
+    {
+      "timestamp": "3:25",
+      "text": "It stretches a lot in response to price."
+    },
+    {
+      "timestamp": "3:29",
+      "text": "Now, it's important to note\nthat the elasticity of demand,"
+    },
+    {
+      "timestamp": "3:33",
+      "text": "or actually supply, is not always constant"
+    },
+    {
+      "timestamp": "3:36",
+      "text": "for a given product."
+    },
+    {
+      "timestamp": "3:38",
+      "text": "In fact, it can change at\ndifferent price points."
+    },
+    {
+      "timestamp": "3:41",
+      "text": "And that's why you actually\nmight have a demand curve"
+    },
+    {
+      "timestamp": "3:44",
+      "text": "that moves in interesting ways as opposed"
+    },
+    {
+      "timestamp": "3:47",
+      "text": "to something that always\nhas a constant elasticity."
+    },
+    {
+      "timestamp": "3:51",
+      "text": "For example, let's say,"
+    },
+    {
+      "timestamp": "3:54",
+      "text": "and you could imagine this,\nlet's say if you took the price,"
+    },
+    {
+      "timestamp": "3:56",
+      "text": "if the price were to increase,"
+    },
+    {
+      "timestamp": "3:59",
+      "text": "if the price were to increase from $4 to,"
+    },
+    {
+      "timestamp": "4:05",
+      "text": "I don't know, let's call it if\nit were to go from $4 to $5."
+    },
+    {
+      "timestamp": "4:10",
+      "text": "So that is a plus 20% change in price."
+    },
+    {
+      "timestamp": "4:13",
+      "text": "We could imagine a world, maybe\nthere's a lot of competitors"
+    },
+    {
+      "timestamp": "4:17",
+      "text": "who are all a little bit above $4."
+    },
+    {
+      "timestamp": "4:19",
+      "text": "So all of a sudden, no one\nwants this cereal anymore."
+    },
+    {
+      "timestamp": "4:22",
+      "text": "And so the quantity\ndemanded goes from 2,000."
+    },
+    {
+      "timestamp": "4:27",
+      "text": "It goes down to, let's\nsay it goes down by 50%."
+    },
+    {
+      "timestamp": "4:31",
+      "text": "Let's say it goes down to 1,000."
+    },
+    {
+      "timestamp": "4:32",
+      "text": "So this is minus 50%."
+    },
+    {
+      "timestamp": "4:35",
+      "text": "Oh, and sorry, if you're\ngoing from $4 to $5,"
+    },
+    {
+      "timestamp": "4:37",
+      "text": "that's 25%, not 20%."
+    },
+    {
+      "timestamp": "4:39",
+      "text": "Make sure I get the math. That's 25."
+    },
+    {
+      "timestamp": "4:41",
+      "text": "And so what is going to be\nour elasticity of demand"
+    },
+    {
+      "timestamp": "4:46",
+      "text": "in this situation?"
+    },
+    {
+      "timestamp": "4:47",
+      "text": "It's going to be percent\nchange in quantity, which is,"
+    },
+    {
+      "timestamp": "4:51",
+      "text": "let me do that in a new color"
+    },
+    {
+      "timestamp": "4:53",
+      "text": "or in that same color,\nit's gonna be the 50%"
+    },
+    {
+      "timestamp": "4:56",
+      "text": "over the 25%, over the 25%,"
+    },
+    {
+      "timestamp": "5:01",
+      "text": "which is equal to two."
+    },
+    {
+      "timestamp": "5:04",
+      "text": "So here's a situation where we are elastic"
+    },
+    {
+      "timestamp": "5:07",
+      "text": "and it's the same product."
+    },
+    {
+      "timestamp": "5:08",
+      "text": "It's just that when it got too expensive,"
+    },
+    {
+      "timestamp": "5:10",
+      "text": "all of a sudden,"
+    },
+    {
+      "timestamp": "5:11",
+      "text": "there was a huge response\nto quantity demanded."
+    },
+    {
+      "timestamp": "5:14",
+      "text": "But if it gets a little bit\ncheaper, there is a response."
+    },
+    {
+      "timestamp": "5:17",
+      "text": "People want more of it, but\nnot so huge of a response."
+    },
+    {
+      "timestamp": "5:20",
+      "text": "So it can change even for the same product"
+    },
+    {
+      "timestamp": "5:22",
+      "text": "at different price points."
+    }
+  ],
+  "full_text": "- [Instructor] Let's talk a little bit about elasticity of demand. So in everyday language, if we talk about something being elastic, you can imagine something like spandex or a rubber band,\nsomething that stretches, and this really is about how\nmuch does demand stretch, how much does it respond\nto changes in price? So let's look at an example here. Suppose the price of a cereal\ndecreases from $4 to $3. So let me underline that. So price decreases from $4 to $3. So we have price here,\nit goes from $4 to $3. And so that means that the\npercent change in price, Greek letter delta, this triangle, shorthand for change in is going to be, we decreased $1. So we're minus $1 over what\nwe started at, which is $4. So we got a... 1/4 is we got a negative 25% change in price. Now, let's think about what's happening with the quantity when that happens. Well, we go from 2,000\nboxes to 2,100 boxes, and it's always good to see\nwhether that makes sense. If the price goes down,\nit does indeed make sense that the quantity demanded will increase if we're thinking about demand, remember, quantity demanded. If we're talking about quantity of supply, that might be a different picture. So if we think about quantity demanded, demanded, this is going\nfrom 2,000 to 2,100, which is equal to a, and if we said the percent\nchange, lemme do it this way. So the percent change in quantity is equal to the changes, plus 100\nover a base of 2,000. So that's 1/20 or that is equal to 5%. And so when we wanna calculate\nthe elasticity of demand, what we think about is the\npercent change in quantity. So percent change in quantity over the percent change in price, over the percent change in price, which is going to be equal to 5% over 25%. And we just think about it\nin terms of absolute terms. So this is going to be\nhere, 5/25, that's 1/5. So we could say that this\nis going to be equal to 0.2, which is the same thing as, lemme use a different color, 0.2. And this number right over here\nis known as the coefficient of elasticity, in this\ncase, elasticity of demand. Now, how do we interpret this? Well, if this coefficient\nis less than one, as we see the case here, we say that the demand\nis relatively inelastic. That means it's not changing. It's percent change of\nquantity is not as much as a percent change in price. If, on the other hand, this thing right over\nhere was greater than one, that means that the elasticity\nof demand is elastic or that we have elastic demand. That means that demand responds a lot. It stretches a lot in response to price. Now, it's important to note\nthat the elasticity of demand, or actually supply, is not always constant for a given product. In fact, it can change at\ndifferent price points. And that's why you actually\nmight have a demand curve that moves in interesting ways as opposed to something that always\nhas a constant elasticity. For example, let's say, and you could imagine this,\nlet's say if you took the price, if the price were to increase, if the price were to increase from $4 to, I don't know, let's call it if\nit were to go from $4 to $5. So that is a plus 20% change in price. We could imagine a world, maybe\nthere's a lot of competitors who are all a little bit above $4. So all of a sudden, no one\nwants this cereal anymore. And so the quantity\ndemanded goes from 2,000. It goes down to, let's\nsay it goes down by 50%. Let's say it goes down to 1,000. So this is minus 50%. Oh, and sorry, if you're\ngoing from $4 to $5, that's 25%, not 20%. Make sure I get the math. That's 25. And so what is going to be\nour elasticity of demand in this situation? It's going to be percent\nchange in quantity, which is, let me do that in a new color or in that same color,\nit's gonna be the 50% over the 25%, over the 25%, which is equal to two. So here's a situation where we are elastic and it's the same product. It's just that when it got too expensive, all of a sudden, there was a huge response\nto quantity demanded. But if it gets a little bit\ncheaper, there is a response. People want more of it, but\nnot so huge of a response. So it can change even for the same product at different price points.",
+  "segment_count": 104
+}

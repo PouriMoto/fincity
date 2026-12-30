@@ -1,0 +1,582 @@
+{
+  "url": "https://www.khanacademy.org/math/financial-mathematics-tx-teks/x647545bbd61df4a7:taxes-and-tax-forms/x647545bbd61df4a7:tax-forms/v/key-tax-terms",
+  "slug": "key-tax-terms",
+  "title": "Key tax terms",
+  "description": "Key tax terms include 'deductions' (expenses that decrease taxable income), 'taxable income' (income subject to tax), 'above the line' (deductions from gross income), 'itemized deductions' (individual expense deductions), and 'standard deduction' (a set deduction amount). Understanding these aids in effective tax planning and financial management.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Instructor] What we're going to do here"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "is a little bit of a case\nstudy in doing taxes."
+    },
+    {
+      "timestamp": "0:04",
+      "text": "So we have a situation where someone"
+    },
+    {
+      "timestamp": "0:06",
+      "text": "is bringing in $50,000\nin this current tax year"
+    },
+    {
+      "timestamp": "0:11",
+      "text": "in gross income."
+    },
+    {
+      "timestamp": "0:12",
+      "text": "So this is everything from their salaries,"
+    },
+    {
+      "timestamp": "0:14",
+      "text": "tips they might make,"
+    },
+    {
+      "timestamp": "0:15",
+      "text": "if they act as a contractor,\npayments for that."
+    },
+    {
+      "timestamp": "0:18",
+      "text": "It could be dividend\nincome if they own stocks."
+    },
+    {
+      "timestamp": "0:21",
+      "text": "It could be interest\non bank accounts or CDs"
+    },
+    {
+      "timestamp": "0:25",
+      "text": "that they might have."
+    },
+    {
+      "timestamp": "0:26",
+      "text": "And so when you add up all\nof that, we get to $50,000."
+    },
+    {
+      "timestamp": "0:30",
+      "text": "Now you aren't taxed on your\ngross income just as is."
+    },
+    {
+      "timestamp": "0:35",
+      "text": "Typically, you're going to adjust it"
+    },
+    {
+      "timestamp": "0:38",
+      "text": "to figure out what your taxable income is"
+    },
+    {
+      "timestamp": "0:40",
+      "text": "and then you'll go and look\nat the various tax brackets"
+    },
+    {
+      "timestamp": "0:43",
+      "text": "and calculate your taxes."
+    },
+    {
+      "timestamp": "0:44",
+      "text": "And just so you know,"
+    },
+    {
+      "timestamp": "0:45",
+      "text": "these are not the real tax\nbrackets in the United States."
+    },
+    {
+      "timestamp": "0:48",
+      "text": "These have never been\nthe real tax brackets"
+    },
+    {
+      "timestamp": "0:50",
+      "text": "in the United States."
+    },
+    {
+      "timestamp": "0:51",
+      "text": "I simplified it, one,\nto make the numbers easy"
+    },
+    {
+      "timestamp": "0:54",
+      "text": "so I can do it with\nback-of-the-envelope math,"
+    },
+    {
+      "timestamp": "0:57",
+      "text": "but also these are constantly\nchanging in the real world"
+    },
+    {
+      "timestamp": "1:00",
+      "text": "and I don't wanna have to\nkeep redoing this video"
+    },
+    {
+      "timestamp": "1:02",
+      "text": "every time they change the tax brackets."
+    },
+    {
+      "timestamp": "1:04",
+      "text": "But it's gonna give you the\ngeneral idea of what's going on."
+    },
+    {
+      "timestamp": "1:07",
+      "text": "So these are made up tax\nbrackets and tax rates"
+    },
+    {
+      "timestamp": "1:10",
+      "text": "and this is also a made\nup standard deduction."
+    },
+    {
+      "timestamp": "1:12",
+      "text": "We're gonna talk in a little bit"
+    },
+    {
+      "timestamp": "1:13",
+      "text": "about what a standard deduction is."
+    },
+    {
+      "timestamp": "1:16",
+      "text": "So going back to the\ncase study of this person"
+    },
+    {
+      "timestamp": "1:18",
+      "text": "in this taxable year,\ngross income $50,000."
+    },
+    {
+      "timestamp": "1:21",
+      "text": "And then they have what we're calling"
+    },
+    {
+      "timestamp": "1:24",
+      "text": "above-the-line deductions."
+    },
+    {
+      "timestamp": "1:26",
+      "text": "And above-the-line deductions,"
+    },
+    {
+      "timestamp": "1:27",
+      "text": "you can view these as\ndeductions to your gross income"
+    },
+    {
+      "timestamp": "1:30",
+      "text": "that you can make no matter what."
+    },
+    {
+      "timestamp": "1:33",
+      "text": "The history of why it's\ncalled above-the-line,"
+    },
+    {
+      "timestamp": "1:35",
+      "text": "it's the first form of\nthe typical tax form,"
+    },
+    {
+      "timestamp": "1:37",
+      "text": "so let me say above the line."
+    },
+    {
+      "timestamp": "1:40",
+      "text": "Above the line."
+    },
+    {
+      "timestamp": "1:43",
+      "text": "You can make these types of\ndeductions no matter what."
+    },
+    {
+      "timestamp": "1:45",
+      "text": "This isn't an exhaustive list"
+    },
+    {
+      "timestamp": "1:46",
+      "text": "but these are ones that are\nactually reasonably typical,"
+    },
+    {
+      "timestamp": "1:49",
+      "text": "things like a 401K contribution."
+    },
+    {
+      "timestamp": "1:51",
+      "text": "This is a pre-tax contribution\nto a retirement account,"
+    },
+    {
+      "timestamp": "1:56",
+      "text": "to a defined contribution\nretirement account so to speak,"
+    },
+    {
+      "timestamp": "2:00",
+      "text": "where you put a certain\namount of money every year"
+    },
+    {
+      "timestamp": "2:02",
+      "text": "and that money is pre-tax."
+    },
+    {
+      "timestamp": "2:04",
+      "text": "So it gets taken down\nfrom your gross income"
+    },
+    {
+      "timestamp": "2:06",
+      "text": "to figure out what your\nactual taxable income"
+    },
+    {
+      "timestamp": "2:08",
+      "text": "is going to be."
+    },
+    {
+      "timestamp": "2:09",
+      "text": "Student loan interest is\nalso typically deductible"
+    },
+    {
+      "timestamp": "2:13",
+      "text": "from your gross income."
+    },
+    {
+      "timestamp": "2:14",
+      "text": "And when we deduct those,"
+    },
+    {
+      "timestamp": "2:16",
+      "text": "we are left with our\nadjusted gross income."
+    },
+    {
+      "timestamp": "2:20",
+      "text": "Let me write here, add\nadjusted, I lost a T there,"
+    },
+    {
+      "timestamp": "2:25",
+      "text": "adjusted gross income, which in this case"
+    },
+    {
+      "timestamp": "2:31",
+      "text": "is going to be, well it's gonna be $50,000"
+    },
+    {
+      "timestamp": "2:34",
+      "text": "minus 2,000, minus 3,000,"
+    },
+    {
+      "timestamp": "2:36",
+      "text": "so that gets us to $45,000."
+    },
+    {
+      "timestamp": "2:41",
+      "text": "Now we're not ready to\njust take this $45,000"
+    },
+    {
+      "timestamp": "2:44",
+      "text": "and figure out how that will be taxed"
+    },
+    {
+      "timestamp": "2:46",
+      "text": "based on this schedule here,"
+    },
+    {
+      "timestamp": "2:47",
+      "text": "this chart right over here."
+    },
+    {
+      "timestamp": "2:49",
+      "text": "We're not ready to make more deductions,"
+    },
+    {
+      "timestamp": "2:51",
+      "text": "and we can view these as\nbelow-the-line deductions."
+    },
+    {
+      "timestamp": "2:53",
+      "text": "And this is where it gets interesting."
+    },
+    {
+      "timestamp": "2:55",
+      "text": "You could go the path\nof itemized deductions."
+    },
+    {
+      "timestamp": "2:59",
+      "text": "So that's looking at things like,"
+    },
+    {
+      "timestamp": "3:00",
+      "text": "okay, did you make any\ndonations to charity?"
+    },
+    {
+      "timestamp": "3:03",
+      "text": "Or do you have any mortgage\ninterest on your home mortgage?"
+    },
+    {
+      "timestamp": "3:07",
+      "text": "And so let me write these,"
+    },
+    {
+      "timestamp": "3:08",
+      "text": "these are itemized."
+    },
+    {
+      "timestamp": "3:11",
+      "text": "Itemized."
+    },
+    {
+      "timestamp": "3:12",
+      "text": "So if you itemized your deductions"
+    },
+    {
+      "timestamp": "3:14",
+      "text": "you'd say, \"Okay, I have a total of $9,000"
+    },
+    {
+      "timestamp": "3:16",
+      "text": "of itemized deductions right over here.\""
+    },
+    {
+      "timestamp": "3:19",
+      "text": "I would take that from the $45,000,"
+    },
+    {
+      "timestamp": "3:23",
+      "text": "and I could have a\nsituation where my taxable,"
+    },
+    {
+      "timestamp": "3:27",
+      "text": "taxable income would be 45,000 minus nine"
+    },
+    {
+      "timestamp": "3:33",
+      "text": "which is going to be, lemme\ndraw a little line over here."
+    },
+    {
+      "timestamp": "3:37",
+      "text": "This is going to be\n$36,000 of taxable income."
+    },
+    {
+      "timestamp": "3:42",
+      "text": "Now you could just take\nthat and figure out"
+    },
+    {
+      "timestamp": "3:44",
+      "text": "what you're now going to have to pay."
+    },
+    {
+      "timestamp": "3:45",
+      "text": "But there's another\ninteresting alternative path"
+    },
+    {
+      "timestamp": "3:48",
+      "text": "that you should know about."
+    },
+    {
+      "timestamp": "3:50",
+      "text": "As opposed to itemizing your deductions,"
+    },
+    {
+      "timestamp": "3:53",
+      "text": "your below-the-line\ndeductions, so to speak,"
+    },
+    {
+      "timestamp": "3:55",
+      "text": "where you have to list them all out,"
+    },
+    {
+      "timestamp": "3:57",
+      "text": "your other option is to just\ntake the standard deduction."
+    },
+    {
+      "timestamp": "4:02",
+      "text": "Now in this situation, the\nstandard deduction is $10,000."
+    },
+    {
+      "timestamp": "4:06",
+      "text": "So let's see what happens if instead"
+    },
+    {
+      "timestamp": "4:08",
+      "text": "of itemizing our deductions,"
+    },
+    {
+      "timestamp": "4:10",
+      "text": "we were to just take out the\n$10,000 standard deduction."
+    },
+    {
+      "timestamp": "4:15",
+      "text": "Well, in that situation,\nour taxable income"
+    },
+    {
+      "timestamp": "4:18",
+      "text": "is going to be 45,000 minus 10,000,"
+    },
+    {
+      "timestamp": "4:21",
+      "text": "which is going to be $35,000."
+    },
+    {
+      "timestamp": "4:25",
+      "text": "Now, generally speaking,\nunless you just like"
+    },
+    {
+      "timestamp": "4:27",
+      "text": "giving money to the government,"
+    },
+    {
+      "timestamp": "4:29",
+      "text": "you wanna minimize your taxable income."
+    },
+    {
+      "timestamp": "4:31",
+      "text": "You wanna do that legally."
+    },
+    {
+      "timestamp": "4:33",
+      "text": "And in this situation"
+    },
+    {
+      "timestamp": "4:34",
+      "text": "when we pick the standard deduction route,"
+    },
+    {
+      "timestamp": "4:37",
+      "text": "we actually have a lower taxable income."
+    },
+    {
+      "timestamp": "4:39",
+      "text": "So this is the path that you\nare going to want to take."
+    },
+    {
+      "timestamp": "4:42",
+      "text": "And now that we've calculated\nthis taxable income,"
+    },
+    {
+      "timestamp": "4:45",
+      "text": "this $35,000, we are ready\nto now actually calculate"
+    },
+    {
+      "timestamp": "4:49",
+      "text": "based on this schedule of\nthe actual tax brackets."
+    },
+    {
+      "timestamp": "4:52",
+      "text": "So one way to think about\nit is the first 10,000"
+    },
+    {
+      "timestamp": "4:55",
+      "text": "right over here, we are\ngoing to have no tax."
+    },
+    {
+      "timestamp": "4:58",
+      "text": "So let me put that here."
+    },
+    {
+      "timestamp": "4:59",
+      "text": "So we have 10K, no tax, no tax."
+    },
+    {
+      "timestamp": "5:05",
+      "text": "Now the next $10,000 right over here"
+    },
+    {
+      "timestamp": "5:08",
+      "text": "is going to be taxed at 10%."
+    },
+    {
+      "timestamp": "5:10",
+      "text": "So the next 10K is going\nto be taxed at 10%."
+    },
+    {
+      "timestamp": "5:16",
+      "text": "So now, sorry, my dog barked."
+    },
+    {
+      "timestamp": "5:18",
+      "text": "So now we've accounted for\n20K, we have $15,000 left,"
+    },
+    {
+      "timestamp": "5:24",
+      "text": "so we go into the next bracket."
+    },
+    {
+      "timestamp": "5:25",
+      "text": "The next bracket actually\naccounts for the next 20,000."
+    },
+    {
+      "timestamp": "5:28",
+      "text": "We don't have that much,"
+    },
+    {
+      "timestamp": "5:29",
+      "text": "but if I just write over here, say okay,"
+    },
+    {
+      "timestamp": "5:32",
+      "text": "my next 15K, which is all\nI have, falls over here,"
+    },
+    {
+      "timestamp": "5:36",
+      "text": "so I'm going to say the next 15K"
+    },
+    {
+      "timestamp": "5:39",
+      "text": "is going to be taxed at 20%."
+    },
+    {
+      "timestamp": "5:43",
+      "text": "And this is federal taxes that\nwe are talking about here."
+    },
+    {
+      "timestamp": "5:45",
+      "text": "You're gonna have to do it another time"
+    },
+    {
+      "timestamp": "5:47",
+      "text": "for your state taxes."
+    },
+    {
+      "timestamp": "5:49",
+      "text": "But now let's calculate our total tax."
+    },
+    {
+      "timestamp": "5:51",
+      "text": "First $10,000, no tax."
+    },
+    {
+      "timestamp": "5:54",
+      "text": "So we don't have to worry about that."
+    },
+    {
+      "timestamp": "5:55",
+      "text": "Now, $10,000 being taxed at 10%,"
+    },
+    {
+      "timestamp": "5:59",
+      "text": "10% of 10,000 is $1,000."
+    },
+    {
+      "timestamp": "6:02",
+      "text": "And then $15,000 being taxed at 20%,"
+    },
+    {
+      "timestamp": "6:06",
+      "text": "that's going to be $3,000."
+    },
+    {
+      "timestamp": "6:09",
+      "text": "And so you add these up"
+    },
+    {
+      "timestamp": "6:12",
+      "text": "and you get a total federal\ntax in this situation"
+    },
+    {
+      "timestamp": "6:15",
+      "text": "in this made up tax\nbrackets that I just did,"
+    },
+    {
+      "timestamp": "6:17",
+      "text": "in this made up example of $4,000."
+    },
+    {
+      "timestamp": "6:21",
+      "text": "But hopefully that gives you an idea"
+    },
+    {
+      "timestamp": "6:23",
+      "text": "of how taxes are actually calculated"
+    },
+    {
+      "timestamp": "6:26",
+      "text": "and a little bit of the terminology."
+    }
+  ],
+  "full_text": "- [Instructor] What we're going to do here is a little bit of a case\nstudy in doing taxes. So we have a situation where someone is bringing in $50,000\nin this current tax year in gross income. So this is everything from their salaries, tips they might make, if they act as a contractor,\npayments for that. It could be dividend\nincome if they own stocks. It could be interest\non bank accounts or CDs that they might have. And so when you add up all\nof that, we get to $50,000. Now you aren't taxed on your\ngross income just as is. Typically, you're going to adjust it to figure out what your taxable income is and then you'll go and look\nat the various tax brackets and calculate your taxes. And just so you know, these are not the real tax\nbrackets in the United States. These have never been\nthe real tax brackets in the United States. I simplified it, one,\nto make the numbers easy so I can do it with\nback-of-the-envelope math, but also these are constantly\nchanging in the real world and I don't wanna have to\nkeep redoing this video every time they change the tax brackets. But it's gonna give you the\ngeneral idea of what's going on. So these are made up tax\nbrackets and tax rates and this is also a made\nup standard deduction. We're gonna talk in a little bit about what a standard deduction is. So going back to the\ncase study of this person in this taxable year,\ngross income $50,000. And then they have what we're calling above-the-line deductions. And above-the-line deductions, you can view these as\ndeductions to your gross income that you can make no matter what. The history of why it's\ncalled above-the-line, it's the first form of\nthe typical tax form, so let me say above the line. Above the line. You can make these types of\ndeductions no matter what. This isn't an exhaustive list but these are ones that are\nactually reasonably typical, things like a 401K contribution. This is a pre-tax contribution\nto a retirement account, to a defined contribution\nretirement account so to speak, where you put a certain\namount of money every year and that money is pre-tax. So it gets taken down\nfrom your gross income to figure out what your\nactual taxable income is going to be. Student loan interest is\nalso typically deductible from your gross income. And when we deduct those, we are left with our\nadjusted gross income. Let me write here, add\nadjusted, I lost a T there, adjusted gross income, which in this case is going to be, well it's gonna be $50,000 minus 2,000, minus 3,000, so that gets us to $45,000. Now we're not ready to\njust take this $45,000 and figure out how that will be taxed based on this schedule here, this chart right over here. We're not ready to make more deductions, and we can view these as\nbelow-the-line deductions. And this is where it gets interesting. You could go the path\nof itemized deductions. So that's looking at things like, okay, did you make any\ndonations to charity? Or do you have any mortgage\ninterest on your home mortgage? And so let me write these, these are itemized. Itemized. So if you itemized your deductions you'd say, \"Okay, I have a total of $9,000 of itemized deductions right over here.\" I would take that from the $45,000, and I could have a\nsituation where my taxable, taxable income would be 45,000 minus nine which is going to be, lemme\ndraw a little line over here. This is going to be\n$36,000 of taxable income. Now you could just take\nthat and figure out what you're now going to have to pay. But there's another\ninteresting alternative path that you should know about. As opposed to itemizing your deductions, your below-the-line\ndeductions, so to speak, where you have to list them all out, your other option is to just\ntake the standard deduction. Now in this situation, the\nstandard deduction is $10,000. So let's see what happens if instead of itemizing our deductions, we were to just take out the\n$10,000 standard deduction. Well, in that situation,\nour taxable income is going to be 45,000 minus 10,000, which is going to be $35,000. Now, generally speaking,\nunless you just like giving money to the government, you wanna minimize your taxable income. You wanna do that legally. And in this situation when we pick the standard deduction route, we actually have a lower taxable income. So this is the path that you\nare going to want to take. And now that we've calculated\nthis taxable income, this $35,000, we are ready\nto now actually calculate based on this schedule of\nthe actual tax brackets. So one way to think about\nit is the first 10,000 right over here, we are\ngoing to have no tax. So let me put that here. So we have 10K, no tax, no tax. Now the next $10,000 right over here is going to be taxed at 10%. So the next 10K is going\nto be taxed at 10%. So now, sorry, my dog barked. So now we've accounted for\n20K, we have $15,000 left, so we go into the next bracket. The next bracket actually\naccounts for the next 20,000. We don't have that much, but if I just write over here, say okay, my next 15K, which is all\nI have, falls over here, so I'm going to say the next 15K is going to be taxed at 20%. And this is federal taxes that\nwe are talking about here. You're gonna have to do it another time for your state taxes. But now let's calculate our total tax. First $10,000, no tax. So we don't have to worry about that. Now, $10,000 being taxed at 10%, 10% of 10,000 is $1,000. And then $15,000 being taxed at 20%, that's going to be $3,000. And so you add these up and you get a total federal\ntax in this situation in this made up tax\nbrackets that I just did, in this made up example of $4,000. But hopefully that gives you an idea of how taxes are actually calculated and a little bit of the terminology.",
+  "segment_count": 143
+}

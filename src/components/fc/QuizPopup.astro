@@ -1,0 +1,36 @@
+---
+// Q1: popup after 15 s on a page. Skipped for members, after dismissal, after a lesson was started, and on the quiz page.
+import { quiz } from '../../data';
+interface Props { lang: 'fa' | 'en' }
+const { lang } = Astro.props;
+const keys = Object.keys(quiz.copy);
+const copy = Object.fromEntries(keys.map((k) => [k, quiz.copy[k][lang]]));
+---
+<div hidden data-fc-popup data-copy={JSON.stringify(copy)} data-href={`/${lang}/quiz/`} data-lang={lang}></div>
+<script>
+	import { track, load, save } from '../../lib/fc';
+	import { getAuth } from '../../lib/auth';
+	import { shouldShowPopup } from '../../lib/quiz.mjs';
+	import { renderLead } from '../../lib/leadbox';
+	const host = document.querySelector<HTMLElement>('[data-fc-popup]');
+	if (host) {
+		const C = JSON.parse(host.dataset.copy!);
+		const started = () => { try { return Object.keys(localStorage).some((k) => k.startsWith('fc:seen:')) || !!localStorage.getItem('fc:last'); } catch { return false; } };
+		const onQuiz = /\/quiz\/?$/.test(location.pathname) || /\/(account|plans)\/?$/.test(location.pathname);
+		window.setTimeout(() => {
+			const ok = shouldShowPopup({ isMember: !!getAuth(), dismissed: !!load('popup', null), lessonStarted: started(), onQuiz, presenceMs: 15000 });
+			if (!ok) return;
+			const d = document.createElement('dialog'); d.className = 'fc-pop'; d.dir = host.dataset.lang === 'fa' ? 'rtl' : 'ltr';
+			const x = document.createElement('button'); x.type = 'button'; x.className = 'x'; x.textContent = '×'; x.setAttribute('aria-label', C.popClose);
+			const h = document.createElement('h3'); h.textContent = C.popT;
+			const p = document.createElement('p'); p.textContent = C.popS;
+			const go = document.createElement('a'); go.className = 'fc-btn amber'; go.href = host.dataset.href!; go.textContent = C.popGo;
+			const more = document.createElement('details'); const sm = document.createElement('summary'); sm.textContent = C.popMore; const body = document.createElement('div'); more.append(sm, body);
+			renderLead(body, C);
+			const close = () => { save('popup', { closed: Date.now() }); track('popup_close'); d.close(); d.remove(); };
+			x.onclick = close; d.addEventListener('cancel', close);
+			go.onclick = () => { save('popup', { closed: Date.now() }); track('popup_go'); };
+			d.append(x, h, p, go, more); document.body.append(d); d.show(); track('popup_show');
+		}, 15000);
+	}
+</script>

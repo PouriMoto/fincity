@@ -1,0 +1,15 @@
+---
+import { t, locOf } from '../../lib/i18n';
+import Icon from '../Icon.astro';
+interface Props { type?: 'myth' | 'story' | 'example' | 'formula' | 'warning' | 'tip'; title?: string }
+const { type = 'tip', title } = Astro.props;
+const label = title ?? t(locOf(Astro.url, Astro.currentLocale), type);
+const icons: Record<string, string> = { myth: 'circle-x', warning: 'alert-triangle', example: 'bulb', story: 'book', formula: 'math-function', tip: 'info-circle' };
+---
+<aside class="fc-callout" data-type={type}>
+	<header>
+		<Icon name={icons[type]} size={20} />
+		{label}
+	</header>
+	<div><slot /></div>
+</aside>

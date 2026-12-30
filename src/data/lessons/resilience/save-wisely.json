@@ -1,0 +1,45 @@
+{
+ "order": 33,
+ "title": {
+  "fa": "اول به خودت بپرداز: پس‌انداز با قاعده",
+  "en": "Pay yourself first: saving by rule"
+ },
+ "icon": "pig-money",
+ "desc": {
+  "fa": "درصد کوچک، انتقال روز حقوق، هدف اسم‌دار و نگاه به تورم.",
+  "en": "A small percentage, a payday transfer, a named goal and a look at inflation."
+ },
+ "access": "public",
+ "minutes": 20,
+ "hasExercise": true,
+ "engineLink": "budgeting",
+ "concepts": [
+  "pay-yourself-first",
+  "savings-rate",
+  "named-goal"
+ ],
+ "tags": {
+  "fa": [
+   "پس‌انداز",
+   "پرداخت اول",
+   "هدف"
+  ],
+  "en": [
+   "Saving",
+   "Pay first",
+   "Goal"
+  ]
+ },
+ "cta": {
+  "fa": "درصد پس‌انداز و مبلغ ماهانه‌ات را حساب کن",
+  "en": "Work out your savings percentage and monthly amount"
+ },
+ "cover": {
+  "alt": {
+   "fa": "دو حساب جدا با فلش خودکار روز حقوق",
+   "en": "Two separate accounts with an automatic payday arrow"
+  },
+  "desc": "دو حساب جدا که یک فلش خودکار در روز حقوق پول را از اولی به دومی می‌برد؛ پهن و کشیده.",
+  "prompt": "wide flat vector illustration, two separate accounts connected by an automatic arrow on payday, navy and teal palette with amber accents, no text, 16:7 banner"
+ }
+}

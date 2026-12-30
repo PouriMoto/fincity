@@ -1,0 +1,22 @@
+schema_version: 1
+id: life-design.future-scenarios.contingencies
+version: 1
+order: 30
+status: planned
+title:
+  fa: برنامه‌های جایگزین
+  en: Contingency plans
+description:
+  fa: تعریف گزینه جایگزین در صورت تغییر شرایط.
+  en: Define alternatives if circumstances change.
+learning_objectives:
+- id: life-design.future-scenarios.contingencies.objective.1
+  text:
+    fa: فرد بتواند تعریف گزینه جایگزین در صورت تغییر شرایط.
+    en: Learners can Define alternatives if circumstances change.
+  status: draft_for_review
+lesson_ids:
+- contingency-plan
+activity_ids: []
+indicator_ids:
+- goal_plan_created

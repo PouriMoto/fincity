@@ -1,0 +1,686 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/ap-macroeconomics/basic-economics-concepts-macro/demand/v/law-of-demand",
+  "slug": "law-of-demand",
+  "title": "Law of demand",
+  "description": "The law of demand states that when the price of a product goes up, the quantity demanded will go down – and vice versa. It's an intuitive concept that tends to hold true in most situations (though there are exceptions). The law of demand is a foundational principle in microeconomics, helping us understand how buyers and sellers interact in the marketplace.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "In this video, we're going to\ntalk about the law of demand,"
+    },
+    {
+      "timestamp": "0:04",
+      "text": "which is one of the core\nideas of microeconomics."
+    },
+    {
+      "timestamp": "0:07",
+      "text": "And lucky for us, it's\na fairly intuitive idea."
+    },
+    {
+      "timestamp": "0:10",
+      "text": "It just tells us that if we\nraise the price of a product,"
+    },
+    {
+      "timestamp": "0:16",
+      "text": "that will lower the quantity\ndemanded for the product."
+    },
+    {
+      "timestamp": "0:20",
+      "text": "Quantity demanded will go down."
+    },
+    {
+      "timestamp": "0:23",
+      "text": "And you could imagine\nthe other side of that."
+    },
+    {
+      "timestamp": "0:25",
+      "text": "If we lower the\nprice of a product,"
+    },
+    {
+      "timestamp": "0:30",
+      "text": "that will raise the quantity\ndemanded of that product."
+    },
+    {
+      "timestamp": "0:36",
+      "text": "And the law of demand says\nthis just kind of generally."
+    },
+    {
+      "timestamp": "0:39",
+      "text": "What we'll see in a\nfew videos from now"
+    },
+    {
+      "timestamp": "0:41",
+      "text": "is that there are some\nexceptions to this."
+    },
+    {
+      "timestamp": "0:44",
+      "text": "But to make this\nlittle concrete,"
+    },
+    {
+      "timestamp": "0:46",
+      "text": "let's think about the demand\nfor a certain product."
+    },
+    {
+      "timestamp": "0:49",
+      "text": "And one thing I\nwant to clear here,"
+    },
+    {
+      "timestamp": "0:51",
+      "text": "and I'm going to go\nthrough great pains"
+    },
+    {
+      "timestamp": "0:53",
+      "text": "to not mess this\nup, is that when"
+    },
+    {
+      "timestamp": "0:55",
+      "text": "we talk about the word demand\nin a formal economic sense,"
+    },
+    {
+      "timestamp": "0:59",
+      "text": "we're not talking\nabout a quantity."
+    },
+    {
+      "timestamp": "1:01",
+      "text": "We're actually\ngoing to talk, all"
+    },
+    {
+      "timestamp": "1:02",
+      "text": "else equal, ceteris\nparibus, the relationship"
+    },
+    {
+      "timestamp": "1:07",
+      "text": "between price and\nquantity demanded."
+    },
+    {
+      "timestamp": "1:10",
+      "text": "If we talk about\nan actual quantity,"
+    },
+    {
+      "timestamp": "1:11",
+      "text": "we should say the\nquantity demanded."
+    },
+    {
+      "timestamp": "1:13",
+      "text": "So demand versus\nquantity demanded."
+    },
+    {
+      "timestamp": "1:17",
+      "text": "These are two different things."
+    },
+    {
+      "timestamp": "1:19",
+      "text": "And if it's a little\nconfusing to you"
+    },
+    {
+      "timestamp": "1:21",
+      "text": "right now, hopefully by\nthe end of this video,"
+    },
+    {
+      "timestamp": "1:23",
+      "text": "the difference between\ndemand and quantity"
+    },
+    {
+      "timestamp": "1:25",
+      "text": "demanded will become\na little bit clearer."
+    },
+    {
+      "timestamp": "1:27",
+      "text": "And definitely over the next few\nvideos, because in this video,"
+    },
+    {
+      "timestamp": "1:30",
+      "text": "we're going to focus on how\nthe quantity demanded changes"
+    },
+    {
+      "timestamp": "1:33",
+      "text": "relative to the price."
+    },
+    {
+      "timestamp": "1:34",
+      "text": "In future videos,\nwe'll talk about how"
+    },
+    {
+      "timestamp": "1:36",
+      "text": "the entire relationship,\nhow demand changes"
+    },
+    {
+      "timestamp": "1:39",
+      "text": "based on different factors."
+    },
+    {
+      "timestamp": "1:41",
+      "text": "But to make things\nconcrete, let's"
+    },
+    {
+      "timestamp": "1:42",
+      "text": "say I'm about to release\nmy science fiction"
+    },
+    {
+      "timestamp": "1:47",
+      "text": "book, Space Whatever."
+    },
+    {
+      "timestamp": "1:48",
+      "text": "I don't know, the book\nthat I want to release."
+    },
+    {
+      "timestamp": "1:50",
+      "text": "So I'm going to\nrelease some ebook."
+    },
+    {
+      "timestamp": "1:54",
+      "text": "And we've done\nsome market study,"
+    },
+    {
+      "timestamp": "1:56",
+      "text": "or we just know how the\ndemand is related to price"
+    },
+    {
+      "timestamp": "2:00",
+      "text": "or the price is\nrelated to demand."
+    },
+    {
+      "timestamp": "2:02",
+      "text": "And we're going to show that\nin a demand schedule, which"
+    },
+    {
+      "timestamp": "2:06",
+      "text": "is really just a table that\njust shows how the price-- and,"
+    },
+    {
+      "timestamp": "2:12",
+      "text": "actually I just made\nmy first mistake."
+    },
+    {
+      "timestamp": "2:14",
+      "text": "I just said how price\nrelates to demand."
+    },
+    {
+      "timestamp": "2:17",
+      "text": "I should say how price\nrelates to quantity demanded"
+    },
+    {
+      "timestamp": "2:20",
+      "text": "and how quantity demanded\nrelates to price."
+    },
+    {
+      "timestamp": "2:23",
+      "text": "So demand schedule, it shows\na relationship between price"
+    },
+    {
+      "timestamp": "2:27",
+      "text": "and quantity demanded,\nall else equal."
+    },
+    {
+      "timestamp": "2:32",
+      "text": "So we're going to have\nmultiple scenarios here."
+    },
+    {
+      "timestamp": "2:36",
+      "text": "So this column, let\nme do my scenarios."
+    },
+    {
+      "timestamp": "2:38",
+      "text": "In this column, let\nme put my price."
+    },
+    {
+      "timestamp": "2:41",
+      "text": "In this column, I put\nmy quantity demanded."
+    },
+    {
+      "timestamp": "2:50",
+      "text": "So scenario, let's\ncall this scenario A."
+    },
+    {
+      "timestamp": "2:54",
+      "text": "I could price my book at $2."
+    },
+    {
+      "timestamp": "2:59",
+      "text": "And I'll get a ton of people\ndownloading it at that price."
+    },
+    {
+      "timestamp": "3:02",
+      "text": "So I will get 60,000\npeople download my book"
+    },
+    {
+      "timestamp": "3:07",
+      "text": "at that price, my ebook."
+    },
+    {
+      "timestamp": "3:09",
+      "text": "Scenario B, I could\nraise the price by $2."
+    },
+    {
+      "timestamp": "3:12",
+      "text": "So it's now $4."
+    },
+    {
+      "timestamp": "3:14",
+      "text": "And that kills off\na lot of the demand."
+    },
+    {
+      "timestamp": "3:17",
+      "text": "Now the quantity\ndemanded goes down"
+    },
+    {
+      "timestamp": "3:18",
+      "text": "to 40,000 people downloading it."
+    },
+    {
+      "timestamp": "3:21",
+      "text": "Then I can go to scenario C,\nif I raise it by another $2."
+    },
+    {
+      "timestamp": "3:24",
+      "text": "So now I'm at $6."
+    },
+    {
+      "timestamp": "3:26",
+      "text": "Now that lowers the\nquantity demanded to 30,000."
+    },
+    {
+      "timestamp": "3:32",
+      "text": "I'll do a couple more of these."
+    },
+    {
+      "timestamp": "3:33",
+      "text": "Scenario D, I raise another $2."
+    },
+    {
+      "timestamp": "3:37",
+      "text": "So I get to $8 now."
+    },
+    {
+      "timestamp": "3:39",
+      "text": "Now the quantity demanded\ngoes down to 25,000."
+    },
+    {
+      "timestamp": "3:43",
+      "text": "And I'll do one more of these."
+    },
+    {
+      "timestamp": "3:46",
+      "text": "Let me see, what color\nhave I not used yet."
+    },
+    {
+      "timestamp": "3:48",
+      "text": "I haven't used yellow yet."
+    },
+    {
+      "timestamp": "3:49",
+      "text": "Scenario E, if I\nraise it to $10,"
+    },
+    {
+      "timestamp": "3:53",
+      "text": "now the quantity demanded,\nlet's just say, is 23,000."
+    },
+    {
+      "timestamp": "3:59",
+      "text": "So this relationship shows the\nlaw of demand right over here."
+    },
+    {
+      "timestamp": "4:05",
+      "text": "And this table that shows\nhow the quantity demanded"
+    },
+    {
+      "timestamp": "4:07",
+      "text": "relates to price\nand vice versa, this"
+    },
+    {
+      "timestamp": "4:09",
+      "text": "is what we call a\ndemand schedule."
+    },
+    {
+      "timestamp": "4:11",
+      "text": "Now we can also, based\non this demand schedule,"
+    },
+    {
+      "timestamp": "4:14",
+      "text": "draw a demand curve."
+    },
+    {
+      "timestamp": "4:15",
+      "text": "And really, we're just\ngoing to plot these points"
+    },
+    {
+      "timestamp": "4:17",
+      "text": "and draw the curve\nthe connects them."
+    },
+    {
+      "timestamp": "4:20",
+      "text": "Because these aren't\nthe only scenarios."
+    },
+    {
+      "timestamp": "4:23",
+      "text": "Anything in between is possible."
+    },
+    {
+      "timestamp": "4:24",
+      "text": "We could charge\n$2.01 for the book."
+    },
+    {
+      "timestamp": "4:26",
+      "text": "We could charge for\n$4.50 for the book."
+    },
+    {
+      "timestamp": "4:28",
+      "text": "And so that's what the demand\ncurve captures a little bit"
+    },
+    {
+      "timestamp": "4:30",
+      "text": "better, because it's a\ncontinuous curve, not just"
+    },
+    {
+      "timestamp": "4:32",
+      "text": "five points."
+    },
+    {
+      "timestamp": "4:34",
+      "text": "So let's do that."
+    },
+    {
+      "timestamp": "4:35",
+      "text": "Let's graph it."
+    },
+    {
+      "timestamp": "4:37",
+      "text": "And this is one of those\nconventions of economics"
+    },
+    {
+      "timestamp": "4:39",
+      "text": "that I am not a fan of."
+    },
+    {
+      "timestamp": "4:40",
+      "text": "Because people often talk\nabout changing the price,"
+    },
+    {
+      "timestamp": "4:45",
+      "text": "and how the quantity\ndemanded changes from that."
+    },
+    {
+      "timestamp": "4:48",
+      "text": "And in traditional-- in most\nof math and science, the thing"
+    },
+    {
+      "timestamp": "4:51",
+      "text": "that you're changing,\nyou normally"
+    },
+    {
+      "timestamp": "4:52",
+      "text": "put on the horizontal axis."
+    },
+    {
+      "timestamp": "4:54",
+      "text": "So if I was in charge of\nthe convention of economics,"
+    },
+    {
+      "timestamp": "4:58",
+      "text": "I would plot price on\nthe horizontal axis"
+    },
+    {
+      "timestamp": "5:01",
+      "text": "right over here."
+    },
+    {
+      "timestamp": "5:02",
+      "text": "But the way it's\ndone typically is"
+    },
+    {
+      "timestamp": "5:04",
+      "text": "that price is done\non the vertical axis."
+    },
+    {
+      "timestamp": "5:06",
+      "text": "And so you're used to seeing it\nin kind of a traditional class"
+    },
+    {
+      "timestamp": "5:08",
+      "text": "environment."
+    },
+    {
+      "timestamp": "5:09",
+      "text": "I'll do the same."
+    },
+    {
+      "timestamp": "5:10",
+      "text": "So we'll put price\nin the vertical axis,"
+    },
+    {
+      "timestamp": "5:13",
+      "text": "and we'll put quantity demanded\nin the horizontal axis."
+    },
+    {
+      "timestamp": "5:21",
+      "text": "And our quantity demanded\ngoes all the up to 60,000."
+    },
+    {
+      "timestamp": "5:23",
+      "text": "So let's see, that's\n10, 20, 30, 40, 50, 60."
+    },
+    {
+      "timestamp": "5:29",
+      "text": "So that's 10-- this is in\nthousands-- 20, 30, 40-- sorry,"
+    },
+    {
+      "timestamp": "5:34",
+      "text": "not 45-- 40, 50, and 60."
+    },
+    {
+      "timestamp": "5:38",
+      "text": "And this is in thousands."
+    },
+    {
+      "timestamp": "5:41",
+      "text": "And then the price goes\nup to $10, from $2 to $10."
+    },
+    {
+      "timestamp": "5:45",
+      "text": "So let's say this is\n2, 4, 6, 8, and 10."
+    },
+    {
+      "timestamp": "5:55",
+      "text": "So let's plot the scenarios."
+    },
+    {
+      "timestamp": "5:57",
+      "text": "So scenario A, price is $2,\n60,000 units are demanded."
+    },
+    {
+      "timestamp": "6:02",
+      "text": "That is scenario A\nright over there."
+    },
+    {
+      "timestamp": "6:05",
+      "text": "Scenario B, when the price is\n$4, 40,000 units are demanded."
+    },
+    {
+      "timestamp": "6:13",
+      "text": "And that's right over there."
+    },
+    {
+      "timestamp": "6:14",
+      "text": "That's scenario B."
+    },
+    {
+      "timestamp": "6:16",
+      "text": "Scenario C, $6, 30,000 units."
+    },
+    {
+      "timestamp": "6:22",
+      "text": "Right over there, scenario C.\nScenario D, $8, 25,000 units."
+    },
+    {
+      "timestamp": "6:29",
+      "text": "$8, 25 is right about there."
+    },
+    {
+      "timestamp": "6:32",
+      "text": "That looks like 25,000,\nright in between."
+    },
+    {
+      "timestamp": "6:34",
+      "text": "That's close enough."
+    },
+    {
+      "timestamp": "6:36",
+      "text": "So that right over\nthere is scenario D."
+    },
+    {
+      "timestamp": "6:39",
+      "text": "And then finally scenario\nE, $10, 23,000 units."
+    },
+    {
+      "timestamp": "6:46",
+      "text": "So it might be\nsomething like that."
+    },
+    {
+      "timestamp": "6:48",
+      "text": "That is scenario E."
+    },
+    {
+      "timestamp": "6:50",
+      "text": "And so we could\nactually have prices"
+    },
+    {
+      "timestamp": "6:52",
+      "text": "anywhere in between that."
+    },
+    {
+      "timestamp": "6:53",
+      "text": "And maybe we could\neven go further."
+    },
+    {
+      "timestamp": "6:55",
+      "text": "So this right over here."
+    },
+    {
+      "timestamp": "6:56",
+      "text": "So if I were to draw\nthe demand curve,"
+    },
+    {
+      "timestamp": "6:58",
+      "text": "it could look\nsomething like this."
+    },
+    {
+      "timestamp": "7:00",
+      "text": "The demand curve\nwould look something--"
+    },
+    {
+      "timestamp": "7:03",
+      "text": "I'm trying to do\nmy best to draw it"
+    },
+    {
+      "timestamp": "7:04",
+      "text": "as a straight continuous line--\ncould look something like that."
+    },
+    {
+      "timestamp": "7:08",
+      "text": "And it could keep\ngoing on and on."
+    },
+    {
+      "timestamp": "7:11",
+      "text": "And so these are two\nways to show demand."
+    },
+    {
+      "timestamp": "7:13",
+      "text": "So just going back to\nwhat I said earlier,"
+    },
+    {
+      "timestamp": "7:16",
+      "text": "the quantity\ndemanded is, all else"
+    },
+    {
+      "timestamp": "7:17",
+      "text": "equal for a given price,\nhow many units people are"
+    },
+    {
+      "timestamp": "7:22",
+      "text": "willing to download\nor buy of my ebook."
+    },
+    {
+      "timestamp": "7:25",
+      "text": "When we talk about\nthe demand itself,"
+    },
+    {
+      "timestamp": "7:30",
+      "text": "we're talking about this\nentire relationship."
+    },
+    {
+      "timestamp": "7:33",
+      "text": "So this demand itself is\nthis entire demand schedule."
+    },
+    {
+      "timestamp": "7:36",
+      "text": "Or another way to think of it\nis this entire demand curve."
+    },
+    {
+      "timestamp": "7:39",
+      "text": "If demand were to\nchange, we would actually"
+    },
+    {
+      "timestamp": "7:43",
+      "text": "have a different curve."
+    },
+    {
+      "timestamp": "7:44",
+      "text": "This curve would shift, or\nthe entries in this table"
+    },
+    {
+      "timestamp": "7:48",
+      "text": "would shift."
+    },
+    {
+      "timestamp": "7:49",
+      "text": "If the quantity of\ndemand changes--"
+    },
+    {
+      "timestamp": "7:51",
+      "text": "so we move along this curve when\nyou hold everything else equal"
+    },
+    {
+      "timestamp": "7:55",
+      "text": "and you only change price."
+    },
+    {
+      "timestamp": "7:57",
+      "text": "So hopefully that\nmakes it clear."
+    },
+    {
+      "timestamp": "7:58",
+      "text": "When everything else is equal,\nand you're only changing price,"
+    },
+    {
+      "timestamp": "8:02",
+      "text": "you're not changing\ndemand, you're"
+    },
+    {
+      "timestamp": "8:04",
+      "text": "changing the quantity demanded."
+    },
+    {
+      "timestamp": "8:05",
+      "text": "The demand, because\neverything else is equal,"
+    },
+    {
+      "timestamp": "8:07",
+      "text": "is this relationship."
+    },
+    {
+      "timestamp": "8:09",
+      "text": "In the next few\nvideos, we'll think"
+    },
+    {
+      "timestamp": "8:10",
+      "text": "about what does\nhappen when you do"
+    },
+    {
+      "timestamp": "8:12",
+      "text": "change some of\nthose other factors."
+    }
+  ],
+  "full_text": "In this video, we're going to\ntalk about the law of demand, which is one of the core\nideas of microeconomics. And lucky for us, it's\na fairly intuitive idea. It just tells us that if we\nraise the price of a product, that will lower the quantity\ndemanded for the product. Quantity demanded will go down. And you could imagine\nthe other side of that. If we lower the\nprice of a product, that will raise the quantity\ndemanded of that product. And the law of demand says\nthis just kind of generally. What we'll see in a\nfew videos from now is that there are some\nexceptions to this. But to make this\nlittle concrete, let's think about the demand\nfor a certain product. And one thing I\nwant to clear here, and I'm going to go\nthrough great pains to not mess this\nup, is that when we talk about the word demand\nin a formal economic sense, we're not talking\nabout a quantity. We're actually\ngoing to talk, all else equal, ceteris\nparibus, the relationship between price and\nquantity demanded. If we talk about\nan actual quantity, we should say the\nquantity demanded. So demand versus\nquantity demanded. These are two different things. And if it's a little\nconfusing to you right now, hopefully by\nthe end of this video, the difference between\ndemand and quantity demanded will become\na little bit clearer. And definitely over the next few\nvideos, because in this video, we're going to focus on how\nthe quantity demanded changes relative to the price. In future videos,\nwe'll talk about how the entire relationship,\nhow demand changes based on different factors. But to make things\nconcrete, let's say I'm about to release\nmy science fiction book, Space Whatever. I don't know, the book\nthat I want to release. So I'm going to\nrelease some ebook. And we've done\nsome market study, or we just know how the\ndemand is related to price or the price is\nrelated to demand. And we're going to show that\nin a demand schedule, which is really just a table that\njust shows how the price-- and, actually I just made\nmy first mistake. I just said how price\nrelates to demand. I should say how price\nrelates to quantity demanded and how quantity demanded\nrelates to price. So demand schedule, it shows\na relationship between price and quantity demanded,\nall else equal. So we're going to have\nmultiple scenarios here. So this column, let\nme do my scenarios. In this column, let\nme put my price. In this column, I put\nmy quantity demanded. So scenario, let's\ncall this scenario A. I could price my book at $2. And I'll get a ton of people\ndownloading it at that price. So I will get 60,000\npeople download my book at that price, my ebook. Scenario B, I could\nraise the price by $2. So it's now $4. And that kills off\na lot of the demand. Now the quantity\ndemanded goes down to 40,000 people downloading it. Then I can go to scenario C,\nif I raise it by another $2. So now I'm at $6. Now that lowers the\nquantity demanded to 30,000. I'll do a couple more of these. Scenario D, I raise another $2. So I get to $8 now. Now the quantity demanded\ngoes down to 25,000. And I'll do one more of these. Let me see, what color\nhave I not used yet. I haven't used yellow yet. Scenario E, if I\nraise it to $10, now the quantity demanded,\nlet's just say, is 23,000. So this relationship shows the\nlaw of demand right over here. And this table that shows\nhow the quantity demanded relates to price\nand vice versa, this is what we call a\ndemand schedule. Now we can also, based\non this demand schedule, draw a demand curve. And really, we're just\ngoing to plot these points and draw the curve\nthe connects them. Because these aren't\nthe only scenarios. Anything in between is possible. We could charge\n$2.01 for the book. We could charge for\n$4.50 for the book. And so that's what the demand\ncurve captures a little bit better, because it's a\ncontinuous curve, not just five points. So let's do that. Let's graph it. And this is one of those\nconventions of economics that I am not a fan of. Because people often talk\nabout changing the price, and how the quantity\ndemanded changes from that. And in traditional-- in most\nof math and science, the thing that you're changing,\nyou normally put on the horizontal axis. So if I was in charge of\nthe convention of economics, I would plot price on\nthe horizontal axis right over here. But the way it's\ndone typically is that price is done\non the vertical axis. And so you're used to seeing it\nin kind of a traditional class environment. I'll do the same. So we'll put price\nin the vertical axis, and we'll put quantity demanded\nin the horizontal axis. And our quantity demanded\ngoes all the up to 60,000. So let's see, that's\n10, 20, 30, 40, 50, 60. So that's 10-- this is in\nthousands-- 20, 30, 40-- sorry, not 45-- 40, 50, and 60. And this is in thousands. And then the price goes\nup to $10, from $2 to $10. So let's say this is\n2, 4, 6, 8, and 10. So let's plot the scenarios. So scenario A, price is $2,\n60,000 units are demanded. That is scenario A\nright over there. Scenario B, when the price is\n$4, 40,000 units are demanded. And that's right over there. That's scenario B. Scenario C, $6, 30,000 units. Right over there, scenario C.\nScenario D, $8, 25,000 units. $8, 25 is right about there. That looks like 25,000,\nright in between. That's close enough. So that right over\nthere is scenario D. And then finally scenario\nE, $10, 23,000 units. So it might be\nsomething like that. That is scenario E. And so we could\nactually have prices anywhere in between that. And maybe we could\neven go further. So this right over here. So if I were to draw\nthe demand curve, it could look\nsomething like this. The demand curve\nwould look something-- I'm trying to do\nmy best to draw it as a straight continuous line--\ncould look something like that. And it could keep\ngoing on and on. And so these are two\nways to show demand. So just going back to\nwhat I said earlier, the quantity\ndemanded is, all else equal for a given price,\nhow many units people are willing to download\nor buy of my ebook. When we talk about\nthe demand itself, we're talking about this\nentire relationship. So this demand itself is\nthis entire demand schedule. Or another way to think of it\nis this entire demand curve. If demand were to\nchange, we would actually have a different curve. This curve would shift, or\nthe entries in this table would shift. If the quantity of\ndemand changes-- so we move along this curve when\nyou hold everything else equal and you only change price. So hopefully that\nmakes it clear. When everything else is equal,\nand you're only changing price, you're not changing\ndemand, you're changing the quantity demanded. The demand, because\neverything else is equal, is this relationship. In the next few\nvideos, we'll think about what does\nhappen when you do change some of\nthose other factors.",
+  "segment_count": 169
+}

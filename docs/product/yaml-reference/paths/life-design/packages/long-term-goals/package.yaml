@@ -1,0 +1,42 @@
+schema_version: 1
+id: life-design.long-term-goals
+version: 1
+order: 20
+status: planned
+title:
+  fa: اهداف کوتاه‌مدت، میان‌مدت و بلندمدت
+  en: Short-, Medium- and Long-term Goals
+description:
+  fa: تبدیل خواسته‌ها به هدف‌های روشن و قابل بازبینی.
+  en: A structured learning package covering short-, medium- and long-term goals.
+problem_statement:
+  fa: تبدیل خواسته‌ها به هدف‌های روشن و قابل بازبینی.
+  en: A learner needs a structured way to understand and apply short-, medium- and long-term goals.
+prerequisites: []
+learning_objectives:
+- id: life-design.long-term-goals.objective.1
+  text:
+    fa: فرد بتواند مفاهیم اصلی «اهداف کوتاه‌مدت، میان‌مدت و بلندمدت» را در یک موقعیت آموزشی توضیح دهد و به کار گیرد.
+    en: Learners can explain and apply the core ideas of short-, medium- and long-term goals in a learning scenario.
+parts:
+- goal-clarity
+- goal-horizon
+- goal-plan
+lesson_ids:
+- long-term-goals
+- goal-horizons
+- goal-plan
+measurement_dimensions:
+- financial_life_design
+indicator_ids:
+- goal_clarity
+- goal_plan_created
+activity_ids: []
+completion:
+  required_parts: all
+  final_review: null
+  completion_does_not_imply_real_world_financial_improvement: true
+estimated_minutes: null
+content_quality:
+  evidence_review_required: true
+  expert_review_required_for_high_stakes_topics: true

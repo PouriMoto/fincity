@@ -1,0 +1,1218 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/core-finance/interest-tutorial/personal-bankruptcy-tut/v/personal-bankruptcy-chapters-7-and-13",
+  "slug": "personal-bankruptcy-chapters-7-and-13",
+  "title": "Personal bankruptcy:  Chapters 7 and 13",
+  "description": "Bankruptcy is the situation is when a person or other economic agent that owes more money than they will be able to pay back. In the United States, people who declare personal bankruptcy can do so under two provisions of the United States Bankruptcy Code, Chapter 7 or Chapter 13. Under the provisions of Chapter 13, some kinds of debt are restructured so that at least some of the debts are repaid. However under Chapter 7, some kind of debts are completely eliminated. In this video, we explore some of the differences between Chapter 7 or Chapter 13 bankruptcies, and some of the considerations when people consider these forms of bankruptcy need to think about.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "Narrator: Ever since\npeople have been lending"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "money to each other there has been"
+    },
+    {
+      "timestamp": "0:03",
+      "text": "one fundamental problem."
+    },
+    {
+      "timestamp": "0:04",
+      "text": "What happens when someone can't pay back"
+    },
+    {
+      "timestamp": "0:07",
+      "text": "their debts?"
+    },
+    {
+      "timestamp": "0:08",
+      "text": "(writing) Can't pay back."
+    },
+    {
+      "timestamp": "0:11",
+      "text": "What are you going to do?"
+    },
+    {
+      "timestamp": "0:13",
+      "text": "Before I really jump into what we do now"
+    },
+    {
+      "timestamp": "0:16",
+      "text": "in our modern society,\nlet's get a couple of"
+    },
+    {
+      "timestamp": "0:18",
+      "text": "the words out of the way\nwe're going to use a lot."
+    },
+    {
+      "timestamp": "0:21",
+      "text": "These are words that you'll hear a lot"
+    },
+    {
+      "timestamp": "0:22",
+      "text": "in the context of debt or\nin the context of loans."
+    },
+    {
+      "timestamp": "0:25",
+      "text": "On one side of the transaction\nyou have the debtor."
+    },
+    {
+      "timestamp": "0:30",
+      "text": "This is essentially the person that"
+    },
+    {
+      "timestamp": "0:32",
+      "text": "borrowed the money."
+    },
+    {
+      "timestamp": "0:33",
+      "text": "(writing) Borrowed money."
+    },
+    {
+      "timestamp": "0:36",
+      "text": "And because they borrowed the money,"
+    },
+    {
+      "timestamp": "0:38",
+      "text": "they now owe money, so you can either say"
+    },
+    {
+      "timestamp": "0:40",
+      "text": "they borrowed the money\nor that they owe money."
+    },
+    {
+      "timestamp": "0:43",
+      "text": "(writing) They owe the money."
+    },
+    {
+      "timestamp": "0:45",
+      "text": "On the other side of the transaction"
+    },
+    {
+      "timestamp": "0:46",
+      "text": "you have the creditor."
+    },
+    {
+      "timestamp": "0:50",
+      "text": "(writing) creditor."
+    },
+    {
+      "timestamp": "0:51",
+      "text": "This is the entity or\nthe person that is owed"
+    },
+    {
+      "timestamp": "0:54",
+      "text": "the money or they lent\nthe money to the borrower."
+    },
+    {
+      "timestamp": "0:58",
+      "text": "(writing) They lend the money."
+    },
+    {
+      "timestamp": "1:02",
+      "text": "They lend the money."
+    },
+    {
+      "timestamp": "1:03",
+      "text": "We have our words out of the way,"
+    },
+    {
+      "timestamp": "1:04",
+      "text": "but let's go back to our\nfundamental question."
+    },
+    {
+      "timestamp": "1:07",
+      "text": "What happens when the debtor can't pay"
+    },
+    {
+      "timestamp": "1:10",
+      "text": "the creditor back the\nmoney that they creditor"
+    },
+    {
+      "timestamp": "1:12",
+      "text": "is apparently due?"
+    },
+    {
+      "timestamp": "1:14",
+      "text": "If we go back through human history"
+    },
+    {
+      "timestamp": "1:18",
+      "text": "they've come up with various solutions"
+    },
+    {
+      "timestamp": "1:21",
+      "text": "to this problem, we can call it."
+    },
+    {
+      "timestamp": "1:23",
+      "text": "If you go back to ancient Greece,"
+    },
+    {
+      "timestamp": "1:26",
+      "text": "(writing) Ancient Greece"
+    },
+    {
+      "timestamp": "1:29",
+      "text": "they had a very simple solution to it."
+    },
+    {
+      "timestamp": "1:31",
+      "text": "The debtor, if the debtor\ncan't pay back their debts"
+    },
+    {
+      "timestamp": "1:34",
+      "text": "well then, become a debt\nslave to the creditor."
+    },
+    {
+      "timestamp": "1:38",
+      "text": "(writing) They became a debt slave."
+    },
+    {
+      "timestamp": "1:41",
+      "text": "If the creditor needs some gardening done,"
+    },
+    {
+      "timestamp": "1:44",
+      "text": "or would like his or her house cleaned"
+    },
+    {
+      "timestamp": "1:46",
+      "text": "more regularly, the debtor and actually"
+    },
+    {
+      "timestamp": "1:49",
+      "text": "probably the debtors\nfamily would have then"
+    },
+    {
+      "timestamp": "1:51",
+      "text": "had to do whatever the\ncreditor wanted until they"
+    },
+    {
+      "timestamp": "1:54",
+      "text": "essentially pay back their\ndebt through their labor."
+    },
+    {
+      "timestamp": "1:57",
+      "text": "That's how Greece handled it, if you know"
+    },
+    {
+      "timestamp": "1:59",
+      "text": "it's kind of shocking to us now,"
+    },
+    {
+      "timestamp": "2:01",
+      "text": "but that was their solution."
+    },
+    {
+      "timestamp": "2:02",
+      "text": "You decided to borrow\nmoney, you can't pay it"
+    },
+    {
+      "timestamp": "2:04",
+      "text": "anymore, this is what you've got to do."
+    },
+    {
+      "timestamp": "2:06",
+      "text": "Now, if we fast forward a little bit"
+    },
+    {
+      "timestamp": "2:09",
+      "text": "to maybe Medieval Europe, this is even"
+    },
+    {
+      "timestamp": "2:12",
+      "text": "Charles Dickens' father\nwas even caught into this"
+    },
+    {
+      "timestamp": "2:15",
+      "text": "kind of a bind, but until\nthe early or mid 1800s"
+    },
+    {
+      "timestamp": "2:20",
+      "text": "in Europe and the United\nStates you had the notion"
+    },
+    {
+      "timestamp": "2:22",
+      "text": "of debtors prison."
+    },
+    {
+      "timestamp": "2:25",
+      "text": "(writing) Debtors prison."
+    },
+    {
+      "timestamp": "2:30",
+      "text": "Frankly, when I describe this to you,"
+    },
+    {
+      "timestamp": "2:33",
+      "text": "you'll find that it's\neven worse in my mind"
+    },
+    {
+      "timestamp": "2:35",
+      "text": "then being a debt slave."
+    },
+    {
+      "timestamp": "2:36",
+      "text": "In debtors prison they\nwould throw you in jail,"
+    },
+    {
+      "timestamp": "2:39",
+      "text": "they would throw you ...\nthey would imprison you,"
+    },
+    {
+      "timestamp": "2:42",
+      "text": "that's why it's called debtors prison"
+    },
+    {
+      "timestamp": "2:44",
+      "text": "and you're not coming\nout until your family"
+    },
+    {
+      "timestamp": "2:46",
+      "text": "pays off your debt."
+    },
+    {
+      "timestamp": "2:48",
+      "text": "(writing) your family\nor maybe your friends,"
+    },
+    {
+      "timestamp": "2:53",
+      "text": "if you have good friends,\npays off your debt."
+    },
+    {
+      "timestamp": "2:56",
+      "text": "(writing) off your debt."
+    },
+    {
+      "timestamp": "2:59",
+      "text": "Just thinking about why\nthis is especially horrible,"
+    },
+    {
+      "timestamp": "3:02",
+      "text": "at least here you had\nyour chance to work off"
+    },
+    {
+      "timestamp": "3:04",
+      "text": "your debt."
+    },
+    {
+      "timestamp": "3:05",
+      "text": "Here if your family either,\nin my situation right now,"
+    },
+    {
+      "timestamp": "3:10",
+      "text": "if I get thrown in prison\nwill my 10-month-old son"
+    },
+    {
+      "timestamp": "3:13",
+      "text": "be able to pay off my debt?"
+    },
+    {
+      "timestamp": "3:15",
+      "text": "No, I'm just going to\nrot in prison forever"
+    },
+    {
+      "timestamp": "3:17",
+      "text": "or what if my family doesn't like me"
+    },
+    {
+      "timestamp": "3:18",
+      "text": "or what if I have no family or friends,"
+    },
+    {
+      "timestamp": "3:20",
+      "text": "just for ... I might have owed someone the"
+    },
+    {
+      "timestamp": "3:23",
+      "text": "equivalent of now of\n$1,000 and because of that"
+    },
+    {
+      "timestamp": "3:25",
+      "text": "I could serve a life sentence in prison."
+    },
+    {
+      "timestamp": "3:27",
+      "text": "You could imagine the debtors prison"
+    },
+    {
+      "timestamp": "3:29",
+      "text": "could be quite harsh and, actually,"
+    },
+    {
+      "timestamp": "3:31",
+      "text": "Charles Dickens' dad\nwas in debtors prison."
+    },
+    {
+      "timestamp": "3:35",
+      "text": "It can kind of tell you\na little bit about why"
+    },
+    {
+      "timestamp": "3:37",
+      "text": "he writes the type of books that he does."
+    },
+    {
+      "timestamp": "3:39",
+      "text": "Anyway, this is the past,\nwe are now a civilized"
+    },
+    {
+      "timestamp": "3:42",
+      "text": "society and hopefully we have a better way"
+    },
+    {
+      "timestamp": "3:44",
+      "text": "of dealing with the\nsituation when a debtor"
+    },
+    {
+      "timestamp": "3:46",
+      "text": "owes a creditor money."
+    },
+    {
+      "timestamp": "3:49",
+      "text": "That's the topic of this video."
+    },
+    {
+      "timestamp": "3:51",
+      "text": "Now what we do is something\ncalled bankruptcy."
+    },
+    {
+      "timestamp": "3:55",
+      "text": "Just so you know, the first\nversions of bankruptcy"
+    },
+    {
+      "timestamp": "3:57",
+      "text": "weren't that different\nfrom debtors prison."
+    },
+    {
+      "timestamp": "3:59",
+      "text": "They are actually more\nto protect the creditor"
+    },
+    {
+      "timestamp": "4:01",
+      "text": "then to protect the\ndebtor, but now we have"
+    },
+    {
+      "timestamp": "4:03",
+      "text": "bankruptcy laws and for\nthe most part they're"
+    },
+    {
+      "timestamp": "4:05",
+      "text": "to prevent this type of\ncraziness or for someone"
+    },
+    {
+      "timestamp": "4:08",
+      "text": "to spend their entire life on kind of this"
+    },
+    {
+      "timestamp": "4:09",
+      "text": "wacky debt treadmill."
+    },
+    {
+      "timestamp": "4:12",
+      "text": "Let's talk a little bit about bankruptcy."
+    },
+    {
+      "timestamp": "4:15",
+      "text": "I'm going to focus on bankruptcy as it is"
+    },
+    {
+      "timestamp": "4:17",
+      "text": "in the United States."
+    },
+    {
+      "timestamp": "4:19",
+      "text": "Let me write down\nbankruptcy in a new color."
+    },
+    {
+      "timestamp": "4:22",
+      "text": "(writing) Bankruptcy, bankruptcy."
+    },
+    {
+      "timestamp": "4:28",
+      "text": "It's going to have a U.S. focus."
+    },
+    {
+      "timestamp": "4:30",
+      "text": "In general I'm going to talk about"
+    },
+    {
+      "timestamp": "4:31",
+      "text": "personal bankruptcy,\nalthough a lot of what"
+    },
+    {
+      "timestamp": "4:33",
+      "text": "I talk about, on some level,\napplies to corporations"
+    },
+    {
+      "timestamp": "4:35",
+      "text": "as well."
+    },
+    {
+      "timestamp": "4:36",
+      "text": "I've actually made videos on that as well."
+    },
+    {
+      "timestamp": "4:39",
+      "text": "Let's say I'm just overwhelmed with debt."
+    },
+    {
+      "timestamp": "4:42",
+      "text": "I have $100,000 of credit card loans,"
+    },
+    {
+      "timestamp": "4:45",
+      "text": "I have a mortgage to\npay, I have a car lease"
+    },
+    {
+      "timestamp": "4:52",
+      "text": "that was a little bit over my head"
+    },
+    {
+      "timestamp": "4:53",
+      "text": "what can I do?"
+    },
+    {
+      "timestamp": "4:54",
+      "text": "There's a couple of options\nin the United States."
+    },
+    {
+      "timestamp": "4:57",
+      "text": "You have Chapter 7, it\nseems very complicated,"
+    },
+    {
+      "timestamp": "5:00",
+      "text": "these are all different,\nliterally, chapters of the"
+    },
+    {
+      "timestamp": "5:02",
+      "text": "bankruptcy code."
+    },
+    {
+      "timestamp": "5:04",
+      "text": "(writing) You have chapter 7."
+    },
+    {
+      "timestamp": "5:08",
+      "text": "This is called a straight bankruptcy."
+    },
+    {
+      "timestamp": "5:11",
+      "text": "This is literally you\ngo ... it's not a simple"
+    },
+    {
+      "timestamp": "5:14",
+      "text": "procedure, but the gist\nof it is you go to the"
+    },
+    {
+      "timestamp": "5:16",
+      "text": "bankruptcy courts and\nyou say look I can't pay"
+    },
+    {
+      "timestamp": "5:17",
+      "text": "back my debts."
+    },
+    {
+      "timestamp": "5:18",
+      "text": "What they're going to do\nis they're going to take"
+    },
+    {
+      "timestamp": "5:20",
+      "text": "my assets and then\nwhatever there is there,"
+    },
+    {
+      "timestamp": "5:24",
+      "text": "they're going to split\nit amongst my creditors"
+    },
+    {
+      "timestamp": "5:26",
+      "text": "and then after all is said and done,"
+    },
+    {
+      "timestamp": "5:28",
+      "text": "I don't owe anyone anything,\nalthough I've lost a lot"
+    },
+    {
+      "timestamp": "5:31",
+      "text": "of my assets."
+    },
+    {
+      "timestamp": "5:32",
+      "text": "Some of them are exempt, they let you keep"
+    },
+    {
+      "timestamp": "5:34",
+      "text": "things that you need to live\nlike your pots and pans,"
+    },
+    {
+      "timestamp": "5:37",
+      "text": "and maybe one television,\nand maybe a suit so that"
+    },
+    {
+      "timestamp": "5:40",
+      "text": "you can find a job, but\nif I have a bank account,"
+    },
+    {
+      "timestamp": "5:43",
+      "text": "I probably don't because\nI got so deep into debt."
+    },
+    {
+      "timestamp": "5:46",
+      "text": "But if I have some money,\nif I have a nice diamond"
+    },
+    {
+      "timestamp": "5:50",
+      "text": "ring or a Rolex watch,\nthey're going to take that"
+    },
+    {
+      "timestamp": "5:53",
+      "text": "from me and the trustee,\nthe bankruptcy court"
+    },
+    {
+      "timestamp": "5:56",
+      "text": "is going to take that from me, sell it"
+    },
+    {
+      "timestamp": "5:58",
+      "text": "and then give it to all my creditors,"
+    },
+    {
+      "timestamp": "6:00",
+      "text": "but at the end of the day\nafter all is said and done"
+    },
+    {
+      "timestamp": "6:02",
+      "text": "I'll actually be free of all of my debt."
+    },
+    {
+      "timestamp": "6:05",
+      "text": "It's kind of a way to\nbreak from this cycle"
+    },
+    {
+      "timestamp": "6:08",
+      "text": "of always owing money\nand always just barely"
+    },
+    {
+      "timestamp": "6:12",
+      "text": "making it or probably\nnot making it at all."
+    },
+    {
+      "timestamp": "6:14",
+      "text": "That's a straight bankruptcy."
+    },
+    {
+      "timestamp": "6:16",
+      "text": "I say why doesn't everyone\ndo that who's under"
+    },
+    {
+      "timestamp": "6:19",
+      "text": "a big heavy load of debt,\nwell one there's a lot of"
+    },
+    {
+      "timestamp": "6:21",
+      "text": "rules that make this easy\nor not so easy to do,"
+    },
+    {
+      "timestamp": "6:24",
+      "text": "but the other thing is it\nstays on your credit report"
+    },
+    {
+      "timestamp": "6:27",
+      "text": "for 10 years."
+    },
+    {
+      "timestamp": "6:29",
+      "text": "(writing) 10 years on credit report."
+    },
+    {
+      "timestamp": "6:34",
+      "text": "So, you've got to think to yourself,"
+    },
+    {
+      "timestamp": "6:36",
+      "text": "am I going to be better\noff over the next 10 years"
+    },
+    {
+      "timestamp": "6:39",
+      "text": "continuing to pay off my debt?"
+    },
+    {
+      "timestamp": "6:41",
+      "text": "If I can pay off my debt,\nif I have any chance"
+    },
+    {
+      "timestamp": "6:42",
+      "text": "I should probably do\nthat so that I don't ruin"
+    },
+    {
+      "timestamp": "6:45",
+      "text": "my credit for the next 10 years,"
+    },
+    {
+      "timestamp": "6:46",
+      "text": "but if it's just a hopeless situation"
+    },
+    {
+      "timestamp": "6:48",
+      "text": "I might as well do it."
+    },
+    {
+      "timestamp": "6:50",
+      "text": "Just so you know, this\nisn't a cure for everything."
+    },
+    {
+      "timestamp": "6:52",
+      "text": "If you've got ... If\nyou're sitting on $300,000"
+    },
+    {
+      "timestamp": "6:55",
+      "text": "of student loans, I say,\nwow, let me just ..."
+    },
+    {
+      "timestamp": "6:58",
+      "text": "that's going to take me\nmore than 10 years to pay"
+    },
+    {
+      "timestamp": "6:59",
+      "text": "anyway, let me just declare\nChapter 7 bankruptcy,"
+    },
+    {
+      "timestamp": "7:02",
+      "text": "it will be unfortunate to find out that"
+    },
+    {
+      "timestamp": "7:05",
+      "text": "student loans cannot be forgiven in"
+    },
+    {
+      "timestamp": "7:09",
+      "text": "a Chapter 7 bankruptcy."
+    },
+    {
+      "timestamp": "7:10",
+      "text": "There's a whole set of types of loans,"
+    },
+    {
+      "timestamp": "7:13",
+      "text": "or I guess you could say\ntypes of liabilities,"
+    },
+    {
+      "timestamp": "7:15",
+      "text": "things you owe to other people that"
+    },
+    {
+      "timestamp": "7:17",
+      "text": "cannot be forgiven;\ncertain types of taxes,"
+    },
+    {
+      "timestamp": "7:19",
+      "text": "student loans, child support, those won't"
+    },
+    {
+      "timestamp": "7:23",
+      "text": "be forgiven."
+    },
+    {
+      "timestamp": "7:24",
+      "text": "This will definitely\napply to things maybe like"
+    },
+    {
+      "timestamp": "7:26",
+      "text": "credit card loans."
+    },
+    {
+      "timestamp": "7:27",
+      "text": "This isn't just a very,\nvery simple process,"
+    },
+    {
+      "timestamp": "7:29",
+      "text": "so any of these things that I talk about"
+    },
+    {
+      "timestamp": "7:32",
+      "text": "you definitely want to\nconsult an expert on your"
+    },
+    {
+      "timestamp": "7:35",
+      "text": "particular situation to get\na little bit more detail."
+    },
+    {
+      "timestamp": "7:37",
+      "text": "This is just an overview."
+    },
+    {
+      "timestamp": "7:39",
+      "text": "That's Chapter 7 straight up bankruptcy."
+    },
+    {
+      "timestamp": "7:41",
+      "text": "I don't have what it\ntakes to keep servicing"
+    },
+    {
+      "timestamp": "7:43",
+      "text": "my debt, I want a brand new start."
+    },
+    {
+      "timestamp": "7:46",
+      "text": "Now, the next one, or\nthe next one you're going"
+    },
+    {
+      "timestamp": "7:49",
+      "text": "to hear the most about in\nthe context of a personal"
+    },
+    {
+      "timestamp": "7:54",
+      "text": "bankruptcy is Chapter 13."
+    },
+    {
+      "timestamp": "7:58",
+      "text": "(writing) Chapter 13."
+    },
+    {
+      "timestamp": "8:01",
+      "text": "This is often referred\nto as a reorganization."
+    },
+    {
+      "timestamp": "8:04",
+      "text": "(writing) reorganization."
+    },
+    {
+      "timestamp": "8:09",
+      "text": "Here the idea is, look, I have a salary,"
+    },
+    {
+      "timestamp": "8:13",
+      "text": "I have a job, but I\njust have more debt then"
+    },
+    {
+      "timestamp": "8:16",
+      "text": "is imaginable."
+    },
+    {
+      "timestamp": "8:18",
+      "text": "It might not be just because\nI've been irresponsible,"
+    },
+    {
+      "timestamp": "8:20",
+      "text": "maybe a medical emergency\ncame up in the family"
+    },
+    {
+      "timestamp": "8:22",
+      "text": "or I had some unknown expenses that just"
+    },
+    {
+      "timestamp": "8:25",
+      "text": "popped up out of nowhere."
+    },
+    {
+      "timestamp": "8:26",
+      "text": "So, here the situation\nis, look Mr. Creditors"
+    },
+    {
+      "timestamp": "8:30",
+      "text": "out there, I really do\nwant to pay you back,"
+    },
+    {
+      "timestamp": "8:33",
+      "text": "but what you're asking\nfor me to do right now"
+    },
+    {
+      "timestamp": "8:36",
+      "text": "is just crazy."
+    },
+    {
+      "timestamp": "8:38",
+      "text": "If you ask me to do that I'm just going to"
+    },
+    {
+      "timestamp": "8:39",
+      "text": "end up in Chapter 7 eventually,"
+    },
+    {
+      "timestamp": "8:41",
+      "text": "so for both my sake, me as the debtor,"
+    },
+    {
+      "timestamp": "8:46",
+      "text": "both for my sake and for your sake,"
+    },
+    {
+      "timestamp": "8:48",
+      "text": "why don't we come up\nwith a plan so that I can"
+    },
+    {
+      "timestamp": "8:50",
+      "text": "realistically, so that I can realistically"
+    },
+    {
+      "timestamp": "8:52",
+      "text": "pay you over the next 3 to 5 years."
+    },
+    {
+      "timestamp": "8:55",
+      "text": "That might involve you saying, hey"
+    },
+    {
+      "timestamp": "8:58",
+      "text": "instead of being owed\n$50,000 you now owe me"
+    },
+    {
+      "timestamp": "9:01",
+      "text": "$40,000 or instead of\nthe interest being on my"
+    },
+    {
+      "timestamp": "9:03",
+      "text": "credit card being 20% a\nyear, let's change that"
+    },
+    {
+      "timestamp": "9:06",
+      "text": "to 10% a year, so there\nwill be a little bit"
+    },
+    {
+      "timestamp": "9:07",
+      "text": "of a negotiation."
+    },
+    {
+      "timestamp": "9:09",
+      "text": "You're going to have\nto come up with a plan"
+    },
+    {
+      "timestamp": "9:11",
+      "text": "and once you come up with that plan,"
+    },
+    {
+      "timestamp": "9:12",
+      "text": "I've got to pay that over\nthe next 3 to 5 years."
+    },
+    {
+      "timestamp": "9:15",
+      "text": "(writing) 3 to 5 years."
+    },
+    {
+      "timestamp": "9:17",
+      "text": "Once again, you might say\nhey that's pretty good,"
+    },
+    {
+      "timestamp": "9:19",
+      "text": "if I owe $100,000 in credit card debt"
+    },
+    {
+      "timestamp": "9:22",
+      "text": "and I kind of go to my creditors"
+    },
+    {
+      "timestamp": "9:24",
+      "text": "and look like a genuine individual"
+    },
+    {
+      "timestamp": "9:28",
+      "text": "and make a nice sob story\nthey're going to lower"
+    },
+    {
+      "timestamp": "9:31",
+      "text": "my debt, I'll be better\noff then if I didn't do it."
+    },
+    {
+      "timestamp": "9:33",
+      "text": "Here again, there's a penalty to doing it"
+    },
+    {
+      "timestamp": "9:36",
+      "text": "and once again it shows\nup on your credit report."
+    },
+    {
+      "timestamp": "9:39",
+      "text": "In general, they're going\nto come up with a plan"
+    },
+    {
+      "timestamp": "9:42",
+      "text": "for you to pay back your\ncreditors over 3 years"
+    },
+    {
+      "timestamp": "9:45",
+      "text": "and then after that it's\ngoing to show up on your"
+    },
+    {
+      "timestamp": "9:47",
+      "text": "credit report for another 7 years."
+    },
+    {
+      "timestamp": "9:50",
+      "text": "(writing) 7 years on credit,\non your credit report."
+    },
+    {
+      "timestamp": "9:58",
+      "text": "So in general from the time you file until"
+    },
+    {
+      "timestamp": "10:01",
+      "text": "the time it leaves your credit report"
+    },
+    {
+      "timestamp": "10:03",
+      "text": "it's going to be 10 years,\njust like Chapter 7."
+    },
+    {
+      "timestamp": "10:06",
+      "text": "In either of these situations\nthese aren't things"
+    },
+    {
+      "timestamp": "10:09",
+      "text": "that you want to just jump into"
+    },
+    {
+      "timestamp": "10:11",
+      "text": "and think, wow, I've found\nan easy out from my debt."
+    },
+    {
+      "timestamp": "10:14",
+      "text": "These are very serious\nthings that will impact you"
+    },
+    {
+      "timestamp": "10:16",
+      "text": "for a reasonable chunk of your life,"
+    },
+    {
+      "timestamp": "10:21",
+      "text": "so these aren't just simple things to do."
+    },
+    {
+      "timestamp": "10:22",
+      "text": "They are good to know\nabout just in case you do"
+    },
+    {
+      "timestamp": "10:25",
+      "text": "find yourself a little bit over your head,"
+    },
+    {
+      "timestamp": "10:27",
+      "text": "or a little bit underwater\nor you know someone"
+    },
+    {
+      "timestamp": "10:29",
+      "text": "who's in this situation,\nat least it is an out"
+    },
+    {
+      "timestamp": "10:32",
+      "text": "where they can feel that,\nlook, if I do this or that"
+    },
+    {
+      "timestamp": "10:34",
+      "text": "then maybe over the next\neither 3 years or 10 years"
+    },
+    {
+      "timestamp": "10:38",
+      "text": "depending on how you\nview it, they can get to"
+    },
+    {
+      "timestamp": "10:41",
+      "text": "a new start."
+    },
+    {
+      "timestamp": "10:42",
+      "text": "Just so you have a sense\nof how often this occurs,"
+    },
+    {
+      "timestamp": "10:46",
+      "text": "I looked this up a little bit earlier."
+    },
+    {
+      "timestamp": "10:48",
+      "text": "In the U.S., in the U.S.,\nand as you can imagine"
+    },
+    {
+      "timestamp": "10:51",
+      "text": "we're in the middle of a recession now,"
+    },
+    {
+      "timestamp": "10:53",
+      "text": "so bankruptcy filings are\ngoing through the roof,"
+    },
+    {
+      "timestamp": "10:55",
+      "text": "so let me write this down."
+    },
+    {
+      "timestamp": "10:57",
+      "text": "This is Chapter 7."
+    },
+    {
+      "timestamp": "10:59",
+      "text": "(writing) Chapter 7 and here's Chapter 13."
+    },
+    {
+      "timestamp": "11:04",
+      "text": "If you're wondering what\nare all the Chapters"
+    },
+    {
+      "timestamp": "11:06",
+      "text": "in between, there's a Chapter 12 which is"
+    },
+    {
+      "timestamp": "11:08",
+      "text": "essentially Chapter 13\nfor farmers and fishermen,"
+    },
+    {
+      "timestamp": "11:12",
+      "text": "they get a few more benefits\nthan the rest of us get,"
+    },
+    {
+      "timestamp": "11:14",
+      "text": "just because we want to promote,"
+    },
+    {
+      "timestamp": "11:16",
+      "text": "I guess people who produce food."
+    },
+    {
+      "timestamp": "11:18",
+      "text": "Then there is Chapter\n11 which is essentially"
+    },
+    {
+      "timestamp": "11:21",
+      "text": "business reorganization,\nit can apply to some"
+    },
+    {
+      "timestamp": "11:23",
+      "text": "individuals who are essentially big shots,"
+    },
+    {
+      "timestamp": "11:26",
+      "text": "their personal portfolios of assets"
+    },
+    {
+      "timestamp": "11:29",
+      "text": "and liabilities look\na lot like a business,"
+    },
+    {
+      "timestamp": "11:32",
+      "text": "so for them Chapter 11\nwill be more appropriate"
+    },
+    {
+      "timestamp": "11:34",
+      "text": "than Chapter 13."
+    },
+    {
+      "timestamp": "11:35",
+      "text": "Those are kind of the two other Chapters."
+    },
+    {
+      "timestamp": "11:37",
+      "text": "From a personal bankruptcy point of view,"
+    },
+    {
+      "timestamp": "11:40",
+      "text": "Chapter 7 and Chapter\n13 is what most people"
+    },
+    {
+      "timestamp": "11:43",
+      "text": "concern themselves with."
+    },
+    {
+      "timestamp": "11:44",
+      "text": "Now just to give you\nthe numbers of how often"
+    },
+    {
+      "timestamp": "11:46",
+      "text": "this is occurring, just\nif you find yourself"
+    },
+    {
+      "timestamp": "11:49",
+      "text": "in this circumstance,\njust so you know that"
+    },
+    {
+      "timestamp": "11:51",
+      "text": "you're not necessarily\nalone and also just to see"
+    },
+    {
+      "timestamp": "11:53",
+      "text": "that they really are increasing right now."
+    },
+    {
+      "timestamp": "11:55",
+      "text": "(writing) 2007, 2008, 2009."
+    },
+    {
+      "timestamp": "12:00",
+      "text": "Chapter 7 filings in the\nUnited States in 2007,"
+    },
+    {
+      "timestamp": "12:04",
+      "text": "413,000, in 2008 it went up to 560,000."
+    },
+    {
+      "timestamp": "12:10",
+      "text": "This is a more than a 25% increase."
+    },
+    {
+      "timestamp": "12:12",
+      "text": "Then in 2009 819,000\nfilings, essentially double"
+    },
+    {
+      "timestamp": "12:18",
+      "text": "of the number of Chapter\n7 filings in 2007."
+    },
+    {
+      "timestamp": "12:22",
+      "text": "If you look at Chapter\n13, in 2007 we had 277,000"
+    },
+    {
+      "timestamp": "12:28",
+      "text": "filings, so for every 2\nChapter 7's there looks like"
+    },
+    {
+      "timestamp": "12:31",
+      "text": "there's about ... well\nfor every 4 there's about"
+    },
+    {
+      "timestamp": "12:33",
+      "text": "3 of these."
+    },
+    {
+      "timestamp": "12:35",
+      "text": "Then we have 334,000 in\n2008 and then 370,000"
+    },
+    {
+      "timestamp": "12:40",
+      "text": "in 2009."
+    },
+    {
+      "timestamp": "12:42",
+      "text": "You can see that the\nChapter 7 ones are ..."
+    },
+    {
+      "timestamp": "12:44",
+      "text": "I mean they are both\nincreasing really fast,"
+    },
+    {
+      "timestamp": "12:45",
+      "text": "but Chapter 7 is even more dramatic."
+    },
+    {
+      "timestamp": "12:47",
+      "text": "You can imagine because\nin a situation where"
+    },
+    {
+      "timestamp": "12:49",
+      "text": "people don't have jobs,\nChapter 13 really isn't"
+    },
+    {
+      "timestamp": "12:52",
+      "text": "that viable of an option,\nthey really have to"
+    },
+    {
+      "timestamp": "12:55",
+      "text": "do something like Chapter 7."
+    },
+    {
+      "timestamp": "12:57",
+      "text": "Anyway, hopefully you found that useful"
+    },
+    {
+      "timestamp": "12:59",
+      "text": "and you know a little\nbit about bankruptcy now."
+    }
+  ],
+  "full_text": "Narrator: Ever since\npeople have been lending money to each other there has been one fundamental problem. What happens when someone can't pay back their debts? (writing) Can't pay back. What are you going to do? Before I really jump into what we do now in our modern society,\nlet's get a couple of the words out of the way\nwe're going to use a lot. These are words that you'll hear a lot in the context of debt or\nin the context of loans. On one side of the transaction\nyou have the debtor. This is essentially the person that borrowed the money. (writing) Borrowed money. And because they borrowed the money, they now owe money, so you can either say they borrowed the money\nor that they owe money. (writing) They owe the money. On the other side of the transaction you have the creditor. (writing) creditor. This is the entity or\nthe person that is owed the money or they lent\nthe money to the borrower. (writing) They lend the money. They lend the money. We have our words out of the way, but let's go back to our\nfundamental question. What happens when the debtor can't pay the creditor back the\nmoney that they creditor is apparently due? If we go back through human history they've come up with various solutions to this problem, we can call it. If you go back to ancient Greece, (writing) Ancient Greece they had a very simple solution to it. The debtor, if the debtor\ncan't pay back their debts well then, become a debt\nslave to the creditor. (writing) They became a debt slave. If the creditor needs some gardening done, or would like his or her house cleaned more regularly, the debtor and actually probably the debtors\nfamily would have then had to do whatever the\ncreditor wanted until they essentially pay back their\ndebt through their labor. That's how Greece handled it, if you know it's kind of shocking to us now, but that was their solution. You decided to borrow\nmoney, you can't pay it anymore, this is what you've got to do. Now, if we fast forward a little bit to maybe Medieval Europe, this is even Charles Dickens' father\nwas even caught into this kind of a bind, but until\nthe early or mid 1800s in Europe and the United\nStates you had the notion of debtors prison. (writing) Debtors prison. Frankly, when I describe this to you, you'll find that it's\neven worse in my mind then being a debt slave. In debtors prison they\nwould throw you in jail, they would throw you ...\nthey would imprison you, that's why it's called debtors prison and you're not coming\nout until your family pays off your debt. (writing) your family\nor maybe your friends, if you have good friends,\npays off your debt. (writing) off your debt. Just thinking about why\nthis is especially horrible, at least here you had\nyour chance to work off your debt. Here if your family either,\nin my situation right now, if I get thrown in prison\nwill my 10-month-old son be able to pay off my debt? No, I'm just going to\nrot in prison forever or what if my family doesn't like me or what if I have no family or friends, just for ... I might have owed someone the equivalent of now of\n$1,000 and because of that I could serve a life sentence in prison. You could imagine the debtors prison could be quite harsh and, actually, Charles Dickens' dad\nwas in debtors prison. It can kind of tell you\na little bit about why he writes the type of books that he does. Anyway, this is the past,\nwe are now a civilized society and hopefully we have a better way of dealing with the\nsituation when a debtor owes a creditor money. That's the topic of this video. Now what we do is something\ncalled bankruptcy. Just so you know, the first\nversions of bankruptcy weren't that different\nfrom debtors prison. They are actually more\nto protect the creditor then to protect the\ndebtor, but now we have bankruptcy laws and for\nthe most part they're to prevent this type of\ncraziness or for someone to spend their entire life on kind of this wacky debt treadmill. Let's talk a little bit about bankruptcy. I'm going to focus on bankruptcy as it is in the United States. Let me write down\nbankruptcy in a new color. (writing) Bankruptcy, bankruptcy. It's going to have a U.S. focus. In general I'm going to talk about personal bankruptcy,\nalthough a lot of what I talk about, on some level,\napplies to corporations as well. I've actually made videos on that as well. Let's say I'm just overwhelmed with debt. I have $100,000 of credit card loans, I have a mortgage to\npay, I have a car lease that was a little bit over my head what can I do? There's a couple of options\nin the United States. You have Chapter 7, it\nseems very complicated, these are all different,\nliterally, chapters of the bankruptcy code. (writing) You have chapter 7. This is called a straight bankruptcy. This is literally you\ngo ... it's not a simple procedure, but the gist\nof it is you go to the bankruptcy courts and\nyou say look I can't pay back my debts. What they're going to do\nis they're going to take my assets and then\nwhatever there is there, they're going to split\nit amongst my creditors and then after all is said and done, I don't owe anyone anything,\nalthough I've lost a lot of my assets. Some of them are exempt, they let you keep things that you need to live\nlike your pots and pans, and maybe one television,\nand maybe a suit so that you can find a job, but\nif I have a bank account, I probably don't because\nI got so deep into debt. But if I have some money,\nif I have a nice diamond ring or a Rolex watch,\nthey're going to take that from me and the trustee,\nthe bankruptcy court is going to take that from me, sell it and then give it to all my creditors, but at the end of the day\nafter all is said and done I'll actually be free of all of my debt. It's kind of a way to\nbreak from this cycle of always owing money\nand always just barely making it or probably\nnot making it at all. That's a straight bankruptcy. I say why doesn't everyone\ndo that who's under a big heavy load of debt,\nwell one there's a lot of rules that make this easy\nor not so easy to do, but the other thing is it\nstays on your credit report for 10 years. (writing) 10 years on credit report. So, you've got to think to yourself, am I going to be better\noff over the next 10 years continuing to pay off my debt? If I can pay off my debt,\nif I have any chance I should probably do\nthat so that I don't ruin my credit for the next 10 years, but if it's just a hopeless situation I might as well do it. Just so you know, this\nisn't a cure for everything. If you've got ... If\nyou're sitting on $300,000 of student loans, I say,\nwow, let me just ... that's going to take me\nmore than 10 years to pay anyway, let me just declare\nChapter 7 bankruptcy, it will be unfortunate to find out that student loans cannot be forgiven in a Chapter 7 bankruptcy. There's a whole set of types of loans, or I guess you could say\ntypes of liabilities, things you owe to other people that cannot be forgiven;\ncertain types of taxes, student loans, child support, those won't be forgiven. This will definitely\napply to things maybe like credit card loans. This isn't just a very,\nvery simple process, so any of these things that I talk about you definitely want to\nconsult an expert on your particular situation to get\na little bit more detail. This is just an overview. That's Chapter 7 straight up bankruptcy. I don't have what it\ntakes to keep servicing my debt, I want a brand new start. Now, the next one, or\nthe next one you're going to hear the most about in\nthe context of a personal bankruptcy is Chapter 13. (writing) Chapter 13. This is often referred\nto as a reorganization. (writing) reorganization. Here the idea is, look, I have a salary, I have a job, but I\njust have more debt then is imaginable. It might not be just because\nI've been irresponsible, maybe a medical emergency\ncame up in the family or I had some unknown expenses that just popped up out of nowhere. So, here the situation\nis, look Mr. Creditors out there, I really do\nwant to pay you back, but what you're asking\nfor me to do right now is just crazy. If you ask me to do that I'm just going to end up in Chapter 7 eventually, so for both my sake, me as the debtor, both for my sake and for your sake, why don't we come up\nwith a plan so that I can realistically, so that I can realistically pay you over the next 3 to 5 years. That might involve you saying, hey instead of being owed\n$50,000 you now owe me $40,000 or instead of\nthe interest being on my credit card being 20% a\nyear, let's change that to 10% a year, so there\nwill be a little bit of a negotiation. You're going to have\nto come up with a plan and once you come up with that plan, I've got to pay that over\nthe next 3 to 5 years. (writing) 3 to 5 years. Once again, you might say\nhey that's pretty good, if I owe $100,000 in credit card debt and I kind of go to my creditors and look like a genuine individual and make a nice sob story\nthey're going to lower my debt, I'll be better\noff then if I didn't do it. Here again, there's a penalty to doing it and once again it shows\nup on your credit report. In general, they're going\nto come up with a plan for you to pay back your\ncreditors over 3 years and then after that it's\ngoing to show up on your credit report for another 7 years. (writing) 7 years on credit,\non your credit report. So in general from the time you file until the time it leaves your credit report it's going to be 10 years,\njust like Chapter 7. In either of these situations\nthese aren't things that you want to just jump into and think, wow, I've found\nan easy out from my debt. These are very serious\nthings that will impact you for a reasonable chunk of your life, so these aren't just simple things to do. They are good to know\nabout just in case you do find yourself a little bit over your head, or a little bit underwater\nor you know someone who's in this situation,\nat least it is an out where they can feel that,\nlook, if I do this or that then maybe over the next\neither 3 years or 10 years depending on how you\nview it, they can get to a new start. Just so you have a sense\nof how often this occurs, I looked this up a little bit earlier. In the U.S., in the U.S.,\nand as you can imagine we're in the middle of a recession now, so bankruptcy filings are\ngoing through the roof, so let me write this down. This is Chapter 7. (writing) Chapter 7 and here's Chapter 13. If you're wondering what\nare all the Chapters in between, there's a Chapter 12 which is essentially Chapter 13\nfor farmers and fishermen, they get a few more benefits\nthan the rest of us get, just because we want to promote, I guess people who produce food. Then there is Chapter\n11 which is essentially business reorganization,\nit can apply to some individuals who are essentially big shots, their personal portfolios of assets and liabilities look\na lot like a business, so for them Chapter 11\nwill be more appropriate than Chapter 13. Those are kind of the two other Chapters. From a personal bankruptcy point of view, Chapter 7 and Chapter\n13 is what most people concern themselves with. Now just to give you\nthe numbers of how often this is occurring, just\nif you find yourself in this circumstance,\njust so you know that you're not necessarily\nalone and also just to see that they really are increasing right now. (writing) 2007, 2008, 2009. Chapter 7 filings in the\nUnited States in 2007, 413,000, in 2008 it went up to 560,000. This is a more than a 25% increase. Then in 2009 819,000\nfilings, essentially double of the number of Chapter\n7 filings in 2007. If you look at Chapter\n13, in 2007 we had 277,000 filings, so for every 2\nChapter 7's there looks like there's about ... well\nfor every 4 there's about 3 of these. Then we have 334,000 in\n2008 and then 370,000 in 2009. You can see that the\nChapter 7 ones are ... I mean they are both\nincreasing really fast, but Chapter 7 is even more dramatic. You can imagine because\nin a situation where people don't have jobs,\nChapter 13 really isn't that viable of an option,\nthey really have to do something like Chapter 7. Anyway, hopefully you found that useful and you know a little\nbit about bankruptcy now.",
+  "segment_count": 302
+}

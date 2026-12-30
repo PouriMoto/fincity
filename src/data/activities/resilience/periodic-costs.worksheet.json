@@ -1,0 +1,20 @@
+{
+ "version": 1,
+ "type": "worksheet",
+ "status": "live",
+ "title": {
+  "fa": "کاربرگ سهم هزینه‌های دوره‌ای",
+  "en": "Periodic-costs share worksheet"
+ },
+ "entry": {
+  "fa": "/worksheets/resilience/periodic-costs-fa.html",
+  "en": "/worksheets/resilience/periodic-costs-en.html"
+ },
+ "measures": [
+  "cashflow_mapping"
+ ],
+ "completion": "user_submitted",
+ "mode": "api",
+ "bands": [],
+ "storage": "bands_only"
+}

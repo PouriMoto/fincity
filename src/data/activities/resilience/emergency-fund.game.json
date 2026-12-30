@@ -1,0 +1,18 @@
+{
+ "version": 1,
+ "type": "game",
+ "status": "live",
+ "title": {
+  "fa": "بازی شوک‌ها و صندوق اضطراری",
+  "en": "Shocks and emergency fund game"
+ },
+ "entry": {
+  "fa": "/games/resilience/emergency-fund/index.html",
+  "en": "/games/resilience/emergency-fund/index.html"
+ },
+ "measures": [
+  "emergency_fund_concept"
+ ],
+ "completion": "game_end",
+ "storage": "bands_only"
+}

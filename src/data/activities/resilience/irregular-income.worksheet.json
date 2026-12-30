@@ -1,0 +1,20 @@
+{
+ "version": 1,
+ "type": "worksheet",
+ "status": "live",
+ "title": {
+  "fa": "کاربرگ کف درآمد",
+  "en": "Income floor worksheet"
+ },
+ "entry": {
+  "fa": "/worksheets/resilience/irregular-income-fa.html",
+  "en": "/worksheets/resilience/irregular-income-en.html"
+ },
+ "measures": [
+  "cashflow_mapping"
+ ],
+ "completion": "user_submitted",
+ "mode": "api",
+ "bands": [],
+ "storage": "bands_only"
+}

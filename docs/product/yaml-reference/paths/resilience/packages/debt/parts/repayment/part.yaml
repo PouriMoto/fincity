@@ -1,0 +1,22 @@
+schema_version: 1
+id: resilience.debt.repayment
+version: 1
+order: 30
+status: planned
+title:
+  fa: اولویت‌بندی بازپرداخت
+  en: Repayment prioritisation
+description:
+  fa: مقایسه روش‌ها در مثال آموزشی و طراحی برنامه بررسی.
+  en: Compare methods in an educational example and create a review plan.
+learning_objectives:
+- id: resilience.debt.repayment.objective.1
+  text:
+    fa: فرد بتواند مقایسه روش‌ها در مثال آموزشی و طراحی برنامه بررسی.
+    en: Learners can Compare methods in an educational example and create a review plan.
+  status: draft_for_review
+lesson_ids:
+- repayment-options
+activity_ids: []
+indicator_ids:
+- repayment_plan_created

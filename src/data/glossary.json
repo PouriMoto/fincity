@@ -1,0 +1,123 @@
+[
+ {
+  "id": "cash-flow",
+  "fa": {
+   "term": "جریان نقدی",
+   "def": "پولی که در یک بازه وارد می‌شود منهای پولی که خارج می‌شود."
+  },
+  "en": {
+   "term": "Cash flow",
+   "def": "Money coming in over a period minus money going out."
+  }
+ },
+ {
+  "id": "savings-rate",
+  "fa": {
+   "term": "نرخ پس‌انداز",
+   "def": "باقی‌مانده‌ی ماهانه تقسیم بر درآمد."
+  },
+  "en": {
+   "term": "Savings rate",
+   "def": "Monthly remainder divided by income."
+  }
+ },
+ {
+  "id": "income-floor",
+  "fa": {
+   "term": "کف درآمد",
+   "def": "میانگین سه ماه کم‌درآمدتر از شش ماه اخیر؛ مبنای تعهدهای ثابت."
+  },
+  "en": {
+   "term": "Income floor",
+   "def": "Average of the three lowest of the last six months; the base for fixed commitments."
+  }
+ },
+ {
+  "id": "sinking-fund",
+  "fa": {
+   "term": "حساب هزینه‌های دوره‌ای",
+   "def": "پول جداشده‌ی ماهانه برای هزینه‌های سالانه‌ی قابل‌پیش‌بینی."
+  },
+  "en": {
+   "term": "Sinking fund",
+   "def": "Money set aside monthly for predictable yearly costs."
+  }
+ },
+ {
+  "id": "emergency-fund",
+  "fa": {
+   "term": "صندوق اضطراری",
+   "def": "نقدینگی برای ریسک‌های کوچک و غیرمنتظره؛ نه سرمایه‌گذاری."
+  },
+  "en": {
+   "term": "Emergency fund",
+   "def": "Cash for small, unexpected risks; not an investment."
+  }
+ },
+ {
+  "id": "liquidity",
+  "fa": {
+   "term": "نقدشوندگی",
+   "def": "سرعت و سهولت تبدیل یک دارایی به پول نقد بدون افت بزرگ ارزش."
+  },
+  "en": {
+   "term": "Liquidity",
+   "def": "How quickly and easily an asset turns into cash without a large loss in value."
+  }
+ },
+ {
+  "id": "inflation",
+  "fa": {
+   "term": "تورم",
+   "def": "افزایش عمومی قیمت‌ها که قدرت خرید پول را کم می‌کند."
+  },
+  "en": {
+   "term": "Inflation",
+   "def": "A general rise in prices that reduces the purchasing power of money."
+  }
+ },
+ {
+  "id": "debt-to-income",
+  "fa": {
+   "term": "نسبت اقساط به درآمد",
+   "def": "جمع اقساط ماهانه تقسیم بر درآمد ماهانه."
+  },
+  "en": {
+   "term": "Debt-to-income ratio",
+   "def": "Total monthly debt payments divided by monthly income."
+  }
+ },
+ {
+  "id": "snowball",
+  "fa": {
+   "term": "گلوله‌ی برفی",
+   "def": "تسویه‌ی اول کوچک‌ترین مانده برای انگیزه."
+  },
+  "en": {
+   "term": "Snowball",
+   "def": "Pay off the smallest balance first for motivation."
+  }
+ },
+ {
+  "id": "avalanche",
+  "fa": {
+   "term": "بهمن",
+   "def": "تسویه‌ی اول بالاترین نرخ برای کمترین بهره."
+  },
+  "en": {
+   "term": "Avalanche",
+   "def": "Pay off the highest rate first for the lowest interest."
+  }
+ },
+ {
+  "id": "budget",
+  "fa": {
+   "term": "بودجه",
+   "def": "برنامه‌ی تقسیم درآمد قبل از خرج کردن."
+  },
+  "en": {
+   "term": "Budget",
+   "def": "A plan for dividing income before spending it."
+  }
+ }
+]

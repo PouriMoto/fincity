@@ -1,0 +1,15 @@
+---
+// Starlight override (S9): next-lesson card -> default prev/next boxes -> progress box + lesson outline.
+import Default from '@astrojs/starlight/components/Pagination.astro';
+import HabitOffer from './fc/HabitOffer.astro';
+import NextLesson from './fc/NextLesson.astro';
+import CourseView from './fc/CourseView.astro';
+import Comments from './fc/Comments.astro';
+import { locate } from '../data';
+const hit = locate(Astro.locals.starlightRoute.entry.id);
+---
+{hit && <HabitOffer path={hit.path} slug={hit.slug} lang={hit.lang} />}
+{hit && <NextLesson path={hit.path} slug={hit.slug} lang={hit.lang} />}
+<Default {...Astro.props} />
+{hit && <CourseView mode="panel" path={hit.path} current={hit.slug} lang={hit.lang} />}
+{hit && <Comments path={hit.path} slug={hit.slug} />}

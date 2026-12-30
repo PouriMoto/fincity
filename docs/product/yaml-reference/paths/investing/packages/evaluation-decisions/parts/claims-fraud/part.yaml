@@ -1,0 +1,22 @@
+schema_version: 1
+id: investing.evaluation-decisions.claims-fraud
+version: 1
+order: 20
+status: planned
+title:
+  fa: تشخیص ادعاهای اغراق‌آمیز و کلاهبرداری
+  en: Spotting exaggerated claims and scams
+description:
+  fa: شناخت نشانه‌های هشدار و ادعاهای غیرواقعی.
+  en: Recognise warning signs and unrealistic claims.
+learning_objectives:
+- id: investing.evaluation-decisions.claims-fraud.objective.1
+  text:
+    fa: فرد بتواند شناخت نشانه‌های هشدار و ادعاهای غیرواقعی.
+    en: Learners can Recognise warning signs and unrealistic claims.
+  status: draft_for_review
+lesson_ids:
+- investment-claims
+activity_ids: []
+indicator_ids:
+- investment_claim_evaluation

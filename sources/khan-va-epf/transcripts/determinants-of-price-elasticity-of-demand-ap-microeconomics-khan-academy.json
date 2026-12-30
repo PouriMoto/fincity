@@ -1,0 +1,846 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/ap-microeconomics/unit-2-supply-and-demnd/23/v/determinants-of-price-elasticity-of-demand-ap-microeconomics-khan-academy",
+  "slug": "determinants-of-price-elasticity-of-demand-ap-microeconomics-khan-academy",
+  "title": "Determinants of price elasticity of demand ",
+  "description": "There are several factors that affect how elastic (or inelastic) the price elasticity of demand is, such as the availability of substitutes, the timeframe, the share of income, whether a good is a luxury vs. a necessity, and how narrowly the market is defined. We explore each of these in this video.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Instructor] In other\nvideos we have already started"
+    },
+    {
+      "timestamp": "0:02",
+      "text": "talking about the price\nelasticity of demand,"
+    },
+    {
+      "timestamp": "0:05",
+      "text": "and what we're gonna do in this video"
+    },
+    {
+      "timestamp": "0:06",
+      "text": "is think about the\nfactors that might drive"
+    },
+    {
+      "timestamp": "0:09",
+      "text": "the price elasticity of\ndemand in a given market"
+    },
+    {
+      "timestamp": "0:11",
+      "text": "to be more or less elastic."
+    },
+    {
+      "timestamp": "0:14",
+      "text": "So one could say that\nwe're gonna think about"
+    },
+    {
+      "timestamp": "0:15",
+      "text": "the determinants of the\nprice elasticity of demand."
+    },
+    {
+      "timestamp": "0:18",
+      "text": "Now before we even talk\nabout those determinants"
+    },
+    {
+      "timestamp": "0:21",
+      "text": "or those factors, let's\njust give ourselves"
+    },
+    {
+      "timestamp": "0:22",
+      "text": "a little bit of a review\nof what an elastic"
+    },
+    {
+      "timestamp": "0:25",
+      "text": "or an inelastic market might look like."
+    },
+    {
+      "timestamp": "0:28",
+      "text": "So let me draw"
+    },
+    {
+      "timestamp": "0:29",
+      "text": "my price"
+    },
+    {
+      "timestamp": "0:32",
+      "text": "and quantity axes"
+    },
+    {
+      "timestamp": "0:33",
+      "text": "that we are pretty familiar\nwith at this point."
+    },
+    {
+      "timestamp": "0:36",
+      "text": "So quantity on the horizontal axis,"
+    },
+    {
+      "timestamp": "0:38",
+      "text": "price on the vertical axis, and remember,"
+    },
+    {
+      "timestamp": "0:40",
+      "text": "price elasticity of\ndemand is percent change"
+    },
+    {
+      "timestamp": "0:44",
+      "text": "in quantity for given\npercent change in price."
+    },
+    {
+      "timestamp": "0:47",
+      "text": "So a high elasticity\nwould say that you have a"
+    },
+    {
+      "timestamp": "0:51",
+      "text": "large percent change in quantity"
+    },
+    {
+      "timestamp": "0:53",
+      "text": "for a given percent change in price,"
+    },
+    {
+      "timestamp": "0:56",
+      "text": "so high elasticity would\nlook something like this,"
+    },
+    {
+      "timestamp": "0:59",
+      "text": "it would be a flatter demand curve."
+    },
+    {
+      "timestamp": "1:02",
+      "text": "So this might look something like that,"
+    },
+    {
+      "timestamp": "1:04",
+      "text": "so I'll write that as high,"
+    },
+    {
+      "timestamp": "1:07",
+      "text": "high elasticity"
+    },
+    {
+      "timestamp": "1:09",
+      "text": "elasticity."
+    },
+    {
+      "timestamp": "1:11",
+      "text": "And low elasticity would be that your"
+    },
+    {
+      "timestamp": "1:14",
+      "text": "percentage in quantity\ndoes not change much"
+    },
+    {
+      "timestamp": "1:17",
+      "text": "depending on your percent change in price."
+    },
+    {
+      "timestamp": "1:19",
+      "text": "So low elasticity, the closer and closer"
+    },
+    {
+      "timestamp": "1:21",
+      "text": "we get to a vertical curve,\nthe lower our elasticity,"
+    },
+    {
+      "timestamp": "1:25",
+      "text": "so low elasticity would\nlook something like that."
+    },
+    {
+      "timestamp": "1:27",
+      "text": "A low elasticity demand curve."
+    },
+    {
+      "timestamp": "1:30",
+      "text": "Low"
+    },
+    {
+      "timestamp": "1:32",
+      "text": "elasticity."
+    },
+    {
+      "timestamp": "1:33",
+      "text": "Elasticity."
+    },
+    {
+      "timestamp": "1:35",
+      "text": "In other videos we even\nthink about a perfectly"
+    },
+    {
+      "timestamp": "1:37",
+      "text": "inelastic market in\nwhich case you would have"
+    },
+    {
+      "timestamp": "1:39",
+      "text": "a vertical demand curve."
+    },
+    {
+      "timestamp": "1:42",
+      "text": "But let's now think about the factors"
+    },
+    {
+      "timestamp": "1:43",
+      "text": "that might lead us to be closer\nto the high elasticity case"
+    },
+    {
+      "timestamp": "1:47",
+      "text": "or closer to the low elasticity case."
+    },
+    {
+      "timestamp": "1:50",
+      "text": "So the factors that economists\nwill generally point to"
+    },
+    {
+      "timestamp": "1:54",
+      "text": "are substitutes, timeframe, income share,"
+    },
+    {
+      "timestamp": "1:57",
+      "text": "whether the market we're talking about"
+    },
+    {
+      "timestamp": "1:58",
+      "text": "is about a luxury or necessity,"
+    },
+    {
+      "timestamp": "2:00",
+      "text": "and the narrowness of a market."
+    },
+    {
+      "timestamp": "2:02",
+      "text": "So let's start with substitutes."
+    },
+    {
+      "timestamp": "2:05",
+      "text": "So let's imagine first a world"
+    },
+    {
+      "timestamp": "2:07",
+      "text": "where there are many substitutes"
+    },
+    {
+      "timestamp": "2:09",
+      "text": "for the good or service\nthat we're talking about."
+    },
+    {
+      "timestamp": "2:12",
+      "text": "Many substitutes."
+    },
+    {
+      "timestamp": "2:15",
+      "text": "And we can think of examples in our heads"
+    },
+    {
+      "timestamp": "2:17",
+      "text": "for markets of goods or services"
+    },
+    {
+      "timestamp": "2:19",
+      "text": "where there are many substitutes,"
+    },
+    {
+      "timestamp": "2:21",
+      "text": "let's say it's the market for"
+    },
+    {
+      "timestamp": "2:24",
+      "text": "Fuji apples."
+    },
+    {
+      "timestamp": "2:26",
+      "text": "Well, the other substitutes\nare the other types"
+    },
+    {
+      "timestamp": "2:28",
+      "text": "of apples out there, McIntosh apples and"
+    },
+    {
+      "timestamp": "2:31",
+      "text": "Red Delicious apples, and all of those,"
+    },
+    {
+      "timestamp": "2:33",
+      "text": "and so for a given\npercent change in price,"
+    },
+    {
+      "timestamp": "2:36",
+      "text": "would you expect the percent change"
+    },
+    {
+      "timestamp": "2:38",
+      "text": "in quantity demanded of Fuji\napples to change dramatically?"
+    },
+    {
+      "timestamp": "2:43",
+      "text": "Well if there are many substitutes,"
+    },
+    {
+      "timestamp": "2:45",
+      "text": "and only the Fuji apples, say,"
+    },
+    {
+      "timestamp": "2:48",
+      "text": "get a lot more expensive,\nthen people will go"
+    },
+    {
+      "timestamp": "2:50",
+      "text": "to the substitutes, they're more likely"
+    },
+    {
+      "timestamp": "2:52",
+      "text": "to go the the Red Delicious,\nor the McIntosh apples,"
+    },
+    {
+      "timestamp": "2:55",
+      "text": "so when you have many substitutes,"
+    },
+    {
+      "timestamp": "2:57",
+      "text": "that tends to lead to more elasticity."
+    },
+    {
+      "timestamp": "3:01",
+      "text": "More elasticity."
+    },
+    {
+      "timestamp": "3:03",
+      "text": "People quantity, I guess you could say,"
+    },
+    {
+      "timestamp": "3:05",
+      "text": "would be very sensitive to price."
+    },
+    {
+      "timestamp": "3:08",
+      "text": "And you could go the other way around"
+    },
+    {
+      "timestamp": "3:09",
+      "text": "if you have few substitutes."
+    },
+    {
+      "timestamp": "3:12",
+      "text": "Few substitutes."
+    },
+    {
+      "timestamp": "3:15",
+      "text": "Well, then, even if the\nprice changes a little bit,"
+    },
+    {
+      "timestamp": "3:19",
+      "text": "or even if it changes a lot, people say"
+    },
+    {
+      "timestamp": "3:20",
+      "text": "well I don't know what I\ncould substitute that with,"
+    },
+    {
+      "timestamp": "3:22",
+      "text": "so they might still buy a\nreasonably similar quantity,"
+    },
+    {
+      "timestamp": "3:25",
+      "text": "so this would be less, less elastic."
+    },
+    {
+      "timestamp": "3:29",
+      "text": "Less elastic."
+    },
+    {
+      "timestamp": "3:31",
+      "text": "Now what about timeframe, how\ndoes that affect elasticity?"
+    },
+    {
+      "timestamp": "3:35",
+      "text": "Well, imagine that you\nare selling umbrellas"
+    },
+    {
+      "timestamp": "3:39",
+      "text": "and it is raining right now."
+    },
+    {
+      "timestamp": "3:42",
+      "text": "So for thinking about a short timeframe,"
+    },
+    {
+      "timestamp": "3:44",
+      "text": "while it is raining,\nthen you could probably"
+    },
+    {
+      "timestamp": "3:48",
+      "text": "raise the prices on umbrellas a good bit,"
+    },
+    {
+      "timestamp": "3:51",
+      "text": "and assuming you have good foot traffic,"
+    },
+    {
+      "timestamp": "3:53",
+      "text": "a lot of people are\nprobably going to be willing"
+    },
+    {
+      "timestamp": "3:55",
+      "text": "to pay that price, and\nso in a short timeframe,"
+    },
+    {
+      "timestamp": "3:58",
+      "text": "in a short,"
+    },
+    {
+      "timestamp": "4:00",
+      "text": "short timeframe,"
+    },
+    {
+      "timestamp": "4:02",
+      "text": "things tend to be less elastic."
+    },
+    {
+      "timestamp": "4:05",
+      "text": "Less elastic."
+    },
+    {
+      "timestamp": "4:08",
+      "text": "But over a longer timeframe,"
+    },
+    {
+      "timestamp": "4:10",
+      "text": "so longer timeframe, people\nmight say, hey you're trying to"
+    },
+    {
+      "timestamp": "4:14",
+      "text": "really rip me off with those umbrellas"
+    },
+    {
+      "timestamp": "4:16",
+      "text": "and take advantage of me,\nI can go someplace else"
+    },
+    {
+      "timestamp": "4:19",
+      "text": "and find umbrellas, I could\ngo online or whatever else,"
+    },
+    {
+      "timestamp": "4:22",
+      "text": "and so there, people tend to\nbe more sensitive to price"
+    },
+    {
+      "timestamp": "4:25",
+      "text": "on the longer timeframe, they\ncan find their substitutes,"
+    },
+    {
+      "timestamp": "4:28",
+      "text": "going back to the previous determinant,"
+    },
+    {
+      "timestamp": "4:30",
+      "text": "and so things tend to be more elastic."
+    },
+    {
+      "timestamp": "4:34",
+      "text": "So once again, you\ncould view elasticity as"
+    },
+    {
+      "timestamp": "4:37",
+      "text": "how sensitive quantity is to price."
+    },
+    {
+      "timestamp": "4:42",
+      "text": "So next, income share."
+    },
+    {
+      "timestamp": "4:44",
+      "text": "So let's first think about something"
+    },
+    {
+      "timestamp": "4:46",
+      "text": "that makes up a very small\npercentage of your income,"
+    },
+    {
+      "timestamp": "4:49",
+      "text": "say bubble gum, and let's\nsay bubble gum right now"
+    },
+    {
+      "timestamp": "4:53",
+      "text": "is 25 cents, and if it\nwere to go to 50 cents,"
+    },
+    {
+      "timestamp": "4:57",
+      "text": "that would likely reduce\nthe quantity demanded,"
+    },
+    {
+      "timestamp": "5:00",
+      "text": "but it might not be so significant"
+    },
+    {
+      "timestamp": "5:02",
+      "text": "because going from 25 cents to 50 cents"
+    },
+    {
+      "timestamp": "5:05",
+      "text": "isn't gonna make a big difference"
+    },
+    {
+      "timestamp": "5:06",
+      "text": "for most people's pocket books."
+    },
+    {
+      "timestamp": "5:08",
+      "text": "So in general, the lower the income share,"
+    },
+    {
+      "timestamp": "5:12",
+      "text": "lower share of income,"
+    },
+    {
+      "timestamp": "5:15",
+      "text": "the less elastic, the less elastic"
+    },
+    {
+      "timestamp": "5:19",
+      "text": "that market is going to be."
+    },
+    {
+      "timestamp": "5:21",
+      "text": "But imagine something that\nis a high share of income."
+    },
+    {
+      "timestamp": "5:25",
+      "text": "So let's say we're talking about,"
+    },
+    {
+      "timestamp": "5:27",
+      "text": "let me just write here, so high share,"
+    },
+    {
+      "timestamp": "5:30",
+      "text": "high share of income,"
+    },
+    {
+      "timestamp": "5:33",
+      "text": "so let's say we're talking about"
+    },
+    {
+      "timestamp": "5:35",
+      "text": "an automobile, and if\npeople are already spending"
+    },
+    {
+      "timestamp": "5:39",
+      "text": "20% or 30% of their\nincome on that automobile"
+    },
+    {
+      "timestamp": "5:43",
+      "text": "and that automobile were to double,"
+    },
+    {
+      "timestamp": "5:44",
+      "text": "the cost of that versus the gum ball drop,"
+    },
+    {
+      "timestamp": "5:47",
+      "text": "the bubble gum, well then\npeople just wouldn't even"
+    },
+    {
+      "timestamp": "5:50",
+      "text": "be able to demand the same quantities"
+    },
+    {
+      "timestamp": "5:52",
+      "text": "that they were able to\nbefore because their income"
+    },
+    {
+      "timestamp": "5:54",
+      "text": "just can't support it,\nthey have other things"
+    },
+    {
+      "timestamp": "5:56",
+      "text": "to spend that money on, that extra money"
+    },
+    {
+      "timestamp": "6:00",
+      "text": "because their incomes\njust can't support it,"
+    },
+    {
+      "timestamp": "6:03",
+      "text": "so they will be highly\nsensitive to changes in price."
+    },
+    {
+      "timestamp": "6:07",
+      "text": "So high sensitivity to changes in price,"
+    },
+    {
+      "timestamp": "6:09",
+      "text": "more elastic."
+    },
+    {
+      "timestamp": "6:13",
+      "text": "Now what about luxuries\nversus necessities?"
+    },
+    {
+      "timestamp": "6:16",
+      "text": "Let's start with necessities."
+    },
+    {
+      "timestamp": "6:18",
+      "text": "If this is something\nthat you absolutely need,"
+    },
+    {
+      "timestamp": "6:21",
+      "text": "then even if the price\nwere to go up a good bit,"
+    },
+    {
+      "timestamp": "6:24",
+      "text": "as long as you can still afford it,"
+    },
+    {
+      "timestamp": "6:26",
+      "text": "you might still go for that thing."
+    },
+    {
+      "timestamp": "6:28",
+      "text": "So for example, let's say\nthere's some medicine,"
+    },
+    {
+      "timestamp": "6:30",
+      "text": "let's say you're a diabetic\nand you need insulin,"
+    },
+    {
+      "timestamp": "6:32",
+      "text": "if you don't get insulin,\nreally bad things"
+    },
+    {
+      "timestamp": "6:34",
+      "text": "are going to happen."
+    },
+    {
+      "timestamp": "6:35",
+      "text": "If they were to raise the price of insulin"
+    },
+    {
+      "timestamp": "6:38",
+      "text": "by 20, 30, 40%, assuming that\nyou could still afford it,"
+    },
+    {
+      "timestamp": "6:41",
+      "text": "you would still buy the same quantity"
+    },
+    {
+      "timestamp": "6:43",
+      "text": "because you need that insulin,"
+    },
+    {
+      "timestamp": "6:45",
+      "text": "and so if something is a necessity,"
+    },
+    {
+      "timestamp": "6:49",
+      "text": "necessity, you're gonna\nbe less price sensitive,"
+    },
+    {
+      "timestamp": "6:52",
+      "text": "the quantity is going to\nbe less sensitive to price,"
+    },
+    {
+      "timestamp": "6:54",
+      "text": "and so you're going to be less elastic,"
+    },
+    {
+      "timestamp": "6:59",
+      "text": "but if something's a luxury,\nif we're talking about"
+    },
+    {
+      "timestamp": "7:03",
+      "text": "you know, gold tiaras,\nand the price of gold"
+    },
+    {
+      "timestamp": "7:06",
+      "text": "were to go up dramatically, well then"
+    },
+    {
+      "timestamp": "7:09",
+      "text": "a lot of people will say, I might not need"
+    },
+    {
+      "timestamp": "7:11",
+      "text": "that gold tiara anymore,\nit's really not gonna make"
+    },
+    {
+      "timestamp": "7:13",
+      "text": "a big difference in my life."
+    },
+    {
+      "timestamp": "7:15",
+      "text": "So, in general, luxuries,"
+    },
+    {
+      "timestamp": "7:17",
+      "text": "luxury"
+    },
+    {
+      "timestamp": "7:19",
+      "text": "will be associated with more elasticity."
+    },
+    {
+      "timestamp": "7:24",
+      "text": "Now there could be\nexceptions, if something isn't"
+    },
+    {
+      "timestamp": "7:27",
+      "text": "kind of the ultra luxury category,"
+    },
+    {
+      "timestamp": "7:30",
+      "text": "and if maybe the price were to go up,"
+    },
+    {
+      "timestamp": "7:32",
+      "text": "maybe the people buying\nit, it's a very low share"
+    },
+    {
+      "timestamp": "7:35",
+      "text": "of their income, and maybe it's a brand"
+    },
+    {
+      "timestamp": "7:37",
+      "text": "that, at least the people buying it"
+    },
+    {
+      "timestamp": "7:40",
+      "text": "feel that there's no substitute for it,"
+    },
+    {
+      "timestamp": "7:42",
+      "text": "well then maybe it might\nnot be as sensitive,"
+    },
+    {
+      "timestamp": "7:45",
+      "text": "but we're talking about\nin broad generalities."
+    },
+    {
+      "timestamp": "7:48",
+      "text": "Now the last factor that\nis sometimes talked about"
+    },
+    {
+      "timestamp": "7:51",
+      "text": "is the narrowness of the market."
+    },
+    {
+      "timestamp": "7:53",
+      "text": "Now what are we talking about here?"
+    },
+    {
+      "timestamp": "7:54",
+      "text": "So, for example, we could\nbe talking about the market,"
+    },
+    {
+      "timestamp": "7:58",
+      "text": "market for apples,"
+    },
+    {
+      "timestamp": "8:01",
+      "text": "or you could talk about the\nmarket, market for food."
+    },
+    {
+      "timestamp": "8:07",
+      "text": "Which of these markets,\nthey're kind of both"
+    },
+    {
+      "timestamp": "8:09",
+      "text": "describing food, but\nwhich one is more narrow?"
+    },
+    {
+      "timestamp": "8:11",
+      "text": "Yes, apples are a subset of all food."
+    },
+    {
+      "timestamp": "8:15",
+      "text": "And so, if we're talking\nabout the market for apples,"
+    },
+    {
+      "timestamp": "8:18",
+      "text": "the narrower situation, so\nif we're talking about the"
+    },
+    {
+      "timestamp": "8:21",
+      "text": "narrower,"
+    },
+    {
+      "timestamp": "8:23",
+      "text": "narrower market, you tend\nto have more substitutes."
+    },
+    {
+      "timestamp": "8:26",
+      "text": "So if the price of apples go up,"
+    },
+    {
+      "timestamp": "8:28",
+      "text": "people say well maybe I'm\ngonna go buy some pears,"
+    },
+    {
+      "timestamp": "8:30",
+      "text": "or bananas, or something\nelse instead of the apples,"
+    },
+    {
+      "timestamp": "8:33",
+      "text": "and so you're gonna be\nmore, quantity will be more"
+    },
+    {
+      "timestamp": "8:36",
+      "text": "sensitive to changes in price,"
+    },
+    {
+      "timestamp": "8:38",
+      "text": "and so you're gonna have more elasticity,"
+    },
+    {
+      "timestamp": "8:43",
+      "text": "but if you have a broader\ndefinition of your market,"
+    },
+    {
+      "timestamp": "8:45",
+      "text": "the market for food, well now the food"
+    },
+    {
+      "timestamp": "8:49",
+      "text": "looks a lot more like it's a necessity,"
+    },
+    {
+      "timestamp": "8:51",
+      "text": "there are very few substitutes for food,"
+    },
+    {
+      "timestamp": "8:54",
+      "text": "if I stop eating food, well I,"
+    },
+    {
+      "timestamp": "8:57",
+      "text": "it's not like I can eat, you know,"
+    },
+    {
+      "timestamp": "8:59",
+      "text": "change or just live off\nof air, or whatever else,"
+    },
+    {
+      "timestamp": "9:04",
+      "text": "there's really no substitutes for food,"
+    },
+    {
+      "timestamp": "9:06",
+      "text": "it is an absolute necessity."
+    },
+    {
+      "timestamp": "9:08",
+      "text": "So the broader the market definition,"
+    },
+    {
+      "timestamp": "9:11",
+      "text": "so the broader the market,\nwe tend to be dealing"
+    },
+    {
+      "timestamp": "9:14",
+      "text": "with a less elastic,"
+    },
+    {
+      "timestamp": "9:17",
+      "text": "less price elasticity of demand."
+    }
+  ],
+  "full_text": "- [Instructor] In other\nvideos we have already started talking about the price\nelasticity of demand, and what we're gonna do in this video is think about the\nfactors that might drive the price elasticity of\ndemand in a given market to be more or less elastic. So one could say that\nwe're gonna think about the determinants of the\nprice elasticity of demand. Now before we even talk\nabout those determinants or those factors, let's\njust give ourselves a little bit of a review\nof what an elastic or an inelastic market might look like. So let me draw my price and quantity axes that we are pretty familiar\nwith at this point. So quantity on the horizontal axis, price on the vertical axis, and remember, price elasticity of\ndemand is percent change in quantity for given\npercent change in price. So a high elasticity\nwould say that you have a large percent change in quantity for a given percent change in price, so high elasticity would\nlook something like this, it would be a flatter demand curve. So this might look something like that, so I'll write that as high, high elasticity elasticity. And low elasticity would be that your percentage in quantity\ndoes not change much depending on your percent change in price. So low elasticity, the closer and closer we get to a vertical curve,\nthe lower our elasticity, so low elasticity would\nlook something like that. A low elasticity demand curve. Low elasticity. Elasticity. In other videos we even\nthink about a perfectly inelastic market in\nwhich case you would have a vertical demand curve. But let's now think about the factors that might lead us to be closer\nto the high elasticity case or closer to the low elasticity case. So the factors that economists\nwill generally point to are substitutes, timeframe, income share, whether the market we're talking about is about a luxury or necessity, and the narrowness of a market. So let's start with substitutes. So let's imagine first a world where there are many substitutes for the good or service\nthat we're talking about. Many substitutes. And we can think of examples in our heads for markets of goods or services where there are many substitutes, let's say it's the market for Fuji apples. Well, the other substitutes\nare the other types of apples out there, McIntosh apples and Red Delicious apples, and all of those, and so for a given\npercent change in price, would you expect the percent change in quantity demanded of Fuji\napples to change dramatically? Well if there are many substitutes, and only the Fuji apples, say, get a lot more expensive,\nthen people will go to the substitutes, they're more likely to go the the Red Delicious,\nor the McIntosh apples, so when you have many substitutes, that tends to lead to more elasticity. More elasticity. People quantity, I guess you could say, would be very sensitive to price. And you could go the other way around if you have few substitutes. Few substitutes. Well, then, even if the\nprice changes a little bit, or even if it changes a lot, people say well I don't know what I\ncould substitute that with, so they might still buy a\nreasonably similar quantity, so this would be less, less elastic. Less elastic. Now what about timeframe, how\ndoes that affect elasticity? Well, imagine that you\nare selling umbrellas and it is raining right now. So for thinking about a short timeframe, while it is raining,\nthen you could probably raise the prices on umbrellas a good bit, and assuming you have good foot traffic, a lot of people are\nprobably going to be willing to pay that price, and\nso in a short timeframe, in a short, short timeframe, things tend to be less elastic. Less elastic. But over a longer timeframe, so longer timeframe, people\nmight say, hey you're trying to really rip me off with those umbrellas and take advantage of me,\nI can go someplace else and find umbrellas, I could\ngo online or whatever else, and so there, people tend to\nbe more sensitive to price on the longer timeframe, they\ncan find their substitutes, going back to the previous determinant, and so things tend to be more elastic. So once again, you\ncould view elasticity as how sensitive quantity is to price. So next, income share. So let's first think about something that makes up a very small\npercentage of your income, say bubble gum, and let's\nsay bubble gum right now is 25 cents, and if it\nwere to go to 50 cents, that would likely reduce\nthe quantity demanded, but it might not be so significant because going from 25 cents to 50 cents isn't gonna make a big difference for most people's pocket books. So in general, the lower the income share, lower share of income, the less elastic, the less elastic that market is going to be. But imagine something that\nis a high share of income. So let's say we're talking about, let me just write here, so high share, high share of income, so let's say we're talking about an automobile, and if\npeople are already spending 20% or 30% of their\nincome on that automobile and that automobile were to double, the cost of that versus the gum ball drop, the bubble gum, well then\npeople just wouldn't even be able to demand the same quantities that they were able to\nbefore because their income just can't support it,\nthey have other things to spend that money on, that extra money because their incomes\njust can't support it, so they will be highly\nsensitive to changes in price. So high sensitivity to changes in price, more elastic. Now what about luxuries\nversus necessities? Let's start with necessities. If this is something\nthat you absolutely need, then even if the price\nwere to go up a good bit, as long as you can still afford it, you might still go for that thing. So for example, let's say\nthere's some medicine, let's say you're a diabetic\nand you need insulin, if you don't get insulin,\nreally bad things are going to happen. If they were to raise the price of insulin by 20, 30, 40%, assuming that\nyou could still afford it, you would still buy the same quantity because you need that insulin, and so if something is a necessity, necessity, you're gonna\nbe less price sensitive, the quantity is going to\nbe less sensitive to price, and so you're going to be less elastic, but if something's a luxury,\nif we're talking about you know, gold tiaras,\nand the price of gold were to go up dramatically, well then a lot of people will say, I might not need that gold tiara anymore,\nit's really not gonna make a big difference in my life. So, in general, luxuries, luxury will be associated with more elasticity. Now there could be\nexceptions, if something isn't kind of the ultra luxury category, and if maybe the price were to go up, maybe the people buying\nit, it's a very low share of their income, and maybe it's a brand that, at least the people buying it feel that there's no substitute for it, well then maybe it might\nnot be as sensitive, but we're talking about\nin broad generalities. Now the last factor that\nis sometimes talked about is the narrowness of the market. Now what are we talking about here? So, for example, we could\nbe talking about the market, market for apples, or you could talk about the\nmarket, market for food. Which of these markets,\nthey're kind of both describing food, but\nwhich one is more narrow? Yes, apples are a subset of all food. And so, if we're talking\nabout the market for apples, the narrower situation, so\nif we're talking about the narrower, narrower market, you tend\nto have more substitutes. So if the price of apples go up, people say well maybe I'm\ngonna go buy some pears, or bananas, or something\nelse instead of the apples, and so you're gonna be\nmore, quantity will be more sensitive to changes in price, and so you're gonna have more elasticity, but if you have a broader\ndefinition of your market, the market for food, well now the food looks a lot more like it's a necessity, there are very few substitutes for food, if I stop eating food, well I, it's not like I can eat, you know, change or just live off\nof air, or whatever else, there's really no substitutes for food, it is an absolute necessity. So the broader the market definition, so the broader the market,\nwe tend to be dealing with a less elastic, less price elasticity of demand.",
+  "segment_count": 209
+}

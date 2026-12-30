@@ -1,0 +1,274 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/economics-personal-finance-va/x3ed8f3aede624754:macroeconomic-challenges/x3ed8f3aede624754:business-cycles/v/unemployment-dynamics",
+  "slug": "unemployment-dynamics",
+  "title": "(Un)employment dynamics",
+  "description": "Unemployment is influenced by changes in the macroeconomy, which affect cyclical unemployment levels. When unemployment rises, it leads to lower consumer spending, causing prices to drop and possibly resulting in lower production and even more unemployment. Additionally, unemployment increases government spending through benefits and reduces government revenue, as fewer people are earning paychecks to tax.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Instructor] So let's talk a little bit"
+    },
+    {
+      "timestamp": "0:00",
+      "text": "about what unemployment is"
+    },
+    {
+      "timestamp": "0:02",
+      "text": "and what might drive it\nto go higher or lower."
+    },
+    {
+      "timestamp": "0:06",
+      "text": "So when most people hear unemployment,"
+    },
+    {
+      "timestamp": "0:08",
+      "text": "they think of, \"Well, who isn't working?\""
+    },
+    {
+      "timestamp": "0:11",
+      "text": "And that is kind of true,"
+    },
+    {
+      "timestamp": "0:13",
+      "text": "but when people come up\nwith the unemployment rate,"
+    },
+    {
+      "timestamp": "0:16",
+      "text": "which is usually given as a percentage,"
+    },
+    {
+      "timestamp": "0:19",
+      "text": "it's actually not calculated\nby the total number of people"
+    },
+    {
+      "timestamp": "0:23",
+      "text": "not working divided by the population."
+    },
+    {
+      "timestamp": "0:25",
+      "text": "Instead, it's typically\nthe people not working,"
+    },
+    {
+      "timestamp": "0:30",
+      "text": "people not working,"
+    },
+    {
+      "timestamp": "0:35",
+      "text": "but looking for a job,"
+    },
+    {
+      "timestamp": "0:38",
+      "text": "but looking for work over\nthe total labor force,"
+    },
+    {
+      "timestamp": "0:47",
+      "text": "so the labor force is\npeople who are working"
+    },
+    {
+      "timestamp": "0:50",
+      "text": "or looking for work,"
+    },
+    {
+      "timestamp": "0:52",
+      "text": "working plus looking for work,"
+    },
+    {
+      "timestamp": "0:57",
+      "text": "and so there are situations"
+    },
+    {
+      "timestamp": "0:59",
+      "text": "where people drop out of the labor force"
+    },
+    {
+      "timestamp": "1:01",
+      "text": "where they're saying, \"Hey,\nI'm never going to get a job.\""
+    },
+    {
+      "timestamp": "1:03",
+      "text": "Or maybe there's just\nsomething that keeps them"
+    },
+    {
+      "timestamp": "1:06",
+      "text": "from getting an official job,"
+    },
+    {
+      "timestamp": "1:08",
+      "text": "maybe they have to take\ncare of something at home,"
+    },
+    {
+      "timestamp": "1:10",
+      "text": "which we all know is a job,"
+    },
+    {
+      "timestamp": "1:11",
+      "text": "but it doesn't get tabulated\nthis way, looking for work."
+    },
+    {
+      "timestamp": "1:15",
+      "text": "Now let's think about some of the things"
+    },
+    {
+      "timestamp": "1:17",
+      "text": "that might drive the unemployment\nrate higher or lower."
+    },
+    {
+      "timestamp": "1:21",
+      "text": "So unemployment going higher,"
+    },
+    {
+      "timestamp": "1:25",
+      "text": "which tends to be something\nthat we do not want."
+    },
+    {
+      "timestamp": "1:30",
+      "text": "Well, this might be just a\nlack of demand for labor,"
+    },
+    {
+      "timestamp": "1:37",
+      "text": "lack of demand for labor,"
+    },
+    {
+      "timestamp": "1:42",
+      "text": "and there's a lot of things\nthat could cause that."
+    },
+    {
+      "timestamp": "1:44",
+      "text": "You could cause it's a\nweak economy, weak economy."
+    },
+    {
+      "timestamp": "1:49",
+      "text": "It might be that the labor\ndoesn't have the right skills,"
+    },
+    {
+      "timestamp": "1:53",
+      "text": "not right skills."
+    },
+    {
+      "timestamp": "1:58",
+      "text": "It could be that this\ndenominator right over here,"
+    },
+    {
+      "timestamp": "2:00",
+      "text": "that this is going up,"
+    },
+    {
+      "timestamp": "2:02",
+      "text": "so it might be an increase,\nincrease, in labor force,"
+    },
+    {
+      "timestamp": "2:09",
+      "text": "in labor force."
+    },
+    {
+      "timestamp": "2:11",
+      "text": "It could be a lot of graduates\ncoming out of college."
+    },
+    {
+      "timestamp": "2:13",
+      "text": "It could be a lot of people\ncoming into that area"
+    },
+    {
+      "timestamp": "2:16",
+      "text": "who are looking for work."
+    },
+    {
+      "timestamp": "2:19",
+      "text": "These things would increase\nboth the total labor force"
+    },
+    {
+      "timestamp": "2:22",
+      "text": "and the people looking for\nwork who haven't found it yet,"
+    },
+    {
+      "timestamp": "2:27",
+      "text": "and so that could increase\nthe unemployment percentage."
+    },
+    {
+      "timestamp": "2:31",
+      "text": "Now, what are things that could cause"
+    },
+    {
+      "timestamp": "2:33",
+      "text": "unemployment to go down,"
+    },
+    {
+      "timestamp": "2:34",
+      "text": "unemployment to go down?"
+    },
+    {
+      "timestamp": "2:39",
+      "text": "Well, that might be the opposite."
+    },
+    {
+      "timestamp": "2:41",
+      "text": "People leaving the labor force."
+    },
+    {
+      "timestamp": "2:43",
+      "text": "Leaving the labor force\nfor various reasons."
+    },
+    {
+      "timestamp": "2:48",
+      "text": "It could be strong hiring,"
+    },
+    {
+      "timestamp": "2:52",
+      "text": "strong hiring,"
+    },
+    {
+      "timestamp": "2:54",
+      "text": "because there's a lot of demand for labor,"
+    },
+    {
+      "timestamp": "2:55",
+      "text": "people have the right skills,"
+    },
+    {
+      "timestamp": "2:57",
+      "text": "the economy's picking up,"
+    },
+    {
+      "timestamp": "2:58",
+      "text": "people want more output\nand so that goes down,"
+    },
+    {
+      "timestamp": "3:01",
+      "text": "and there's other things\nthat could drive these."
+    },
+    {
+      "timestamp": "3:03",
+      "text": "The government could get involved,"
+    },
+    {
+      "timestamp": "3:05",
+      "text": "create stimulus that drives the economy,"
+    },
+    {
+      "timestamp": "3:07",
+      "text": "and, once again, that might create"
+    },
+    {
+      "timestamp": "3:09",
+      "text": "stronger hiring, et cetera."
+    },
+    {
+      "timestamp": "3:11",
+      "text": "So this is a very high level of the things"
+    },
+    {
+      "timestamp": "3:13",
+      "text": "that could drive what unemployment is"
+    },
+    {
+      "timestamp": "3:15",
+      "text": "and the things that\ncould drive it up or down"
+    },
+    {
+      "timestamp": "3:18",
+      "text": "at a very high level."
+    }
+  ],
+  "full_text": "- [Instructor] So let's talk a little bit about what unemployment is and what might drive it\nto go higher or lower. So when most people hear unemployment, they think of, \"Well, who isn't working?\" And that is kind of true, but when people come up\nwith the unemployment rate, which is usually given as a percentage, it's actually not calculated\nby the total number of people not working divided by the population. Instead, it's typically\nthe people not working, people not working, but looking for a job, but looking for work over\nthe total labor force, so the labor force is\npeople who are working or looking for work, working plus looking for work, and so there are situations where people drop out of the labor force where they're saying, \"Hey,\nI'm never going to get a job.\" Or maybe there's just\nsomething that keeps them from getting an official job, maybe they have to take\ncare of something at home, which we all know is a job, but it doesn't get tabulated\nthis way, looking for work. Now let's think about some of the things that might drive the unemployment\nrate higher or lower. So unemployment going higher, which tends to be something\nthat we do not want. Well, this might be just a\nlack of demand for labor, lack of demand for labor, and there's a lot of things\nthat could cause that. You could cause it's a\nweak economy, weak economy. It might be that the labor\ndoesn't have the right skills, not right skills. It could be that this\ndenominator right over here, that this is going up, so it might be an increase,\nincrease, in labor force, in labor force. It could be a lot of graduates\ncoming out of college. It could be a lot of people\ncoming into that area who are looking for work. These things would increase\nboth the total labor force and the people looking for\nwork who haven't found it yet, and so that could increase\nthe unemployment percentage. Now, what are things that could cause unemployment to go down, unemployment to go down? Well, that might be the opposite. People leaving the labor force. Leaving the labor force\nfor various reasons. It could be strong hiring, strong hiring, because there's a lot of demand for labor, people have the right skills, the economy's picking up, people want more output\nand so that goes down, and there's other things\nthat could drive these. The government could get involved, create stimulus that drives the economy, and, once again, that might create stronger hiring, et cetera. So this is a very high level of the things that could drive what unemployment is and the things that\ncould drive it up or down at a very high level.",
+  "segment_count": 66
+}

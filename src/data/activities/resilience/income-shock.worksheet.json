@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "type": "worksheet",
+ "status": "live",
+ "title": {
+  "fa": "کاربرگ شوک درآمدی",
+  "en": "Income shock worksheet"
+ },
+ "entry": {
+  "fa": "/worksheets/resilience/income-shock-fa.html",
+  "en": "/worksheets/resilience/income-shock-en.html"
+ },
+ "measures": [
+  "shock_scenario_decision"
+ ],
+ "completion": "all_required_fields",
+ "bands": [
+  "runway"
+ ],
+ "storage": "bands_only"
+}

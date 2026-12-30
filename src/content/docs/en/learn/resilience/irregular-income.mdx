@@ -1,0 +1,153 @@
+---
+title: "Irregular income: plan on the floor"
+description: "If your income changes every month, work out your income floor, cover essentials with it and carry good months into weak ones."
+---
+
+import Callout from '@fc/Callout.astro';
+import Say from '@fc/Say.astro';
+import Figure from '@fc/Figure.astro';
+import Spoiler from '@fc/Spoiler.astro';
+import Ask from '@fc/Ask.astro';
+import Think from '@fc/Think.astro';
+import Mission from '@fc/Mission.astro';
+import StudioCTA from '@fc/StudioCTA.astro';
+import Calc from '@fc/Calc.astro';
+import Cards from '@fc/Cards.astro';
+import Worksheet from '@fc/Worksheet.astro';
+import LessonCover from '@fc/LessonCover.astro';
+
+<LessonCover />
+
+The decision for this lesson: **this week, calculate your income "floor" and cover essentials with that alone.**
+
+<Say who="teacher">How much do you earn in a good month, and how much in a bad one?</Say>
+<Say who="student">Thirty million in a good month, nine in a bad one; but rent is the same every month.</Say>
+
+<Ask id="ii-poll" type="poll" question="Which describes your income best?" options={[
+	{ text: 'Fixed and predictable', why: 'This lesson is for changing income; if yours is fixed, skim the "floor" part quickly.' },
+	{ text: 'Variable: sales, projects or commission', why: 'This group gains most from a floor: cover essentials with your weakest months.' },
+	{ text: 'Mixed: a fixed salary plus freelance work', why: 'Treat the salary as the base and the extra income as your "good months".' },
+]} />
+
+## Why is the average misleading?
+
+Say your income over six months was 18, 30, 12, 25, 9 and 26 million toman; the average is 20 million. If you arrange life around 20 million, in the 9 million month you are 11 million short and must borrow. The average is right, but **rent and instalments do not look at averages; they fall due in full every month.**
+
+<Callout type="myth" title="Common belief">
+"I take the good month as my benchmark; bad months get made up for."
+
+A bad month usually arrives before the good one and has to be covered right then, not months later. A plan that only works in good months is not a plan; it is hope.
+</Callout>
+
+## What is the "floor" and how do we calculate it?
+
+The floor is the income you can be fairly sure of even in weak months. The simplest way: write down past months (ideally 6 to 12) and take the **average of the weakest quarter of months**.
+
+<Figure caption="Six months of income; the dashed line is the floor and anything above it counts as a good month">
+<svg class="fc-svg" viewBox="0 0 340 200" role="img" aria-label="Six months of income and the floor line"><rect class="b" x="14" y="76" width="36" height="84" rx="4"/><rect class="a" x="62" y="40" width="36" height="120" rx="4"/><rect class="b" x="110" y="112" width="36" height="48" rx="4"/><rect class="a" x="158" y="60" width="36" height="100" rx="4"/><rect class="b" x="206" y="124" width="36" height="36" rx="4"/><rect class="a" x="254" y="56" width="36" height="104" rx="4"/><line x1="8" y1="118" x2="300" y2="118" stroke="currentColor" stroke-dasharray="5 4"/><text class="s" x="320" y="122">Floor</text><text class="s" x="170" y="184">Months 1 to 6</text></svg>
+</Figure>
+
+<Callout type="formula" title="Income floor">
+Floor = average of the weakest quarter of months (for 6 months: the average of the 2 weakest; for 12 months: the 3 weakest)
+</Callout>
+
+<Callout type="example">
+From the six months above, the two weak months are 9 and 12 million. Floor = (9 + 12) ÷ 2 = 10.5 million. If your essentials (rent, food, transport, health, instalments) are 10 million, the floor covers them. Anything above 10.5 is "good-month surplus". (Numbers are illustrative.)
+</Callout>
+
+<Ask id="ii-quiz1" question="Your six months of income are 18, 30, 12, 25, 9 and 26 million. What is the floor (average of the 2 weakest)?" options={[
+	{ text: '20 million', why: 'That is the average of all months, not the floor.' },
+	{ text: '10.5 million', correct: true, why: 'Right: (9 + 12) ÷ 2 = 10.5 million.' },
+	{ text: '9 million', why: 'That is just the worst month; the floor averages a few weak months so it does not hinge on one unusual event.' },
+]} />
+
+## Essentials on the floor, the rest on the surplus
+
+The rule is simple. **Cover essentials with the floor; anything above it is surplus and gets divided before it is spent.** As one example of dividing: first fill a buffer up to one full month of essentials, then give a share to goals and the rest to free spending. You choose the percentages; the point is to decide before the money arrives.
+
+A practical method is "paying yourself a salary": income first lands in a holding account, and each month a fixed amount (near the floor) moves to the spending account. In good months the surplus builds up; in weak months the holding account bridges the gap.
+
+<Think id="ii-floor">
+Write down your last six to twelve months of income and work out the floor. Are your essentials above or below it?
+<Fragment slot="answer">If essentials are above the floor you have two routes: cut essentials (such as instalments or rent) or raise the floor (regular clients, monthly contracts). Until then, you need a larger buffer.</Fragment>
+</Think>
+
+<Calc kind="fund" />
+
+## A full example: three good months, three weak ones
+
+A seller earned 18, 30, 12, 25, 9 and 26 million over six months, with essentials of 10 million; the floor is 10.5. Each month 10 million moves from the holding account to the spending account. Month one brings 18: 10 for essentials and 8 surplus. Month two brings 30 and 20 surplus. Month three brings only 12, with 2 surplus; month five brings 9, a 1 million shortfall that earlier surplus covers. After six months income totals 120 and essentials 60; a 60 million surplus, and even the 9 million month forced neither borrowing nor rushed selling.
+
+<Callout type="example">
+If this seller had arranged life around the 20 million average, the 9 million month would be 11 million short and the 12 million month 8 million short. With the floor, spending is the same 10 million every month and differences are absorbed by the holding account. (Numbers are illustrative.)
+</Callout>
+
+## Tie commitments to the floor
+
+The biggest risk with irregular income is a fixed commitment: a long lease, a loan instalment, a guarantee. Before any new commitment ask one question: **"In the weakest month I have seen, can I still pay this?"** If not, either make the commitment smaller, enlarge your buffer before signing, or negotiate flexible terms (for example longer, smaller instalments). That one-minute question prevents multi-year problems.
+
+## An Iranian number, with a date
+
+<Callout type="example" title="An Iranian number, with a date">
+At its session on 24 Esfand 1404 the Supreme Labor Council raised the 1405 minimum wage by 60% and other wage levels by 45%; Hamshahri Online reported at the same time that the workers' living-cost basket had risen more than 80% over a year (from about 23 to over 42 million toman). Even a "fixed" income moves at a different speed from costs. For you: compare your floor with prices every three months and act early if the gap between essentials and the floor narrows.
+</Callout>
+
+<Callout type="warning">
+Good-month surplus is not "savings ready to spend". If it is spent before you decide, the next weak month is covered by debt. Divide first, spend after.
+</Callout>
+
+## When both sides vary
+
+Sometimes costs also change month to month: materials, a colleague's pay, tax. Then work out two numbers: the **income floor** and the **ceiling of essential costs**. If the gap between them goes negative, the business is being filled from your own pocket in a weak month. Note that gap every month; recording it alone makes decisions clearer. Keep business money and household money apart as far as you can so one weak month does not become two.
+
+<Ask id="ii-quiz2" question="In a good month you have surplus income. What is the best move?" options={[
+	{ text: 'Divide the surplus between buffer, goals and free spending before spending', correct: true, why: 'Right: the decision is made before the money arrives and the next weak month is covered.' },
+	{ text: 'Raise my lifestyle to match the good month', why: 'In a weak month the gap is filled with debt.' },
+	{ text: 'Keep all of it as cash for next month', why: 'Keeping it with no plan does not clarify anything; part should be assigned to buffer and goals.' },
+]} />
+
+See how one sentence helps: <Spoiler id="ii-spoiler">If you do not know your floor, you sign the lease optimistically; if you do, you ask before signing, "can I still pay in a 9 million month?"</Spoiler>
+
+<Ask id="ii-stance" type="poll" question="When you think about how uncertain your income is, which is closest to how you are?" options={[
+	{ text: 'I prefer not to think about it', why: 'This is only a description, neither better nor worse. Many people are here.' },
+	{ text: 'I worry but have not worked out a number', why: 'A common description; a floor figure gives the worry something clear to hold.' },
+	{ text: 'I roughly know my floor', why: 'A good starting point; you can sharpen it or leave it as it is.' },
+	{ text: 'I have calculated the floor and hold a buffer', why: 'A description of where you are now, not a score; answer again in a few months.' },
+]} />
+
+## Common mistakes
+
+- Using the best month or the average as a benchmark and ignoring the weakest months.
+- Spending good-month surplus before dividing it.
+- Having no holding account and paying everything straight from the day's income.
+- Forgetting to revisit the floor when prices or clients change.
+
+<Worksheet />
+
+<Mission id="ii-week1" items={[
+	'Write down your income for the last 6 to 12 months.',
+	'Find the weakest quarter of months and take their average.',
+	'Write your monthly essentials and compare them with the floor.',
+	'Choose a holding account for incoming income.',
+	'Decide a fixed split for good-month surplus before next month.',
+]} />
+
+## Quick review
+
+<Cards id="ii-cards" items={[
+	{ front: 'Income floor', back: 'Average of the weakest quarter of months; the income you can fairly rely on.' },
+	{ front: 'Good-month surplus', back: 'Whatever rises above the floor; divide it before it is spent.' },
+	{ front: 'Holding account', back: 'Income lands there first and a fixed amount near the floor moves out each month.' },
+	{ front: 'Buffer', back: 'Money that bridges the gap in a weak month.' },
+]} />
+
+<StudioCTA />
+
+## Sources
+
+- Khan Academy (Texas Essential Knowledge and Skills: Personal Financial Literacy), unit "Budgeting and saving": the lesson structure follows this unit, rewritten in our own words and adapted for Iran.
+- OECD/INFE, Core Competencies Framework on Financial Literacy for Adults (2016).
+- CFPB, Your Money, Your Goals (budgeting and cash-flow toolkit).
+- Supreme Labor Council resolution of 24 Esfand 1404 on the 1405 minimum wage; Hamshahri Online, "Details of the 1405 wage resolution" (hamshahrionline.ir/news/1024272). Owner: cross-check percentages and the living-cost basket figures against the official resolution and council reports before publishing.
+
+Example numbers are illustrative and this lesson is not personal financial advice.

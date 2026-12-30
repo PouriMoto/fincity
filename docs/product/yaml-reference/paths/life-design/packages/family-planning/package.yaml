@@ -1,0 +1,43 @@
+schema_version: 1
+id: life-design.family-planning
+version: 1
+order: 40
+status: planned
+title:
+  fa: برنامه‌ریزی مالی خانواده
+  en: Family Financial Planning
+description:
+  fa: گفت‌وگو و هماهنگی درباره اهداف و مسئولیت‌های مالی مشترک.
+  en: A structured learning package covering family financial planning.
+problem_statement:
+  fa: گفت‌وگو و هماهنگی درباره اهداف و مسئولیت‌های مالی مشترک.
+  en: A learner needs a structured way to understand and apply family financial planning.
+prerequisites: []
+learning_objectives:
+- id: life-design.family-planning.objective.1
+  text:
+    fa: فرد بتواند مفاهیم اصلی «برنامه‌ریزی مالی خانواده» را در یک موقعیت آموزشی توضیح دهد و به کار گیرد.
+    en: Learners can explain and apply the core ideas of family financial planning in a learning scenario.
+parts:
+- shared-goals
+- communication
+- responsibilities
+lesson_ids:
+- family-planning
+- family-money-talk
+- shared-responsibilities
+measurement_dimensions:
+- financial_life_design
+indicator_ids:
+- goal_clarity
+- goal_plan_created
+- financial_plan_reviewed
+activity_ids: []
+completion:
+  required_parts: all
+  final_review: null
+  completion_does_not_imply_real_world_financial_improvement: true
+estimated_minutes: null
+content_quality:
+  evidence_review_required: true
+  expert_review_required_for_high_stakes_topics: true

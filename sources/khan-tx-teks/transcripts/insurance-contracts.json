@@ -1,0 +1,618 @@
+{
+  "url": "https://www.khanacademy.org/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:insurance/xa6995ea67a8e9fdd:insurance-basics-and-terminology/v/insurance-contracts",
+  "slug": "insurance-contracts",
+  "title": "Insurance contracts",
+  "description": "It's important to read a insurance contract carefully to understand its terms, like declarations, endorsements, conditions, and exclusions, which explain your rights and responsibilities. Missing these details could lead to unexpected costs, denied claims, or legal issues.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Instructor] We're told\na fire destroys your house"
+    },
+    {
+      "timestamp": "0:02",
+      "text": "and all your belongings,\nso, not a pleasant scenario,"
+    },
+    {
+      "timestamp": "0:05",
+      "text": "and you are provided with two key figures."
+    },
+    {
+      "timestamp": "0:08",
+      "text": "The replacement cost of\nthe house is $350,000."
+    },
+    {
+      "timestamp": "0:12",
+      "text": "So that's what it would\ncost to go get a contractor"
+    },
+    {
+      "timestamp": "0:14",
+      "text": "and rebuild the house."
+    },
+    {
+      "timestamp": "0:15",
+      "text": "And the actual cash value\nof the contents is $50,000."
+    },
+    {
+      "timestamp": "0:19",
+      "text": "So that's all the furniture"
+    },
+    {
+      "timestamp": "0:20",
+      "text": "and your electronics, et cetera,"
+    },
+    {
+      "timestamp": "0:22",
+      "text": "that you had inside of the house."
+    },
+    {
+      "timestamp": "0:23",
+      "text": "How much will insurance pay you?"
+    },
+    {
+      "timestamp": "0:26",
+      "text": "Well, to answer that question,"
+    },
+    {
+      "timestamp": "0:27",
+      "text": "you have to look at your\nspecific insurance policy,"
+    },
+    {
+      "timestamp": "0:30",
+      "text": "And we have here a\npotential insurance policy"
+    },
+    {
+      "timestamp": "0:34",
+      "text": "not too different than the\ntypes of insurance policies"
+    },
+    {
+      "timestamp": "0:38",
+      "text": "that you might see."
+    },
+    {
+      "timestamp": "0:39",
+      "text": "So it just starts off with\njust basic information"
+    },
+    {
+      "timestamp": "0:43",
+      "text": "about the company and yourself."
+    },
+    {
+      "timestamp": "0:46",
+      "text": "In this case, we are John Doe."
+    },
+    {
+      "timestamp": "0:48",
+      "text": "And let's look at the declarations page."
+    },
+    {
+      "timestamp": "0:50",
+      "text": "This is some useful, interesting thing."
+    },
+    {
+      "timestamp": "0:53",
+      "text": "\"This section provides key\ndetails about the policy,"
+    },
+    {
+      "timestamp": "0:55",
+      "text": "including the insured, property location,"
+    },
+    {
+      "timestamp": "0:57",
+      "text": "policy term, coverage limits,\nand deductible amounts.\""
+    },
+    {
+      "timestamp": "0:59",
+      "text": "So this is really the money\nof it, no pun intended."
+    },
+    {
+      "timestamp": "1:03",
+      "text": "So coverage A,"
+    },
+    {
+      "timestamp": "1:05",
+      "text": "it covers $300,000 on the dwelling."
+    },
+    {
+      "timestamp": "1:10",
+      "text": "So of that 300..."
+    },
+    {
+      "timestamp": "1:12",
+      "text": "Let me write this down over here."
+    },
+    {
+      "timestamp": "1:14",
+      "text": "So on the dwelling, so dwelling,"
+    },
+    {
+      "timestamp": "1:19",
+      "text": "our policy covers $300,000."
+    },
+    {
+      "timestamp": "1:23",
+      "text": "And so you might already notice something."
+    },
+    {
+      "timestamp": "1:25",
+      "text": "The house, to replace it, costs 350,000."
+    },
+    {
+      "timestamp": "1:28",
+      "text": "So we're already looking\nlike we're going to be short."
+    },
+    {
+      "timestamp": "1:31",
+      "text": "Other structures, $50,000."
+    },
+    {
+      "timestamp": "1:33",
+      "text": "Well, it doesn't look like"
+    },
+    {
+      "timestamp": "1:34",
+      "text": "there's any other structures here."
+    },
+    {
+      "timestamp": "1:36",
+      "text": "Other structures might\nbe like a detached garage"
+    },
+    {
+      "timestamp": "1:39",
+      "text": "or a shed or something like that."
+    },
+    {
+      "timestamp": "1:42",
+      "text": "Then it tells us personal\nproperty, $50,000."
+    },
+    {
+      "timestamp": "1:45",
+      "text": "So personal property"
+    },
+    {
+      "timestamp": "1:49",
+      "text": "is $50,000."
+    },
+    {
+      "timestamp": "1:51",
+      "text": "That one looks pretty good"
+    },
+    {
+      "timestamp": "1:53",
+      "text": "because our personal property,"
+    },
+    {
+      "timestamp": "1:54",
+      "text": "the cash value of the\ncontents, is $50,000."
+    },
+    {
+      "timestamp": "1:58",
+      "text": "Loss of use, $30,000."
+    },
+    {
+      "timestamp": "2:02",
+      "text": "So that might be, well, you\nmight say, \"What is that?\""
+    },
+    {
+      "timestamp": "2:04",
+      "text": "Well, you have no house to live in."
+    },
+    {
+      "timestamp": "2:05",
+      "text": "You're going to have to go rent a house"
+    },
+    {
+      "timestamp": "2:08",
+      "text": "or rent an apartment someplace."
+    },
+    {
+      "timestamp": "2:09",
+      "text": "You need someplace to live."
+    },
+    {
+      "timestamp": "2:10",
+      "text": "And so that's what loss of use covers."
+    },
+    {
+      "timestamp": "2:12",
+      "text": "Loss of use"
+    },
+    {
+      "timestamp": "2:15",
+      "text": "is going to give you $30,000."
+    },
+    {
+      "timestamp": "2:20",
+      "text": "And then your deductible is\n$10,000 per covered loss."
+    },
+    {
+      "timestamp": "2:25",
+      "text": "So let me write this."
+    },
+    {
+      "timestamp": "2:26",
+      "text": "The deductible, deductible,"
+    },
+    {
+      "timestamp": "2:30",
+      "text": "is $10,000 per covered loss,"
+    },
+    {
+      "timestamp": "2:35",
+      "text": "which means every time one\nof these events happen,"
+    },
+    {
+      "timestamp": "2:38",
+      "text": "you have to pay that $10,000"
+    },
+    {
+      "timestamp": "2:40",
+      "text": "before the insurance is\nactually going to kick in."
+    },
+    {
+      "timestamp": "2:44",
+      "text": "And the premium is just what\nyou've been paying every year"
+    },
+    {
+      "timestamp": "2:46",
+      "text": "in order to get this insurance."
+    },
+    {
+      "timestamp": "2:48",
+      "text": "Now let's see what else is covered here,"
+    },
+    {
+      "timestamp": "2:50",
+      "text": "insurance agreement."
+    },
+    {
+      "timestamp": "2:52",
+      "text": "\"A covered loss is a type of damage"
+    },
+    {
+      "timestamp": "2:54",
+      "text": "or loss that the policy\nwill compensate for."
+    },
+    {
+      "timestamp": "2:56",
+      "text": "This policy covers losses\ncaused by perils such as fire.\""
+    },
+    {
+      "timestamp": "2:59",
+      "text": "Well, that's the category that we're in."
+    },
+    {
+      "timestamp": "3:01",
+      "text": "\"Lightning, windstorm, hail,"
+    },
+    {
+      "timestamp": "3:03",
+      "text": "explosion, theft, and vandalism."
+    },
+    {
+      "timestamp": "3:04",
+      "text": "So it's good. We're covered in this."
+    },
+    {
+      "timestamp": "3:06",
+      "text": "But it's good to look\nat the exclusions here,"
+    },
+    {
+      "timestamp": "3:08",
+      "text": "flood or water damage, earthquakes,"
+    },
+    {
+      "timestamp": "3:10",
+      "text": "intentional damage by the insured."
+    },
+    {
+      "timestamp": "3:12",
+      "text": "Well, you know, that's\nfraud in many cases."
+    },
+    {
+      "timestamp": "3:15",
+      "text": "Wear and tear, mold, mildew."
+    },
+    {
+      "timestamp": "3:17",
+      "text": "So if this was a flood, or\nif this was an earthquake,"
+    },
+    {
+      "timestamp": "3:19",
+      "text": "you would not be covered\nby this insurance policy."
+    },
+    {
+      "timestamp": "3:23",
+      "text": "And so let's see what else we have here."
+    },
+    {
+      "timestamp": "3:26",
+      "text": "Whoops, let me go to the other one."
+    },
+    {
+      "timestamp": "3:28",
+      "text": "It tells us conditions:"
+    },
+    {
+      "timestamp": "3:30",
+      "text": "\"The insurance must notify\nEverTrust Insurance promptly"
+    },
+    {
+      "timestamp": "3:34",
+      "text": "in the event of a loss.\""
+    },
+    {
+      "timestamp": "3:35",
+      "text": "Okay, \"The insured\n(indistinct) proof of loss"
+    },
+    {
+      "timestamp": "3:37",
+      "text": "and cooperate with the\nclaims investigation.\""
+    },
+    {
+      "timestamp": "3:39",
+      "text": "Someone's gonna show up"
+    },
+    {
+      "timestamp": "3:40",
+      "text": "and make sure that these losses are real."
+    },
+    {
+      "timestamp": "3:42",
+      "text": "\"Premiums must be paid on time.\""
+    },
+    {
+      "timestamp": "3:44",
+      "text": "So if you happen to miss your payment,"
+    },
+    {
+      "timestamp": "3:46",
+      "text": "and then this happens,\nyou might be in trouble."
+    },
+    {
+      "timestamp": "3:48",
+      "text": "\"Any disputes must be\nresolved through arbitration,\""
+    },
+    {
+      "timestamp": "3:50",
+      "text": "so if there's a disagreement\nabout maybe what's covered"
+    },
+    {
+      "timestamp": "3:53",
+      "text": "or how much, go through arbitration."
+    },
+    {
+      "timestamp": "3:55",
+      "text": "Endorsements, let's see."
+    },
+    {
+      "timestamp": "3:57",
+      "text": "\"The insured may add optional coverage"
+    },
+    {
+      "timestamp": "4:00",
+      "text": "to customize their policy.\""
+    },
+    {
+      "timestamp": "4:01",
+      "text": "So these are extra things to add."
+    },
+    {
+      "timestamp": "4:03",
+      "text": "Liability insurance for 300,000"
+    },
+    {
+      "timestamp": "4:05",
+      "text": "for bodily injury or property damage."
+    },
+    {
+      "timestamp": "4:07",
+      "text": "That's if someone were\nto come into your house,"
+    },
+    {
+      "timestamp": "4:09",
+      "text": "and let's say you didn't\nrepair your sidewalk"
+    },
+    {
+      "timestamp": "4:11",
+      "text": "or your driveway, and\nsomeone trips and falls,"
+    },
+    {
+      "timestamp": "4:14",
+      "text": "or there's a big hole in your\nfront yard, and they sue you."
+    },
+    {
+      "timestamp": "4:17",
+      "text": "That's what liability is to cover."
+    },
+    {
+      "timestamp": "4:20",
+      "text": "\"A claim is a request by the insured"
+    },
+    {
+      "timestamp": "4:21",
+      "text": "for payment due to cover loss.\""
+    },
+    {
+      "timestamp": "4:22",
+      "text": "Okay, cancellation."
+    },
+    {
+      "timestamp": "4:23",
+      "text": "Okay, so I think we got all"
+    },
+    {
+      "timestamp": "4:25",
+      "text": "of the important information here."
+    },
+    {
+      "timestamp": "4:27",
+      "text": "And so let's just see\nhow it would play out"
+    },
+    {
+      "timestamp": "4:29",
+      "text": "for our particular situation."
+    },
+    {
+      "timestamp": "4:32",
+      "text": "So for our dwelling, we're\ngoing to get the full 300,000."
+    },
+    {
+      "timestamp": "4:36",
+      "text": "Although we're still\ngoing to be 50K short,"
+    },
+    {
+      "timestamp": "4:40",
+      "text": "50K short over there."
+    },
+    {
+      "timestamp": "4:44",
+      "text": "We're going to get the\npersonal property of $50,000"
+    },
+    {
+      "timestamp": "4:48",
+      "text": "and then the loss of use."
+    },
+    {
+      "timestamp": "4:51",
+      "text": "So there, it really is going to be,"
+    },
+    {
+      "timestamp": "4:54",
+      "text": "well, what type of rents\nare we going to have to pay"
+    },
+    {
+      "timestamp": "4:58",
+      "text": "while we rebuild this house?"
+    },
+    {
+      "timestamp": "4:59",
+      "text": "And rebuilding this house might take,"
+    },
+    {
+      "timestamp": "5:02",
+      "text": "especially if many houses in\nthe area were were affected,"
+    },
+    {
+      "timestamp": "5:06",
+      "text": "it might take a little\nwhile to rebuild the house."
+    },
+    {
+      "timestamp": "5:08",
+      "text": "But it could take a year and a half,"
+    },
+    {
+      "timestamp": "5:09",
+      "text": "and you could easily spend $30,000"
+    },
+    {
+      "timestamp": "5:12",
+      "text": "or more on rent in that year and a half"
+    },
+    {
+      "timestamp": "5:16",
+      "text": "because you don't have use of your house,"
+    },
+    {
+      "timestamp": "5:17",
+      "text": "and you need to have someplace to stay."
+    },
+    {
+      "timestamp": "5:20",
+      "text": "So let's assume that\nyou're going to be able"
+    },
+    {
+      "timestamp": "5:21",
+      "text": "to use this entire loss of use."
+    },
+    {
+      "timestamp": "5:23",
+      "text": "So they're going to cover\n$350,000 plus 30,000,"
+    },
+    {
+      "timestamp": "5:29",
+      "text": "so that would be $380,000,"
+    },
+    {
+      "timestamp": "5:34",
+      "text": "except for the fact that you\nhave your deductible here,"
+    },
+    {
+      "timestamp": "5:39",
+      "text": "not accept, but you are going"
+    },
+    {
+      "timestamp": "5:40",
+      "text": "to have to pay out of pocket $10,000 first"
+    },
+    {
+      "timestamp": "5:44",
+      "text": "before this kicks in."
+    },
+    {
+      "timestamp": "5:46",
+      "text": "Now, let's just be clear\nwhat's going on here."
+    },
+    {
+      "timestamp": "5:49",
+      "text": "The money that you needed\nwas actually $400,000."
+    },
+    {
+      "timestamp": "5:53",
+      "text": "That was the 350 plus the\n50,000 plus your loss of use."
+    },
+    {
+      "timestamp": "5:58",
+      "text": "So let's say you're going\nto go rent another place,"
+    },
+    {
+      "timestamp": "6:00",
+      "text": "rent for 18 months."
+    },
+    {
+      "timestamp": "6:04",
+      "text": "Let's say when you go rent another place,"
+    },
+    {
+      "timestamp": "6:06",
+      "text": "let's say it's $2,000 a month."
+    },
+    {
+      "timestamp": "6:08",
+      "text": "If it's $2,000 a month,"
+    },
+    {
+      "timestamp": "6:10",
+      "text": "your rent for 18 months is\ngoing to be another $36,000."
+    },
+    {
+      "timestamp": "6:16",
+      "text": "So here's a situation where\nyou needed actually a total,"
+    },
+    {
+      "timestamp": "6:19",
+      "text": "if you add these two together,"
+    },
+    {
+      "timestamp": "6:21",
+      "text": "you have a total of $436,000\nthat you needed to be covered,"
+    },
+    {
+      "timestamp": "6:26",
+      "text": "but they're only going\nto cover 380,000 of it."
+    },
+    {
+      "timestamp": "6:30",
+      "text": "And even that,"
+    },
+    {
+      "timestamp": "6:32",
+      "text": "you're going to have to\nfirst put the $10,000 in"
+    },
+    {
+      "timestamp": "6:35",
+      "text": "before this over here is going to kick in."
+    }
+  ],
+  "full_text": "- [Instructor] We're told\na fire destroys your house and all your belongings,\nso, not a pleasant scenario, and you are provided with two key figures. The replacement cost of\nthe house is $350,000. So that's what it would\ncost to go get a contractor and rebuild the house. And the actual cash value\nof the contents is $50,000. So that's all the furniture and your electronics, et cetera, that you had inside of the house. How much will insurance pay you? Well, to answer that question, you have to look at your\nspecific insurance policy, And we have here a\npotential insurance policy not too different than the\ntypes of insurance policies that you might see. So it just starts off with\njust basic information about the company and yourself. In this case, we are John Doe. And let's look at the declarations page. This is some useful, interesting thing. \"This section provides key\ndetails about the policy, including the insured, property location, policy term, coverage limits,\nand deductible amounts.\" So this is really the money\nof it, no pun intended. So coverage A, it covers $300,000 on the dwelling. So of that 300... Let me write this down over here. So on the dwelling, so dwelling, our policy covers $300,000. And so you might already notice something. The house, to replace it, costs 350,000. So we're already looking\nlike we're going to be short. Other structures, $50,000. Well, it doesn't look like there's any other structures here. Other structures might\nbe like a detached garage or a shed or something like that. Then it tells us personal\nproperty, $50,000. So personal property is $50,000. That one looks pretty good because our personal property, the cash value of the\ncontents, is $50,000. Loss of use, $30,000. So that might be, well, you\nmight say, \"What is that?\" Well, you have no house to live in. You're going to have to go rent a house or rent an apartment someplace. You need someplace to live. And so that's what loss of use covers. Loss of use is going to give you $30,000. And then your deductible is\n$10,000 per covered loss. So let me write this. The deductible, deductible, is $10,000 per covered loss, which means every time one\nof these events happen, you have to pay that $10,000 before the insurance is\nactually going to kick in. And the premium is just what\nyou've been paying every year in order to get this insurance. Now let's see what else is covered here, insurance agreement. \"A covered loss is a type of damage or loss that the policy\nwill compensate for. This policy covers losses\ncaused by perils such as fire.\" Well, that's the category that we're in. \"Lightning, windstorm, hail, explosion, theft, and vandalism. So it's good. We're covered in this. But it's good to look\nat the exclusions here, flood or water damage, earthquakes, intentional damage by the insured. Well, you know, that's\nfraud in many cases. Wear and tear, mold, mildew. So if this was a flood, or\nif this was an earthquake, you would not be covered\nby this insurance policy. And so let's see what else we have here. Whoops, let me go to the other one. It tells us conditions: \"The insurance must notify\nEverTrust Insurance promptly in the event of a loss.\" Okay, \"The insured\n(indistinct) proof of loss and cooperate with the\nclaims investigation.\" Someone's gonna show up and make sure that these losses are real. \"Premiums must be paid on time.\" So if you happen to miss your payment, and then this happens,\nyou might be in trouble. \"Any disputes must be\nresolved through arbitration,\" so if there's a disagreement\nabout maybe what's covered or how much, go through arbitration. Endorsements, let's see. \"The insured may add optional coverage to customize their policy.\" So these are extra things to add. Liability insurance for 300,000 for bodily injury or property damage. That's if someone were\nto come into your house, and let's say you didn't\nrepair your sidewalk or your driveway, and\nsomeone trips and falls, or there's a big hole in your\nfront yard, and they sue you. That's what liability is to cover. \"A claim is a request by the insured for payment due to cover loss.\" Okay, cancellation. Okay, so I think we got all of the important information here. And so let's just see\nhow it would play out for our particular situation. So for our dwelling, we're\ngoing to get the full 300,000. Although we're still\ngoing to be 50K short, 50K short over there. We're going to get the\npersonal property of $50,000 and then the loss of use. So there, it really is going to be, well, what type of rents\nare we going to have to pay while we rebuild this house? And rebuilding this house might take, especially if many houses in\nthe area were were affected, it might take a little\nwhile to rebuild the house. But it could take a year and a half, and you could easily spend $30,000 or more on rent in that year and a half because you don't have use of your house, and you need to have someplace to stay. So let's assume that\nyou're going to be able to use this entire loss of use. So they're going to cover\n$350,000 plus 30,000, so that would be $380,000, except for the fact that you\nhave your deductible here, not accept, but you are going to have to pay out of pocket $10,000 first before this kicks in. Now, let's just be clear\nwhat's going on here. The money that you needed\nwas actually $400,000. That was the 350 plus the\n50,000 plus your loss of use. So let's say you're going\nto go rent another place, rent for 18 months. Let's say when you go rent another place, let's say it's $2,000 a month. If it's $2,000 a month, your rent for 18 months is\ngoing to be another $36,000. So here's a situation where\nyou needed actually a total, if you add these two together, you have a total of $436,000\nthat you needed to be covered, but they're only going\nto cover 380,000 of it. And even that, you're going to have to\nfirst put the $10,000 in before this over here is going to kick in.",
+  "segment_count": 152
+}

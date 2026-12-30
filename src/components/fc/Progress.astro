@@ -1,0 +1,81 @@
+---
+// U7: "Compare with my past self". Device-first: reads fc:assessments, fc:sessions:<activity>, fc:actions, fc:checkins; merges the account copy when signed in.
+// No overall score, no rank, no streak. Rule-based next step from src/data/nextsteps.json (first matching rule wins).
+import { nextSteps, indicators, activities } from '../../data';
+import { locOf } from '../../lib/i18n';
+const l = locOf(Astro.url, Astro.currentLocale); const lang = l === 'en' ? 'en' : 'fa';
+const pick = (r: { fa: string; en: string }) => r[lang];
+const cfg = {
+	lang, reviewDays: nextSteps.reviewDays,
+	copy: Object.fromEntries(Object.entries(nextSteps.copy).map(([k, v]) => [k, pick(v as any)])),
+	rules: nextSteps.rules.map((r) => ({ id: r.id, when: r.when, text: pick(r.text), cta: pick(r.cta), href: pick(r.href) })),
+	indicators: Object.fromEntries(indicators.map((i) => [i.id, { label: pick(i.label), limit: pick(i.limitations), version: i.version }])),
+	activities: activities.filter((a) => a.status === 'live').map((a) => ({ id: a.id, title: pick(a.title), version: a.version })),
+	profileHref: `/${lang}/profile/`,
+};
+---
+<section class="fc-progress not-content" data-cfg={JSON.stringify(cfg)} dir={lang === 'fa' ? 'rtl' : 'ltr'}><noscript>JavaScript is required.</noscript></section>
+<script>
+	import { thenNow, reviewInfo, mergeSessions, compareSessions, timeline, nextStep, latestValues } from '../../lib/progress.mjs';
+	import { sanitizeList, appendSnapshot } from '../../lib/baseline.mjs';
+	import { sanitizeActions, sanitizeCheckins, dueNow, trend } from '../../lib/actions.mjs';
+	import { todayISO } from '../../lib/cal.mjs';
+	import { load, API } from '../../lib/fc';
+	import { getAuth } from '../../lib/auth';
+
+	const root = document.querySelector<HTMLElement>('.fc-progress')!;
+	const cfg = JSON.parse(root.dataset.cfg!); const C = cfg.copy as Record<string, string>;
+	const el = (tag: string, props: Record<string, any> = {}, ...kids: (Node | string)[]) => { const n = document.createElement(tag); Object.assign(n, props); n.append(...kids); return n; };
+	const fmt = (t: number) => new Date(t).toLocaleDateString(cfg.lang === 'fa' ? 'fa-IR' : 'en-GB');
+	const ind = (id: string) => cfg.indicators[id]?.label ?? id;
+	const actTitle = (id: string) => cfg.activities.find((a: any) => a.id === id)?.title ?? id;
+
+	let snaps = sanitizeList(load<unknown>('assessments', []));
+	let server: any[] = [];
+
+	function localSessions() {
+		const out: Record<string, any[]> = {};
+		cfg.activities.forEach((a: any) => { const h = load<any[]>('sessions:' + a.id, []); if (Array.isArray(h) && h.length) out[a.id] = h; });
+		return out;
+	}
+	function render() {
+		const sessions = mergeSessions(localSessions(), server);
+		const actions = sanitizeActions(load<unknown>('actions', [])), checkins = sanitizeCheckins(load<unknown>('checkins', []));
+		const today = todayISO(), now = Date.now();
+		const review = reviewInfo(snaps, now, cfg.reviewDays);
+		const step = nextStep(cfg.rules, { hasBaseline: snaps.length > 0, review, latest: latestValues(snaps), doneActivities: new Set(sessions.map((s: any) => s.activity)), actionDue: actions.some((a: any) => dueNow(a, checkins, today)) });
+		const box = (title: string, ...kids: (Node | string)[]) => el('div', { className: 'fc-pg-box' }, el('h3', {}, title), ...kids);
+		const out: Node[] = [el('p', {}, C.intro)]; // U8.1: page title already says it
+
+		if (step) out.push(box(C.nextTitle, el('p', {}, step.text), el('a', { className: 'fc-btn', href: step.href }, step.cta)));
+
+		const tn = thenNow(snaps);
+		const rows = tn ? tn.items.map((it: any) => {
+			const t = it.status === 'up' ? C.up : it.status === 'down' ? C.down : it.status === 'same' ? C.same : it.status === 'new' ? C.newInd : C.limited;
+			return el('li', {}, el('strong', {}, ind(it.id)), ` — ${t}`, it.from != null ? ` (${it.from} → ${it.to})` : '', el('small', { className: 'fc-pg-lim' }, ' · ' + (cfg.indicators[it.id]?.limit ?? '')));
+		}) : [];
+		out.push(box(C.thenNowTitle, tn ? el('p', {}, `${fmt(tn.prev.at)} → ${fmt(tn.cur.at)}`) : el('p', {}, C.thenNowEmpty), ...(rows.length ? [el('ul', {}, ...rows)] : []), el('p', { className: 'fc-pg-note' }, C.selfReport + ' ' + C.noScore)));
+
+		const repeated = [...new Set(sessions.map((s: any) => s.activity))].map((a: any) => compareSessions(sessions, a)).filter(Boolean) as any[];
+		if (repeated.length) out.push(box(C.sessionTitle, el('ul', {}, ...repeated.map((r: any) => el('li', {}, el('strong', {}, actTitle(r.activity)), ` — ${fmt(r.prev.at)} → ${fmt(r.cur.at)}: `,
+			r.status === 'limited' ? C.sessionLimited : r.keys.length ? r.keys.map((k: any) => `${k.key}: ${k.same ? C.sessionSame : `${k.from ?? '–'} → ${k.to ?? '–'}`}`).join(' · ') : C.sessionSame)))));
+
+		const tr = trend(checkins, today);
+		out.push(box(C.checkinsTitle, el('p', {}, tr.total ? C.checkinsLine.replace(/\{(\w+)\}/g, (_: string, k: string) => String((tr as any)[k] ?? 0)) : C.checkinsNone)));
+
+		out.push(box(C.reviewTitle, review.has ? el('p', {}, review.due ? C.reviewDue : C.reviewOk + fmt(review.nextAt!)) : el('p', {}, C.reviewNone), ...(review.due ? [el('a', { className: 'fc-btn', href: cfg.profileHref }, C.reviewBtn)] : [])));
+
+		const tl = timeline(snaps, sessions);
+		out.push(box(C.timelineTitle, tl.length ? el('ul', {}, ...tl.map((e: any) => el('li', {}, `${fmt(e.at)} — ${e.type === 'baseline' ? C.evtBaseline : C.evtSession + ': ' + actTitle(e.activity)}`))) : el('p', {}, C.timelineEmpty)));
+		root.replaceChildren(...out);
+	}
+	render();
+	// signed in: merge the account copy (append-only, by id/sid); never overwrites device data
+	(async () => { const a = getAuth(); if (!a || !API) return; try {
+		const h = { Authorization: a.token };
+		const [r1, r2] = await Promise.all([fetch(`${API}/fc/me/assessments`, { headers: h }), fetch(`${API}/fc/me/sessions`, { headers: h })]);
+		if (r1.ok) ((await r1.json()).assessments as any[]).forEach((x) => { snaps = appendSnapshot(snaps, { id: x.client_id, assessment: x.assessment_id, version: x.assessment_version, scope: x.scope, at: x.completed_at, goal: x.context?.goal, indicators: (x.indicators || []).map((i: any) => ({ id: i.id, value: i.v, type: i.t, source: i.s, version: i.ver })) }); });
+		if (r2.ok) server = (await r2.json()).sessions;
+		snaps = sanitizeList([...snaps].sort((p: any, q: any) => p.at - q.at)); render();
+	} catch { /* offline: device data stays */ } })();
+</script>

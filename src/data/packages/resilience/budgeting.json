@@ -1,0 +1,293 @@
+{
+ "order": 30,
+ "title": {
+  "fa": "بودجه‌بندی و انتخاب اولویت‌ها",
+  "en": "Budgeting and Priorities"
+ },
+ "status": "active",
+ "lessons": [
+  "budgeting",
+  "budget-basics",
+  "reduce-expenses",
+  "save-wisely",
+  "budget-review"
+ ],
+ "parts": [
+  {
+   "id": "why-do-most-budgets-fail",
+   "lesson": "budgeting",
+   "title": {
+    "fa": "چرا بیشتر بودجه‌ها شکست می‌خورند؟",
+    "en": "Why do most budgets fail?"
+   },
+   "anchor": {
+    "fa": "چرا-بیشتر-بودجهها-شکست-میخورند",
+    "en": "why-do-most-budgets-fail"
+   }
+  },
+  {
+   "id": "three-buckets-essential-flexible-future",
+   "lesson": "budgeting",
+   "title": {
+    "fa": "سه سطل: ضروری، منعطف، آینده",
+    "en": "Three buckets: essential, flexible, future"
+   },
+   "anchor": {
+    "fa": "سه-سطل-ضروری-منعطف-آینده",
+    "en": "three-buckets-essential-flexible-future"
+   }
+  },
+  {
+   "id": "when-essential-is-above-60",
+   "lesson": "budgeting",
+   "title": {
+    "fa": "وقتی ضروری از ۶۰٪ بیشتر است",
+    "en": "When essential is above 60%"
+   },
+   "anchor": {
+    "fa": "وقتی-ضروری-از-۶۰-بیشتر-است",
+    "en": "when-essential-is-above-60"
+   }
+  },
+  {
+   "id": "pay-yourself-first",
+   "lesson": "budgeting",
+   "title": {
+    "fa": "اول به خودت پرداخت کن",
+    "en": "Pay yourself first"
+   },
+   "anchor": {
+    "fa": "اول-به-خودت-پرداخت-کن",
+    "en": "pay-yourself-first"
+   }
+  },
+  {
+   "id": "budgeting-on-irregular-income",
+   "lesson": "budgeting",
+   "title": {
+    "fa": "بودجه برای درآمد متغیر",
+    "en": "Budgeting on irregular income"
+   },
+   "anchor": {
+    "fa": "بودجه-برای-درآمد-متغیر",
+    "en": "budgeting-on-irregular-income"
+   }
+  },
+  {
+   "id": "the-20-minute-monthly-review",
+   "lesson": "budgeting",
+   "title": {
+    "fa": "مرور ماهانه‌ی ۲۰ دقیقه‌ای",
+    "en": "The 20-minute monthly review"
+   },
+   "anchor": {
+    "fa": "مرور-ماهانهی-۲۰-دقیقهای",
+    "en": "the-20-minute-monthly-review"
+   }
+  },
+  {
+   "id": "budget-basics-a-budget-does-not-start-from-guesses",
+   "lesson": "budget-basics",
+   "title": {
+    "fa": "بودجه از حدس شروع نمی‌شود",
+    "en": "A budget does not start from guesses"
+   },
+   "anchor": {
+    "fa": "بودجه-از-حدس-شروع-نمیشود",
+    "en": "a-budget-does-not-start-from-guesses"
+   }
+  },
+  {
+   "id": "budget-basics-every-toman-gets-a-job",
+   "lesson": "budget-basics",
+   "title": {
+    "fa": "هر تومان یک کار",
+    "en": "Every toman gets a job"
+   },
+   "anchor": {
+    "fa": "هر-تومان-یک-کار",
+    "en": "every-toman-gets-a-job"
+   }
+  },
+  {
+   "id": "budget-basics-when-essentials-pass-60",
+   "lesson": "budget-basics",
+   "title": {
+    "fa": "وقتی ضروری از ۶۰٪ بیشتر است",
+    "en": "When essentials pass 60%"
+   },
+   "anchor": {
+    "fa": "وقتی-ضروری-از-۶۰-بیشتر-است",
+    "en": "when-essentials-pass-60"
+   }
+  },
+  {
+   "id": "budget-basics-a-weekly-cap-for-the-flexible-bucket",
+   "lesson": "budget-basics",
+   "title": {
+    "fa": "سقف هفتگی برای بخش منعطف",
+    "en": "A weekly cap for the flexible bucket"
+   },
+   "anchor": {
+    "fa": "سقف-هفتگی-برای-بخش-منعطف",
+    "en": "a-weekly-cap-for-the-flexible-bucket"
+   }
+  },
+  {
+   "id": "reduce-expenses-see-the-biggest-first",
+   "lesson": "reduce-expenses",
+   "title": {
+    "fa": "اول بزرگ‌ترین‌ها را ببین",
+    "en": "See the biggest first"
+   },
+   "anchor": {
+    "fa": "اول-بزرگترینها-را-ببین",
+    "en": "see-the-biggest-first"
+   }
+  },
+  {
+   "id": "reduce-expenses-unit-price-not-package-price",
+   "lesson": "reduce-expenses",
+   "title": {
+    "fa": "قیمت واحد، نه قیمت بسته",
+    "en": "Unit price, not package price"
+   },
+   "anchor": {
+    "fa": "قیمت-واحد-نه-قیمت-بسته",
+    "en": "unit-price-not-package-price"
+   }
+  },
+  {
+   "id": "reduce-expenses-subscriptions-and-automatic-costs",
+   "lesson": "reduce-expenses",
+   "title": {
+    "fa": "اشتراک‌ها و خرج‌های خودکار",
+    "en": "Subscriptions and automatic costs"
+   },
+   "anchor": {
+    "fa": "اشتراکها-و-خرجهای-خودکار",
+    "en": "subscriptions-and-automatic-costs"
+   }
+  },
+  {
+   "id": "reduce-expenses-the-ten-percent-rule",
+   "lesson": "reduce-expenses",
+   "title": {
+    "fa": "قاعده‌ی کم‌کردن ده‌درصدی",
+    "en": "The ten-percent rule"
+   },
+   "anchor": {
+    "fa": "قاعدهی-کمکردن-دهدرصدی",
+    "en": "the-ten-percent-rule"
+   }
+  },
+  {
+   "id": "save-wisely-what-is-left-or-pay-first",
+   "lesson": "save-wisely",
+   "title": {
+    "fa": "باقی‌مانده یا پرداخت اول؟",
+    "en": "What is left, or pay first?"
+   },
+   "anchor": {
+    "fa": "باقیمانده-یا-پرداخت-اول",
+    "en": "what-is-left-or-pay-first"
+   }
+  },
+  {
+   "id": "save-wisely-what-percentage-start-small",
+   "lesson": "save-wisely",
+   "title": {
+    "fa": "چند درصد؟ کوچک شروع کن",
+    "en": "What percentage? Start small"
+   },
+   "anchor": {
+    "fa": "چند-درصد-کوچک-شروع-کن",
+    "en": "what-percentage-start-small"
+   }
+  },
+  {
+   "id": "save-wisely-a-named-goal-with-a-date",
+   "lesson": "save-wisely",
+   "title": {
+    "fa": "هدف اسم‌دار با تاریخ",
+    "en": "A named goal with a date"
+   },
+   "anchor": {
+    "fa": "هدف-اسمدار-با-تاریخ",
+    "en": "a-named-goal-with-a-date"
+   }
+  },
+  {
+   "id": "save-wisely-saving-under-inflation",
+   "lesson": "save-wisely",
+   "title": {
+    "fa": "پس‌انداز زیر تورم",
+    "en": "Saving under inflation"
+   },
+   "anchor": {
+    "fa": "پسانداز-زیر-تورم",
+    "en": "saving-under-inflation"
+   }
+  },
+  {
+   "id": "budget-review-four-steps-twenty-minutes",
+   "lesson": "budget-review",
+   "title": {
+    "fa": "چهار قدم، بیست دقیقه",
+    "en": "Four steps, twenty minutes"
+   },
+   "anchor": {
+    "fa": "چهار-قدم-بیست-دقیقه",
+    "en": "four-steps-twenty-minutes"
+   }
+  },
+  {
+   "id": "budget-review-deviation-event-habit-or-estimate",
+   "lesson": "budget-review",
+   "title": {
+    "fa": "انحراف: رویداد، عادت یا برآورد؟",
+    "en": "Deviation: event, habit or estimate?"
+   },
+   "anchor": {
+    "fa": "انحراف-رویداد-عادت-یا-برآورد",
+    "en": "deviation-event-habit-or-estimate"
+   }
+  },
+  {
+   "id": "budget-review-only-one-change",
+   "lesson": "budget-review",
+   "title": {
+    "fa": "فقط یک تغییر",
+    "en": "Only one change"
+   },
+   "anchor": {
+    "fa": "فقط-یک-تغییر",
+    "en": "only-one-change"
+   }
+  },
+  {
+   "id": "budget-review-budgeting-on-variable-income",
+   "lesson": "budget-review",
+   "title": {
+    "fa": "بودجه برای درآمد متغیر",
+    "en": "Budgeting on variable income"
+   },
+   "anchor": {
+    "fa": "بودجه-برای-درآمد-متغیر",
+    "en": "budgeting-on-variable-income"
+   }
+  }
+ ],
+ "activities": [
+  "resilience.budgeting.worksheet",
+  "resilience.budget-basics.worksheet",
+  "resilience.reduce-expenses.worksheet",
+  "resilience.save-wisely.worksheet",
+  "resilience.budget-review.worksheet"
+ ],
+ "indicators": [
+  "budget_plan_created",
+  "expense_categorization",
+  "budget_review_done"
+ ]
+}

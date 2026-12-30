@@ -1,0 +1,24 @@
+schema_version: 1
+id: resilience.emergency-shocks.reserve-target
+version: 1
+order: 30
+status: active
+title:
+  fa: تعیین هدف ذخیره واقع‌بینانه
+  en: Setting a realistic reserve target
+description:
+  fa: تعیین هدف ذخیره متناسب با شرایط و محدودیت‌ها.
+  en: Set a reserve target that reflects circumstances and constraints.
+learning_objectives:
+- id: resilience.emergency-shocks.reserve-target.objective.1
+  text:
+    fa: فرد بتواند تعیین هدف ذخیره متناسب با شرایط و محدودیت‌ها.
+    en: Learners can Set a reserve target that reflects circumstances and constraints.
+  status: draft_for_review
+lesson_ids:
+- emergency-fund
+activity_ids:
+- resilience.emergency-fund.worksheet
+indicator_ids:
+- emergency_fund_concept
+- emergency_target_defined

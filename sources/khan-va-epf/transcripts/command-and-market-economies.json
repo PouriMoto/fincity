@@ -1,0 +1,966 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/macroeconomics/macro-basic-economics-concepts/macro-scarcity/v/command-and-market-economies",
+  "slug": "command-and-market-economies",
+  "title": "Command and market economies",
+  "description": "Learn about about two types of economies: command and market. In a command economy, the government controls everything, like factories and farms. In a market economy, businesses and people decide what to make and buy. Most countries have a mix of both, called a mixed economy.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Instructor] In this\nvideo we're gonna talk about"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "different ways of structuring an economy."
+    },
+    {
+      "timestamp": "0:04",
+      "text": "In particular, who owns what"
+    },
+    {
+      "timestamp": "0:05",
+      "text": "and how does an economy\ndecide what to produce"
+    },
+    {
+      "timestamp": "0:08",
+      "text": "and who gets the output\nof that production."
+    },
+    {
+      "timestamp": "0:12",
+      "text": "So on one side, you have what's\nknown as a command economy"
+    },
+    {
+      "timestamp": "0:18",
+      "text": "and good examples of command economies"
+    },
+    {
+      "timestamp": "0:20",
+      "text": "are the communist states,"
+    },
+    {
+      "timestamp": "0:22",
+      "text": "especially during the 20th century,"
+    },
+    {
+      "timestamp": "0:24",
+      "text": "The USSR, the Soviet Union\nbeing the best example of that."
+    },
+    {
+      "timestamp": "0:28",
+      "text": "In a command economy,\nthe government controls"
+    },
+    {
+      "timestamp": "0:32",
+      "text": "what's often known as\nthe factors of production"
+    },
+    {
+      "timestamp": "0:34",
+      "text": "and sometimes, in an extreme case,"
+    },
+    {
+      "timestamp": "0:36",
+      "text": "there might not even be private ownership."
+    },
+    {
+      "timestamp": "0:39",
+      "text": "So lets say that this right\nover here is the government."
+    },
+    {
+      "timestamp": "0:42",
+      "text": "I'll do this with some type"
+    },
+    {
+      "timestamp": "0:43",
+      "text": "of a building with pillars in it."
+    },
+    {
+      "timestamp": "0:46",
+      "text": "So this is the government."
+    },
+    {
+      "timestamp": "0:48",
+      "text": "And in a command economy,"
+    },
+    {
+      "timestamp": "0:50",
+      "text": "the government will often own\nthe factories and the farms,"
+    },
+    {
+      "timestamp": "0:53",
+      "text": "so the factors of production."
+    },
+    {
+      "timestamp": "0:55",
+      "text": "So let me draw a little factory here."
+    },
+    {
+      "timestamp": "0:58",
+      "text": "So with a little smoke stack..."
+    },
+    {
+      "timestamp": "1:00",
+      "text": "And so the government\nwill tell this factory,"
+    },
+    {
+      "timestamp": "1:02",
+      "text": "\"This year, you have to\nproduce exactly 10,000 cars,\""
+    },
+    {
+      "timestamp": "1:07",
+      "text": "\"No more and no less.\""
+    },
+    {
+      "timestamp": "1:09",
+      "text": "and so that factory say,"
+    },
+    {
+      "timestamp": "1:10",
+      "text": "\"Okay, you're our boss,\nyou're the government.\""
+    },
+    {
+      "timestamp": "1:13",
+      "text": "\"We will produce exactly 10,000 cars.\""
+    },
+    {
+      "timestamp": "1:16",
+      "text": "Similarly, the government might tell some,"
+    },
+    {
+      "timestamp": "1:19",
+      "text": "let's say that this right\nover here is a farm,"
+    },
+    {
+      "timestamp": "1:22",
+      "text": "and this is my best drawing\nof a field really fast,"
+    },
+    {
+      "timestamp": "1:26",
+      "text": "and so it needs to say\n\"Hey, you need to produce\","
+    },
+    {
+      "timestamp": "1:28",
+      "text": "I don't know, \"10,000,000 apples,\""
+    },
+    {
+      "timestamp": "1:31",
+      "text": "I don't even know"
+    },
+    {
+      "timestamp": "1:32",
+      "text": "if that's a reasonable\namount of apples to produce"
+    },
+    {
+      "timestamp": "1:34",
+      "text": "but you need to produce 10,000,000 apples."
+    },
+    {
+      "timestamp": "1:36",
+      "text": "And so the farmers who essentially\nwork for the government,"
+    },
+    {
+      "timestamp": "1:39",
+      "text": "'cause the government would own that farm,"
+    },
+    {
+      "timestamp": "1:41",
+      "text": "they would produce those apples."
+    },
+    {
+      "timestamp": "1:43",
+      "text": "And also in a command\neconomy, there's like"
+    },
+    {
+      "timestamp": "1:45",
+      "text": "well who gets these cars\nand who gets these apples?"
+    },
+    {
+      "timestamp": "1:47",
+      "text": "Well, in an extreme command economy,"
+    },
+    {
+      "timestamp": "1:50",
+      "text": "they will be directly\nallocated by the government."
+    },
+    {
+      "timestamp": "1:53",
+      "text": "The government will say,"
+    },
+    {
+      "timestamp": "1:54",
+      "text": "\"Alright, you get a car, you\nget a car, you get a car.\""
+    },
+    {
+      "timestamp": "1:57",
+      "text": "and it might not be based,"
+    },
+    {
+      "timestamp": "1:59",
+      "text": "and in fact it will not likely be based"
+    },
+    {
+      "timestamp": "2:01",
+      "text": "on any type who's willing\nto pay for the car"
+    },
+    {
+      "timestamp": "2:04",
+      "text": "or who could pay the most for the car."
+    },
+    {
+      "timestamp": "2:06",
+      "text": "Similarly, for the apples."
+    },
+    {
+      "timestamp": "2:08",
+      "text": "So they are all gonna be allocated."
+    },
+    {
+      "timestamp": "2:10",
+      "text": "So there will have to be\na lot of planning done"
+    },
+    {
+      "timestamp": "2:12",
+      "text": "on the part of the government to say,"
+    },
+    {
+      "timestamp": "2:14",
+      "text": "\"Okay, how much should\nwe produce of one thing\""
+    },
+    {
+      "timestamp": "2:16",
+      "text": "\"versus another thing\nand how do we decide\""
+    },
+    {
+      "timestamp": "2:19",
+      "text": "\"who gets the different things?\"."
+    },
+    {
+      "timestamp": "2:22",
+      "text": "Now the other side of the spectrum,"
+    },
+    {
+      "timestamp": "2:25",
+      "text": "you have what's known as a market economy."
+    },
+    {
+      "timestamp": "2:28",
+      "text": "And most economies in the world,"
+    },
+    {
+      "timestamp": "2:30",
+      "text": "especially the United\nStates, are much closer"
+    },
+    {
+      "timestamp": "2:32",
+      "text": "to being a market economy\nthan being a command economy."
+    },
+    {
+      "timestamp": "2:35",
+      "text": "Rather than having the government owning"
+    },
+    {
+      "timestamp": "2:38",
+      "text": "the factors of production,\ndeciding who produces what"
+    },
+    {
+      "timestamp": "2:40",
+      "text": "and how much and who gets those things,"
+    },
+    {
+      "timestamp": "2:42",
+      "text": "in a market economy, it's\nall based on the factory"
+    },
+    {
+      "timestamp": "2:46",
+      "text": "right over here, independent\nof the government"
+    },
+    {
+      "timestamp": "2:50",
+      "text": "for the most part unless\nyou're in certain fields"
+    },
+    {
+      "timestamp": "2:52",
+      "text": "that might have strong\ninfluence from the government,"
+    },
+    {
+      "timestamp": "2:55",
+      "text": "let's say you're a military contractor."
+    },
+    {
+      "timestamp": "2:56",
+      "text": "But if you're not in one of those fields,"
+    },
+    {
+      "timestamp": "2:58",
+      "text": "if you're fairly independent\nof the government,"
+    },
+    {
+      "timestamp": "2:59",
+      "text": "what they would say is,"
+    },
+    {
+      "timestamp": "3:00",
+      "text": "\"Well, what does the market need?\""
+    },
+    {
+      "timestamp": "3:02",
+      "text": "they might say, \"Hey look,\nthe market needs 5,000 cars\""
+    },
+    {
+      "timestamp": "3:08",
+      "text": "\"That look like this\nbut then it also needs\""
+    },
+    {
+      "timestamp": "3:10",
+      "text": "\"another 2,000 trucks\nthat look like that.\""
+    },
+    {
+      "timestamp": "3:16",
+      "text": "and how are they basing it?"
+    },
+    {
+      "timestamp": "3:17",
+      "text": "Well, they might have looked in the past"
+    },
+    {
+      "timestamp": "3:18",
+      "text": "or how well is this car selling,"
+    },
+    {
+      "timestamp": "3:20",
+      "text": "how well is the truck selling."
+    },
+    {
+      "timestamp": "3:21",
+      "text": "They might look at competitors,"
+    },
+    {
+      "timestamp": "3:23",
+      "text": "in fact in a market economy,"
+    },
+    {
+      "timestamp": "3:24",
+      "text": "you'll often have more competition."
+    },
+    {
+      "timestamp": "3:27",
+      "text": "The command economies,"
+    },
+    {
+      "timestamp": "3:28",
+      "text": "you might have one\nreally ginormous factory"
+    },
+    {
+      "timestamp": "3:30",
+      "text": "that's owned by the government or a few"
+    },
+    {
+      "timestamp": "3:31",
+      "text": "while here you might\nhave competing factories"
+    },
+    {
+      "timestamp": "3:34",
+      "text": "where they're always"
+    },
+    {
+      "timestamp": "3:35",
+      "text": "\"Hey make a pretty good\ncar, we're gonna make one\""
+    },
+    {
+      "timestamp": "3:38",
+      "text": "\"that's just as good\nand it comes in yellow.\""
+    },
+    {
+      "timestamp": "3:41",
+      "text": "So once again, you have\nthis notion of competition"
+    },
+    {
+      "timestamp": "3:43",
+      "text": "for people to produce\nthings out in the market"
+    },
+    {
+      "timestamp": "3:46",
+      "text": "and they're also making\ntheir best judgment"
+    },
+    {
+      "timestamp": "3:48",
+      "text": "of what does the market actually need."
+    },
+    {
+      "timestamp": "3:51",
+      "text": "Similarly, you could have\nyour farmers here and you say,"
+    },
+    {
+      "timestamp": "3:54",
+      "text": "\"Hey, you know what?\""
+    },
+    {
+      "timestamp": "3:55",
+      "text": "\"I've been growing a lot of apples\""
+    },
+    {
+      "timestamp": "3:56",
+      "text": "\"but that doesn't seem\nto be in demand anymore\""
+    },
+    {
+      "timestamp": "3:57",
+      "text": "\"so I'm going to grow more,\nI don't know, peaches\""
+    },
+    {
+      "timestamp": "4:01",
+      "text": "\"'cause it looks like the sale of peaches\""
+    },
+    {
+      "timestamp": "4:03",
+      "text": "\"are in fashion this year.\""
+    },
+    {
+      "timestamp": "4:06",
+      "text": "and similarly, who gets these"
+    },
+    {
+      "timestamp": "4:07",
+      "text": "is not dictated by the government,"
+    },
+    {
+      "timestamp": "4:10",
+      "text": "it's determined by the market."
+    },
+    {
+      "timestamp": "4:12",
+      "text": "And so let's say this is\nme, let's say this is you,"
+    },
+    {
+      "timestamp": "4:16",
+      "text": "let's say this is someone else."
+    },
+    {
+      "timestamp": "4:18",
+      "text": "If I might not be interested\nin getting a truck"
+    },
+    {
+      "timestamp": "4:22",
+      "text": "but I really need to get\na new car for my family"
+    },
+    {
+      "timestamp": "4:24",
+      "text": "so I can drive them around\nand take vacations and things,"
+    },
+    {
+      "timestamp": "4:27",
+      "text": "and so let's say you wanna get a car too"
+    },
+    {
+      "timestamp": "4:29",
+      "text": "but the market will dictate who gets it."
+    },
+    {
+      "timestamp": "4:32",
+      "text": "So for example, the factory\nmight set a price for this car,"
+    },
+    {
+      "timestamp": "4:36",
+      "text": "they might say it is\n10,000 dollars per car"
+    },
+    {
+      "timestamp": "4:40",
+      "text": "and maybe I'm willing to\npay it, maybe I'm not."
+    },
+    {
+      "timestamp": "4:43",
+      "text": "Maybe I'm just like \"Well I\nreally like that blue car\""
+    },
+    {
+      "timestamp": "4:45",
+      "text": "\"but I'm not willing\nto pay 10,000 dollars\""
+    },
+    {
+      "timestamp": "4:46",
+      "text": "\"and this yellow car is\navailable for 9,000 dollars\""
+    },
+    {
+      "timestamp": "4:49",
+      "text": "\"so I'm going to get that.\""
+    },
+    {
+      "timestamp": "4:52",
+      "text": "and the prices themselves\nwon't necessarily be fixed."
+    },
+    {
+      "timestamp": "4:55",
+      "text": "If they're not selling\nenough of these cars"
+    },
+    {
+      "timestamp": "4:56",
+      "text": "at 10,000 dollars, they\nmight lower the price"
+    },
+    {
+      "timestamp": "4:59",
+      "text": "to compete with the yellow\ncar at 9,000 dollars."
+    },
+    {
+      "timestamp": "5:02",
+      "text": "Similarly, if there's a ton of people"
+    },
+    {
+      "timestamp": "5:04",
+      "text": "who are willing to pay\nthe price of this truck,"
+    },
+    {
+      "timestamp": "5:06",
+      "text": "they might raise the price on the truck"
+    },
+    {
+      "timestamp": "5:08",
+      "text": "or produce more of it."
+    },
+    {
+      "timestamp": "5:09",
+      "text": "In this severe competition,"
+    },
+    {
+      "timestamp": "5:11",
+      "text": "if one firm doesn't do this\nwell on a regular basis,"
+    },
+    {
+      "timestamp": "5:14",
+      "text": "they might go out of business."
+    },
+    {
+      "timestamp": "5:15",
+      "text": "So there's a strong motivation"
+    },
+    {
+      "timestamp": "5:17",
+      "text": "to be able to meet the needs of the market"
+    },
+    {
+      "timestamp": "5:20",
+      "text": "and then the prices adjust accordingly."
+    },
+    {
+      "timestamp": "5:23",
+      "text": "And so you might say,"
+    },
+    {
+      "timestamp": "5:24",
+      "text": "\"well what are the\npositives and negatives\""
+    },
+    {
+      "timestamp": "5:26",
+      "text": "\"that people generally associate\""
+    },
+    {
+      "timestamp": "5:28",
+      "text": "\"with command economies\nor market economies?\"."
+    },
+    {
+      "timestamp": "5:31",
+      "text": "Well, the motivation that's often given"
+    },
+    {
+      "timestamp": "5:33",
+      "text": "for a command economy is\nsome notion of fairness"
+    },
+    {
+      "timestamp": "5:37",
+      "text": "or some notion of equality"
+    },
+    {
+      "timestamp": "5:40",
+      "text": "that when you have a market economy,"
+    },
+    {
+      "timestamp": "5:42",
+      "text": "as a byproduct of this mechanism"
+    },
+    {
+      "timestamp": "5:44",
+      "text": "where different people are competing,"
+    },
+    {
+      "timestamp": "5:46",
+      "text": "some people are innovating more or less,"
+    },
+    {
+      "timestamp": "5:49",
+      "text": "some people might be\nworking harder or less,"
+    },
+    {
+      "timestamp": "5:52",
+      "text": "some people might just\nget luckier or unluckier,"
+    },
+    {
+      "timestamp": "5:54",
+      "text": "you naturally will have\nsome level of inequality."
+    },
+    {
+      "timestamp": "6:00",
+      "text": "And some of the original\nideas behind command economies"
+    },
+    {
+      "timestamp": "6:03",
+      "text": "like communism where hey we\ndon't like this inequality,"
+    },
+    {
+      "timestamp": "6:07",
+      "text": "we wanna see more fairness."
+    },
+    {
+      "timestamp": "6:08",
+      "text": "And so we wanna see everyone\nget exactly the same car."
+    },
+    {
+      "timestamp": "6:11",
+      "text": "We wanna see everyone get exactly\nthe same number of apples."
+    },
+    {
+      "timestamp": "6:15",
+      "text": "We don't wanna see all\nof these competing firms,"
+    },
+    {
+      "timestamp": "6:18",
+      "text": "we want one really big, efficient factory"
+    },
+    {
+      "timestamp": "6:21",
+      "text": "to just churn out these cars."
+    },
+    {
+      "timestamp": "6:24",
+      "text": "Now it turns out in reality,"
+    },
+    {
+      "timestamp": "6:26",
+      "text": "that's a little bit utopian."
+    },
+    {
+      "timestamp": "6:27",
+      "text": "Even at the peak of some of\nthese communist economies,"
+    },
+    {
+      "timestamp": "6:31",
+      "text": "there were people who had\nbetter access to certain things."
+    },
+    {
+      "timestamp": "6:34",
+      "text": "People who might have carried\nfavor with the leadership,"
+    },
+    {
+      "timestamp": "6:37",
+      "text": "had more power, who had better\napartments, better cars,"
+    },
+    {
+      "timestamp": "6:40",
+      "text": "had more access to resources\nand people who didn't."
+    },
+    {
+      "timestamp": "6:43",
+      "text": "In a market economy,"
+    },
+    {
+      "timestamp": "6:45",
+      "text": "yes, there will be some inequality,"
+    },
+    {
+      "timestamp": "6:48",
+      "text": "but the best thing going for it,"
+    },
+    {
+      "timestamp": "6:50",
+      "text": "and the reason why most\neconomies in the world,"
+    },
+    {
+      "timestamp": "6:52",
+      "text": "even ones that are nominally communist"
+    },
+    {
+      "timestamp": "6:54",
+      "text": "like the Chinese economy,"
+    },
+    {
+      "timestamp": "6:56",
+      "text": "have transitioned to a market economy"
+    },
+    {
+      "timestamp": "6:58",
+      "text": "because a market economy\nis also associated"
+    },
+    {
+      "timestamp": "7:00",
+      "text": "with things like innovation"
+    },
+    {
+      "timestamp": "7:05",
+      "text": "and strong incentives for people"
+    },
+    {
+      "timestamp": "7:09",
+      "text": "to innovate or work or do things."
+    },
+    {
+      "timestamp": "7:13",
+      "text": "Think about the situation\nin a command economy."
+    },
+    {
+      "timestamp": "7:16",
+      "text": "Let's say that you're a\nmanager at this factory here."
+    },
+    {
+      "timestamp": "7:18",
+      "text": "The government told you to\nproduce exactly 10,000 cars"
+    },
+    {
+      "timestamp": "7:21",
+      "text": "and exactly the type of model,"
+    },
+    {
+      "timestamp": "7:23",
+      "text": "maybe you have an idea"
+    },
+    {
+      "timestamp": "7:24",
+      "text": "for how to make this car more efficient,"
+    },
+    {
+      "timestamp": "7:27",
+      "text": "but no one is really\ngonna reward you for that."
+    },
+    {
+      "timestamp": "7:29",
+      "text": "If you're not gonna be\nable to get paid more"
+    },
+    {
+      "timestamp": "7:31",
+      "text": "so that you can buy more things,"
+    },
+    {
+      "timestamp": "7:33",
+      "text": "you might not be as\ninterested in doing it."
+    },
+    {
+      "timestamp": "7:35",
+      "text": "While in this situation,"
+    },
+    {
+      "timestamp": "7:36",
+      "text": "you have extreme competition"
+    },
+    {
+      "timestamp": "7:38",
+      "text": "where as soon as this\nfactory or this company"
+    },
+    {
+      "timestamp": "7:41",
+      "text": "is outselling this one,"
+    },
+    {
+      "timestamp": "7:42",
+      "text": "everyone here is gonna think\n\"Wow, we need to innovate.\""
+    },
+    {
+      "timestamp": "7:45",
+      "text": "\"We need to really work harder\""
+    },
+    {
+      "timestamp": "7:47",
+      "text": "\"so that we can take more market share\""
+    },
+    {
+      "timestamp": "7:49",
+      "text": "\"from the other company.\""
+    },
+    {
+      "timestamp": "7:52",
+      "text": "Similarly, at the individual level,"
+    },
+    {
+      "timestamp": "7:53",
+      "text": "different people might say"
+    },
+    {
+      "timestamp": "7:54",
+      "text": "\"Hey, I can only afford\nthe yellow car now\""
+    },
+    {
+      "timestamp": "7:56",
+      "text": "\"but gee, I really wish\nI had the blue car\""
+    },
+    {
+      "timestamp": "7:59",
+      "text": "\"so maybe I'm gonna work\na little bit harder\""
+    },
+    {
+      "timestamp": "8:01",
+      "text": "\"or I'm gonna try to innovate\""
+    },
+    {
+      "timestamp": "8:02",
+      "text": "\"or I'm gonna try to start a business.\""
+    },
+    {
+      "timestamp": "8:03",
+      "text": "most of the world has\ntransitioned to something"
+    },
+    {
+      "timestamp": "8:06",
+      "text": "much closer to a market\neconomy because overall,"
+    },
+    {
+      "timestamp": "8:10",
+      "text": "even though you have this inequality,"
+    },
+    {
+      "timestamp": "8:12",
+      "text": "it has made more\nproductivity, more innovation,"
+    },
+    {
+      "timestamp": "8:16",
+      "text": "more goods and services\navailable to more people."
+    },
+    {
+      "timestamp": "8:20",
+      "text": "Now the reality is most\neconomies, as I mentioned,"
+    },
+    {
+      "timestamp": "8:22",
+      "text": "they're close to a market economy,"
+    },
+    {
+      "timestamp": "8:24",
+      "text": "but aren't a perfect market economy."
+    },
+    {
+      "timestamp": "8:26",
+      "text": "You still have the\ngovernment very involved"
+    },
+    {
+      "timestamp": "8:29",
+      "text": "in certain industries."
+    },
+    {
+      "timestamp": "8:30",
+      "text": "In many economies,"
+    },
+    {
+      "timestamp": "8:32",
+      "text": "the government might be\nin control of healthcare."
+    },
+    {
+      "timestamp": "8:35",
+      "text": "The government in almost every country"
+    },
+    {
+      "timestamp": "8:37",
+      "text": "has significant influence\nin things like the military."
+    },
+    {
+      "timestamp": "8:41",
+      "text": "The government, in say the United States"
+    },
+    {
+      "timestamp": "8:43",
+      "text": "which is considered a fairly capitalist,"
+    },
+    {
+      "timestamp": "8:45",
+      "text": "a fairly strong market economy,"
+    },
+    {
+      "timestamp": "8:47",
+      "text": "the government still does\noffer social safety nets"
+    },
+    {
+      "timestamp": "8:50",
+      "text": "when the inequality gets too extreme."
+    },
+    {
+      "timestamp": "8:52",
+      "text": "If someone isn't able to feed themselves,"
+    },
+    {
+      "timestamp": "8:54",
+      "text": "they might get food stamps."
+    },
+    {
+      "timestamp": "8:55",
+      "text": "If someone isn't able to get\nhealthcare because of poverty,"
+    },
+    {
+      "timestamp": "8:57",
+      "text": "they might get Medicaid."
+    },
+    {
+      "timestamp": "8:59",
+      "text": "And so there's actually a spectrum"
+    },
+    {
+      "timestamp": "9:01",
+      "text": "between a command economy\nand a market economy."
+    },
+    {
+      "timestamp": "9:05",
+      "text": "With most economies\nactually falling in this"
+    },
+    {
+      "timestamp": "9:07",
+      "text": "inbetween state which\nis sometimes referred to"
+    },
+    {
+      "timestamp": "9:10",
+      "text": "as a mixed economy."
+    },
+    {
+      "timestamp": "9:13",
+      "text": "For example, as I already mentioned,"
+    },
+    {
+      "timestamp": "9:15",
+      "text": "the United States which is considered"
+    },
+    {
+      "timestamp": "9:17",
+      "text": "a very capitalist country\nwith a market economy,"
+    },
+    {
+      "timestamp": "9:19",
+      "text": "it still does have some public ownership."
+    },
+    {
+      "timestamp": "9:22",
+      "text": "The government still does\ncontrol certain aspects"
+    },
+    {
+      "timestamp": "9:26",
+      "text": "of the economy, it still represents"
+    },
+    {
+      "timestamp": "9:27",
+      "text": "a fairly large chunk of the economy."
+    },
+    {
+      "timestamp": "9:30",
+      "text": "And so a pure command economy government"
+    },
+    {
+      "timestamp": "9:33",
+      "text": "would control everything,"
+    },
+    {
+      "timestamp": "9:34",
+      "text": "pure market economy, you\nwould have very little"
+    },
+    {
+      "timestamp": "9:37",
+      "text": "that's controlled by the government,"
+    },
+    {
+      "timestamp": "9:38",
+      "text": "but the reality in most of the world,"
+    },
+    {
+      "timestamp": "9:40",
+      "text": "things fall in this\nmixed economy spectrum."
+    }
+  ],
+  "full_text": "- [Instructor] In this\nvideo we're gonna talk about different ways of structuring an economy. In particular, who owns what and how does an economy\ndecide what to produce and who gets the output\nof that production. So on one side, you have what's\nknown as a command economy and good examples of command economies are the communist states, especially during the 20th century, The USSR, the Soviet Union\nbeing the best example of that. In a command economy,\nthe government controls what's often known as\nthe factors of production and sometimes, in an extreme case, there might not even be private ownership. So lets say that this right\nover here is the government. I'll do this with some type of a building with pillars in it. So this is the government. And in a command economy, the government will often own\nthe factories and the farms, so the factors of production. So let me draw a little factory here. So with a little smoke stack... And so the government\nwill tell this factory, \"This year, you have to\nproduce exactly 10,000 cars,\" \"No more and no less.\" and so that factory say, \"Okay, you're our boss,\nyou're the government.\" \"We will produce exactly 10,000 cars.\" Similarly, the government might tell some, let's say that this right\nover here is a farm, and this is my best drawing\nof a field really fast, and so it needs to say\n\"Hey, you need to produce\", I don't know, \"10,000,000 apples,\" I don't even know if that's a reasonable\namount of apples to produce but you need to produce 10,000,000 apples. And so the farmers who essentially\nwork for the government, 'cause the government would own that farm, they would produce those apples. And also in a command\neconomy, there's like well who gets these cars\nand who gets these apples? Well, in an extreme command economy, they will be directly\nallocated by the government. The government will say, \"Alright, you get a car, you\nget a car, you get a car.\" and it might not be based, and in fact it will not likely be based on any type who's willing\nto pay for the car or who could pay the most for the car. Similarly, for the apples. So they are all gonna be allocated. So there will have to be\na lot of planning done on the part of the government to say, \"Okay, how much should\nwe produce of one thing\" \"versus another thing\nand how do we decide\" \"who gets the different things?\". Now the other side of the spectrum, you have what's known as a market economy. And most economies in the world, especially the United\nStates, are much closer to being a market economy\nthan being a command economy. Rather than having the government owning the factors of production,\ndeciding who produces what and how much and who gets those things, in a market economy, it's\nall based on the factory right over here, independent\nof the government for the most part unless\nyou're in certain fields that might have strong\ninfluence from the government, let's say you're a military contractor. But if you're not in one of those fields, if you're fairly independent\nof the government, what they would say is, \"Well, what does the market need?\" they might say, \"Hey look,\nthe market needs 5,000 cars\" \"That look like this\nbut then it also needs\" \"another 2,000 trucks\nthat look like that.\" and how are they basing it? Well, they might have looked in the past or how well is this car selling, how well is the truck selling. They might look at competitors, in fact in a market economy, you'll often have more competition. The command economies, you might have one\nreally ginormous factory that's owned by the government or a few while here you might\nhave competing factories where they're always \"Hey make a pretty good\ncar, we're gonna make one\" \"that's just as good\nand it comes in yellow.\" So once again, you have\nthis notion of competition for people to produce\nthings out in the market and they're also making\ntheir best judgment of what does the market actually need. Similarly, you could have\nyour farmers here and you say, \"Hey, you know what?\" \"I've been growing a lot of apples\" \"but that doesn't seem\nto be in demand anymore\" \"so I'm going to grow more,\nI don't know, peaches\" \"'cause it looks like the sale of peaches\" \"are in fashion this year.\" and similarly, who gets these is not dictated by the government, it's determined by the market. And so let's say this is\nme, let's say this is you, let's say this is someone else. If I might not be interested\nin getting a truck but I really need to get\na new car for my family so I can drive them around\nand take vacations and things, and so let's say you wanna get a car too but the market will dictate who gets it. So for example, the factory\nmight set a price for this car, they might say it is\n10,000 dollars per car and maybe I'm willing to\npay it, maybe I'm not. Maybe I'm just like \"Well I\nreally like that blue car\" \"but I'm not willing\nto pay 10,000 dollars\" \"and this yellow car is\navailable for 9,000 dollars\" \"so I'm going to get that.\" and the prices themselves\nwon't necessarily be fixed. If they're not selling\nenough of these cars at 10,000 dollars, they\nmight lower the price to compete with the yellow\ncar at 9,000 dollars. Similarly, if there's a ton of people who are willing to pay\nthe price of this truck, they might raise the price on the truck or produce more of it. In this severe competition, if one firm doesn't do this\nwell on a regular basis, they might go out of business. So there's a strong motivation to be able to meet the needs of the market and then the prices adjust accordingly. And so you might say, \"well what are the\npositives and negatives\" \"that people generally associate\" \"with command economies\nor market economies?\". Well, the motivation that's often given for a command economy is\nsome notion of fairness or some notion of equality that when you have a market economy, as a byproduct of this mechanism where different people are competing, some people are innovating more or less, some people might be\nworking harder or less, some people might just\nget luckier or unluckier, you naturally will have\nsome level of inequality. And some of the original\nideas behind command economies like communism where hey we\ndon't like this inequality, we wanna see more fairness. And so we wanna see everyone\nget exactly the same car. We wanna see everyone get exactly\nthe same number of apples. We don't wanna see all\nof these competing firms, we want one really big, efficient factory to just churn out these cars. Now it turns out in reality, that's a little bit utopian. Even at the peak of some of\nthese communist economies, there were people who had\nbetter access to certain things. People who might have carried\nfavor with the leadership, had more power, who had better\napartments, better cars, had more access to resources\nand people who didn't. In a market economy, yes, there will be some inequality, but the best thing going for it, and the reason why most\neconomies in the world, even ones that are nominally communist like the Chinese economy, have transitioned to a market economy because a market economy\nis also associated with things like innovation and strong incentives for people to innovate or work or do things. Think about the situation\nin a command economy. Let's say that you're a\nmanager at this factory here. The government told you to\nproduce exactly 10,000 cars and exactly the type of model, maybe you have an idea for how to make this car more efficient, but no one is really\ngonna reward you for that. If you're not gonna be\nable to get paid more so that you can buy more things, you might not be as\ninterested in doing it. While in this situation, you have extreme competition where as soon as this\nfactory or this company is outselling this one, everyone here is gonna think\n\"Wow, we need to innovate.\" \"We need to really work harder\" \"so that we can take more market share\" \"from the other company.\" Similarly, at the individual level, different people might say \"Hey, I can only afford\nthe yellow car now\" \"but gee, I really wish\nI had the blue car\" \"so maybe I'm gonna work\na little bit harder\" \"or I'm gonna try to innovate\" \"or I'm gonna try to start a business.\" most of the world has\ntransitioned to something much closer to a market\neconomy because overall, even though you have this inequality, it has made more\nproductivity, more innovation, more goods and services\navailable to more people. Now the reality is most\neconomies, as I mentioned, they're close to a market economy, but aren't a perfect market economy. You still have the\ngovernment very involved in certain industries. In many economies, the government might be\nin control of healthcare. The government in almost every country has significant influence\nin things like the military. The government, in say the United States which is considered a fairly capitalist, a fairly strong market economy, the government still does\noffer social safety nets when the inequality gets too extreme. If someone isn't able to feed themselves, they might get food stamps. If someone isn't able to get\nhealthcare because of poverty, they might get Medicaid. And so there's actually a spectrum between a command economy\nand a market economy. With most economies\nactually falling in this inbetween state which\nis sometimes referred to as a mixed economy. For example, as I already mentioned, the United States which is considered a very capitalist country\nwith a market economy, it still does have some public ownership. The government still does\ncontrol certain aspects of the economy, it still represents a fairly large chunk of the economy. And so a pure command economy government would control everything, pure market economy, you\nwould have very little that's controlled by the government, but the reality in most of the world, things fall in this\nmixed economy spectrum.",
+  "segment_count": 239
+}

@@ -1,0 +1,47 @@
+---
+// L1: first block of every lesson page (rendered by the PageTitle override; MDX bodies untouched).
+import { locate, plans, packageOfLesson } from '../../data';
+import { labelsFor, t } from '../../lib/i18n';
+import Icon from '../Icon.astro';
+import PlanCard from './PlanCard.astro';
+const hit = locate(Astro.locals.starlightRoute.entry.id);
+if (!hit) throw new Error('LessonIntro: not a lesson');
+const { lang, topic, path, slug } = hit;
+const lvl = plans.levels.find((l) => l.id === topic.access)!;
+const pkg = packageOfLesson(path, slug);
+const goals = (pkg?.objectives?.[lang] ?? []).slice(0, 3);
+const labels = labelsFor(lang, ['l1Copied', 'l1CopyFail', 'l1CopyMember', 'l1Prompt']);
+---
+<section class="fc-intro not-content" data-ai-skip data-access={topic.access} data-fc-intro data-title={topic.title[lang]} data-labels={labels}>
+	<div class="meta">
+		<span class={`chip lv-${lvl.id}`} title={lvl.hint[lang]}>{lvl.label[lang]}</span>
+		{topic.minutes && <span class="chip"><Icon name="clock" size={14} /> {topic.minutes} {t(lang, 'l1Minutes')}</span>}
+		<button type="button" class="fc-btn glass" data-copy-ai><Icon name="copy" size={16} /> {t(lang, 'l1Copy')}</button>
+	</div>
+	{topic.desc && <p class="desc">{topic.desc[lang]}</p>}
+	{goals.length > 0 && <div class="goals"><b>{t(lang, 'l1Inside')}: {pkg!.title[lang]}</b><ul>{goals.map((g) => <li>{g}</li>)}</ul></div>}
+	<details class="plans"><summary>{t(lang, 'l1PlansTitle')}</summary><PlanCard lang={lang} /></details>
+</section>
+<script>
+	import { track, load } from '../../lib/fc';
+	import { getAuth } from '../../lib/auth';
+	import { openAuth } from '../../lib/authui';
+	import { buildCopy, canCopy } from '../../lib/copyai.mjs';
+	document.querySelectorAll<HTMLElement>('[data-fc-intro]').forEach((root) => {
+		const L = JSON.parse(root.dataset.labels!), btn = root.querySelector<HTMLButtonElement>('[data-copy-ai]')!;
+		btn.addEventListener('click', async () => {
+			if (!canCopy(root.dataset.access, getAuth(), load<{ id: string } | null>('plan', null)?.id === 'premium')) { openAuth(L, 'register'); track('copy_ai_gate'); return; }
+			const src = document.querySelector('.sl-markdown-content');
+			if (!src) return;
+			const box = document.createElement('div'); // detached nodes have no innerText: render off-screen
+			box.style.cssText = 'position:absolute;left:-9999px;top:0;width:700px';
+			const clone = src.cloneNode(true) as HTMLElement;
+			clone.querySelectorAll('[data-ai-skip],script,style,svg,button,input,textarea,.fc-toasts').forEach((n) => n.remove());
+			box.append(clone); document.body.append(box);
+			const text = buildCopy({ prompt: L.l1Prompt, title: root.dataset.title!, url: location.href, body: clone.innerText });
+			box.remove();
+			try { await navigator.clipboard.writeText(text); btn.lastChild!.textContent = ' ' + L.l1Copied; track('copy_ai', { lesson: location.pathname }); }
+			catch { btn.lastChild!.textContent = ' ' + L.l1CopyFail; }
+		});
+	});
+</script>

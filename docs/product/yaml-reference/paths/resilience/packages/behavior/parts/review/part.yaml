@@ -1,0 +1,24 @@
+schema_version: 1
+id: resilience.behavior.review
+version: 1
+order: 40
+status: planned
+title:
+  fa: مرور و طراحی تغییر کوچک
+  en: Review and a small change
+description:
+  fa: تبدیل خودآگاهی به یک اقدام قابل پیگیری.
+  en: Turn awareness into a trackable action.
+learning_objectives:
+- id: resilience.behavior.review.objective.1
+  text:
+    fa: فرد بتواند تبدیل خودآگاهی به یک اقدام قابل پیگیری.
+    en: Learners can Turn awareness into a trackable action.
+  status: draft_for_review
+lesson_ids:
+- behavior-review
+activity_ids:
+- resilience.behavior.review
+indicator_ids:
+- financial_behavior_awareness
+- financial_habit_followthrough

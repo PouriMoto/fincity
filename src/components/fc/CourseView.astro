@@ -1,0 +1,74 @@
+---
+// S9: progress box + lesson cards. mode="panel" (compact, under prev/next on lessons) | "catalog" (path pages).
+// Data: src/data/lessons/ only. State (done / reading / todo) is computed on the device from localStorage.
+import Icon from '../Icon.astro';
+import CourseCard from './CourseCard.astro';
+import { packageGroups, clientItems } from '../../lib/course';
+import { pathById } from '../../data';
+import { t } from '../../lib/i18n';
+interface Props { path: string; lang: 'fa' | 'en'; mode?: 'panel' | 'catalog'; current?: string }
+const { path, lang, mode = 'panel', current } = Astro.props;
+const catalog = mode === 'catalog';
+const { items: allItems, groups, rest } = packageGroups(path, lang, current);
+const packed = groups.length > 0;
+const curGroup = groups.find((g) => g.current);
+// panel under a lesson: only the current package; catalog: every package (U2)
+const items = packed && !catalog && curGroup ? curGroup.items : allItems;
+const openId = curGroup?.id ?? groups.find((g) => !g.soon)?.id;
+const soonGroups = groups.filter((g) => g.soon);
+const soonLessons = allItems.filter((i) => !i.live).length;
+const liveCount = items.filter((i) => i.live).length;
+const nf = (n: number) => n.toLocaleString(lang === 'en' ? 'en-US' : 'fa-IR');
+const T = (k: string) => t(lang, k);
+const labels = JSON.stringify({ start: T('btnStart'), continue: T('btnContinue'), review: T('btnReview'), continueLabel: T('continueLabel'), startPath: T('startPath'), of: T('ofWord'), lesson: T('lessonWord'), qAnswered: T('qAnswered') });
+const arrow = lang === 'fa' ? 'arrow-left' : 'arrow-right';
+const pd = pathById(path)!;
+---
+<section class={`fc-course not-content ${mode}`} data-fc-course data-items={JSON.stringify(clientItems(items))} data-current={current} data-lang={lang} data-labels={labels} aria-label={T('navOutline')} style={`--gc:var(--fc-path-${pd.color})`}>
+	<h2 class="fc-course-title"><Icon name={catalog ? 'chart-bar' : 'list-details'} size={22} /> {catalog ? T('progTitle') : `${T('navOutline')} · ${curGroup?.title ?? pd.title[lang]}`}</h2>
+
+	<div class="fc-prog" role="group" aria-label={T('progTitle')}>
+		<div class="head"><b>{T('progTitle')}</b><span class="big" data-pct="done">{nf(0)}٪</span></div>
+		<div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+			<i class="seg d" data-seg="done"></i>
+		</div>
+		<ul class="legend">
+			<li><i class="sw d"></i><span>{T('progDone')}</span><b data-pct="done">{nf(0)}٪</b><small data-cnt="done">{nf(0)} {T('ofWord')} {nf(liveCount)} {T('lessonWord')}</small></li>
+			<li><i class="sw t"></i><span>{T('progLeft')}</span><b data-pct="todo">{nf(100)}٪</b><small data-cnt="todo">{nf(liveCount)} {T('ofWord')} {nf(liveCount)} {T('lessonWord')}</small></li>
+		</ul>
+		<p class="note">{T('progNote')}</p>
+	</div>
+
+	{catalog && (
+		<a class="fc-btn amber fc-continue" data-continue hidden href={items.find((i) => i.live)?.href ?? '#'}>
+			<span class="txt"><small data-continue-label>{T('continueLabel')}</small><b data-continue-title></b></span>
+			<Icon name={arrow} size={20} />
+		</a>
+	)}
+
+	{catalog && packed ? (
+		<div class="pks">
+			{groups.filter((g) => !g.soon).map((g) => (
+				<details class="pk" data-pkg open={g.id === openId}>
+					<summary>
+						<span class="pk-t">{g.title}</span>
+						<small class="pk-m"><span data-pk-cnt>{nf(0)} {T('ofWord')} {nf(g.items.filter((i) => i.live).length)} {T('lessonWord')}</span></small>
+						<i class="pk-bar"><b></b></i>
+					</summary>
+					<ol class="cards">{g.items.map((it) => <CourseCard it={it} lang={lang} catalog={catalog} />)}</ol>
+				</details>
+			))}
+			{rest.length > 0 && <ol class="cards">{rest.map((it) => <CourseCard it={it} lang={lang} catalog={catalog} />)}</ol>}
+			{soonGroups.length > 0 && <p class="soon-line">{nf(soonGroups.length)} {T('pkgSoon')}: {soonGroups.map((g) => g.title).join(lang === 'fa' ? '، ' : ', ')}</p>}
+		</div>
+	) : catalog ? (
+		<>
+			{items.some((i) => !catalog || i.live) && <ol class="cards">{items.filter((i) => !catalog || i.live).map((it) => <CourseCard it={it} lang={lang} catalog={catalog} />)}</ol>}
+			{catalog && soonLessons > 0 && <p class="soon-line">{nf(soonLessons)} {T('lessonsSoon')}</p>}
+		</>
+	) : null}
+</section>
+<script>
+	import { initAll } from '../../lib/courseui';
+	initAll();
+</script>

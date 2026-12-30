@@ -1,0 +1,33 @@
+schema_version: 1
+id: investing.rebalancing
+slug: rebalancing
+version: 1
+status: planned
+title:
+  fa: باز‌توازن
+  en: Rebalancing
+order: 10
+estimated_minutes: 12
+source: null
+learning_objectives: []
+measurement:
+  indicator_ids:
+  - diversification_understanding
+  interpretation: Use indicator-specific labels and limitations; do not create a global financial-health score.
+activity_ids: []
+lesson_structure:
+- opening_situation
+- learning_objectives
+- short_explanation
+- worked_example_or_scenario
+- interaction
+- feedback
+- key_takeaways
+- next_action_if_relevant
+- sources
+publishing:
+  content_review_required: true
+  scientific_review_required: true
+  url_migration: preserve_existing_url
+notes: metadata_only means metadata exists in current ZIP but an MDX lesson was not found; planned means content
+  has not yet been authored. Empty learning_objectives must be authored from the lesson content before publication.

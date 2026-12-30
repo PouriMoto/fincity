@@ -1,0 +1,63 @@
+schema_version: 1
+source_archive: finance-city-site_8.zip
+inspection_scope: ZIP file tree and current metadata files; not a runtime build test.
+mapped_content:
+- id: resilience.behavior
+  status: published_mdx
+  source: src/content/docs/{fa,en}/learn/resilience/behavior.mdx
+- id: resilience.cashflow
+  status: published_mdx
+  source: src/content/docs/{fa,en}/learn/resilience/cashflow.mdx
+- id: resilience.budgeting
+  status: published_mdx
+  source: src/content/docs/{fa,en}/learn/resilience/budgeting.mdx
+- id: resilience.debt
+  status: published_mdx
+  source: src/content/docs/{fa,en}/learn/resilience/debt.mdx
+- id: resilience.emergency-fund
+  status: published_mdx
+  source: src/content/docs/{fa,en}/learn/resilience/emergency-fund.mdx
+- id: resilience.income-shock
+  status: published_mdx
+  source: src/content/docs/{fa,en}/learn/resilience/income-shock.mdx
+- id: resilience.insurance
+  status: published_mdx
+  source: src/content/docs/{fa,en}/learn/resilience/insurance.mdx
+- id: resilience.resilience-system
+  status: published_mdx
+  source: src/content/docs/{fa,en}/learn/resilience/resilience-system.mdx
+metadata_only_lessons:
+- id: investing.inflation
+  source: src/data/lessons/investing/inflation.json
+- id: investing.time-value
+  source: src/data/lessons/investing/time-value.json
+- id: investing.return-risk
+  source: src/data/lessons/investing/return-risk.json
+- id: investing.assets-markets
+  source: src/data/lessons/investing/assets-markets.json
+- id: investing.diversification
+  source: src/data/lessons/investing/diversification.json
+- id: investing.horizon-allocation
+  source: src/data/lessons/investing/horizon-allocation.json
+- id: investing.decision-framework
+  source: src/data/lessons/investing/decision-framework.json
+- id: investing.psychology
+  source: src/data/lessons/investing/psychology.json
+- id: life-design.long-term-goals
+  source: src/data/lessons/life-design/long-term-goals.json
+- id: life-design.big-decisions
+  source: src/data/lessons/life-design/big-decisions.json
+- id: life-design.family-planning
+  source: src/data/lessons/life-design/family-planning.json
+- id: life-design.review-system
+  source: src/data/lessons/life-design/review-system.json
+unmapped_legacy_metadata:
+- id: resilience.job-return
+  source: src/data/lessons/resilience/job-return.json
+  reason: Not included in current Learning Map package outline; do not auto-publish.
+- id: resilience.job-income
+  source: src/data/lessons/resilience/job-income.json
+  reason: Not included in current Learning Map package outline; do not auto-publish.
+- id: resilience.side-income
+  source: src/data/lessons/resilience/side-income.json
+  reason: Not included in current Learning Map package outline; owner must decide whether to map into a future package.

@@ -1,0 +1,714 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/ap-macroeconomics/basic-economics-concepts-macro/demand/v/change-in-demand-versus-change-in-quantity-demanded-microeconomics-khan-academy",
+  "slug": "change-in-demand-versus-change-in-quantity-demanded-microeconomics-khan-academy",
+  "title": "Change in demand versus change in quantity demanded ",
+  "description": "In economics, \"demand\" refers to the entire curve that illustrates the relationship between price and quantity. \"Quantity demanded\" refers to a specific point on that curve, where a certain price is associated with a certain quantity. So, while demand encompasses the whole curve, quantity demanded is just one snapshot within it.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Instructor] What we're\ngoing to do in this video"
+    },
+    {
+      "timestamp": "0:02",
+      "text": "is a deep dive into the\ndifference between demand"
+    },
+    {
+      "timestamp": "0:05",
+      "text": "and quantity demanded."
+    },
+    {
+      "timestamp": "0:07",
+      "text": "In particular, we're gonna\nfocus on change in demand"
+    },
+    {
+      "timestamp": "0:09",
+      "text": "versus change in quantity demanded."
+    },
+    {
+      "timestamp": "0:11",
+      "text": "And so just as context, I\nhave price versus quantity"
+    },
+    {
+      "timestamp": "0:15",
+      "text": "here for brand X of\ncars in a certain market"
+    },
+    {
+      "timestamp": "0:18",
+      "text": "and you see the demand\ncurve for brand X of cars"
+    },
+    {
+      "timestamp": "0:21",
+      "text": "and we see the it follows\nthe classic law of demand."
+    },
+    {
+      "timestamp": "0:25",
+      "text": "At a high price, there is\na low quantity demanded,"
+    },
+    {
+      "timestamp": "0:31",
+      "text": "and so this is already trying\nto draw the distinction."
+    },
+    {
+      "timestamp": "0:34",
+      "text": "A quantity demanded,\nso I'll call this qd1,"
+    },
+    {
+      "timestamp": "0:37",
+      "text": "is associated with a particular\npoint on the demand curve,"
+    },
+    {
+      "timestamp": "0:41",
+      "text": "it's not the whole curve itself."
+    },
+    {
+      "timestamp": "0:43",
+      "text": "When people talk about demand,"
+    },
+    {
+      "timestamp": "0:45",
+      "text": "they're talking about the whole curve."
+    },
+    {
+      "timestamp": "0:47",
+      "text": "But just following on of what I just said,"
+    },
+    {
+      "timestamp": "0:49",
+      "text": "following the law of\ndemand at a low price,"
+    },
+    {
+      "timestamp": "0:52",
+      "text": "this is associated with, if\nwe go to the demand curve,"
+    },
+    {
+      "timestamp": "0:56",
+      "text": "a high quantity demanded,\nquantity demanded two."
+    },
+    {
+      "timestamp": "1:01",
+      "text": "And so to be very particular about this,"
+    },
+    {
+      "timestamp": "1:04",
+      "text": "quantity demanded is associated\nwith a particular point"
+    },
+    {
+      "timestamp": "1:07",
+      "text": "on the demand curve while\nthe demand curve is the set"
+    },
+    {
+      "timestamp": "1:10",
+      "text": "of all of these points that\nshow how price and quantity"
+    },
+    {
+      "timestamp": "1:13",
+      "text": "are associated."
+    },
+    {
+      "timestamp": "1:15",
+      "text": "So with that out of the way,\nto make things more tangible,"
+    },
+    {
+      "timestamp": "1:18",
+      "text": "let's go through a bunch\nof different circumstances"
+    },
+    {
+      "timestamp": "1:21",
+      "text": "and think about whether they would result"
+    },
+    {
+      "timestamp": "1:23",
+      "text": "in a change in demand versus\na change in quantity demanded."
+    },
+    {
+      "timestamp": "1:31",
+      "text": "So in this first scenario\nwe say car dealerships"
+    },
+    {
+      "timestamp": "1:34",
+      "text": "slash prices by 10%."
+    },
+    {
+      "timestamp": "1:36",
+      "text": "Would that result in a change in demand,"
+    },
+    {
+      "timestamp": "1:39",
+      "text": "which would involve\nshifting our demand curve,"
+    },
+    {
+      "timestamp": "1:41",
+      "text": "or would it involve a\nshift along the curve,"
+    },
+    {
+      "timestamp": "1:44",
+      "text": "a change in quantity demanded?"
+    },
+    {
+      "timestamp": "1:46",
+      "text": "Pause the video and try to figure it out."
+    },
+    {
+      "timestamp": "1:49",
+      "text": "Well, there's a couple of\nways to think about it."
+    },
+    {
+      "timestamp": "1:52",
+      "text": "In order to shift the demand curve itself"
+    },
+    {
+      "timestamp": "1:55",
+      "text": "the one way I think about\nit is if you were to pick"
+    },
+    {
+      "timestamp": "1:58",
+      "text": "a given price, if you were\nto pick a given price,"
+    },
+    {
+      "timestamp": "2:02",
+      "text": "does what's described here\nin any way shift the quantity"
+    },
+    {
+      "timestamp": "2:06",
+      "text": "that would demanded at that price?"
+    },
+    {
+      "timestamp": "2:10",
+      "text": "Well, no, this is not\nshifting how much consumers"
+    },
+    {
+      "timestamp": "2:12",
+      "text": "would want to buy at that price."
+    },
+    {
+      "timestamp": "2:15",
+      "text": "This is just shifting the price itself."
+    },
+    {
+      "timestamp": "2:18",
+      "text": "So this is going to be a\nshift along the demand curve."
+    },
+    {
+      "timestamp": "2:22",
+      "text": "So this would be a scenario where maybe"
+    },
+    {
+      "timestamp": "2:26",
+      "text": "the equilibrium price, and\nwe'll talk more about that"
+    },
+    {
+      "timestamp": "2:28",
+      "text": "in future videos, maybe\nthe equilibrium price"
+    },
+    {
+      "timestamp": "2:32",
+      "text": "and quantity demanded are\nassociated with that point"
+    },
+    {
+      "timestamp": "2:35",
+      "text": "right over here before car\ndealers slashed their prices."
+    },
+    {
+      "timestamp": "2:38",
+      "text": "So let's call this quantity demanded,"
+    },
+    {
+      "timestamp": "2:41",
+      "text": "let's call that quantity demanded three."
+    },
+    {
+      "timestamp": "2:43",
+      "text": "But then when they slashed their prices,"
+    },
+    {
+      "timestamp": "2:46",
+      "text": "the prices go down, and so\nwe end up with this point"
+    },
+    {
+      "timestamp": "2:51",
+      "text": "on our demand curve, and so\nthis would be quantity demanded,"
+    },
+    {
+      "timestamp": "2:56",
+      "text": "quantity demanded four."
+    },
+    {
+      "timestamp": "2:59",
+      "text": "So this would be a change"
+    },
+    {
+      "timestamp": "3:00",
+      "text": "in quantity demanded right over here,"
+    },
+    {
+      "timestamp": "3:04",
+      "text": "so change, I'll do delta for change in,"
+    },
+    {
+      "timestamp": "3:08",
+      "text": "change in quantity demanded."
+    },
+    {
+      "timestamp": "3:11",
+      "text": "And in this case, the\nquantity demanded would go up."
+    },
+    {
+      "timestamp": "3:15",
+      "text": "What about the price\nof gasoline increases?"
+    },
+    {
+      "timestamp": "3:18",
+      "text": "Pause this video."
+    },
+    {
+      "timestamp": "3:19",
+      "text": "Think about what would happen."
+    },
+    {
+      "timestamp": "3:20",
+      "text": "Would that change the\nquantity demanded for the cars"
+    },
+    {
+      "timestamp": "3:22",
+      "text": "or would it shift the entire demand curve?"
+    },
+    {
+      "timestamp": "3:26",
+      "text": "Well, I'll do the same exercise."
+    },
+    {
+      "timestamp": "3:28",
+      "text": "Pick a given price."
+    },
+    {
+      "timestamp": "3:30",
+      "text": "Let's say we're at this\nprice right over here"
+    },
+    {
+      "timestamp": "3:31",
+      "text": "and this is the current quantity demanded,"
+    },
+    {
+      "timestamp": "3:35",
+      "text": "now if all of a sudden, actually\nfor any price that I pick,"
+    },
+    {
+      "timestamp": "3:39",
+      "text": "if the price of gasoline increases,"
+    },
+    {
+      "timestamp": "3:41",
+      "text": "consumers will just have\nless money in their pocket,"
+    },
+    {
+      "timestamp": "3:45",
+      "text": "the cost of maintaining and\nusing a car at any price"
+    },
+    {
+      "timestamp": "3:49",
+      "text": "would go up, and so they\nmight be willing to buy"
+    },
+    {
+      "timestamp": "3:53",
+      "text": "less cars because the\noperating cost has gone up."
+    },
+    {
+      "timestamp": "3:57",
+      "text": "And this would be true at\nany price, at any price."
+    },
+    {
+      "timestamp": "4:00",
+      "text": "And so one way to think about it is"
+    },
+    {
+      "timestamp": "4:02",
+      "text": "the entire demand curve, the\nway I've just phrased it,"
+    },
+    {
+      "timestamp": "4:06",
+      "text": "you could view for the entire\ndemand curve would shift."
+    },
+    {
+      "timestamp": "4:11",
+      "text": "So if we call this D1\nhere, now this would be D2."
+    },
+    {
+      "timestamp": "4:16",
+      "text": "So here we would say change in demand,"
+    },
+    {
+      "timestamp": "4:20",
+      "text": "and in this case, our change in demand,"
+    },
+    {
+      "timestamp": "4:22",
+      "text": "it would shift, it would go down."
+    },
+    {
+      "timestamp": "4:26",
+      "text": "You could view it as shifting to the left."
+    },
+    {
+      "timestamp": "4:28",
+      "text": "Actually, let me write that\nas shifting to the left"
+    },
+    {
+      "timestamp": "4:31",
+      "text": "because that's what it\nlooks like on this graph."
+    },
+    {
+      "timestamp": "4:33",
+      "text": "Let's do this third example,"
+    },
+    {
+      "timestamp": "4:35",
+      "text": "prices of public transportation goes down,"
+    },
+    {
+      "timestamp": "4:38",
+      "text": "what would happen?"
+    },
+    {
+      "timestamp": "4:39",
+      "text": "Is this a change in quantity demanded"
+    },
+    {
+      "timestamp": "4:41",
+      "text": "or would it be a shift\nin the demand curve?"
+    },
+    {
+      "timestamp": "4:44",
+      "text": "Well, once again, for\nany, for any given price"
+    },
+    {
+      "timestamp": "4:49",
+      "text": "that we are talking about,\nwhether we're talking about here"
+    },
+    {
+      "timestamp": "4:52",
+      "text": "or whether we're talking about here,"
+    },
+    {
+      "timestamp": "4:54",
+      "text": "the substitute or one of the substitutes,"
+    },
+    {
+      "timestamp": "4:56",
+      "text": "which is public transportation,"
+    },
+    {
+      "timestamp": "4:57",
+      "text": "is now looking more favorable."
+    },
+    {
+      "timestamp": "5:00",
+      "text": "So you could imagine\npeople at a given price"
+    },
+    {
+      "timestamp": "5:02",
+      "text": "will just not demand, the\nmarket will just not demand"
+    },
+    {
+      "timestamp": "5:06",
+      "text": "as much of a quantity."
+    },
+    {
+      "timestamp": "5:07",
+      "text": "And so this, once again,"
+    },
+    {
+      "timestamp": "5:09",
+      "text": "would be a change in the demand curve."
+    },
+    {
+      "timestamp": "5:11",
+      "text": "When something is true for any given price"
+    },
+    {
+      "timestamp": "5:14",
+      "text": "along the curve, then you\nknow that you're going to be"
+    },
+    {
+      "timestamp": "5:16",
+      "text": "shifting the curve."
+    },
+    {
+      "timestamp": "5:17",
+      "text": "So our change in demand, and once again,"
+    },
+    {
+      "timestamp": "5:20",
+      "text": "we're going to shift to the left,"
+    },
+    {
+      "timestamp": "5:22",
+      "text": "so it's similar to bullet point two."
+    },
+    {
+      "timestamp": "5:24",
+      "text": "Now, let's see, here\nwe say the state lowers"
+    },
+    {
+      "timestamp": "5:27",
+      "text": "vehicle registration fees."
+    },
+    {
+      "timestamp": "5:29",
+      "text": "Pause the video and think about that."
+    },
+    {
+      "timestamp": "5:32",
+      "text": "Well, once again, regardless\nof where we might be sitting"
+    },
+    {
+      "timestamp": "5:34",
+      "text": "along the demand curve\nnow, if registration fees"
+    },
+    {
+      "timestamp": "5:38",
+      "text": "has gone down, now the\ntotal cost of ownership"
+    },
+    {
+      "timestamp": "5:40",
+      "text": "of a car has gone down,\nand so for any given price,"
+    },
+    {
+      "timestamp": "5:43",
+      "text": "people might be able to\ndemand a little bit more car."
+    },
+    {
+      "timestamp": "5:47",
+      "text": "And so here we would have\na shift of the demand curve"
+    },
+    {
+      "timestamp": "5:51",
+      "text": "to the right."
+    },
+    {
+      "timestamp": "5:53",
+      "text": "Shift of the demand curve to the right."
+    },
+    {
+      "timestamp": "5:55",
+      "text": "We could call this D3 right over here."
+    },
+    {
+      "timestamp": "5:57",
+      "text": "So we have a change in\nthe entire demand curve,"
+    },
+    {
+      "timestamp": "6:00",
+      "text": "not just quantity demanded,\nand we are going to the right."
+    },
+    {
+      "timestamp": "6:03",
+      "text": "Let's do this, what is\nthis, the fifth example."
+    },
+    {
+      "timestamp": "6:06",
+      "text": "A recession leads to\nfalling household incomes."
+    },
+    {
+      "timestamp": "6:11",
+      "text": "Pause this video and think about it."
+    },
+    {
+      "timestamp": "6:14",
+      "text": "Well, falling household\nincomes is actually"
+    },
+    {
+      "timestamp": "6:17",
+      "text": "analogous in some ways to the\nprice of gasoline increases"
+    },
+    {
+      "timestamp": "6:20",
+      "text": "because people are just\ngoing to have less incomes"
+    },
+    {
+      "timestamp": "6:22",
+      "text": "regardless of what point\nwe are on the curve."
+    },
+    {
+      "timestamp": "6:25",
+      "text": "People are just going\nto be able to buy less."
+    },
+    {
+      "timestamp": "6:28",
+      "text": "So that's going to shift the demand curve,"
+    },
+    {
+      "timestamp": "6:30",
+      "text": "the entire demand curve to the left."
+    },
+    {
+      "timestamp": "6:33",
+      "text": "So it's a shift in demand\nor a change in demand"
+    },
+    {
+      "timestamp": "6:36",
+      "text": "once again going to the left."
+    },
+    {
+      "timestamp": "6:38",
+      "text": "Last but not least, consumers\nexpect new car prices"
+    },
+    {
+      "timestamp": "6:42",
+      "text": "to rise next year."
+    },
+    {
+      "timestamp": "6:45",
+      "text": "What is that going to do to either,"
+    },
+    {
+      "timestamp": "6:49",
+      "text": "is that going to be a\nchange in demand or a change"
+    },
+    {
+      "timestamp": "6:51",
+      "text": "in quantity demanded?"
+    },
+    {
+      "timestamp": "6:53",
+      "text": "Pause the video and think about it."
+    },
+    {
+      "timestamp": "6:56",
+      "text": "Well, once again, this\nis something that applies"
+    },
+    {
+      "timestamp": "6:58",
+      "text": "regardless of where we happen to sit"
+    },
+    {
+      "timestamp": "7:00",
+      "text": "at a given moment on the curve,"
+    },
+    {
+      "timestamp": "7:02",
+      "text": "whatever the equilibrium price is,"
+    },
+    {
+      "timestamp": "7:04",
+      "text": "and we'll talk more about\nthat in other videos."
+    },
+    {
+      "timestamp": "7:07",
+      "text": "This is generally going\nto apply to any point"
+    },
+    {
+      "timestamp": "7:09",
+      "text": "that we are on the curve."
+    },
+    {
+      "timestamp": "7:10",
+      "text": "If people expect prices to increase,"
+    },
+    {
+      "timestamp": "7:14",
+      "text": "if all of a sudden there's\na bulletin that says,"
+    },
+    {
+      "timestamp": "7:15",
+      "text": "Hey, car prices are going\nto double next year,"
+    },
+    {
+      "timestamp": "7:19",
+      "text": "well then you can imagine\nwherever we are on the curve,"
+    },
+    {
+      "timestamp": "7:22",
+      "text": "people are going to say, Oh, if car prices"
+    },
+    {
+      "timestamp": "7:23",
+      "text": "are going to double next year,"
+    },
+    {
+      "timestamp": "7:25",
+      "text": "I better buy more car right now,"
+    },
+    {
+      "timestamp": "7:28",
+      "text": "so our entire demand\ncurve is going to shift"
+    },
+    {
+      "timestamp": "7:30",
+      "text": "to the right, so it's a change\nin the entire demand curve,"
+    },
+    {
+      "timestamp": "7:34",
+      "text": "and it is going to go to the right."
+    },
+    {
+      "timestamp": "7:37",
+      "text": "So the big picture here,\nif we're talking about"
+    },
+    {
+      "timestamp": "7:39",
+      "text": "a change in, well you could say a change"
+    },
+    {
+      "timestamp": "7:43",
+      "text": "in a particular price,\nsomeone raises the price"
+    },
+    {
+      "timestamp": "7:45",
+      "text": "or lowers the price, well\nthat's going to change"
+    },
+    {
+      "timestamp": "7:48",
+      "text": "the quantity demanded."
+    },
+    {
+      "timestamp": "7:50",
+      "text": "And later when we draw the supply curve"
+    },
+    {
+      "timestamp": "7:52",
+      "text": "and we see where they\nintersect and you have"
+    },
+    {
+      "timestamp": "7:54",
+      "text": "an equilibrium price, when one\nor both of the curves shift,"
+    },
+    {
+      "timestamp": "7:58",
+      "text": "their intersecting point\nchanges and so then you will,"
+    },
+    {
+      "timestamp": "8:02",
+      "text": "you could have a shift in the curves,"
+    },
+    {
+      "timestamp": "8:03",
+      "text": "which will then result in a\nchange in the quantity demanded."
+    },
+    {
+      "timestamp": "8:08",
+      "text": "But if we're talking about\nthings that are generally"
+    },
+    {
+      "timestamp": "8:11",
+      "text": "true regardless of where\nwe are on the curve,"
+    },
+    {
+      "timestamp": "8:15",
+      "text": "that will just affect\npeople's general demand"
+    },
+    {
+      "timestamp": "8:18",
+      "text": "for something, that is going\nto shift the entire curve,"
+    },
+    {
+      "timestamp": "8:22",
+      "text": "it's going to be a change in demand"
+    },
+    {
+      "timestamp": "8:23",
+      "text": "versus a change in quantity demanded."
+    }
+  ],
+  "full_text": "- [Instructor] What we're\ngoing to do in this video is a deep dive into the\ndifference between demand and quantity demanded. In particular, we're gonna\nfocus on change in demand versus change in quantity demanded. And so just as context, I\nhave price versus quantity here for brand X of\ncars in a certain market and you see the demand\ncurve for brand X of cars and we see the it follows\nthe classic law of demand. At a high price, there is\na low quantity demanded, and so this is already trying\nto draw the distinction. A quantity demanded,\nso I'll call this qd1, is associated with a particular\npoint on the demand curve, it's not the whole curve itself. When people talk about demand, they're talking about the whole curve. But just following on of what I just said, following the law of\ndemand at a low price, this is associated with, if\nwe go to the demand curve, a high quantity demanded,\nquantity demanded two. And so to be very particular about this, quantity demanded is associated\nwith a particular point on the demand curve while\nthe demand curve is the set of all of these points that\nshow how price and quantity are associated. So with that out of the way,\nto make things more tangible, let's go through a bunch\nof different circumstances and think about whether they would result in a change in demand versus\na change in quantity demanded. So in this first scenario\nwe say car dealerships slash prices by 10%. Would that result in a change in demand, which would involve\nshifting our demand curve, or would it involve a\nshift along the curve, a change in quantity demanded? Pause the video and try to figure it out. Well, there's a couple of\nways to think about it. In order to shift the demand curve itself the one way I think about\nit is if you were to pick a given price, if you were\nto pick a given price, does what's described here\nin any way shift the quantity that would demanded at that price? Well, no, this is not\nshifting how much consumers would want to buy at that price. This is just shifting the price itself. So this is going to be a\nshift along the demand curve. So this would be a scenario where maybe the equilibrium price, and\nwe'll talk more about that in future videos, maybe\nthe equilibrium price and quantity demanded are\nassociated with that point right over here before car\ndealers slashed their prices. So let's call this quantity demanded, let's call that quantity demanded three. But then when they slashed their prices, the prices go down, and so\nwe end up with this point on our demand curve, and so\nthis would be quantity demanded, quantity demanded four. So this would be a change in quantity demanded right over here, so change, I'll do delta for change in, change in quantity demanded. And in this case, the\nquantity demanded would go up. What about the price\nof gasoline increases? Pause this video. Think about what would happen. Would that change the\nquantity demanded for the cars or would it shift the entire demand curve? Well, I'll do the same exercise. Pick a given price. Let's say we're at this\nprice right over here and this is the current quantity demanded, now if all of a sudden, actually\nfor any price that I pick, if the price of gasoline increases, consumers will just have\nless money in their pocket, the cost of maintaining and\nusing a car at any price would go up, and so they\nmight be willing to buy less cars because the\noperating cost has gone up. And this would be true at\nany price, at any price. And so one way to think about it is the entire demand curve, the\nway I've just phrased it, you could view for the entire\ndemand curve would shift. So if we call this D1\nhere, now this would be D2. So here we would say change in demand, and in this case, our change in demand, it would shift, it would go down. You could view it as shifting to the left. Actually, let me write that\nas shifting to the left because that's what it\nlooks like on this graph. Let's do this third example, prices of public transportation goes down, what would happen? Is this a change in quantity demanded or would it be a shift\nin the demand curve? Well, once again, for\nany, for any given price that we are talking about,\nwhether we're talking about here or whether we're talking about here, the substitute or one of the substitutes, which is public transportation, is now looking more favorable. So you could imagine\npeople at a given price will just not demand, the\nmarket will just not demand as much of a quantity. And so this, once again, would be a change in the demand curve. When something is true for any given price along the curve, then you\nknow that you're going to be shifting the curve. So our change in demand, and once again, we're going to shift to the left, so it's similar to bullet point two. Now, let's see, here\nwe say the state lowers vehicle registration fees. Pause the video and think about that. Well, once again, regardless\nof where we might be sitting along the demand curve\nnow, if registration fees has gone down, now the\ntotal cost of ownership of a car has gone down,\nand so for any given price, people might be able to\ndemand a little bit more car. And so here we would have\na shift of the demand curve to the right. Shift of the demand curve to the right. We could call this D3 right over here. So we have a change in\nthe entire demand curve, not just quantity demanded,\nand we are going to the right. Let's do this, what is\nthis, the fifth example. A recession leads to\nfalling household incomes. Pause this video and think about it. Well, falling household\nincomes is actually analogous in some ways to the\nprice of gasoline increases because people are just\ngoing to have less incomes regardless of what point\nwe are on the curve. People are just going\nto be able to buy less. So that's going to shift the demand curve, the entire demand curve to the left. So it's a shift in demand\nor a change in demand once again going to the left. Last but not least, consumers\nexpect new car prices to rise next year. What is that going to do to either, is that going to be a\nchange in demand or a change in quantity demanded? Pause the video and think about it. Well, once again, this\nis something that applies regardless of where we happen to sit at a given moment on the curve, whatever the equilibrium price is, and we'll talk more about\nthat in other videos. This is generally going\nto apply to any point that we are on the curve. If people expect prices to increase, if all of a sudden there's\na bulletin that says, Hey, car prices are going\nto double next year, well then you can imagine\nwherever we are on the curve, people are going to say, Oh, if car prices are going to double next year, I better buy more car right now, so our entire demand\ncurve is going to shift to the right, so it's a change\nin the entire demand curve, and it is going to go to the right. So the big picture here,\nif we're talking about a change in, well you could say a change in a particular price,\nsomeone raises the price or lowers the price, well\nthat's going to change the quantity demanded. And later when we draw the supply curve and we see where they\nintersect and you have an equilibrium price, when one\nor both of the curves shift, their intersecting point\nchanges and so then you will, you could have a shift in the curves, which will then result in a\nchange in the quantity demanded. But if we're talking about\nthings that are generally true regardless of where\nwe are on the curve, that will just affect\npeople's general demand for something, that is going\nto shift the entire curve, it's going to be a change in demand versus a change in quantity demanded.",
+  "segment_count": 176
+}

@@ -1,0 +1,146 @@
+---
+title: "A one-page budget from real numbers"
+description: "Build next month’s budget from 30 real days: every toman gets a job, three buckets, a weekly cap for the flexible bucket and a plan that survives real life."
+---
+
+import Callout from '@fc/Callout.astro';
+import Say from '@fc/Say.astro';
+import Figure from '@fc/Figure.astro';
+import Spoiler from '@fc/Spoiler.astro';
+import Ask from '@fc/Ask.astro';
+import Think from '@fc/Think.astro';
+import Mission from '@fc/Mission.astro';
+import StudioCTA from '@fc/StudioCTA.astro';
+import Calc from '@fc/Calc.astro';
+import Cards from '@fc/Cards.astro';
+import Worksheet from '@fc/Worksheet.astro';
+import LessonCover from '@fc/LessonCover.astro';
+import Pic from '@fc/Pic.astro';
+
+<LessonCover />
+
+This lesson’s decision: **this week, write next month’s budget on one page; every toman gets a job.**
+
+<Say who="teacher">A good budget is a map, not a bill.</Say>
+<Say who="student">But I always quit halfway.</Say>
+
+<Ask id="bu1-poll" type="poll" question="What has your budget mostly looked like so far?" options={[
+	{ text: 'Only in my head', why: 'Common. Memory bends numbers; writing them down is step one.' },
+	{ text: 'Written, never reviewed', why: 'You have the base; lesson four builds the review.' },
+	{ text: 'A sheet that did not last', why: 'Its numbers probably did not come from reality; here we build from real ones.' },
+	{ text: 'I do not have one yet', why: 'No problem; you will write a first version in ten minutes.' },
+]} />
+
+## A budget does not start from guesses
+
+A budget means deciding **before** you spend. Its raw material is three numbers from the last 30 days: net income, total essentials and everything else.
+
+<Callout type="myth" title="Common belief">
+“A budget means banning everything.”
+
+A budget that lasts leaves room for fun and for the future. Its goal is spending on purpose, not spending less.
+</Callout>
+
+<Think id="bu1-numbers">
+Guess last month’s three numbers: net income, essentials, the rest.
+<Fragment slot="answer">Guesses are usually 10 to 20 percent off. With no 30-day log, pull the numbers from bank texts and card statements.</Fragment>
+</Think>
+
+## Every toman gets a job
+
+<Figure caption="Income 25 million: 15 essential, 5 flexible, 5 future. The jobs add up exactly to income">
+<svg class="fc-svg" viewBox="0 0 340 150" role="img" aria-label="Income split into three jobs"><text class="foot" x="170" y="22">Income 25 million (illustrative)</text><rect class="b" x="20" y="36" width="180" height="56" rx="10"/><text class="v" x="110" y="70" style="font-size:14px">Essential 15</text><rect class="c" x="200" y="36" width="60" height="56" rx="10"/><text class="v" x="230" y="70" style="font-size:12px">Flex 5</text><rect class="a" x="260" y="36" width="60" height="56" rx="10"/><text class="v" x="290" y="70" style="font-size:12px">Future 5</text><text class="s" x="170" y="124">jobs − income = 0</text></svg>
+</Figure>
+
+<Callout type="formula" title="The zero rule">
+Income − essential − flexible − future = 0
+</Callout>
+
+<Callout type="example">
+Income 25 million, essentials 15 million. Plan 6 million flexible and 4 million is left for the future (16%). Plan 4 million flexible and the future gets 6 million (24%). One number moves the others. (Numbers are illustrative.)
+</Callout>
+
+Try it:
+
+<Calc kind="rate" />
+
+<Ask id="bu1-quiz1" question="Income is 30 million, essentials 18 and flexible 6 million. By the zero rule, what is left for “future”?" options={[
+	{ text: '6 million', correct: true, why: 'Right: 30 − 18 − 6 = 6 million.' },
+	{ text: '12 million', why: 'That is 30 − 18; you did not subtract the flexible share.' },
+	{ text: '24 million', why: 'That is essential plus flexible, not what is left.' },
+]} />
+
+## When essentials pass 60%
+
+The 50/30/20 split is only a starting point. Iran’s Statistical Centre reports housing and related services at about 41.7% of average urban household spending in 1404; in expensive cities housing alone goes higher.
+
+<Callout type="example" title="An Iranian number, dated">
+The Statistical Centre’s 1404 household income and expenditure survey puts housing and related services at about 41.7% of urban household spending (reported by EcoIran). For many people “essentials at 60%” is a dream and 70% is the reality. Takeaway: do not zero the future share; keep it small and steady.
+</Callout>
+
+<Think id="bu1-lever">
+Your essentials are high. Which lever is more realistic: cut flexible, cut essential outflow, or raise income?
+<Fragment slot="answer">Usually cut flexible this month, set a three-to-six-month review for housing and transport, and treat income as a separate project. One lever alone rarely works.</Fragment>
+</Think>
+
+<Ask id="bu1-quiz2" question="Income is 20 million and essentials are 14 million (70%). What is the most sensible first move?" options={[
+	{ text: 'Set the future share to zero', why: 'The first surprise cost would push you back into borrowing.' },
+	{ text: 'Cut flexible and keep at least 5% for the future', correct: true, why: 'Right: it keeps safety and eases this month’s pressure.' },
+	{ text: 'Borrow so the essentials fit', why: 'Debt for essentials pushes the pressure into later months.' },
+]} />
+
+## A weekly cap for the flexible bucket
+
+The flexible bucket is where budgets usually break. The fix is an **envelope**: divide the month’s flexible share by 4. That is each week’s cap. When the envelope is empty the week is over; no fight with yourself.
+
+<Callout type="warning">
+Do not mix the flexible envelope with your main salary card. Without separation there is no cap.
+</Callout>
+
+<Ask id="bu1-stance" type="poll" question="About putting caps on everyday spending, which is closest to you?" options={[
+	{ text: 'No caps, I go by feel', why: 'A description, not better or worse; many people do.' },
+	{ text: 'I have caps but they sometimes break', why: 'Common; a weekly envelope makes the breaks small.' },
+	{ text: 'Caps for a few categories', why: 'A good start; keep it or add categories.' },
+	{ text: 'Caps for most spending', why: 'A description of today, not a grade; answer again in a few months to see change.' },
+]} />
+
+## Common mistakes
+
+- Building the budget from dream numbers instead of 30 real days.
+- A huge “misc” line; the bigger it is, the less the budget means.
+- Zeroing the future share instead of keeping it small and steady.
+- Not writing it down and trusting memory.
+
+<Spoiler id="bu1-spoiler">A budget that works 80% of months beats a “perfect” one dropped after two weeks.</Spoiler>
+
+<Pic name="lessons/resilience/budget-basics-scene" alt="A budget page with three buckets and a weekly envelope" w={1200} h={675} optional />
+
+<Worksheet />
+
+<Mission id="bu1-week1" items={[
+	'Write last month’s net income and essentials from statements.',
+	'Take flexible from the log or statements, not a guess.',
+	'Give the remainder to the future by the zero rule.',
+	'Divide the flexible share by 4 and write the weekly cap.',
+	'Put the one-page budget where you will see it.',
+]} />
+
+## Quick review
+
+<Cards id="bu1-cards" items={[
+	{ front: 'Zero rule', back: 'Income minus all jobs equals zero; every toman has a job.' },
+	{ front: 'Three buckets', back: 'Essential, flexible, future.' },
+	{ front: 'Essentials above 60%', back: 'Trim flexible for now; do not zero the future.' },
+	{ front: 'Weekly envelope', back: 'Monthly flexible share ÷ 4 = each week’s cap.' },
+]} />
+
+<StudioCTA />
+
+## Sources
+
+- Khan Academy (Texas Essential Knowledge and Skills: Personal Financial Literacy), Budgeting and saving unit; lesson structure rewritten and adapted for Iran.
+- Warren, E. and Tyagi, A. W. (2005). All Your Worth. Free Press (the 50/30/20 split).
+- OECD/INFE, Core Competencies Framework on Financial Literacy for Adults (2016).
+- Statistical Centre of Iran, 1404 household income and expenditure survey (housing share about 41.7%), as reported by EcoIran (ecoiran.com/fa/tiny/news-154618). Owner: check the figure against the official summary before release.
+
+Example numbers are illustrative; this lesson is not personal financial advice.

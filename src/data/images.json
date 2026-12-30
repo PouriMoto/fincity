@@ -1,0 +1,80 @@
+[
+ {
+  "name": "home/hero",
+  "w": 1200,
+  "h": 900,
+  "fmt": "webp",
+  "where": "صفحه اول، بخش اصلی (کنار عنوان بزرگ)",
+  "alt": {
+   "fa": "شهر مالی در غروب با مسیری به سمت ساختمان‌ها",
+   "en": "Finance City at dusk with a path leading to the buildings"
+  },
+  "desc": "منظره‌ی شهر مالی هنگام غروب: ساختمان‌های سرمه‌ای با پنجره‌های کهربایی، خیابانی با مسیر روشن، چند سکه‌ی شناور و یک نقشه/مسیر که از جلوی تصویر به سمت ساختمان‌ها می‌رود. حس: امید، مسیر روشن، کنترل. گوشه‌ی بالا-راست جای ماه یا خورشید کهربایی.",
+  "prompt": "flat vector illustration of a stylized city at dusk, navy and teal buildings with amber lit windows, floating gold coins, a glowing path leading into the city, calm hopeful mood, no text, no people faces, rounded shapes, 4:3"
+ },
+ {
+  "name": "og/default",
+  "w": 1200,
+  "h": 630,
+  "fmt": "png",
+  "where": "پیش‌نمایش لینک در شبکه‌های اجتماعی (og:image) برای همه‌ی صفحه‌ها",
+  "alt": {
+   "fa": "شهر مالی",
+   "en": "Finance City"
+  },
+  "desc": "همان شهر غروب صفحه‌ی اول با جای خالی در سمت راست برای لوگو/نام. این تنها تصویری است که متن داخلش مجاز است. فایل png یا jpg (webp در بعضی شبکه‌ها پیش‌نمایش نمی‌شود).",
+  "prompt": "flat vector city at dusk banner with empty space on one side for a logo, navy teal amber palette, 1200x630"
+ },
+ {
+  "name": "lessons/resilience/budget-basics-scene",
+  "w": 1200,
+  "h": 675,
+  "fmt": "webp",
+  "where": "درس بودجه‌ی یک‌صفحه‌ای از عددهای واقعی، میان متن (اختیاری؛ تا وقتی فایل نباشد نمایش داده نمی‌شود)",
+  "alt": {
+   "fa": "صفحه‌ی بودجه با سه سطل و پاکت هفتگی",
+   "en": "A budget page with three buckets and a weekly envelope"
+  },
+  "desc": "صفحه‌ی بودجه‌ای که درآمد به سه سطل و یک پاکت هفتگی تقسیم می‌شود؛ ۱۶:۹.",
+  "prompt": "wide flat vector illustration, a one-page budget sheet with three buckets and a small weekly envelope, navy and teal palette with amber accents, no text, 16:9"
+ },
+ {
+  "name": "lessons/resilience/reduce-expenses-scene",
+  "w": 1200,
+  "h": 675,
+  "fmt": "webp",
+  "where": "درس کم‌کردن خرج بدون قفس، میان متن (اختیاری؛ تا وقتی فایل نباشد نمایش داده نمی‌شود)",
+  "alt": {
+   "fa": "ترازو با دو بسته و قیمت واحد",
+   "en": "A scale with two packages and unit prices"
+  },
+  "desc": "ترازویی که دو بسته‌ی هم‌اندازه با برچسب‌های قیمت واحد را مقایسه می‌کند؛ ۱۶:۹.",
+  "prompt": "wide flat vector illustration, a balance scale comparing two packages with unit price tags, navy and teal palette with amber accents, no text, 16:9"
+ },
+ {
+  "name": "lessons/resilience/save-wisely-scene",
+  "w": 1200,
+  "h": 675,
+  "fmt": "webp",
+  "where": "درس اول به خودت بپرداز: پس‌انداز با قاعده، میان متن (اختیاری؛ تا وقتی فایل نباشد نمایش داده نمی‌شود)",
+  "alt": {
+   "fa": "دو حساب جدا با فلش خودکار روز حقوق",
+   "en": "Two separate accounts with an automatic payday arrow"
+  },
+  "desc": "دو حساب جدا که یک فلش خودکار در روز حقوق پول را از اولی به دومی می‌برد؛ ۱۶:۹.",
+  "prompt": "wide flat vector illustration, two separate accounts connected by an automatic arrow on payday, navy and teal palette with amber accents, no text, 16:9"
+ },
+ {
+  "name": "lessons/resilience/budget-review-scene",
+  "w": 1200,
+  "h": 675,
+  "fmt": "webp",
+  "where": "درس مرور ماهانه: بودجه‌ی زنده، میان متن (اختیاری؛ تا وقتی فایل نباشد نمایش داده نمی‌شود)",
+  "alt": {
+   "fa": "میز کار با دفتر مرور ماهانه و تقویم",
+   "en": "A desk with a monthly review notebook and a calendar"
+  },
+  "desc": "میز کاری با یک دفتر باز و یک تقویم که روز آخر ماه در آن علامت خورده؛ ۱۶:۹.",
+  "prompt": "wide flat vector illustration, a desk with an open notebook and a calendar with the last day circled, navy and teal palette with amber accents, no text, 16:9"
+ }
+]

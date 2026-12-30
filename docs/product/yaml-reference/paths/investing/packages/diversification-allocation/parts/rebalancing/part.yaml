@@ -1,0 +1,22 @@
+schema_version: 1
+id: investing.diversification-allocation.rebalancing
+version: 1
+order: 30
+status: planned
+title:
+  fa: باز‌توازن و مدل‌های ساده
+  en: Rebalancing and simple models
+description:
+  fa: شناخت مفهوم بازتوازن و محدودیت مدل‌های ساده.
+  en: Understand rebalancing and limits of simple models.
+learning_objectives:
+- id: investing.diversification-allocation.rebalancing.objective.1
+  text:
+    fa: فرد بتواند شناخت مفهوم بازتوازن و محدودیت مدل‌های ساده.
+    en: Learners can Understand rebalancing and limits of simple models.
+  status: draft_for_review
+lesson_ids:
+- rebalancing
+activity_ids: []
+indicator_ids:
+- diversification_understanding

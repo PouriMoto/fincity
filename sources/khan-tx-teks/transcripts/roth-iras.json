@@ -1,0 +1,710 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/core-finance/investment-vehicles-tutorial/ira-401ks/v/roth-iras",
+  "slug": "roth-iras",
+  "title": "Roth IRAs",
+  "description": "A Roth IRA is a special retirement account where you pay taxes upfront on contributions. It offers flexibility, allowing withdrawals of original contributions without taxes or penalties. At retirement, withdrawals are tax-free. It's different from a traditional IRA, where taxes are deferred until withdrawal.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Instructor] In this video,"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "we are going to describe Roth IRAs."
+    },
+    {
+      "timestamp": "0:04",
+      "text": "IRA stands for investment\nretirement accounts,"
+    },
+    {
+      "timestamp": "0:07",
+      "text": "so you can imagine"
+    },
+    {
+      "timestamp": "0:07",
+      "text": "it has something to do with retirement."
+    },
+    {
+      "timestamp": "0:09",
+      "text": "And Roth is named after"
+    },
+    {
+      "timestamp": "0:11",
+      "text": "Senator William Roth right over here,"
+    },
+    {
+      "timestamp": "0:13",
+      "text": "who sponsored the legislation"
+    },
+    {
+      "timestamp": "0:15",
+      "text": "that allowed Roth IRAs to exist."
+    },
+    {
+      "timestamp": "0:19",
+      "text": "So let's give an example"
+    },
+    {
+      "timestamp": "0:20",
+      "text": "to help make clear what even IRAs are,"
+    },
+    {
+      "timestamp": "0:23",
+      "text": "but especially Roth IRAs."
+    },
+    {
+      "timestamp": "0:25",
+      "text": "So, let's say, I am working right now,"
+    },
+    {
+      "timestamp": "0:26",
+      "text": "I have not retired."
+    },
+    {
+      "timestamp": "0:29",
+      "text": "I'm younger than 59 1/2 years old."
+    },
+    {
+      "timestamp": "0:32",
+      "text": "And I have $5,000"
+    },
+    {
+      "timestamp": "0:35",
+      "text": "that I would like to save for retirement."
+    },
+    {
+      "timestamp": "0:38",
+      "text": "I could save it in different ways."
+    },
+    {
+      "timestamp": "0:41",
+      "text": "But let's say the two ways"
+    },
+    {
+      "timestamp": "0:42",
+      "text": "that I'm looking at are a traditional IRA,"
+    },
+    {
+      "timestamp": "0:46",
+      "text": "but my other option is a Roth IRA."
+    },
+    {
+      "timestamp": "0:49",
+      "text": "And there are limitations"
+    },
+    {
+      "timestamp": "0:50",
+      "text": "on how much I could put\nin my IRAs, et cetera."
+    },
+    {
+      "timestamp": "0:52",
+      "text": "I'm not going to go into\nthose details in this video."
+    },
+    {
+      "timestamp": "0:54",
+      "text": "But the big difference"
+    },
+    {
+      "timestamp": "0:55",
+      "text": "between a traditional IRA"
+    },
+    {
+      "timestamp": "0:57",
+      "text": "and the Roth IRA,"
+    },
+    {
+      "timestamp": "0:57",
+      "text": "they both have tax benefits,"
+    },
+    {
+      "timestamp": "0:59",
+      "text": "but it's when you get that tax benefit."
+    },
+    {
+      "timestamp": "1:02",
+      "text": "So in a traditional IRA,"
+    },
+    {
+      "timestamp": "1:04",
+      "text": "when you put the money in initially,"
+    },
+    {
+      "timestamp": "1:06",
+      "text": "that money is not taxed."
+    },
+    {
+      "timestamp": "1:08",
+      "text": "So, let's put, say the initial amount."
+    },
+    {
+      "timestamp": "1:14",
+      "text": "When you put it in the traditional,"
+    },
+    {
+      "timestamp": "1:16",
+      "text": "you can put the whole amount, $5,000."
+    },
+    {
+      "timestamp": "1:19",
+      "text": "Roth IRA, you are going to be taxed on it."
+    },
+    {
+      "timestamp": "1:22",
+      "text": "So this $5,000 is going to be taxed"
+    },
+    {
+      "timestamp": "1:26",
+      "text": "before we put it in there."
+    },
+    {
+      "timestamp": "1:27",
+      "text": "And let's assume"
+    },
+    {
+      "timestamp": "1:29",
+      "text": "that we have a 32% incremental tax rate"
+    },
+    {
+      "timestamp": "1:32",
+      "text": "on every incremental dollar"
+    },
+    {
+      "timestamp": "1:34",
+      "text": "that we're in that bracket now."
+    },
+    {
+      "timestamp": "1:36",
+      "text": "It's not 32% on all of our money,"
+    },
+    {
+      "timestamp": "1:37",
+      "text": "but on that increment\nwe're in the bracket,"
+    },
+    {
+      "timestamp": "1:39",
+      "text": "that would be 32%."
+    },
+    {
+      "timestamp": "1:41",
+      "text": "So, if we have to pay 32% taxes,"
+    },
+    {
+      "timestamp": "1:44",
+      "text": "federal income tax on that $5,000,"
+    },
+    {
+      "timestamp": "1:46",
+      "text": "32% of 5,000,"
+    },
+    {
+      "timestamp": "1:48",
+      "text": "that means that 1600 is\ngoing to go for taxes."
+    },
+    {
+      "timestamp": "1:54",
+      "text": "And the remainder,"
+    },
+    {
+      "timestamp": "1:55",
+      "text": "that is, what?"
+    },
+    {
+      "timestamp": "1:56",
+      "text": "That is going to be $3,400,"
+    },
+    {
+      "timestamp": "1:58",
+      "text": "is going to be the principle"
+    },
+    {
+      "timestamp": "2:00",
+      "text": "or the amount that I can initially put"
+    },
+    {
+      "timestamp": "2:02",
+      "text": "into that Roth IRA."
+    },
+    {
+      "timestamp": "2:04",
+      "text": "So, right now, Roth IRAs\naren't looking so great,"
+    },
+    {
+      "timestamp": "2:07",
+      "text": "but they can start to look good"
+    },
+    {
+      "timestamp": "2:08",
+      "text": "if we fast forward into the future."
+    },
+    {
+      "timestamp": "2:11",
+      "text": "Let's say, we are going\n+10 years or 20 years,"
+    },
+    {
+      "timestamp": "2:16",
+      "text": "you could pick the time."
+    },
+    {
+      "timestamp": "2:17",
+      "text": "And let's say we are now retired,"
+    },
+    {
+      "timestamp": "2:20",
+      "text": "we are over 59 1/2 years old."
+    },
+    {
+      "timestamp": "2:26",
+      "text": "Why do I use this very strange age?"
+    },
+    {
+      "timestamp": "2:29",
+      "text": "Well, the tax code says that's the age"
+    },
+    {
+      "timestamp": "2:31",
+      "text": "at which you can start to use"
+    },
+    {
+      "timestamp": "2:33",
+      "text": "either of these IRA,"
+    },
+    {
+      "timestamp": "2:34",
+      "text": "either of this money"
+    },
+    {
+      "timestamp": "2:36",
+      "text": "without paying any type of penalty,"
+    },
+    {
+      "timestamp": "2:38",
+      "text": "and you can use it for retirement."
+    },
+    {
+      "timestamp": "2:40",
+      "text": "So in +10 years,"
+    },
+    {
+      "timestamp": "2:43",
+      "text": "you wanna take that money out."
+    },
+    {
+      "timestamp": "2:44",
+      "text": "So you"
+    },
+    {
+      "timestamp": "2:46",
+      "text": "need for retirement."
+    },
+    {
+      "timestamp": "2:52",
+      "text": "So in a traditional IRA"
+    },
+    {
+      "timestamp": "2:54",
+      "text": "what's going to happen is,"
+    },
+    {
+      "timestamp": "2:55",
+      "text": "is when you, well, let's just..."
+    },
+    {
+      "timestamp": "2:57",
+      "text": "Well, before I even talk about"
+    },
+    {
+      "timestamp": "2:58",
+      "text": "how much you're gonna be able to take out,"
+    },
+    {
+      "timestamp": "3:00",
+      "text": "let's say that they've both\nsat in the same investments"
+    },
+    {
+      "timestamp": "3:02",
+      "text": "'cause we wanna make an\napples to apples comparison."
+    },
+    {
+      "timestamp": "3:05",
+      "text": "And those investments,"
+    },
+    {
+      "timestamp": "3:06",
+      "text": "we were able to get two times our money."
+    },
+    {
+      "timestamp": "3:08",
+      "text": "So the money has essentially"
+    },
+    {
+      "timestamp": "3:10",
+      "text": "doubled over that 10 years."
+    },
+    {
+      "timestamp": "3:12",
+      "text": "So now it is $10,000"
+    },
+    {
+      "timestamp": "3:15",
+      "text": "in the traditional IRA,"
+    },
+    {
+      "timestamp": "3:17",
+      "text": "and it is $6,800 in the Roth IRA."
+    },
+    {
+      "timestamp": "3:22",
+      "text": "So when we take it out\nof the traditional IRA,"
+    },
+    {
+      "timestamp": "3:24",
+      "text": "this is the time that we\nare going to pay taxes."
+    },
+    {
+      "timestamp": "3:27",
+      "text": "So for us to get it out,"
+    },
+    {
+      "timestamp": "3:29",
+      "text": "we are going to have to pay taxes here."
+    },
+    {
+      "timestamp": "3:32",
+      "text": "While in the Roth IRA,"
+    },
+    {
+      "timestamp": "3:34",
+      "text": "we can just take it straight."
+    },
+    {
+      "timestamp": "3:36",
+      "text": "We have to pay no taxes."
+    },
+    {
+      "timestamp": "3:37",
+      "text": "So for the Roth IRA, that $6,800,"
+    },
+    {
+      "timestamp": "3:40",
+      "text": "we can use directly for retirement."
+    },
+    {
+      "timestamp": "3:43",
+      "text": "In the traditional IRA,"
+    },
+    {
+      "timestamp": "3:44",
+      "text": "if our tax rate is still 32%,"
+    },
+    {
+      "timestamp": "3:47",
+      "text": "an increment, 32%,"
+    },
+    {
+      "timestamp": "3:49",
+      "text": "well, if you had to take 32% of $10,000,"
+    },
+    {
+      "timestamp": "3:52",
+      "text": "that would be $3,200 would go to taxes."
+    },
+    {
+      "timestamp": "3:55",
+      "text": "$3,200 would go to taxes."
+    },
+    {
+      "timestamp": "3:57",
+      "text": "And then what would I be left with?"
+    },
+    {
+      "timestamp": "4:00",
+      "text": "$6,800."
+    },
+    {
+      "timestamp": "4:02",
+      "text": "So, I know many of you are\nnow scratching your heads."
+    },
+    {
+      "timestamp": "4:04",
+      "text": "You're saying, \"These\nthings look fairly similar."
+    },
+    {
+      "timestamp": "4:07",
+      "text": "What's the difference\nin the end of the day?\""
+    },
+    {
+      "timestamp": "4:10",
+      "text": "Well, traditional could make sense"
+    },
+    {
+      "timestamp": "4:12",
+      "text": "is if you think at retirement,"
+    },
+    {
+      "timestamp": "4:14",
+      "text": "you're going to pay"
+    },
+    {
+      "timestamp": "4:15",
+      "text": "less than a 32% incremental tax bracket."
+    },
+    {
+      "timestamp": "4:18",
+      "text": "That might make sense"
+    },
+    {
+      "timestamp": "4:19",
+      "text": "because you're not gonna\nbe working anymore."
+    },
+    {
+      "timestamp": "4:21",
+      "text": "You might have a less total\nincome in a given year."
+    },
+    {
+      "timestamp": "4:24",
+      "text": "And so that incremental\nbracket might be lower."
+    },
+    {
+      "timestamp": "4:27",
+      "text": "And so, if you're paying less than 32%,"
+    },
+    {
+      "timestamp": "4:30",
+      "text": "when you are retired,"
+    },
+    {
+      "timestamp": "4:31",
+      "text": "then this scenario might look better"
+    },
+    {
+      "timestamp": "4:33",
+      "text": "because you're going to\nget more than $6,800 back."
+    },
+    {
+      "timestamp": "4:36",
+      "text": "And now you're scratching\nyour heads and say,"
+    },
+    {
+      "timestamp": "4:38",
+      "text": "\"Why did William Roth go through"
+    },
+    {
+      "timestamp": "4:39",
+      "text": "the trouble of the Roth IRA then?\""
+    },
+    {
+      "timestamp": "4:42",
+      "text": "Well, the Roth IRA has other advantages,"
+    },
+    {
+      "timestamp": "4:44",
+      "text": "and a lot of it is based on"
+    },
+    {
+      "timestamp": "4:46",
+      "text": "what happens in between the time"
+    },
+    {
+      "timestamp": "4:48",
+      "text": "that you put it in there"
+    },
+    {
+      "timestamp": "4:50",
+      "text": "and when you take it out."
+    },
+    {
+      "timestamp": "4:51",
+      "text": "For traditional IRA,"
+    },
+    {
+      "timestamp": "4:53",
+      "text": "there's a pretty significant penalty"
+    },
+    {
+      "timestamp": "4:55",
+      "text": "if you take it out"
+    },
+    {
+      "timestamp": "4:56",
+      "text": "before you are 59 1/2 years old."
+    },
+    {
+      "timestamp": "4:58",
+      "text": "You have to pay a 10% penalty"
+    },
+    {
+      "timestamp": "5:00",
+      "text": "on whatever you take out,"
+    },
+    {
+      "timestamp": "5:01",
+      "text": "and you have to pay taxes."
+    },
+    {
+      "timestamp": "5:03",
+      "text": "In the Roth IRA,"
+    },
+    {
+      "timestamp": "5:05",
+      "text": "because you've already paid taxes on it,"
+    },
+    {
+      "timestamp": "5:08",
+      "text": "If you take out no more\nthan the principle amount,"
+    },
+    {
+      "timestamp": "5:10",
+      "text": "than that $3,400,"
+    },
+    {
+      "timestamp": "5:12",
+      "text": "so the things that aren't earnings,"
+    },
+    {
+      "timestamp": "5:14",
+      "text": "then you can just take\nit out penalty-free."
+    },
+    {
+      "timestamp": "5:17",
+      "text": "So the benefit of the Roth IRA"
+    },
+    {
+      "timestamp": "5:20",
+      "text": "is if you take it out before 59 1/2,"
+    },
+    {
+      "timestamp": "5:23",
+      "text": "there is more flexibility."
+    },
+    {
+      "timestamp": "5:25",
+      "text": "They are still..."
+    },
+    {
+      "timestamp": "5:27",
+      "text": "It's still not quite as much flexibility"
+    },
+    {
+      "timestamp": "5:31",
+      "text": "if you just put it in a bank account"
+    },
+    {
+      "timestamp": "5:33",
+      "text": "or in a traditional investment account,"
+    },
+    {
+      "timestamp": "5:35",
+      "text": "you still have to make sure"
+    },
+    {
+      "timestamp": "5:36",
+      "text": "that you are meeting\nthe constraints of it."
+    },
+    {
+      "timestamp": "5:39",
+      "text": "But as long as you're not\ngoing above the $3,400,"
+    },
+    {
+      "timestamp": "5:42",
+      "text": "you aren't paying a penalty."
+    },
+    {
+      "timestamp": "5:43",
+      "text": "Now, if you go above the 3,400,"
+    },
+    {
+      "timestamp": "5:44",
+      "text": "and you're taking out\nsome of the earnings,"
+    },
+    {
+      "timestamp": "5:46",
+      "text": "now you're gonna have\nto start thinking about"
+    },
+    {
+      "timestamp": "5:49",
+      "text": "above and beyond what\nyou might have to pay."
+    },
+    {
+      "timestamp": "5:51",
+      "text": "But big picture,"
+    },
+    {
+      "timestamp": "5:52",
+      "text": "traditional IRAs make a lot of sense"
+    },
+    {
+      "timestamp": "5:54",
+      "text": "if you think that your future tax rate"
+    },
+    {
+      "timestamp": "5:56",
+      "text": "is going to be lower"
+    },
+    {
+      "timestamp": "5:57",
+      "text": "than your current tax rate."
+    },
+    {
+      "timestamp": "5:59",
+      "text": "Roth IRAs make a lot of sense"
+    },
+    {
+      "timestamp": "6:00",
+      "text": "if you need a little bit more flexibility"
+    },
+    {
+      "timestamp": "6:02",
+      "text": "with that money,"
+    },
+    {
+      "timestamp": "6:03",
+      "text": "you think you might need it,"
+    },
+    {
+      "timestamp": "6:04",
+      "text": "but you're not sure,"
+    },
+    {
+      "timestamp": "6:05",
+      "text": "and you would still like to"
+    },
+    {
+      "timestamp": "6:06",
+      "text": "save it for retirement."
+    },
+    {
+      "timestamp": "6:08",
+      "text": "These are both really good"
+    },
+    {
+      "timestamp": "6:09",
+      "text": "because once they're in these accounts,"
+    },
+    {
+      "timestamp": "6:12",
+      "text": "you can buy and sell investments"
+    },
+    {
+      "timestamp": "6:14",
+      "text": "and stocks and other things,"
+    },
+    {
+      "timestamp": "6:16",
+      "text": "and you're not going to pay"
+    },
+    {
+      "timestamp": "6:17",
+      "text": "capital gains or income tax"
+    },
+    {
+      "timestamp": "6:19",
+      "text": "while they are sitting in those accounts."
+    },
+    {
+      "timestamp": "6:23",
+      "text": "So that's the other really\nbig benefit of this."
+    }
+  ],
+  "full_text": "- [Instructor] In this video, we are going to describe Roth IRAs. IRA stands for investment\nretirement accounts, so you can imagine it has something to do with retirement. And Roth is named after Senator William Roth right over here, who sponsored the legislation that allowed Roth IRAs to exist. So let's give an example to help make clear what even IRAs are, but especially Roth IRAs. So, let's say, I am working right now, I have not retired. I'm younger than 59 1/2 years old. And I have $5,000 that I would like to save for retirement. I could save it in different ways. But let's say the two ways that I'm looking at are a traditional IRA, but my other option is a Roth IRA. And there are limitations on how much I could put\nin my IRAs, et cetera. I'm not going to go into\nthose details in this video. But the big difference between a traditional IRA and the Roth IRA, they both have tax benefits, but it's when you get that tax benefit. So in a traditional IRA, when you put the money in initially, that money is not taxed. So, let's put, say the initial amount. When you put it in the traditional, you can put the whole amount, $5,000. Roth IRA, you are going to be taxed on it. So this $5,000 is going to be taxed before we put it in there. And let's assume that we have a 32% incremental tax rate on every incremental dollar that we're in that bracket now. It's not 32% on all of our money, but on that increment\nwe're in the bracket, that would be 32%. So, if we have to pay 32% taxes, federal income tax on that $5,000, 32% of 5,000, that means that 1600 is\ngoing to go for taxes. And the remainder, that is, what? That is going to be $3,400, is going to be the principle or the amount that I can initially put into that Roth IRA. So, right now, Roth IRAs\naren't looking so great, but they can start to look good if we fast forward into the future. Let's say, we are going\n+10 years or 20 years, you could pick the time. And let's say we are now retired, we are over 59 1/2 years old. Why do I use this very strange age? Well, the tax code says that's the age at which you can start to use either of these IRA, either of this money without paying any type of penalty, and you can use it for retirement. So in +10 years, you wanna take that money out. So you need for retirement. So in a traditional IRA what's going to happen is, is when you, well, let's just... Well, before I even talk about how much you're gonna be able to take out, let's say that they've both\nsat in the same investments 'cause we wanna make an\napples to apples comparison. And those investments, we were able to get two times our money. So the money has essentially doubled over that 10 years. So now it is $10,000 in the traditional IRA, and it is $6,800 in the Roth IRA. So when we take it out\nof the traditional IRA, this is the time that we\nare going to pay taxes. So for us to get it out, we are going to have to pay taxes here. While in the Roth IRA, we can just take it straight. We have to pay no taxes. So for the Roth IRA, that $6,800, we can use directly for retirement. In the traditional IRA, if our tax rate is still 32%, an increment, 32%, well, if you had to take 32% of $10,000, that would be $3,200 would go to taxes. $3,200 would go to taxes. And then what would I be left with? $6,800. So, I know many of you are\nnow scratching your heads. You're saying, \"These\nthings look fairly similar. What's the difference\nin the end of the day?\" Well, traditional could make sense is if you think at retirement, you're going to pay less than a 32% incremental tax bracket. That might make sense because you're not gonna\nbe working anymore. You might have a less total\nincome in a given year. And so that incremental\nbracket might be lower. And so, if you're paying less than 32%, when you are retired, then this scenario might look better because you're going to\nget more than $6,800 back. And now you're scratching\nyour heads and say, \"Why did William Roth go through the trouble of the Roth IRA then?\" Well, the Roth IRA has other advantages, and a lot of it is based on what happens in between the time that you put it in there and when you take it out. For traditional IRA, there's a pretty significant penalty if you take it out before you are 59 1/2 years old. You have to pay a 10% penalty on whatever you take out, and you have to pay taxes. In the Roth IRA, because you've already paid taxes on it, If you take out no more\nthan the principle amount, than that $3,400, so the things that aren't earnings, then you can just take\nit out penalty-free. So the benefit of the Roth IRA is if you take it out before 59 1/2, there is more flexibility. They are still... It's still not quite as much flexibility if you just put it in a bank account or in a traditional investment account, you still have to make sure that you are meeting\nthe constraints of it. But as long as you're not\ngoing above the $3,400, you aren't paying a penalty. Now, if you go above the 3,400, and you're taking out\nsome of the earnings, now you're gonna have\nto start thinking about above and beyond what\nyou might have to pay. But big picture, traditional IRAs make a lot of sense if you think that your future tax rate is going to be lower than your current tax rate. Roth IRAs make a lot of sense if you need a little bit more flexibility with that money, you think you might need it, but you're not sure, and you would still like to save it for retirement. These are both really good because once they're in these accounts, you can buy and sell investments and stocks and other things, and you're not going to pay capital gains or income tax while they are sitting in those accounts. So that's the other really\nbig benefit of this.",
+  "segment_count": 175
+}

@@ -1,0 +1,12 @@
+---
+// Glossary tooltip: <Term id="cash-flow" /> or <Term id="cash-flow">custom text</Term>. Data: src/data/glossary.json
+import { glossary } from '../../data';
+import { locOf } from '../../lib/i18n';
+interface Props { id: string }
+const { id } = Astro.props;
+const lang = locOf(Astro.url, Astro.currentLocale) === 'en' ? 'en' : 'fa';
+const g = glossary.find((x) => x.id === id);
+if (!g) throw new Error(`Term: unknown id "${id}" (add it to src/data/glossary.json)`);
+const has = Astro.slots.has('default');
+---
+<abbr class="fc-term" tabindex="0" title={g[lang].def} data-def={g[lang].def}>{has ? <slot /> : g[lang].term}</abbr>

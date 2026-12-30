@@ -1,0 +1,9 @@
+<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{{TITLE}}</title>
+<style>body{font:16px/1.9 system-ui,Segoe UI,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#10233b}h1{color:#0e7c86}table{width:100%;border-collapse:collapse}td,th{border:1px solid #9fb2c1;padding:.5rem .7rem;text-align:start}th{background:#d9eff0}input[type=text],textarea,select{font:inherit;width:100%;box-sizing:border-box;padding:.35rem .5rem;border:1px solid #9fb2c1;border-radius:6px}label{display:block;margin-block:.9rem .2rem;font-weight:700}button{font:inherit;padding:.4rem 1rem;border-radius:8px;border:0;background:#10233b;color:#fff;cursor:pointer}footer{opacity:.7;font-size:.85rem;margin-top:2rem}.out{margin-block:.6rem;font-weight:700;color:#0a5a63}@media print{button{display:none}}</style></head>
+<body data-fc-ws="{{REF}}"><h1>{{TITLE}}</h1><button type="button" data-fc-print>Print</button>
+<h2>Part 1: your numbers</h2><table><tr><td>Item 1</td><td><input type="text" inputmode="decimal" data-fc="n1"></td></tr><tr><td>Item 2</td><td><input type="text" inputmode="decimal" data-fc="n2"></td></tr><tr><td>Item 3</td><td><input type="text" inputmode="decimal" data-fc="n3"></td></tr></table>
+<label>Current level (0 to 10)</label><input type="text" inputmode="decimal" data-fc="level" data-fc-band="4,7" data-fc-labels="low,mid,high">
+<label>One decision for this week</label><textarea rows="3" data-fc="decision"></textarea>
+<label><input type="checkbox" data-fc="started" data-fc-optional> I have started</label>
+<footer>Finance City · the numbers in this worksheet stay on your device; for practice only.</footer>
+<script src="/fc-sdk.js" defer></script></body></html>

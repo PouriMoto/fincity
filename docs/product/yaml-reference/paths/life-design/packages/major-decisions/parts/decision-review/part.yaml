@@ -1,0 +1,22 @@
+schema_version: 1
+id: life-design.major-decisions.decision-review
+version: 1
+order: 30
+status: planned
+title:
+  fa: مرور تصمیم
+  en: Decision review
+description:
+  fa: ثبت منطق تصمیم و فرض‌های قابل بازبینی.
+  en: Record decision rationale and reviewable assumptions.
+learning_objectives:
+- id: life-design.major-decisions.decision-review.objective.1
+  text:
+    fa: فرد بتواند ثبت منطق تصمیم و فرض‌های قابل بازبینی.
+    en: Learners can Record decision rationale and reviewable assumptions.
+  status: draft_for_review
+lesson_ids:
+- decision-rationale
+activity_ids: []
+indicator_ids:
+- reflection_quality

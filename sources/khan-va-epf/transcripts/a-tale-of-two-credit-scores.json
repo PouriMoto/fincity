@@ -1,0 +1,790 @@
+{
+  "url": "https://www.khanacademy.org/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:teacher-resources/xa6995ea67a8e9fdd:about-this-unit-consumer-credit/v/a-tale-of-two-credit-scores",
+  "slug": "a-tale-of-two-credit-scores",
+  "title": "Real world: A Tale of Two Credit Scores",
+  "description": "Janae and Bob each want to buy the same model of car. But Bob's is more expensive than Janae's. A LOT more. Why is that? Is that even legal?",
+  "segments": [
+    {
+      "timestamp": "0:06",
+      "text": "(jaunty music)"
+    },
+    {
+      "timestamp": "0:07",
+      "text": "- [Narrator] Khan Academy proudly presents"
+    },
+    {
+      "timestamp": "0:09",
+      "text": "\"A Tale of Two Credit Scores.\""
+    },
+    {
+      "timestamp": "0:12",
+      "text": "This is Janae.\n- [Janae] Hi."
+    },
+    {
+      "timestamp": "0:14",
+      "text": "- [Narrator] And this is Bob."
+    },
+    {
+      "timestamp": "0:15",
+      "text": "- [Bob] Good morning, narrator."
+    },
+    {
+      "timestamp": "0:16",
+      "text": "- [Narrator] Hi, Bob."
+    },
+    {
+      "timestamp": "0:17",
+      "text": "These two charming\ncharacters are coworkers,"
+    },
+    {
+      "timestamp": "0:19",
+      "text": "each with the same job and salary."
+    },
+    {
+      "timestamp": "0:21",
+      "text": "They both need a vehicle,"
+    },
+    {
+      "timestamp": "0:22",
+      "text": "so they've traveled to this\nused car dealership together"
+    },
+    {
+      "timestamp": "0:25",
+      "text": "so they can each buy a new ride."
+    },
+    {
+      "timestamp": "0:27",
+      "text": "- [Janae] I'm all about this model."
+    },
+    {
+      "timestamp": "0:28",
+      "text": "It's got everything I need."
+    },
+    {
+      "timestamp": "0:30",
+      "text": "It's got the all-wheel drive,\nit's got the adaptive braking,"
+    },
+    {
+      "timestamp": "0:34",
+      "text": "- [Bob] It's got the backup camera."
+    },
+    {
+      "timestamp": "0:35",
+      "text": "- [Janae] And..."
+    },
+    {
+      "timestamp": "0:36",
+      "text": "- [Janae And Bob] It's a hatchback!"
+    },
+    {
+      "timestamp": "0:38",
+      "text": "- [Bob] Gonna carry so much\nfurniture in this thing."
+    },
+    {
+      "timestamp": "0:40",
+      "text": "- [Narrator] They are greeted by Susanna,"
+    },
+    {
+      "timestamp": "0:42",
+      "text": "an employee at the dealership."
+    },
+    {
+      "timestamp": "0:43",
+      "text": "- [Susanna] Janae, Bob,\nI got your message."
+    },
+    {
+      "timestamp": "0:46",
+      "text": "- [Janae] Oh, good."
+    },
+    {
+      "timestamp": "0:47",
+      "text": "- [Susanna] These hatchbacks\nhave been flying off the lot,"
+    },
+    {
+      "timestamp": "0:49",
+      "text": "but I've reserved one for each of you."
+    },
+    {
+      "timestamp": "0:51",
+      "text": "You're both sure this is what you want?"
+    },
+    {
+      "timestamp": "0:53",
+      "text": "- [Bob] Definitely. We\nboth did a lot of research."
+    },
+    {
+      "timestamp": "0:55",
+      "text": "- [Janae] Yeah, we're both sure."
+    },
+    {
+      "timestamp": "0:57",
+      "text": "But I've got a question."
+    },
+    {
+      "timestamp": "0:58",
+      "text": "- [Susanna] Understandably."
+    },
+    {
+      "timestamp": "1:00",
+      "text": "- [Janae] What's the damage?"
+    },
+    {
+      "timestamp": "1:01",
+      "text": "How much is this car going to cost?"
+    },
+    {
+      "timestamp": "1:03",
+      "text": "- [Susanna] We have this\ncar listed at $13,750."
+    },
+    {
+      "timestamp": "1:07",
+      "text": "After taxes and fees,"
+    },
+    {
+      "timestamp": "1:08",
+      "text": "we're looking at $15,500 out the door."
+    },
+    {
+      "timestamp": "1:12",
+      "text": "Are you paying cash,"
+    },
+    {
+      "timestamp": "1:13",
+      "text": "or you both thinking about financing?"
+    },
+    {
+      "timestamp": "1:15",
+      "text": "- [Janae And Bob] Financing."
+    },
+    {
+      "timestamp": "1:16",
+      "text": "- [Susanna] Okay, follow me inside."
+    },
+    {
+      "timestamp": "1:18",
+      "text": "We've got some applications to fill out."
+    },
+    {
+      "timestamp": "1:20",
+      "text": "- [Bob] Will there be\noversized novelty pens?"
+    },
+    {
+      "timestamp": "1:22",
+      "text": "- [Susanna] Oh, yeah."
+    },
+    {
+      "timestamp": "1:24",
+      "text": "- [Narrator] And so Janae and Bob"
+    },
+    {
+      "timestamp": "1:25",
+      "text": "got out their writing implements"
+    },
+    {
+      "timestamp": "1:26",
+      "text": "and entered the enchanting\nworld of paperwork."
+    },
+    {
+      "timestamp": "1:29",
+      "text": "They gave permission to the dealership"
+    },
+    {
+      "timestamp": "1:31",
+      "text": "to run credit reports on each of them."
+    },
+    {
+      "timestamp": "1:33",
+      "text": "They answered a barrage of\nquestions about their finances."
+    },
+    {
+      "timestamp": "1:36",
+      "text": "Finally, Janae and Bob got\ntheir applications back"
+    },
+    {
+      "timestamp": "1:39",
+      "text": "from the dealership."
+    },
+    {
+      "timestamp": "1:40",
+      "text": "- [Susanna] Okay, so\nI've got some good news"
+    },
+    {
+      "timestamp": "1:42",
+      "text": "and I've got great news."
+    },
+    {
+      "timestamp": "1:44",
+      "text": "- [Bob] Great news first.\n- [Janae] Yeah."
+    },
+    {
+      "timestamp": "1:45",
+      "text": "- [Susanna] Great news, Janae."
+    },
+    {
+      "timestamp": "1:46",
+      "text": "We got you approved for a 36-month term"
+    },
+    {
+      "timestamp": "1:49",
+      "text": "with a monthly payment of $453."
+    },
+    {
+      "timestamp": "1:53",
+      "text": "- [Janae] All right, I\ncan afford that for sure."
+    },
+    {
+      "timestamp": "1:56",
+      "text": "- [Susanna] Good news, Bob."
+    },
+    {
+      "timestamp": "1:57",
+      "text": "You are also approved for\nthe exact same 36-month term"
+    },
+    {
+      "timestamp": "2:01",
+      "text": "and a monthly payment of $584."
+    },
+    {
+      "timestamp": "2:04",
+      "text": "- [Bob] Wait, let me do some math"
+    },
+    {
+      "timestamp": "2:05",
+      "text": "before I agree with you\nabout it being good news."
+    },
+    {
+      "timestamp": "2:08",
+      "text": "- [Susanna] It's good news."
+    },
+    {
+      "timestamp": "2:09",
+      "text": "You are approved."
+    },
+    {
+      "timestamp": "2:10",
+      "text": "- [Bob] No, help me out, Janae."
+    },
+    {
+      "timestamp": "2:12",
+      "text": "Your loan comes to a total of..."
+    },
+    {
+      "timestamp": "2:14",
+      "text": "- [Janae] $16,308."
+    },
+    {
+      "timestamp": "2:17",
+      "text": "And yours..."
+    },
+    {
+      "timestamp": "2:19",
+      "text": "- [Bob] $584 times 36."
+    },
+    {
+      "timestamp": "2:24",
+      "text": "Let's see."
+    },
+    {
+      "timestamp": "2:25",
+      "text": "That's $21,024."
+    },
+    {
+      "timestamp": "2:27",
+      "text": "How am I paying almost\n$5,000 more than you?"
+    },
+    {
+      "timestamp": "2:31",
+      "text": "It's the same car."
+    },
+    {
+      "timestamp": "2:33",
+      "text": "Is that legal?"
+    },
+    {
+      "timestamp": "2:34",
+      "text": "- [Narrator] Great question. Pause."
+    },
+    {
+      "timestamp": "2:36",
+      "text": "What do you think is happening here?"
+    },
+    {
+      "timestamp": "2:37",
+      "text": "- [Bob] Is this even a question?"
+    },
+    {
+      "timestamp": "2:39",
+      "text": "Of course it's not legal."
+    },
+    {
+      "timestamp": "2:40",
+      "text": "- [Narrator] Bob, I'm\ntalking to the learners."
+    },
+    {
+      "timestamp": "2:42",
+      "text": "We'll get back to you in a minute."
+    },
+    {
+      "timestamp": "2:43",
+      "text": "- [Bob] So it is legal?"
+    },
+    {
+      "timestamp": "2:44",
+      "text": "- [Narrator] I said pause."
+    },
+    {
+      "timestamp": "2:45",
+      "text": "- [Janae] Bob, he said pause. Come on."
+    },
+    {
+      "timestamp": "2:47",
+      "text": "- [Bob] Sorry."
+    },
+    {
+      "timestamp": "2:49",
+      "text": "- [Narrator] Where was I?"
+    },
+    {
+      "timestamp": "2:49",
+      "text": "What do you think is happening?"
+    },
+    {
+      "timestamp": "2:51",
+      "text": "Share your perspective\nwith your classmates"
+    },
+    {
+      "timestamp": "2:53",
+      "text": "or write them down."
+    },
+    {
+      "timestamp": "2:54",
+      "text": "Pause the video here"
+    },
+    {
+      "timestamp": "2:55",
+      "text": "and then enjoy five seconds\nof peaceful jazz music."
+    },
+    {
+      "timestamp": "2:58",
+      "text": "(mostly peaceful jazz music)"
+    },
+    {
+      "timestamp": "3:06",
+      "text": "So what accounts for the vast difference"
+    },
+    {
+      "timestamp": "3:08",
+      "text": "between Bob's loan offer\nand Janae's loan offer?"
+    },
+    {
+      "timestamp": "3:11",
+      "text": "It all comes down to the credit score."
+    },
+    {
+      "timestamp": "3:13",
+      "text": "Let's dig into that."
+    },
+    {
+      "timestamp": "3:15",
+      "text": "The dealership asked a credit bureau"
+    },
+    {
+      "timestamp": "3:17",
+      "text": "to evaluate how risky it would be"
+    },
+    {
+      "timestamp": "3:19",
+      "text": "to loan money to Janae or Bob."
+    },
+    {
+      "timestamp": "3:21",
+      "text": "Their credit scores are an\nillustration of that risk."
+    },
+    {
+      "timestamp": "3:24",
+      "text": "Janae's credit score is\n800, which is excellent."
+    },
+    {
+      "timestamp": "3:27",
+      "text": "Great job, Janae.\n- [Janae] Thank you."
+    },
+    {
+      "timestamp": "3:29",
+      "text": "- [Narrator] That score means that Janae"
+    },
+    {
+      "timestamp": "3:30",
+      "text": "is a low-risk borrower."
+    },
+    {
+      "timestamp": "3:31",
+      "text": "Low-risk borrowers get low interest rates."
+    },
+    {
+      "timestamp": "3:34",
+      "text": "She pays her bills on time, she\nuses her credit responsibly."
+    },
+    {
+      "timestamp": "3:37",
+      "text": "Bob, on the other hand-\n- [Bob] Uh-oh."
+    },
+    {
+      "timestamp": "3:40",
+      "text": "- [Narrator] Bob has\na credit score of 500."
+    },
+    {
+      "timestamp": "3:42",
+      "text": "To be blunt, this is a\npretty bad credit score."
+    },
+    {
+      "timestamp": "3:44",
+      "text": "Bob's credit report shows"
+    },
+    {
+      "timestamp": "3:45",
+      "text": "that he's consistently\nlate paying his bills,"
+    },
+    {
+      "timestamp": "3:48",
+      "text": "he's outright missed a bunch of payments,"
+    },
+    {
+      "timestamp": "3:50",
+      "text": "and here it says he defaulted\non a loan in the past."
+    },
+    {
+      "timestamp": "3:53",
+      "text": "That's a huge red flag for a lender."
+    },
+    {
+      "timestamp": "3:56",
+      "text": "- [Bob] But why is it\nmore expensive for me"
+    },
+    {
+      "timestamp": "3:58",
+      "text": "than it is for Janae?"
+    },
+    {
+      "timestamp": "4:00",
+      "text": "- [Narrator] So given your credit history,"
+    },
+    {
+      "timestamp": "4:01",
+      "text": "they think it's likelier"
+    },
+    {
+      "timestamp": "4:02",
+      "text": "that you won't pay them for\nthe full amount of the car."
+    },
+    {
+      "timestamp": "4:05",
+      "text": "To make up for that risk,"
+    },
+    {
+      "timestamp": "4:07",
+      "text": "your loan carries a 21% interest rate,"
+    },
+    {
+      "timestamp": "4:10",
+      "text": "which means you are paying\nthousands of dollars more"
+    },
+    {
+      "timestamp": "4:13",
+      "text": "in interest over the life of the loan,"
+    },
+    {
+      "timestamp": "4:15",
+      "text": "5,000 to be exact."
+    },
+    {
+      "timestamp": "4:17",
+      "text": "- [Bob] And again, that's legal?"
+    },
+    {
+      "timestamp": "4:19",
+      "text": "- [Narrator] Afraid so."
+    },
+    {
+      "timestamp": "4:20",
+      "text": "- [Bob] This sucks."
+    },
+    {
+      "timestamp": "4:21",
+      "text": "Did you know credit scores\nwere such a big deal?"
+    },
+    {
+      "timestamp": "4:23",
+      "text": "- [Janae] I knew a little, yeah."
+    },
+    {
+      "timestamp": "4:25",
+      "text": "- [Narrator] I knew too."
+    },
+    {
+      "timestamp": "4:26",
+      "text": "- [Bob] Of course you did."
+    },
+    {
+      "timestamp": "4:28",
+      "text": "- [Narrator] After\nsigning their contracts,"
+    },
+    {
+      "timestamp": "4:29",
+      "text": "Bob and Janae regroup at a coffee shop;"
+    },
+    {
+      "timestamp": "4:32",
+      "text": "Janae to celebrate, Bob to\ndrown his sorrows in coffee."
+    },
+    {
+      "timestamp": "4:35",
+      "text": "- [Bob] Another."
+    },
+    {
+      "timestamp": "4:37",
+      "text": "- [Janae] I think you've had enough, pal."
+    },
+    {
+      "timestamp": "4:39",
+      "text": "- [Bob] I'll stop when I'm good and ready."
+    },
+    {
+      "timestamp": "4:42",
+      "text": "Ugh, how did everything get so expensive?"
+    },
+    {
+      "timestamp": "4:46",
+      "text": "- [Narrator] That's part\nof the problem, Robert,"
+    },
+    {
+      "timestamp": "4:47",
+      "text": "you didn't know when to stop."
+    },
+    {
+      "timestamp": "4:49",
+      "text": "You maxed out your credit cards."
+    },
+    {
+      "timestamp": "4:51",
+      "text": "- [Bob] I'm a free spirit."
+    },
+    {
+      "timestamp": "4:52",
+      "text": "- [Narrator] You defaulted"
+    },
+    {
+      "timestamp": "4:53",
+      "text": "on that business loan five years ago."
+    },
+    {
+      "timestamp": "4:54",
+      "text": "- [Bob] The market was not ready"
+    },
+    {
+      "timestamp": "4:56",
+      "text": "for chocolate-covered beef jerky."
+    },
+    {
+      "timestamp": "4:57",
+      "text": "- [Janae] And it still isn't, Bobby."
+    },
+    {
+      "timestamp": "4:59",
+      "text": "- [Narrator] And you\nignored your credit report."
+    },
+    {
+      "timestamp": "5:01",
+      "text": "Whereas Janae paid her bills on time."
+    },
+    {
+      "timestamp": "5:03",
+      "text": "- [Janae] Thank you."
+    },
+    {
+      "timestamp": "5:04",
+      "text": "- [Narrator] She kept her\ncredit card balances low."
+    },
+    {
+      "timestamp": "5:06",
+      "text": "- [Janae] Mm-hmm."
+    },
+    {
+      "timestamp": "5:07",
+      "text": "- [Narrator] And she kept\nan eye on her credit score."
+    },
+    {
+      "timestamp": "5:09",
+      "text": "- [Janae] They ran a credit\ncheck on me before I moved"
+    },
+    {
+      "timestamp": "5:12",
+      "text": "and my credit score helped\nme to rent my new place."
+    },
+    {
+      "timestamp": "5:15",
+      "text": "The score is a reflection\nof the choices I've made."
+    },
+    {
+      "timestamp": "5:19",
+      "text": "- [Bob] So Janae, how\ncan I be more like you?"
+    },
+    {
+      "timestamp": "5:23",
+      "text": "Can credit scores change?"
+    },
+    {
+      "timestamp": "5:24",
+      "text": "- [Janae] They absolutely can."
+    },
+    {
+      "timestamp": "5:25",
+      "text": "- [Bob] Okay. How?"
+    },
+    {
+      "timestamp": "5:26",
+      "text": "I assume there's not some magic wand."
+    },
+    {
+      "timestamp": "5:28",
+      "text": "- [Janae] There isn't,"
+    },
+    {
+      "timestamp": "5:29",
+      "text": "but there are a lot of steps you can take."
+    },
+    {
+      "timestamp": "5:32",
+      "text": "You can enroll in a\nfinancial literacy course."
+    },
+    {
+      "timestamp": "5:34",
+      "text": "- [Narrator] Like this one!"
+    },
+    {
+      "timestamp": "5:35",
+      "text": "- [Janae] Exactly."
+    },
+    {
+      "timestamp": "5:36",
+      "text": "You can monitor your credit\nwith websites and apps"
+    },
+    {
+      "timestamp": "5:38",
+      "text": "like Credit Karma."
+    },
+    {
+      "timestamp": "5:40",
+      "text": "And if you see something\nweird, you can dispute errors."
+    },
+    {
+      "timestamp": "5:43",
+      "text": "Like one time, my credit\nreport showed a boat loan."
+    },
+    {
+      "timestamp": "5:46",
+      "text": "- [Bob] You don't have a boat."
+    },
+    {
+      "timestamp": "5:47",
+      "text": "- [Janae] I never had a boat,"
+    },
+    {
+      "timestamp": "5:49",
+      "text": "but it dinged my credit and\nI successfully disputed that."
+    },
+    {
+      "timestamp": "5:52",
+      "text": "I said, \"That's not me,\"\nand they verified it."
+    },
+    {
+      "timestamp": "5:55",
+      "text": "So there's that."
+    },
+    {
+      "timestamp": "5:57",
+      "text": "But you'll also need to work on your debt."
+    },
+    {
+      "timestamp": "6:00",
+      "text": "I can get you the name of a\ncredit counselor if you want."
+    },
+    {
+      "timestamp": "6:03",
+      "text": "- [Bob] I'd appreciate\nthat very much, Janae."
+    },
+    {
+      "timestamp": "6:06",
+      "text": "- [Janae] Yeah."
+    },
+    {
+      "timestamp": "6:07",
+      "text": "On second thought, I\nmight want another coffee."
+    },
+    {
+      "timestamp": "6:10",
+      "text": "Can I get you anything?"
+    },
+    {
+      "timestamp": "6:12",
+      "text": "- [Bob] That's very kind, Janae,"
+    },
+    {
+      "timestamp": "6:14",
+      "text": "but I can't be opening up a\nnew line of credit right now."
+    },
+    {
+      "timestamp": "6:17",
+      "text": "- [Janae] You goober. It's on me, come on."
+    },
+    {
+      "timestamp": "6:20",
+      "text": "- [Narrator] And so we\nleave our two friends"
+    },
+    {
+      "timestamp": "6:21",
+      "text": "to untangle the twisted bonds of credit"
+    },
+    {
+      "timestamp": "6:23",
+      "text": "to demystify the conundrum of risk"
+    },
+    {
+      "timestamp": "6:25",
+      "text": "to master their money\nand improve their lives."
+    },
+    {
+      "timestamp": "6:28",
+      "text": "Remember that your credit score"
+    },
+    {
+      "timestamp": "6:29",
+      "text": "is one of the keys to\nyour financial happiness."
+    },
+    {
+      "timestamp": "6:32",
+      "text": "But a bad score is not destiny."
+    },
+    {
+      "timestamp": "6:34",
+      "text": "You have the power to change it."
+    },
+    {
+      "timestamp": "6:36",
+      "text": "Use credit responsibly,\npay off your bills,"
+    },
+    {
+      "timestamp": "6:38",
+      "text": "and if needed, seek credit counseling."
+    },
+    {
+      "timestamp": "6:41",
+      "text": "This has been \"A Tale\nof Two Credit Scores.\""
+    },
+    {
+      "timestamp": "6:44",
+      "text": "Thank you, and goodnight."
+    }
+  ],
+  "full_text": "(jaunty music) - [Narrator] Khan Academy proudly presents \"A Tale of Two Credit Scores.\" This is Janae.\n- [Janae] Hi. - [Narrator] And this is Bob. - [Bob] Good morning, narrator. - [Narrator] Hi, Bob. These two charming\ncharacters are coworkers, each with the same job and salary. They both need a vehicle, so they've traveled to this\nused car dealership together so they can each buy a new ride. - [Janae] I'm all about this model. It's got everything I need. It's got the all-wheel drive,\nit's got the adaptive braking, - [Bob] It's got the backup camera. - [Janae] And... - [Janae And Bob] It's a hatchback! - [Bob] Gonna carry so much\nfurniture in this thing. - [Narrator] They are greeted by Susanna, an employee at the dealership. - [Susanna] Janae, Bob,\nI got your message. - [Janae] Oh, good. - [Susanna] These hatchbacks\nhave been flying off the lot, but I've reserved one for each of you. You're both sure this is what you want? - [Bob] Definitely. We\nboth did a lot of research. - [Janae] Yeah, we're both sure. But I've got a question. - [Susanna] Understandably. - [Janae] What's the damage? How much is this car going to cost? - [Susanna] We have this\ncar listed at $13,750. After taxes and fees, we're looking at $15,500 out the door. Are you paying cash, or you both thinking about financing? - [Janae And Bob] Financing. - [Susanna] Okay, follow me inside. We've got some applications to fill out. - [Bob] Will there be\noversized novelty pens? - [Susanna] Oh, yeah. - [Narrator] And so Janae and Bob got out their writing implements and entered the enchanting\nworld of paperwork. They gave permission to the dealership to run credit reports on each of them. They answered a barrage of\nquestions about their finances. Finally, Janae and Bob got\ntheir applications back from the dealership. - [Susanna] Okay, so\nI've got some good news and I've got great news. - [Bob] Great news first.\n- [Janae] Yeah. - [Susanna] Great news, Janae. We got you approved for a 36-month term with a monthly payment of $453. - [Janae] All right, I\ncan afford that for sure. - [Susanna] Good news, Bob. You are also approved for\nthe exact same 36-month term and a monthly payment of $584. - [Bob] Wait, let me do some math before I agree with you\nabout it being good news. - [Susanna] It's good news. You are approved. - [Bob] No, help me out, Janae. Your loan comes to a total of... - [Janae] $16,308. And yours... - [Bob] $584 times 36. Let's see. That's $21,024. How am I paying almost\n$5,000 more than you? It's the same car. Is that legal? - [Narrator] Great question. Pause. What do you think is happening here? - [Bob] Is this even a question? Of course it's not legal. - [Narrator] Bob, I'm\ntalking to the learners. We'll get back to you in a minute. - [Bob] So it is legal? - [Narrator] I said pause. - [Janae] Bob, he said pause. Come on. - [Bob] Sorry. - [Narrator] Where was I? What do you think is happening? Share your perspective\nwith your classmates or write them down. Pause the video here and then enjoy five seconds\nof peaceful jazz music. (mostly peaceful jazz music) So what accounts for the vast difference between Bob's loan offer\nand Janae's loan offer? It all comes down to the credit score. Let's dig into that. The dealership asked a credit bureau to evaluate how risky it would be to loan money to Janae or Bob. Their credit scores are an\nillustration of that risk. Janae's credit score is\n800, which is excellent. Great job, Janae.\n- [Janae] Thank you. - [Narrator] That score means that Janae is a low-risk borrower. Low-risk borrowers get low interest rates. She pays her bills on time, she\nuses her credit responsibly. Bob, on the other hand-\n- [Bob] Uh-oh. - [Narrator] Bob has\na credit score of 500. To be blunt, this is a\npretty bad credit score. Bob's credit report shows that he's consistently\nlate paying his bills, he's outright missed a bunch of payments, and here it says he defaulted\non a loan in the past. That's a huge red flag for a lender. - [Bob] But why is it\nmore expensive for me than it is for Janae? - [Narrator] So given your credit history, they think it's likelier that you won't pay them for\nthe full amount of the car. To make up for that risk, your loan carries a 21% interest rate, which means you are paying\nthousands of dollars more in interest over the life of the loan, 5,000 to be exact. - [Bob] And again, that's legal? - [Narrator] Afraid so. - [Bob] This sucks. Did you know credit scores\nwere such a big deal? - [Janae] I knew a little, yeah. - [Narrator] I knew too. - [Bob] Of course you did. - [Narrator] After\nsigning their contracts, Bob and Janae regroup at a coffee shop; Janae to celebrate, Bob to\ndrown his sorrows in coffee. - [Bob] Another. - [Janae] I think you've had enough, pal. - [Bob] I'll stop when I'm good and ready. Ugh, how did everything get so expensive? - [Narrator] That's part\nof the problem, Robert, you didn't know when to stop. You maxed out your credit cards. - [Bob] I'm a free spirit. - [Narrator] You defaulted on that business loan five years ago. - [Bob] The market was not ready for chocolate-covered beef jerky. - [Janae] And it still isn't, Bobby. - [Narrator] And you\nignored your credit report. Whereas Janae paid her bills on time. - [Janae] Thank you. - [Narrator] She kept her\ncredit card balances low. - [Janae] Mm-hmm. - [Narrator] And she kept\nan eye on her credit score. - [Janae] They ran a credit\ncheck on me before I moved and my credit score helped\nme to rent my new place. The score is a reflection\nof the choices I've made. - [Bob] So Janae, how\ncan I be more like you? Can credit scores change? - [Janae] They absolutely can. - [Bob] Okay. How? I assume there's not some magic wand. - [Janae] There isn't, but there are a lot of steps you can take. You can enroll in a\nfinancial literacy course. - [Narrator] Like this one! - [Janae] Exactly. You can monitor your credit\nwith websites and apps like Credit Karma. And if you see something\nweird, you can dispute errors. Like one time, my credit\nreport showed a boat loan. - [Bob] You don't have a boat. - [Janae] I never had a boat, but it dinged my credit and\nI successfully disputed that. I said, \"That's not me,\"\nand they verified it. So there's that. But you'll also need to work on your debt. I can get you the name of a\ncredit counselor if you want. - [Bob] I'd appreciate\nthat very much, Janae. - [Janae] Yeah. On second thought, I\nmight want another coffee. Can I get you anything? - [Bob] That's very kind, Janae, but I can't be opening up a\nnew line of credit right now. - [Janae] You goober. It's on me, come on. - [Narrator] And so we\nleave our two friends to untangle the twisted bonds of credit to demystify the conundrum of risk to master their money\nand improve their lives. Remember that your credit score is one of the keys to\nyour financial happiness. But a bad score is not destiny. You have the power to change it. Use credit responsibly,\npay off your bills, and if needed, seek credit counseling. This has been \"A Tale\nof Two Credit Scores.\" Thank you, and goodnight.",
+  "segment_count": 195
+}

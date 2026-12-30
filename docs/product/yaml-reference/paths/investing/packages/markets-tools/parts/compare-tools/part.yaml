@@ -1,0 +1,23 @@
+schema_version: 1
+id: investing.markets-tools.compare-tools
+version: 1
+order: 40
+status: planned
+title:
+  fa: مقایسه ویژگی‌های ابزارها
+  en: Comparing instrument features
+description:
+  fa: مقایسه ویژگی‌ها بدون توصیه خریدوفروش.
+  en: Compare features without buy/sell recommendations.
+learning_objectives:
+- id: investing.markets-tools.compare-tools.objective.1
+  text:
+    fa: فرد بتواند مقایسه ویژگی‌ها بدون توصیه خریدوفروش.
+    en: Learners can Compare features without buy/sell recommendations.
+  status: draft_for_review
+lesson_ids:
+- instrument-comparison
+activity_ids: []
+indicator_ids:
+- liquidity_understanding
+- risk_return_understanding

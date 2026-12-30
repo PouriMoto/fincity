@@ -1,0 +1,25 @@
+id: resilience
+order: 10
+status: active
+title:
+  fa: تاب‌آوری مالی
+  en: Financial Resilience
+tagline:
+  fa: اول زندگی مالی‌ات را در برابر شوک‌ها محکم کن.
+  en: First make your financial life hold up against shocks.
+description:
+  fa: کمک به فرد برای فهم جریان پول، مدیریت تعهدات و آماده‌تر شدن در برابر شوک‌های مالی.
+  en: Help people understand money flows, manage obligations, and become better prepared for financial shocks.
+entry_requirements: []
+path_outcome:
+  fa: ساخت یک سیستم مالی شخصی قابل نگهداری و برنامه بازبینی.
+  en: Build a maintainable personal financial system and a review plan.
+schema_version: 1
+package_order:
+- behavior
+- cashflow
+- budgeting
+- debt
+- emergency-shocks
+- insurance-risk
+- resilience-system

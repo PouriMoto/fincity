@@ -1,0 +1,350 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/core-finance/taxes-topic/taxes/v/tax-brackets-and-progressive-taxation",
+  "slug": "tax-brackets-and-progressive-taxation",
+  "title": "Tax brackets and progressive taxation",
+  "description": "A progressive tax system is a tax in which the percentage of taxes paid (the average tax rate) increases as income increases. Income is broken down into tax brackets, and each bracket's marginal tax rate increases as you move into higher brackets. Learn how to use tax brackets to calculate income tax in this video.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "Voiceover: You'll hear\nthe word \"tax bracket\""
+    },
+    {
+      "timestamp": "0:03",
+      "text": "thrown around a lot,"
+    },
+    {
+      "timestamp": "0:04",
+      "text": "and there's often a misunderstanding"
+    },
+    {
+      "timestamp": "0:06",
+      "text": "of what a tax bracket is,"
+    },
+    {
+      "timestamp": "0:09",
+      "text": "so that's what we're\ngoing to do in this video."
+    },
+    {
+      "timestamp": "0:11",
+      "text": "I'm going to do it in a\nvery general, simple way"
+    },
+    {
+      "timestamp": "0:13",
+      "text": "that doesn't use the exact same tax code"
+    },
+    {
+      "timestamp": "0:16",
+      "text": "of any particular country,"
+    },
+    {
+      "timestamp": "0:17",
+      "text": "but most countries use"
+    },
+    {
+      "timestamp": "0:19",
+      "text": "some kind of a progressive tax system,"
+    },
+    {
+      "timestamp": "0:21",
+      "text": "that has some type of tax brackets."
+    },
+    {
+      "timestamp": "0:24",
+      "text": "Let's say my country has a tax code"
+    },
+    {
+      "timestamp": "0:28",
+      "text": "that says between $0 of\nincome and $10,000 of income"
+    },
+    {
+      "timestamp": "0:36",
+      "text": "you pay no taxes on it,"
+    },
+    {
+      "timestamp": "0:39",
+      "text": "and then between 10,000\nand, let say, 50,000,"
+    },
+    {
+      "timestamp": "0:44",
+      "text": "let me write that a little bit neater,"
+    },
+    {
+      "timestamp": "0:46",
+      "text": "between 10,000 and 50,000,"
+    },
+    {
+      "timestamp": "0:49",
+      "text": "so that's 50,000 right over there,"
+    },
+    {
+      "timestamp": "0:52",
+      "text": "you pay 20% of your income,"
+    },
+    {
+      "timestamp": "0:56",
+      "text": "and then let's just say,"
+    },
+    {
+      "timestamp": "0:56",
+      "text": "this is very simple;"
+    },
+    {
+      "timestamp": "0:57",
+      "text": "much simpler than any\nactual tax codes out there;"
+    },
+    {
+      "timestamp": "1:00",
+      "text": "let's say anything above\n$50,000, you pay 30%."
+    },
+    {
+      "timestamp": "1:07",
+      "text": "30% of your income."
+    },
+    {
+      "timestamp": "1:09",
+      "text": "The reason why I say that\nthere is confusion here"
+    },
+    {
+      "timestamp": "1:11",
+      "text": "is many people feel"
+    },
+    {
+      "timestamp": "1:12",
+      "text": "that if their income\nthrows them into a bracket,"
+    },
+    {
+      "timestamp": "1:14",
+      "text": "that they pay 20% on all of their money,"
+    },
+    {
+      "timestamp": "1:17",
+      "text": "but that's not the way it works."
+    },
+    {
+      "timestamp": "1:18",
+      "text": "Let's just do a couple of examples."
+    },
+    {
+      "timestamp": "1:20",
+      "text": "Let's say that someone earns ..."
+    },
+    {
+      "timestamp": "1:22",
+      "text": "let's say income,"
+    },
+    {
+      "timestamp": "1:25",
+      "text": "and then let's think about\nhow much taxes they will pay."
+    },
+    {
+      "timestamp": "1:31",
+      "text": "Let's say someone makes $5,000 in income."
+    },
+    {
+      "timestamp": "1:34",
+      "text": "How much taxes would they pay?"
+    },
+    {
+      "timestamp": "1:36",
+      "text": "The first $10,000 you pay no taxes,"
+    },
+    {
+      "timestamp": "1:38",
+      "text": "so they'd pay $0 in taxes."
+    },
+    {
+      "timestamp": "1:42",
+      "text": "Let's say someone has $15,000."
+    },
+    {
+      "timestamp": "1:45",
+      "text": "$15,000 in income."
+    },
+    {
+      "timestamp": "1:48",
+      "text": "How much taxes would they pay?"
+    },
+    {
+      "timestamp": "1:50",
+      "text": "They would pay 0% on the first $10,000,"
+    },
+    {
+      "timestamp": "1:54",
+      "text": "so it would be 0% x $10,000."
+    },
+    {
+      "timestamp": "1:59",
+      "text": "x £10,000,"
+    },
+    {
+      "timestamp": "2:02",
+      "text": "and then the next 5,000,"
+    },
+    {
+      "timestamp": "2:03",
+      "text": "they're going to be right over here,"
+    },
+    {
+      "timestamp": "2:05",
+      "text": "the next 5,000 they're going to pay 20%."
+    },
+    {
+      "timestamp": "2:08",
+      "text": "So, + 20% x the next $5,000."
+    },
+    {
+      "timestamp": "2:15",
+      "text": "The next $5,000."
+    },
+    {
+      "timestamp": "2:17",
+      "text": "They'll pay, this is just 0,"
+    },
+    {
+      "timestamp": "2:18",
+      "text": "then 20% of $5,000."
+    },
+    {
+      "timestamp": "2:20",
+      "text": "They will pay $1,000 in taxes."
+    },
+    {
+      "timestamp": "2:24",
+      "text": "The misconception that many people have"
+    },
+    {
+      "timestamp": "2:26",
+      "text": "is, \"Oh, $15,000 puts me\ninto this middle bracket,"
+    },
+    {
+      "timestamp": "2:29",
+      "text": "\"so I'm going to have to\npay 20% on all $15,000,\""
+    },
+    {
+      "timestamp": "2:34",
+      "text": "and that's not the way it works."
+    },
+    {
+      "timestamp": "2:35",
+      "text": "You only pay 20% for the increment"
+    },
+    {
+      "timestamp": "2:38",
+      "text": "that throws you in that bracket."
+    },
+    {
+      "timestamp": "2:39",
+      "text": "Just for the $5,000."
+    },
+    {
+      "timestamp": "2:42",
+      "text": "Let's do another example."
+    },
+    {
+      "timestamp": "2:44",
+      "text": "Let's say that someone makes $100,000."
+    },
+    {
+      "timestamp": "2:47",
+      "text": "Let's say that someone makes $100,000."
+    },
+    {
+      "timestamp": "2:51",
+      "text": "$100,000."
+    },
+    {
+      "timestamp": "2:53",
+      "text": "How much taxes would they pay?"
+    },
+    {
+      "timestamp": "2:54",
+      "text": "It wouldn't be that they're\nin this last bracket,"
+    },
+    {
+      "timestamp": "2:57",
+      "text": "so they'd pay 30% on\ntheir entire $100,000."
+    },
+    {
+      "timestamp": "3:01",
+      "text": "They pay 0% on the first 10,000."
+    },
+    {
+      "timestamp": "3:03",
+      "text": "0% x 10; I'll just write \"10K\" for 10,000."
+    },
+    {
+      "timestamp": "3:08",
+      "text": "Then they'll pay 20% on the next 40,000."
+    },
+    {
+      "timestamp": "3:12",
+      "text": "This range right over here."
+    },
+    {
+      "timestamp": "3:14",
+      "text": "So, + 20% x the 40,000,"
+    },
+    {
+      "timestamp": "3:19",
+      "text": "and then they only pay 30% on\nthe increment of their income"
+    },
+    {
+      "timestamp": "3:22",
+      "text": "that is above this $50,000 threshold."
+    },
+    {
+      "timestamp": "3:26",
+      "text": "Then they will pay 30%."
+    },
+    {
+      "timestamp": "3:30",
+      "text": "They will pay 30% x the next $50,000,"
+    },
+    {
+      "timestamp": "3:34",
+      "text": "so 10,000 + 40 + 50."
+    },
+    {
+      "timestamp": "3:36",
+      "text": "That's what adds up to $100,000."
+    },
+    {
+      "timestamp": "3:38",
+      "text": "x $50,000."
+    },
+    {
+      "timestamp": "3:40",
+      "text": "This adds up to, well, this is nothing."
+    },
+    {
+      "timestamp": "3:42",
+      "text": "20% of $40,000 is going to be $8,000."
+    },
+    {
+      "timestamp": "3:49",
+      "text": "Then 30% of $50,000 is going to be 15,000."
+    },
+    {
+      "timestamp": "3:57",
+      "text": "Is going to be $15,000."
+    },
+    {
+      "timestamp": "3:59",
+      "text": "In this situation, the\nperson will not pay 30%"
+    },
+    {
+      "timestamp": "4:01",
+      "text": "on the entire 100,000."
+    },
+    {
+      "timestamp": "4:03",
+      "text": "They will pay 8,000 + $15,000,"
+    },
+    {
+      "timestamp": "4:07",
+      "text": "which is equal to $23,000 in income taxes."
+    }
+  ],
+  "full_text": "Voiceover: You'll hear\nthe word \"tax bracket\" thrown around a lot, and there's often a misunderstanding of what a tax bracket is, so that's what we're\ngoing to do in this video. I'm going to do it in a\nvery general, simple way that doesn't use the exact same tax code of any particular country, but most countries use some kind of a progressive tax system, that has some type of tax brackets. Let's say my country has a tax code that says between $0 of\nincome and $10,000 of income you pay no taxes on it, and then between 10,000\nand, let say, 50,000, let me write that a little bit neater, between 10,000 and 50,000, so that's 50,000 right over there, you pay 20% of your income, and then let's just say, this is very simple; much simpler than any\nactual tax codes out there; let's say anything above\n$50,000, you pay 30%. 30% of your income. The reason why I say that\nthere is confusion here is many people feel that if their income\nthrows them into a bracket, that they pay 20% on all of their money, but that's not the way it works. Let's just do a couple of examples. Let's say that someone earns ... let's say income, and then let's think about\nhow much taxes they will pay. Let's say someone makes $5,000 in income. How much taxes would they pay? The first $10,000 you pay no taxes, so they'd pay $0 in taxes. Let's say someone has $15,000. $15,000 in income. How much taxes would they pay? They would pay 0% on the first $10,000, so it would be 0% x $10,000. x £10,000, and then the next 5,000, they're going to be right over here, the next 5,000 they're going to pay 20%. So, + 20% x the next $5,000. The next $5,000. They'll pay, this is just 0, then 20% of $5,000. They will pay $1,000 in taxes. The misconception that many people have is, \"Oh, $15,000 puts me\ninto this middle bracket, \"so I'm going to have to\npay 20% on all $15,000,\" and that's not the way it works. You only pay 20% for the increment that throws you in that bracket. Just for the $5,000. Let's do another example. Let's say that someone makes $100,000. Let's say that someone makes $100,000. $100,000. How much taxes would they pay? It wouldn't be that they're\nin this last bracket, so they'd pay 30% on\ntheir entire $100,000. They pay 0% on the first 10,000. 0% x 10; I'll just write \"10K\" for 10,000. Then they'll pay 20% on the next 40,000. This range right over here. So, + 20% x the 40,000, and then they only pay 30% on\nthe increment of their income that is above this $50,000 threshold. Then they will pay 30%. They will pay 30% x the next $50,000, so 10,000 + 40 + 50. That's what adds up to $100,000. x $50,000. This adds up to, well, this is nothing. 20% of $40,000 is going to be $8,000. Then 30% of $50,000 is going to be 15,000. Is going to be $15,000. In this situation, the\nperson will not pay 30% on the entire 100,000. They will pay 8,000 + $15,000, which is equal to $23,000 in income taxes.",
+  "segment_count": 85
+}

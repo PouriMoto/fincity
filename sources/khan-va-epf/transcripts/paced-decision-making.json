@@ -1,0 +1,718 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/economics-personal-finance-va/x3ed8f3aede624754:foundations-of-economics/x3ed8f3aede624754:decision-making-and-unintended-consequences/v/paced-decision-making",
+  "slug": "paced-decision-making",
+  "title": "PACED decision making",
+  "description": "The PACED decision-making model helps to make choices by identifying Problems, listing Alternatives, establishing Criteria, Evaluating the alternatives, and making a Decision. This structured approach ensures thoughtful and informed decisions.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Instructor] In this video,"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "we're gonna talk about something"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "that sounds fancy and technical,"
+    },
+    {
+      "timestamp": "0:03",
+      "text": "but as we'll see, it's something"
+    },
+    {
+      "timestamp": "0:04",
+      "text": "that at least I find myself\ndoing all of the time,"
+    },
+    {
+      "timestamp": "0:07",
+      "text": "even though in my head I don't call it"
+    },
+    {
+      "timestamp": "0:09",
+      "text": "PACED decision making."
+    },
+    {
+      "timestamp": "0:10",
+      "text": "You're going to see what\nPACED stands for in a second."
+    },
+    {
+      "timestamp": "0:13",
+      "text": "So let's say that we have some problem,"
+    },
+    {
+      "timestamp": "0:15",
+      "text": "we have some decision to make,"
+    },
+    {
+      "timestamp": "0:17",
+      "text": "and that's actually\nwhere the P comes from."
+    },
+    {
+      "timestamp": "0:19",
+      "text": "It's P for problem."
+    },
+    {
+      "timestamp": "0:21",
+      "text": "And the problem is,"
+    },
+    {
+      "timestamp": "0:23",
+      "text": "and this is a nice problem to have,"
+    },
+    {
+      "timestamp": "0:24",
+      "text": "I have several job offers,"
+    },
+    {
+      "timestamp": "0:26",
+      "text": "and I have to figure\nout which offer to pick."
+    },
+    {
+      "timestamp": "0:28",
+      "text": "So which offer"
+    },
+    {
+      "timestamp": "0:32",
+      "text": "to pick."
+    },
+    {
+      "timestamp": "0:35",
+      "text": "So the natural question is,\nwell, what are those offers?"
+    },
+    {
+      "timestamp": "0:39",
+      "text": "What are the alternatives?"
+    },
+    {
+      "timestamp": "0:42",
+      "text": "And so let's take a look at that."
+    },
+    {
+      "timestamp": "0:44",
+      "text": "I put this, I drew this\ntable ahead of time."
+    },
+    {
+      "timestamp": "0:46",
+      "text": "So here are the alternatives."
+    },
+    {
+      "timestamp": "0:49",
+      "text": "That's what A stands for."
+    },
+    {
+      "timestamp": "0:50",
+      "text": "Let me, let me..."
+    },
+    {
+      "timestamp": "0:53",
+      "text": "A is for alternatives."
+    },
+    {
+      "timestamp": "0:56",
+      "text": "I could write it out, but\nI've just told you that twice."
+    },
+    {
+      "timestamp": "0:58",
+      "text": "So I got an offer from\nBlundersoft, one from Dogware,"
+    },
+    {
+      "timestamp": "1:01",
+      "text": "and one from Booble."
+    },
+    {
+      "timestamp": "1:04",
+      "text": "Now, there's several factors in thinking"
+    },
+    {
+      "timestamp": "1:07",
+      "text": "about my alternatives."
+    },
+    {
+      "timestamp": "1:09",
+      "text": "And so the next letter here\nis, what are the criteria?"
+    },
+    {
+      "timestamp": "1:12",
+      "text": "If you're trying to make a\ndecision, you have to know,"
+    },
+    {
+      "timestamp": "1:14",
+      "text": "\"Okay, what am I deciding between?\""
+    },
+    {
+      "timestamp": "1:15",
+      "text": "And then, \"What are the\nthings that I care about,\""
+    },
+    {
+      "timestamp": "1:18",
+      "text": "\"or what matter to this decision?\""
+    },
+    {
+      "timestamp": "1:21",
+      "text": "And I know, and it for me,\nit matters where I work."
+    },
+    {
+      "timestamp": "1:24",
+      "text": "It matters how much I'm going to make,"
+    },
+    {
+      "timestamp": "1:26",
+      "text": "and it also matters what my title,"
+    },
+    {
+      "timestamp": "1:28",
+      "text": "or maybe my responsibility,"
+    },
+    {
+      "timestamp": "1:30",
+      "text": "or what my career growth is."
+    },
+    {
+      "timestamp": "1:31",
+      "text": "Now, there's probably other\nfactors if you're really doing"
+    },
+    {
+      "timestamp": "1:33",
+      "text": "this for yourself, but I'm trying"
+    },
+    {
+      "timestamp": "1:35",
+      "text": "to do this reasonably simple in a video."
+    },
+    {
+      "timestamp": "1:37",
+      "text": "So we've defined our criteria,"
+    },
+    {
+      "timestamp": "1:39",
+      "text": "and actually, let me put it, the criteria,"
+    },
+    {
+      "timestamp": "1:42",
+      "text": "you could list that there,"
+    },
+    {
+      "timestamp": "1:43",
+      "text": "or I could say that that's\ngoing to be the criteria."
+    },
+    {
+      "timestamp": "1:46",
+      "text": "So C is for criteria, right over there."
+    },
+    {
+      "timestamp": "1:50",
+      "text": "I care about location, I care about pay,"
+    },
+    {
+      "timestamp": "1:52",
+      "text": "and I care about career growth"
+    },
+    {
+      "timestamp": "1:54",
+      "text": "more than title, maybe title\nplays into career growth,"
+    },
+    {
+      "timestamp": "1:57",
+      "text": "but that is not everything."
+    },
+    {
+      "timestamp": "1:59",
+      "text": "So what I wanna do then,\nis based on these criteria,"
+    },
+    {
+      "timestamp": "2:02",
+      "text": "I wanna rate, and I wanna\nuse the same rating,"
+    },
+    {
+      "timestamp": "2:05",
+      "text": "because if you used different scales,"
+    },
+    {
+      "timestamp": "2:06",
+      "text": "if you said just absolute pay,\nthese are very large numbers."
+    },
+    {
+      "timestamp": "2:10",
+      "text": "And then if you were to rank these"
+    },
+    {
+      "timestamp": "2:12",
+      "text": "or rate these, in some ways,\nthose would be smaller numbers."
+    },
+    {
+      "timestamp": "2:14",
+      "text": "You wanna rate them all on the same scale."
+    },
+    {
+      "timestamp": "2:16",
+      "text": "And so that's why we\nhave this rating here."
+    },
+    {
+      "timestamp": "2:18",
+      "text": "And I'm gonna rate them all\non a scale of one to five"
+    },
+    {
+      "timestamp": "2:20",
+      "text": "of how good these are."
+    },
+    {
+      "timestamp": "2:24",
+      "text": "And so for me, let's say my\nfamily lives in Washington DC."
+    },
+    {
+      "timestamp": "2:28",
+      "text": "That location is perfect for\nme, maybe I already live there."
+    },
+    {
+      "timestamp": "2:31",
+      "text": "So that is a location\nrating of five for me."
+    },
+    {
+      "timestamp": "2:35",
+      "text": "New York, a little bit\nfurther away, not ideal,"
+    },
+    {
+      "timestamp": "2:39",
+      "text": "maybe make it a three."
+    },
+    {
+      "timestamp": "2:41",
+      "text": "And then, San Francisco,"
+    },
+    {
+      "timestamp": "2:43",
+      "text": "it's across the country from my family,"
+    },
+    {
+      "timestamp": "2:45",
+      "text": "I'd have to pick up and move,\nbut it has nice weather,"
+    },
+    {
+      "timestamp": "2:48",
+      "text": "so maybe I give that a three as well."
+    },
+    {
+      "timestamp": "2:52",
+      "text": "Now, Pay rating, San\nFrancisco has the best pay."
+    },
+    {
+      "timestamp": "2:57",
+      "text": "Let me give that one a five."
+    },
+    {
+      "timestamp": "2:59",
+      "text": "And Washington is a\nlittle bit less than that."
+    },
+    {
+      "timestamp": "3:02",
+      "text": "Let me give, well actually,\nlet me just go in order here."
+    },
+    {
+      "timestamp": "3:05",
+      "text": "Maybe New York is a four."
+    },
+    {
+      "timestamp": "3:07",
+      "text": "I'd probably actually wanna\nscale it and use decimals."
+    },
+    {
+      "timestamp": "3:09",
+      "text": "But for the sake of math being easy,"
+    },
+    {
+      "timestamp": "3:10",
+      "text": "I'll call the Washington DC pay a three."
+    },
+    {
+      "timestamp": "3:14",
+      "text": "Now, career growth rating,"
+    },
+    {
+      "timestamp": "3:16",
+      "text": "not only is it VP of\nSales in Washington DC,"
+    },
+    {
+      "timestamp": "3:19",
+      "text": "but I guess I'm gonna\nmanage a lot of people,"
+    },
+    {
+      "timestamp": "3:20",
+      "text": "which is something that I aspire to do,"
+    },
+    {
+      "timestamp": "3:22",
+      "text": "and I'll learn a lot,"
+    },
+    {
+      "timestamp": "3:24",
+      "text": "and maybe it sets me up to be a CEO."
+    },
+    {
+      "timestamp": "3:26",
+      "text": "So I will put that as a five."
+    },
+    {
+      "timestamp": "3:29",
+      "text": "Let's say New York is a three."
+    },
+    {
+      "timestamp": "3:32",
+      "text": "And San Francisco is also three."
+    },
+    {
+      "timestamp": "3:34",
+      "text": "They're pretty similar in terms of"
+    },
+    {
+      "timestamp": "3:36",
+      "text": "what they're offering me,\nin terms of career growth."
+    },
+    {
+      "timestamp": "3:40",
+      "text": "Then what we want to do is evaluate."
+    },
+    {
+      "timestamp": "3:43",
+      "text": "That's where that E is coming from."
+    },
+    {
+      "timestamp": "3:46",
+      "text": "And we can evaluate by\ncoming up with a total score."
+    },
+    {
+      "timestamp": "3:49",
+      "text": "Now, there are many ways to do this."
+    },
+    {
+      "timestamp": "3:51",
+      "text": "One way is say, well,"
+    },
+    {
+      "timestamp": "3:52",
+      "text": "these different criteria\nmatter equally to me."
+    },
+    {
+      "timestamp": "3:56",
+      "text": "If they matter equally to you,"
+    },
+    {
+      "timestamp": "3:58",
+      "text": "you could just add up these numbers."
+    },
+    {
+      "timestamp": "4:00",
+      "text": "But in many cases,"
+    },
+    {
+      "timestamp": "4:01",
+      "text": "or in most cases, they\ndon't matter all equally."
+    },
+    {
+      "timestamp": "4:04",
+      "text": "So let's say, that of the criteria,"
+    },
+    {
+      "timestamp": "4:06",
+      "text": "location matters the most"
+    },
+    {
+      "timestamp": "4:09",
+      "text": "to you, and it matters twice\nas much as each of the pay"
+    },
+    {
+      "timestamp": "4:12",
+      "text": "and the career growth rating."
+    },
+    {
+      "timestamp": "4:14",
+      "text": "And so what we could do, is\nwe could create these weights,"
+    },
+    {
+      "timestamp": "4:19",
+      "text": "and this is how much you're\ngoing to weigh each of these."
+    },
+    {
+      "timestamp": "4:21",
+      "text": "They could be a number,\nthey could be a percentage,"
+    },
+    {
+      "timestamp": "4:23",
+      "text": "but I'm gonna give the\nlocation weighting a two,"
+    },
+    {
+      "timestamp": "4:26",
+      "text": "'cause that matters a lot."
+    },
+    {
+      "timestamp": "4:28",
+      "text": "And pay and career are both ones."
+    },
+    {
+      "timestamp": "4:31",
+      "text": "So one way to interpret this is,"
+    },
+    {
+      "timestamp": "4:32",
+      "text": "location matters twice\nas much to you as pay,"
+    },
+    {
+      "timestamp": "4:36",
+      "text": "and pay and career growth\nare about the same."
+    },
+    {
+      "timestamp": "4:40",
+      "text": "If I had a rating like this, 3, 2, 1,"
+    },
+    {
+      "timestamp": "4:44",
+      "text": "that means location means\nthree times as much to you"
+    },
+    {
+      "timestamp": "4:48",
+      "text": "as career growth."
+    },
+    {
+      "timestamp": "4:49",
+      "text": "And pay means two times as\nmuch to you as career growth."
+    },
+    {
+      "timestamp": "4:52",
+      "text": "And I guess you could say,\nlocation means 50% more"
+    },
+    {
+      "timestamp": "4:56",
+      "text": "to you than pay rating,"
+    },
+    {
+      "timestamp": "4:57",
+      "text": "because three is 50% greater than two."
+    },
+    {
+      "timestamp": "5:00",
+      "text": "But I'll go back to my original ratings."
+    },
+    {
+      "timestamp": "5:02",
+      "text": "So let's say it is three, two, two."
+    },
+    {
+      "timestamp": "5:06",
+      "text": "And so now, when I\ncalculate my total score,"
+    },
+    {
+      "timestamp": "5:09",
+      "text": "I'm going to weight these\nnumbers by the weighting."
+    },
+    {
+      "timestamp": "5:12",
+      "text": "What does that mean?"
+    },
+    {
+      "timestamp": "5:13",
+      "text": "Well, I'm going to do three times each"
+    },
+    {
+      "timestamp": "5:16",
+      "text": "of these scores, two times\neach of these scores,"
+    },
+    {
+      "timestamp": "5:18",
+      "text": "and two times each of these scores."
+    },
+    {
+      "timestamp": "5:20",
+      "text": "So when I do my actual evaluation,"
+    },
+    {
+      "timestamp": "5:23",
+      "text": "I'm gonna do five times three."
+    },
+    {
+      "timestamp": "5:25",
+      "text": "So five times three, plus three times two,"
+    },
+    {
+      "timestamp": "5:30",
+      "text": "three times two, plus five times two,"
+    },
+    {
+      "timestamp": "5:35",
+      "text": "five times two. And this is\ngoing to be equal to, let's see,"
+    },
+    {
+      "timestamp": "5:38",
+      "text": "15 plus six is 21, plus 10."
+    },
+    {
+      "timestamp": "5:42",
+      "text": "I got a score of 31 for Blundersoft."
+    },
+    {
+      "timestamp": "5:45",
+      "text": "Now I will do the same with Dogware,"
+    },
+    {
+      "timestamp": "5:48",
+      "text": "three times three, plus four times two,"
+    },
+    {
+      "timestamp": "5:54",
+      "text": "plus three times two."
+    },
+    {
+      "timestamp": "5:57",
+      "text": "That's going to be nine plus\neight, which is 17 plus six,"
+    },
+    {
+      "timestamp": "6:01",
+      "text": "which is 23."
+    },
+    {
+      "timestamp": "6:03",
+      "text": "And then last but not\nleast, I have Booble."
+    },
+    {
+      "timestamp": "6:06",
+      "text": "And so that's three times three,"
+    },
+    {
+      "timestamp": "6:10",
+      "text": "plus five times two, plus three times two,"
+    },
+    {
+      "timestamp": "6:17",
+      "text": "which is equal to nine, plus\n10 is 19, plus six is 25."
+    },
+    {
+      "timestamp": "6:22",
+      "text": "So based on this,"
+    },
+    {
+      "timestamp": "6:23",
+      "text": "if I evaluated my needs\nappropriately, then I would give,"
+    },
+    {
+      "timestamp": "6:29",
+      "text": "then I would pick Blundersoft."
+    },
+    {
+      "timestamp": "6:31",
+      "text": "I got the highest score\nright over here at 31."
+    },
+    {
+      "timestamp": "6:36",
+      "text": "So that is my decision, which\nis the final letter here."
+    },
+    {
+      "timestamp": "6:41",
+      "text": "We have the problem, we have\nthe alternative, the criteria,"
+    },
+    {
+      "timestamp": "6:43",
+      "text": "the evaluation, and then the decision."
+    },
+    {
+      "timestamp": "6:45",
+      "text": "So that right over there, let\nme do that in a new color."
+    },
+    {
+      "timestamp": "6:47",
+      "text": "I've already picked that\ncolor, let me do it in purple."
+    },
+    {
+      "timestamp": "6:49",
+      "text": "So that right over there is my decision."
+    },
+    {
+      "timestamp": "6:53",
+      "text": "Now, anytime you decide to do\nsomething, invest your time"
+    },
+    {
+      "timestamp": "6:56",
+      "text": "or your money into anything,\nthere's always going"
+    },
+    {
+      "timestamp": "6:59",
+      "text": "to be an opportunity cost."
+    },
+    {
+      "timestamp": "7:01",
+      "text": "The opportunity cost is the cost"
+    },
+    {
+      "timestamp": "7:02",
+      "text": "of not doing your next best alternative."
+    },
+    {
+      "timestamp": "7:05",
+      "text": "And so what's the opportunity cost here?"
+    },
+    {
+      "timestamp": "7:07",
+      "text": "Well, the opportunity cost,\nyour next best alternative,"
+    },
+    {
+      "timestamp": "7:10",
+      "text": "based on this criteria and how\nyou evaluated it, is Booble."
+    },
+    {
+      "timestamp": "7:14",
+      "text": "So your next best alternative\nis going over to Booble."
+    },
+    {
+      "timestamp": "7:18",
+      "text": "And so when you pick to\nstay close to your family,"
+    },
+    {
+      "timestamp": "7:21",
+      "text": "and have the career growth of Blundersoft,"
+    },
+    {
+      "timestamp": "7:24",
+      "text": "you are passing up the higher salary,"
+    },
+    {
+      "timestamp": "7:26",
+      "text": "and I guess the opportunity\nto live in San Francisco"
+    },
+    {
+      "timestamp": "7:28",
+      "text": "by working at Booble."
+    },
+    {
+      "timestamp": "7:30",
+      "text": "So that is your opportunity cost."
+    },
+    {
+      "timestamp": "7:32",
+      "text": "There's a cost of not doing that."
+    },
+    {
+      "timestamp": "7:33",
+      "text": "You're not getting all of the\nthings that Booble involves."
+    },
+    {
+      "timestamp": "7:35",
+      "text": "You can't do both jobs."
+    },
+    {
+      "timestamp": "7:37",
+      "text": "And you're picking that, because, for you,"
+    },
+    {
+      "timestamp": "7:39",
+      "text": "Blundersoft is better."
+    },
+    {
+      "timestamp": "7:40",
+      "text": "And it's mainly because of the location"
+    },
+    {
+      "timestamp": "7:43",
+      "text": "and the career growth."
+    }
+  ],
+  "full_text": "- [Instructor] In this video, we're gonna talk about something that sounds fancy and technical, but as we'll see, it's something that at least I find myself\ndoing all of the time, even though in my head I don't call it PACED decision making. You're going to see what\nPACED stands for in a second. So let's say that we have some problem, we have some decision to make, and that's actually\nwhere the P comes from. It's P for problem. And the problem is, and this is a nice problem to have, I have several job offers, and I have to figure\nout which offer to pick. So which offer to pick. So the natural question is,\nwell, what are those offers? What are the alternatives? And so let's take a look at that. I put this, I drew this\ntable ahead of time. So here are the alternatives. That's what A stands for. Let me, let me... A is for alternatives. I could write it out, but\nI've just told you that twice. So I got an offer from\nBlundersoft, one from Dogware, and one from Booble. Now, there's several factors in thinking about my alternatives. And so the next letter here\nis, what are the criteria? If you're trying to make a\ndecision, you have to know, \"Okay, what am I deciding between?\" And then, \"What are the\nthings that I care about,\" \"or what matter to this decision?\" And I know, and it for me,\nit matters where I work. It matters how much I'm going to make, and it also matters what my title, or maybe my responsibility, or what my career growth is. Now, there's probably other\nfactors if you're really doing this for yourself, but I'm trying to do this reasonably simple in a video. So we've defined our criteria, and actually, let me put it, the criteria, you could list that there, or I could say that that's\ngoing to be the criteria. So C is for criteria, right over there. I care about location, I care about pay, and I care about career growth more than title, maybe title\nplays into career growth, but that is not everything. So what I wanna do then,\nis based on these criteria, I wanna rate, and I wanna\nuse the same rating, because if you used different scales, if you said just absolute pay,\nthese are very large numbers. And then if you were to rank these or rate these, in some ways,\nthose would be smaller numbers. You wanna rate them all on the same scale. And so that's why we\nhave this rating here. And I'm gonna rate them all\non a scale of one to five of how good these are. And so for me, let's say my\nfamily lives in Washington DC. That location is perfect for\nme, maybe I already live there. So that is a location\nrating of five for me. New York, a little bit\nfurther away, not ideal, maybe make it a three. And then, San Francisco, it's across the country from my family, I'd have to pick up and move,\nbut it has nice weather, so maybe I give that a three as well. Now, Pay rating, San\nFrancisco has the best pay. Let me give that one a five. And Washington is a\nlittle bit less than that. Let me give, well actually,\nlet me just go in order here. Maybe New York is a four. I'd probably actually wanna\nscale it and use decimals. But for the sake of math being easy, I'll call the Washington DC pay a three. Now, career growth rating, not only is it VP of\nSales in Washington DC, but I guess I'm gonna\nmanage a lot of people, which is something that I aspire to do, and I'll learn a lot, and maybe it sets me up to be a CEO. So I will put that as a five. Let's say New York is a three. And San Francisco is also three. They're pretty similar in terms of what they're offering me,\nin terms of career growth. Then what we want to do is evaluate. That's where that E is coming from. And we can evaluate by\ncoming up with a total score. Now, there are many ways to do this. One way is say, well, these different criteria\nmatter equally to me. If they matter equally to you, you could just add up these numbers. But in many cases, or in most cases, they\ndon't matter all equally. So let's say, that of the criteria, location matters the most to you, and it matters twice\nas much as each of the pay and the career growth rating. And so what we could do, is\nwe could create these weights, and this is how much you're\ngoing to weigh each of these. They could be a number,\nthey could be a percentage, but I'm gonna give the\nlocation weighting a two, 'cause that matters a lot. And pay and career are both ones. So one way to interpret this is, location matters twice\nas much to you as pay, and pay and career growth\nare about the same. If I had a rating like this, 3, 2, 1, that means location means\nthree times as much to you as career growth. And pay means two times as\nmuch to you as career growth. And I guess you could say,\nlocation means 50% more to you than pay rating, because three is 50% greater than two. But I'll go back to my original ratings. So let's say it is three, two, two. And so now, when I\ncalculate my total score, I'm going to weight these\nnumbers by the weighting. What does that mean? Well, I'm going to do three times each of these scores, two times\neach of these scores, and two times each of these scores. So when I do my actual evaluation, I'm gonna do five times three. So five times three, plus three times two, three times two, plus five times two, five times two. And this is\ngoing to be equal to, let's see, 15 plus six is 21, plus 10. I got a score of 31 for Blundersoft. Now I will do the same with Dogware, three times three, plus four times two, plus three times two. That's going to be nine plus\neight, which is 17 plus six, which is 23. And then last but not\nleast, I have Booble. And so that's three times three, plus five times two, plus three times two, which is equal to nine, plus\n10 is 19, plus six is 25. So based on this, if I evaluated my needs\nappropriately, then I would give, then I would pick Blundersoft. I got the highest score\nright over here at 31. So that is my decision, which\nis the final letter here. We have the problem, we have\nthe alternative, the criteria, the evaluation, and then the decision. So that right over there, let\nme do that in a new color. I've already picked that\ncolor, let me do it in purple. So that right over there is my decision. Now, anytime you decide to do\nsomething, invest your time or your money into anything,\nthere's always going to be an opportunity cost. The opportunity cost is the cost of not doing your next best alternative. And so what's the opportunity cost here? Well, the opportunity cost,\nyour next best alternative, based on this criteria and how\nyou evaluated it, is Booble. So your next best alternative\nis going over to Booble. And so when you pick to\nstay close to your family, and have the career growth of Blundersoft, you are passing up the higher salary, and I guess the opportunity\nto live in San Francisco by working at Booble. So that is your opportunity cost. There's a cost of not doing that. You're not getting all of the\nthings that Booble involves. You can't do both jobs. And you're picking that, because, for you, Blundersoft is better. And it's mainly because of the location and the career growth.",
+  "segment_count": 177
+}

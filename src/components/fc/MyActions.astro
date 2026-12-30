@@ -1,0 +1,202 @@
+---
+// U6: "My actions": small repeating actions + one-tap check-ins + a calendar in the page language (fa = Jalali, en = Gregorian).
+// Device-first (localStorage fc:actions / fc:checkins). Saving to the account is an explicit button; the user's own label never leaves the device.
+import { actionCatalog, activities, competency, packageOfLesson } from '../../data';
+import { Icon } from '@astrojs/starlight/components';
+import { locOf } from '../../lib/i18n';
+const l = locOf(Astro.url, Astro.currentLocale); const lang = l === 'en' ? 'en' : 'fa';
+const pick = (r: { fa: string; en: string }) => r[lang];
+const act = (id: string) => activities.find((a) => a.id === id);
+const domOf = (activity: string) => { const [pa, sl] = activity.split('.'); const pk: any = packageOfLesson(pa, sl); return pk ? competency.domains.find((d) => d.packages.includes(pk.id)) : undefined; };
+const used = [...new Map(actionCatalog.templates.map((t) => domOf(t.activity)).filter(Boolean).map((d) => [d!.id, d!])).values()];
+const cfg = {
+	lang, version: actionCatalog.version, consent: actionCatalog.consentVersion,
+	copy: Object.fromEntries(Object.entries(actionCatalog.copy).map(([k, v]) => [k, pick(v)])),
+	templates: actionCatalog.templates.map((t) => ({ id: t.id, activity: t.activity, indicator: t.indicator, cadence: t.cadence, title: pick(t.title), hint: pick(t.hint), question: pick(t.question), identity: t.identity || '', domain: domOf(t.activity)?.id || '', lesson: `/${lang}/learn/${t.activity.split('.')[0]}/${t.activity.split('.')[1]}/`, tiny: t.tiny ? pick(t.tiny) : '', from: act(t.activity) ? pick(act(t.activity)!.title) : '' })),
+	identities: Object.fromEntries(Object.entries(actionCatalog.identities || {}).map(([k, v]) => [k, pick(v)])),
+	cues: Object.fromEntries(Object.entries(actionCatalog.cues || {}).map(([k, v]) => [k, pick(v)])),
+	tplIdentity: Object.fromEntries(actionCatalog.templates.filter((t) => t.identity).map((t) => [t.id, t.identity])),
+	domains: used.map((d) => ({ id: d.id, label: pick(d.label), color: d.color })),
+	accountHref: `/${lang}/account/`,
+};
+---
+<section class="fc-act not-content" data-cfg={JSON.stringify(cfg)} dir={lang === 'fa' ? 'rtl' : 'ltr'}><noscript>JavaScript is required.</noscript></section>
+<div hidden data-icons>{used.map((d) => <span data-icon={d.id}><Icon name={d.icon} size={20} /></span>)}</div>
+<script>
+	import { buildAction, dueNow, nextDue, marks, trend, addCheckin, setStatus, sanitizeActions, sanitizeCheckins, toActionPayload, toCheckinPayload, mergeServer, ANSWERS } from '../../lib/actions.mjs';
+	import { todayISO, addDays, formatDate, monthGrid, shiftMonth, parts, calOf, num, weekdayG } from '../../lib/cal.mjs';
+	import { weekBars, byDomain, readCount, level, slots, activeCount, votes, reached, week, setWhy, report, WHYS, MILESTONES } from '../../lib/habit.mjs';
+	import { load, save, track, API } from '../../lib/fc';
+	import { getAuth } from '../../lib/auth';
+
+	const root = document.querySelector<HTMLElement>('.fc-act')!;
+	const cfg = JSON.parse(root.dataset.cfg!); const C = cfg.copy as Record<string, string>; const lang = cfg.lang as 'fa' | 'en'; const cal = calOf(lang);
+	const el = (tag: string, props: Record<string, any> = {}, ...kids: (Node | string)[]) => { const n = document.createElement(tag); Object.assign(n, props); n.append(...kids); return n; };
+	const tpl = (id: string) => cfg.templates.find((t: any) => t.id === id);
+	let actions = sanitizeActions(load<unknown>('actions', [])), checkins = sanitizeCheckins(load<unknown>('checkins', []));
+	let synced = load<{ a: string[]; c: string[] }>('act-sync', { a: [], c: [] });
+	const today = () => todayISO();
+	const view = { y: parts(today(), lang).y, m: parts(today(), lang).m, day: '' };
+	const icons: Record<string, string> = {}; document.querySelectorAll<HTMLElement>('[data-icons] [data-icon]').forEach((n) => (icons[n.dataset.icon!] = n.innerHTML));
+	const dom = (id: string) => cfg.domains.find((d: any) => d.id === id);
+	const iconEl = (id: string) => { const i = el('span', { className: 'ic' }); i.innerHTML = icons[id] || ''; return i; };
+	let msg = '', pendingWhy = '', calOpen: boolean | null = null;
+	const lvl = () => level(readCount(localStorage));
+	const wd = (w: number, style: 'long' | 'narrow') => new Intl.DateTimeFormat(lang === 'fa' ? 'fa-IR' : 'en-US', { weekday: style, timeZone: 'UTC' }).format(new Date(Date.UTC(2023, 0, 1 + w)));
+	const persist = () => { save('actions', actions); save('checkins', checkins); save('act-sync', synced); };
+	const hdr = () => ({ 'content-type': 'application/json', Authorization: getAuth()!.token });
+	const post = (path: string, body: unknown) => fetch(`${API}${path}`, { method: 'POST', headers: hdr(), body: JSON.stringify(body) }).then((r) => r.ok).catch(() => false);
+
+	// ---- sync (explicit for actions; check-ins/status follow only for actions the user already saved)
+	async function pushCheckin(c: any) { if (getAuth() && API && synced.a.includes(c.action) && !synced.c.includes(c.id) && await post('/fc/checkin', toCheckinPayload(c))) { synced.c.push(c.id); persist(); } }
+	async function saveAll() {
+		if (!getAuth() || !API) return; let ok = true;
+		for (const a of actions) if (!synced.a.includes(a.id)) { if (await post('/fc/action', toActionPayload(a, cfg.consent))) synced.a.push(a.id); else ok = false; }
+		for (const c of checkins) await pushCheckin(c);
+		persist(); msg = ok ? C.saved : ''; render();
+	}
+	async function pull() {
+		if (!getAuth() || !API) return;
+		try { const r = await fetch(`${API}/fc/me/actions`, { headers: { Authorization: getAuth()!.token } }); if (!r.ok) return; const s = await r.json();
+			const m = mergeServer(actions, checkins, s); actions = m.actions; checkins = m.checkins;
+			synced = { a: [...new Set([...synced.a, ...(s.actions || []).map((x: any) => x.client_id)])], c: [...new Set([...synced.c, ...(s.checkins || []).map((x: any) => x.client_id)])] }; persist(); render();
+		} catch { /* offline: device data stays */ }
+	}
+
+	// ---- parts
+	function dueCards() {
+		const t = today(), cards = actions.map((a: any) => ({ a, due: dueNow(a, checkins, t) })).filter((x: any) => x.due);
+		const box = el('div', { className: 'fc-act-due' }, el('h3', {}, C.due));
+		if (!cards.length) box.append(el('p', { className: 'fc-act-muted' }, C.nothingDue));
+		cards.forEach(({ a, due }: any) => {
+			const T = tpl(a.template);
+			const row = el('div', { className: 'fc-act-card' }, el('b', {}, a.label || T?.title || a.template), el('p', {}, T?.question || ''), ...(T?.tiny ? [el('p', { className: 'fc-act-tiny' }, C.tinyLbl + ': ' + T.tiny)] : []), ...(T?.identity ? [el('p', { className: 'fc-act-id' }, C.becoming + ': ' + cfg.identities[T.identity])] : []), el('small', {}, formatDate(due, lang)));
+			const btns = el('div', { className: 'fc-act-btns' });
+			(ANSWERS as string[]).forEach((ans) => btns.append(el('button', { type: 'button', className: 'fc-btn' + (ans === 'done' ? '' : ' ghost') + (ans === 'skipped' ? ' sm' : ''), onclick: () => answer(a, due, ans) }, C[ans])));
+			row.append(btns); box.append(row);
+		});
+		return box;
+	}
+	function answer(a: any, due: string, ans: string) {
+		const next = addCheckin(checkins, a.id, due, ans); if (next === checkins) return; checkins = next; persist();
+		track('checkin_saved', { tpl: a.template, ans }); msg = C.checkinSaved; pendingWhy = ans === 'not_yet' ? checkins[checkins.length - 1].id : ''; pushCheckin(checkins[checkins.length - 1]); render();
+	}
+	function habitChart(a: any, T: any) {
+		const d = dom(T?.domain), bars = el('div', { className: 'fc-act-bars', role: 'img', 'aria-label': C.chartLbl }), v = votes(checkins.filter((c: any) => c.action === a.id));
+		weekBars(checkins, a.id, today(), 8).forEach((b: any) => bars.append(el('i', { className: b.kind, title: b.kind ? C[b.kind] || '' : '' })));
+		return el('div', { className: 'fc-act-chart ' + (d?.color || '') }, el('div', { className: 'fc-act-chead' }, ...(d ? [iconEl(d.id), el('small', {}, d.label)] : []), ...(T?.lesson ? [el('a', { href: T.lesson, className: 'fc-act-lesson' }, T.from || C.lessonLbl)] : [])), bars, el('small', { className: 'fc-act-muted' }, `${num(v, lang)} ${C.votesShort}`));
+	}
+	function domainChart() {
+		const rows = byDomain(actions, checkins, cfg.templates.reduce((m: any, t: any) => ((m[t.id] = t.domain), m), {}));
+		const box = el('div', { className: 'fc-act-dbars' }); const max = Math.max(1, ...rows.map((r: any) => r.votes));
+		rows.forEach((r: any) => { const d = dom(r.domain); if (!d) return; box.append(el('div', { className: 'row ' + d.color }, iconEl(d.id), el('span', {}, d.label), el('em', {}, el('b', { style: `inline-size:${Math.round((r.votes / max) * 100)}%` })), el('small', {}, num(r.votes, lang)))); });
+		return box;
+	}
+	function hero() {
+		const v = votes(checkins), first: any = actions.find((a: any) => a.status === 'active'), T = first && tpl(first.template), box = el('div', { className: 'fc-act-hero' });
+		const blob = el('div', { className: 'fc-act-blob' }, ...(T?.identity ? [el('small', {}, C.becoming), el('b', {}, cfg.identities[T.identity])] : []), el('span', { className: 'fc-act-votes' }, el('i', {}, num(v, lang)), C.votes));
+		const wk = el('div', { className: 'fc-act-week', role: 'img', 'aria-label': C.calendar });
+		week(actions, checkins, today()).forEach((d: any) => wk.append(el('span', {}, el('small', {}, wd(weekdayG(d.iso), 'narrow')), el('s', { className: d.kind }))));
+		const got = reached(v), bd = el('div', { className: 'fc-act-badges' });
+		MILESTONES.slice(0, 3).forEach((m: number) => bd.append(el('span', { className: 'hex' + (got.includes(m) ? ' on' : ''), title: num(m, lang) }, num(m, lang))));
+		box.append(blob, wk, bd);
+		if (report(actions, checkins, today(), cfg.tplIdentity).comeback) box.append(el('p', { className: 'fc-act-msg' }, C.r_comeback));
+		return box;
+	}
+	function whyBox() {
+		if (!pendingWhy) return el('div');
+		const box = el('div', { className: 'fc-act-why' }, el('small', {}, C.whyQ)), row = el('div', { className: 'fc-act-btns' });
+		WHYS.forEach((w: string) => row.append(el('button', { type: 'button', className: 'fc-btn ghost sm', onclick: () => { checkins = setWhy(checkins, pendingWhy, w); pendingWhy = ''; persist(); track('why_saved', { w }); render(); } }, C['why_' + w])));
+		row.append(el('button', { type: 'button', className: 'fc-btn ghost sm', 'aria-label': C.prev, onclick: () => { pendingWhy = ''; render(); } }, '×'));
+		box.append(row); return box;
+	}
+	function reportBox() {
+		const r = report(actions, checkins, today(), cfg.tplIdentity), box = el('div', { className: 'fc-act-report' }, el('h3', {}, C.reportTitle));
+		if (actions.length && r.stage === 'few') box.append(domainChart());
+		if (r.stage === 'few') { box.append(el('p', { className: 'fc-act-muted' }, C.reportFew.replace('{n}', num(Math.min(r.n, 3), lang)))); return box; }
+		const ul = el('ul'), li = (t: string) => ul.append(el('li', {}, t)), f = (k: string, x: string) => C[k].replace('{x}', x);
+		li(C['rb_' + r.band]); if (r.trend === 'up') li(C.rt_up); if (r.trend === 'dip') li(C.rt_dip);
+		if (r.bestDay !== null) li(f('r_day', wd(r.bestDay, 'long'))); if (r.bestCue) li(f('r_cue', cfg.cues[r.bestCue])); if (r.bestIdentity) li(f('r_id', cfg.identities[r.bestIdentity]));
+		if (r.obstacle) li(C['r_obs_' + r.obstacle]);
+		box.append(ul, domainChart()); return box;
+	}
+	function calendar() {
+		const g = monthGrid(view.y, view.m, lang), t = today();
+		const first = g.weeks[0][0].iso, last = g.weeks[g.weeks.length - 1][6].iso, mk = marks(actions, checkins, first, last, t);
+		const box = el('details', { className: 'fc-act-cal' }, el('summary', {}, C.calendar)) as HTMLDetailsElement; box.open = calOpen ?? lvl() >= 3; box.addEventListener('toggle', () => { calOpen = box.open; });
+		const nav = el('div', { className: 'fc-act-nav' },
+			el('button', { type: 'button', className: 'fc-btn ghost sm', 'aria-label': C.prev, onclick: () => { Object.assign(view, shiftMonth(view.y, view.m, -1, lang)); render(); } }, lang === 'fa' ? '›' : '‹'),
+			el('b', {}, g.title),
+			el('button', { type: 'button', className: 'fc-btn ghost sm', 'aria-label': C.next, onclick: () => { Object.assign(view, shiftMonth(view.y, view.m, 1, lang)); render(); } }, lang === 'fa' ? '‹' : '›'),
+			el('button', { type: 'button', className: 'fc-btn ghost sm', onclick: () => { const p = parts(t, lang); view.y = p.y; view.m = p.m; view.day = t; render(); } }, C.today));
+		const grid = el('div', { className: 'fc-act-grid', role: 'grid' });
+		g.weekdays.forEach((w: string) => grid.append(el('span', { className: 'wd', role: 'columnheader' }, w)));
+		g.weeks.flat().forEach((c: any) => {
+			const ms = mk.filter((m: any) => m.iso === c.iso);
+			const b = el('button', { type: 'button', className: 'day' + (c.in ? '' : ' out') + (c.iso === t ? ' today' : '') + (c.iso === view.day ? ' sel' : ''), onclick: () => { view.day = c.iso; render(); } }, el('span', {}, num(c.d, lang)));
+			if (ms.length) { const dots = el('i', { className: 'dots' }); ms.slice(0, 4).forEach((m: any) => dots.append(el('s', { className: m.kind, title: C[m.kind] || '' }))); b.append(dots); }
+			grid.append(b);
+		});
+		box.append(nav, grid);
+		const legend = el('p', { className: 'fc-act-legend' }); ['done', 'partial', 'not_yet', 'open', 'upcoming'].forEach((k) => legend.append(el('span', {}, el('s', { className: k }), C[k]))); box.append(legend);
+		if (view.day) {
+			const day = mk.filter((m: any) => m.iso === view.day), list = el('div', { className: 'fc-act-day' }, el('b', {}, formatDate(view.day, lang)));
+			if (!day.length) list.append(el('p', { className: 'fc-act-muted' }, C.dayEmpty));
+			day.forEach((m: any) => { const a: any = actions.find((x: any) => x.id === m.action); list.append(el('p', {}, el('s', { className: m.kind }), ' ', a?.label || tpl(a?.template)?.title || '', ' — ', C[m.kind] || '')); });
+			box.append(list);
+		}
+		return box;
+	}
+	function list() {
+		const box = el('div', { className: 'fc-act-list' }, el('h3', {}, C.title));
+		if (!actions.length) box.append(el('p', { className: 'fc-act-muted' }, C.empty));
+		actions.forEach((a: any) => {
+			const T = tpl(a.template), t = today(), tr = trend(checkins, t, 8, a.id), nd = nextDue(a, t);
+			const line = tr.total ? (['done', 'partial', 'not_yet', 'skipped'] as const).filter((k) => tr[k]).map((k) => `${num(tr[k], lang)} ${C[k]}`).join(' · ') : C.noTrend;
+			const card = el('div', { className: 'fc-act-card' + (a.status !== 'active' ? ' off' : '') }, el('b', {}, a.label || T?.title || a.template), el('small', {}, `${C[a.cadence]}${a.status !== 'active' ? ' · ' + C[a.status === 'paused' ? 'paused' : 'stopped'] : nd ? ` · ${C.nextDueLbl}: ${formatDate(nd, lang)}` : ''}`), el('p', { className: 'fc-act-muted' }, `${C.trend}: ${line}`));
+			card.prepend(habitChart(a, T));
+			const row = el('div', { className: 'fc-act-btns' });
+			const st = (s: string, label: string, cls = 'ghost sm') => row.append(el('button', { type: 'button', className: 'fc-btn ' + cls, onclick: () => { actions = setStatus(actions, a.id, s); persist(); if (getAuth() && API && synced.a.includes(a.id)) post(`/fc/action/${a.id}/status`, { status: s }); render(); } }, label));
+			if (a.status === 'active') st('paused', C.pause); else if (a.status === 'paused') st('active', C.resume);
+			if (a.status !== 'stopped') st('stopped', C.stop);
+			card.append(row); box.append(card);
+		});
+		return box;
+	}
+	function addForm(openTpl?: string) {
+		if (activeCount(actions) >= slots(lvl())) return el('p', { className: 'fc-act-muted' }, C.slotFull);
+		const d = el('details', { className: 'fc-act-add' }, el('summary', {}, C.add)) as HTMLDetailsElement; if (openTpl) d.open = true;
+		const f = el('form', { noValidate: true }) as HTMLFormElement; let sel = openTpl && tpl(openTpl) ? openTpl : '', cad = '', startOff = 0, cue = '';
+		const chips = (name: string, opts: { v: string; label: string }[], get: () => string, set: (v: string) => void) => { const w = el('div', { className: 'fc-pf-opts', role: 'radiogroup' });
+			opts.forEach((o) => { const i = el('input', { type: 'radio', name, value: o.v, checked: get() === o.v, onchange: () => { set(o.v); paint(); } }) as HTMLInputElement; w.append(el('label', { className: 'fc-pf-opt' }, i, el('span', {}, o.label))); }); return w; };
+		const holder = el('div'); const lab = el('input', { type: 'text', maxLength: 60, name: 'label', autocomplete: 'off' }) as HTMLInputElement;
+		const err = el('p', { className: 'fc-pf-msg', role: 'alert' });
+		function paint() {
+			const t = tpl(sel), eff = cad || t?.cadence || 'weekly', sd = addDays(today(), startOff);
+			holder.replaceChildren(
+				el('h4', {}, C.pickTpl), chips('tpl', cfg.templates.map((x: any) => ({ v: x.id, label: x.title })), () => sel, (v) => { sel = v; cad = ''; }),
+				...(t ? [el('p', { className: 'fc-act-muted' }, t.hint), el('h4', {}, C.cadence), chips('cad', ['weekly', 'biweekly', 'monthly'].map((v) => ({ v, label: C[v] })), () => eff, (v) => { cad = v; }),
+					el('h4', {}, C.startOn), chips('start', [{ v: '0', label: C.today }, { v: '1', label: C.tomorrow }, { v: '7', label: C.inAWeek }], () => String(startOff), (v) => { startOff = Number(v); }), el('p', { className: 'fc-act-muted' }, formatDate(sd, lang)),
+					...(lvl() >= 2 ? [el('h4', {}, C.cueLbl), chips('cue', [{ v: '', label: C.cueNone }, ...Object.keys(cfg.cues).map((k) => ({ v: k, label: cfg.cues[k] }))], () => cue, (v) => { cue = v; })] : []),
+					el('h4', {}, C.myLabel), lab] : []));
+		}
+		f.append(...(activeCount(actions) >= 3 ? [el('p', { className: 'fc-act-muted', role: 'note' }, C.softWarn)] : []), holder, err, el('button', { type: 'submit', className: 'fc-btn' }, C.create));
+		f.addEventListener('submit', (e) => { e.preventDefault(); const t = tpl(sel); if (!t) { err.textContent = C.pickTpl; return; }
+			const r = buildAction(t, { cadence: cad || t.cadence, start: addDays(today(), startOff), cal, label: lab.value, cue }); if (r.error) return;
+			actions = [...actions, r.action]; persist(); track('action_created', { tpl: t.id, cad: r.action.cadence }); msg = C.added; render(); });
+		paint(); d.append(f); return d;
+	}
+	function account() {
+		const box = el('div', { className: 'fc-act-acct' }); const unsynced = actions.some((a: any) => !synced.a.includes(a.id));
+		if (!API) { box.append(el('p', { className: 'fc-act-muted' }, C.local)); return box; }
+		if (!getAuth()) { box.append(el('p', { className: 'fc-act-muted' }, C.needAccount + ' '), el('a', { href: cfg.accountHref, className: 'fc-btn ghost sm' }, C.login)); return box; }
+		if (unsynced) box.append(el('button', { type: 'button', className: 'fc-btn ghost', onclick: saveAll }, C.saveAcct), el('small', { className: 'fc-act-muted' }, C.saveAcctNote));
+		return box;
+	}
+	function render() {
+		const q = new URLSearchParams(location.search).get('new') || '';
+		root.replaceChildren(el('h2', {}, C.title), el('p', {}, C.intro), ...(msg ? [el('p', { className: 'fc-act-msg', role: 'status' }, msg)] : []), hero(), dueCards(), whyBox(), calendar(), list(), reportBox(), addForm(q), account());
+		msg = '';
+	}
+	render(); track('actions_opened', { n: actions.length }); pull();
+</script>

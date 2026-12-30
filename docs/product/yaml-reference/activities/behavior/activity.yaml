@@ -1,0 +1,58 @@
+schema_version: 1
+id: resilience.behavior.review
+version: 1
+activity_schema_version: 1
+status: manifest_draft
+type: worksheet
+locale: fa
+locales:
+- fa
+- en
+title:
+  fa: مرور رفتار مالی من
+  en: My Financial Behaviour Review
+entry:
+  fa: /worksheets/resilience/behavior-fa.html
+  en: /worksheets/resilience/behavior-en.html
+standalone: true
+printable: true
+measures:
+- financial_behavior_awareness
+- reflection_quality
+inputs:
+- id: answers
+  kind: structured_answers
+  sensitivity: personal
+  storage: local_only
+- id: reflection
+  kind: free_text
+  sensitivity: sensitive
+  storage: local_only
+outputs:
+- id: selected_patterns
+  kind: enum_list
+  sensitivity: personal
+  storage: local_only
+- id: reflection_summary
+  kind: text
+  sensitivity: sensitive
+  storage: local_only
+- id: action_draft
+  kind: action_draft
+  sensitivity: personal
+  storage: local_only
+completion:
+  rule: user_submitted
+  required: true
+creates_actions: true
+privacy:
+  default_storage: local_first
+  server_sync: allowlisted_fields_only
+  free_text: local_only
+  exact_financial_values: local_only
+integration:
+  legacy_asset_exists: true
+  manifest_verified_against_html: false
+  requires_adapter_migration: true
+  note: Asset path was found in the uploaded ZIP. Inspect actual HTML fields and existing SDK behaviour before implementing
+    this manifest.

@@ -1,0 +1,702 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/economics-personal-finance-va/x3ed8f3aede624754:producers-and-consumers-in-markets/x3ed8f3aede624754:cost-revenue-and-profit/v/cost-revenue-and-profit",
+  "slug": "cost-revenue-and-profit",
+  "title": "Cost, revenue, and profit",
+  "description": "Cost refers to the total expenses a business incurs in producing goods or services, while revenue is the income generated from selling those goods or services. Profit is the difference between revenue and cost, representing the financial gain a company makes when revenue exceeds total expenses.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Instructor] What we're\ngonna do in this video"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "is familiarize ourselves"
+    },
+    {
+      "timestamp": "0:02",
+      "text": "with ideas of cost, revenue, and profit."
+    },
+    {
+      "timestamp": "0:06",
+      "text": "So let's start with cost,"
+    },
+    {
+      "timestamp": "0:08",
+      "text": "and we're primarily going to\nfocus on the point of view"
+    },
+    {
+      "timestamp": "0:11",
+      "text": "of the supplier."
+    },
+    {
+      "timestamp": "0:12",
+      "text": "You could think of someone\nwho owns a business,"
+    },
+    {
+      "timestamp": "0:14",
+      "text": "and we're gonna think less\nfrom a consumer point of view"
+    },
+    {
+      "timestamp": "0:17",
+      "text": "because one person's cost could\nbe another person's revenue,"
+    },
+    {
+      "timestamp": "0:22",
+      "text": "and I'll talk about that in a second."
+    },
+    {
+      "timestamp": "0:24",
+      "text": "But generally, when you\ntalk as a consumer of paying"
+    },
+    {
+      "timestamp": "0:28",
+      "text": "for something, you might say,\noh, that cupcake cost me $4."
+    },
+    {
+      "timestamp": "0:32",
+      "text": "You might also say the\nprice of that cupcake is $4,"
+    },
+    {
+      "timestamp": "0:36",
+      "text": "and those are used interchangeably\nin everyday language."
+    },
+    {
+      "timestamp": "0:39",
+      "text": "But in economics terms,\nwhen you talk about cost,"
+    },
+    {
+      "timestamp": "0:42",
+      "text": "it's usually what is the opportunity cost?"
+    },
+    {
+      "timestamp": "0:45",
+      "text": "What could you have done?"
+    },
+    {
+      "timestamp": "0:47",
+      "text": "What was your best option\nto do instead of that?"
+    },
+    {
+      "timestamp": "0:49",
+      "text": "But what we're gonna focus\non in this video is primarily"
+    },
+    {
+      "timestamp": "0:52",
+      "text": "what's happening from the\nproducer's point of view,"
+    },
+    {
+      "timestamp": "0:54",
+      "text": "from the supplier's point of view."
+    },
+    {
+      "timestamp": "0:56",
+      "text": "And there the cost is\nwhat they need to pay"
+    },
+    {
+      "timestamp": "1:01",
+      "text": "in order to have the inputs to production,"
+    },
+    {
+      "timestamp": "1:05",
+      "text": "the land, labor, capital, et cetera,"
+    },
+    {
+      "timestamp": "1:08",
+      "text": "energy that they need to produce things."
+    },
+    {
+      "timestamp": "1:11",
+      "text": "You could also think about that in terms"
+    },
+    {
+      "timestamp": "1:12",
+      "text": "of opportunity costs."
+    },
+    {
+      "timestamp": "1:13",
+      "text": "They could have tried to\nuse other resources instead."
+    },
+    {
+      "timestamp": "1:16",
+      "text": "And so that could be another\nway of perceiving it."
+    },
+    {
+      "timestamp": "1:19",
+      "text": "And then we're gonna think about revenue."
+    },
+    {
+      "timestamp": "1:21",
+      "text": "Revenue is what a business brings in,"
+    },
+    {
+      "timestamp": "1:24",
+      "text": "so what people are paying it."
+    },
+    {
+      "timestamp": "1:26",
+      "text": "But sometimes people get confused"
+    },
+    {
+      "timestamp": "1:27",
+      "text": "between revenue and profit."
+    },
+    {
+      "timestamp": "1:29",
+      "text": "Revenue is just what\ncomes into the business."
+    },
+    {
+      "timestamp": "1:31",
+      "text": "Profit is what is left from revenue"
+    },
+    {
+      "timestamp": "1:35",
+      "text": "after paying for costs."
+    },
+    {
+      "timestamp": "1:37",
+      "text": "So let's dig a little bit\ndeeper with this example."
+    },
+    {
+      "timestamp": "1:39",
+      "text": "Kataleya's Delightful Cupcake Shop used AI"
+    },
+    {
+      "timestamp": "1:42",
+      "text": "to create an image of\na fancy cupcake shop."
+    },
+    {
+      "timestamp": "1:45",
+      "text": "And I made it fancy"
+    },
+    {
+      "timestamp": "1:46",
+      "text": "because it looks like Kataleya\nis charging $4 per cupcake,"
+    },
+    {
+      "timestamp": "1:51",
+      "text": "so it better be fancy."
+    },
+    {
+      "timestamp": "1:53",
+      "text": "But let's break down first\nthe cost side of things."
+    },
+    {
+      "timestamp": "1:57",
+      "text": "So first up, we have the fixed costs."
+    },
+    {
+      "timestamp": "2:00",
+      "text": "These are costs that\nKataleya's going to pay,"
+    },
+    {
+      "timestamp": "2:03",
+      "text": "regardless of how many\ndozen cupcakes her store"
+    },
+    {
+      "timestamp": "2:07",
+      "text": "is actually producing."
+    },
+    {
+      "timestamp": "2:09",
+      "text": "And you can see whether it's\nzero dozen, 10 dozen, 11 dozen,"
+    },
+    {
+      "timestamp": "2:11",
+      "text": "12, 13, 14, 15, always paying $400,"
+    },
+    {
+      "timestamp": "2:17",
+      "text": "and they're not giving us the time period"
+    },
+    {
+      "timestamp": "2:19",
+      "text": "that these fixed costs are,"
+    },
+    {
+      "timestamp": "2:20",
+      "text": "but let's say this is\nmaybe per week for her rent"
+    },
+    {
+      "timestamp": "2:25",
+      "text": "and supplies and things like that."
+    },
+    {
+      "timestamp": "2:27",
+      "text": "Or maybe this is just the\namount that she has spent on all"
+    },
+    {
+      "timestamp": "2:30",
+      "text": "of this fancy equipment and\nthe building, et cetera,"
+    },
+    {
+      "timestamp": "2:33",
+      "text": "divided by whatever period this is."
+    },
+    {
+      "timestamp": "2:34",
+      "text": "But regardless however\nmany cupcakes she produces"
+    },
+    {
+      "timestamp": "2:37",
+      "text": "in that period, you're going\nto have the same fixed costs."
+    },
+    {
+      "timestamp": "2:41",
+      "text": "Next, we move on to variable costs."
+    },
+    {
+      "timestamp": "2:43",
+      "text": "Now, these are costs that\nare driven by the number"
+    },
+    {
+      "timestamp": "2:46",
+      "text": "of cupcakes that she actually produces."
+    },
+    {
+      "timestamp": "2:49",
+      "text": "And these are going to be costs like,"
+    },
+    {
+      "timestamp": "2:52",
+      "text": "these are like flour and sugar and icing."
+    },
+    {
+      "timestamp": "3:00",
+      "text": "I guess that might be the sugar."
+    },
+    {
+      "timestamp": "3:01",
+      "text": "But the things that every\ntime you produce a cupcake,"
+    },
+    {
+      "timestamp": "3:04",
+      "text": "it incurs more cost."
+    },
+    {
+      "timestamp": "3:06",
+      "text": "And you can see that the\nmore cupcakes produced,"
+    },
+    {
+      "timestamp": "3:09",
+      "text": "the more variable cost."
+    },
+    {
+      "timestamp": "3:11",
+      "text": "Now you have total cost."
+    },
+    {
+      "timestamp": "3:12",
+      "text": "And total cost is just fixed\ncost plus variable cost"
+    },
+    {
+      "timestamp": "3:17",
+      "text": "is equal to total cost."
+    },
+    {
+      "timestamp": "3:18",
+      "text": "And you can verify that,"
+    },
+    {
+      "timestamp": "3:20",
+      "text": "that 400 plus zero is 400,"
+    },
+    {
+      "timestamp": "3:22",
+      "text": "400 plus 20 is 420, 400 plus 25 is 425,"
+    },
+    {
+      "timestamp": "3:27",
+      "text": "and so on and so forth."
+    },
+    {
+      "timestamp": "3:29",
+      "text": "Now, what are we talking about\nwhen we say marginal cost?"
+    },
+    {
+      "timestamp": "3:32",
+      "text": "Well, that's the cost of producing"
+    },
+    {
+      "timestamp": "3:34",
+      "text": "that incremental next dozen."
+    },
+    {
+      "timestamp": "3:38",
+      "text": "And so how do we calculate that?"
+    },
+    {
+      "timestamp": "3:40",
+      "text": "Well, look, when you go\nfrom 10 dozen to 11 dozen,"
+    },
+    {
+      "timestamp": "3:44",
+      "text": "now your total cost has increased by $5."
+    },
+    {
+      "timestamp": "3:50",
+      "text": "So we can see our marginal cost is $5."
+    },
+    {
+      "timestamp": "3:53",
+      "text": "When we increment by one more dozen,"
+    },
+    {
+      "timestamp": "3:55",
+      "text": "then our total cost has\nbeen incremented by $15."
+    },
+    {
+      "timestamp": "4:02",
+      "text": "And we see that right over there."
+    },
+    {
+      "timestamp": "4:05",
+      "text": "So this helps someone running\nthe business say, \"All right,"
+    },
+    {
+      "timestamp": "4:07",
+      "text": "every time I produce another dozen,\""
+    },
+    {
+      "timestamp": "4:08",
+      "text": "and this is marginal cost\nper dozen, not per cupcake,"
+    },
+    {
+      "timestamp": "4:12",
+      "text": "\"how much more is that going to cost me?\""
+    },
+    {
+      "timestamp": "4:14",
+      "text": "Well, now let's think about the money"
+    },
+    {
+      "timestamp": "4:17",
+      "text": "that's actually coming in,\nnot the money that's going out"
+    },
+    {
+      "timestamp": "4:19",
+      "text": "of the business, because the whole point"
+    },
+    {
+      "timestamp": "4:21",
+      "text": "of producing these\ncupcakes is to sell them."
+    },
+    {
+      "timestamp": "4:24",
+      "text": "And so here, actually,\nlet's just go to revenue."
+    },
+    {
+      "timestamp": "4:27",
+      "text": "I probably would've\nswapped these two if I had"
+    },
+    {
+      "timestamp": "4:30",
+      "text": "to do it over again, but this is fine."
+    },
+    {
+      "timestamp": "4:31",
+      "text": "Let's go straight to revenue."
+    },
+    {
+      "timestamp": "4:32",
+      "text": "So the revenue is the\nmoney coming in the door"
+    },
+    {
+      "timestamp": "4:37",
+      "text": "that customers are paying\nto buy these cupcakes."
+    },
+    {
+      "timestamp": "4:40",
+      "text": "So you sell no cupcakes, you're going"
+    },
+    {
+      "timestamp": "4:43",
+      "text": "to get no revenue, no cupcakes to buy."
+    },
+    {
+      "timestamp": "4:45",
+      "text": "But we can see here"
+    },
+    {
+      "timestamp": "4:47",
+      "text": "that if Kataleya is producing 10 dozen"
+    },
+    {
+      "timestamp": "4:51",
+      "text": "and sells those 10 dozen for $400"
+    },
+    {
+      "timestamp": "4:55",
+      "text": "and you can see that's $40 per dozen,"
+    },
+    {
+      "timestamp": "4:58",
+      "text": "then she is bringing in $400 of revenue."
+    },
+    {
+      "timestamp": "5:02",
+      "text": "But it's still not a great\nbusiness at that level"
+    },
+    {
+      "timestamp": "5:04",
+      "text": "'cause if you're bringing\nin $400 of revenue"
+    },
+    {
+      "timestamp": "5:07",
+      "text": "and you subtract out\nyour total cost of 420,"
+    },
+    {
+      "timestamp": "5:11",
+      "text": "you're actually losing $20 at that point."
+    },
+    {
+      "timestamp": "5:14",
+      "text": "So let's see what happens\nwhen we produce more."
+    },
+    {
+      "timestamp": "5:16",
+      "text": "So if we produce 11\ndozen, well, if we sell"
+    },
+    {
+      "timestamp": "5:20",
+      "text": "that 11th dozen, well, now\nwe're bringing $440 in revenue,"
+    },
+    {
+      "timestamp": "5:24",
+      "text": "and our total cost is 425."
+    },
+    {
+      "timestamp": "5:26",
+      "text": "We are finally making a profit."
+    },
+    {
+      "timestamp": "5:29",
+      "text": "What is this marginal revenue telling us?"
+    },
+    {
+      "timestamp": "5:31",
+      "text": "It's how much are we\nmaking per extra dozen?"
+    },
+    {
+      "timestamp": "5:34",
+      "text": "And this to some degree is\ndictated by the business owner"
+    },
+    {
+      "timestamp": "5:37",
+      "text": "where they could say,"
+    },
+    {
+      "timestamp": "5:38",
+      "text": "\"All right, I wanna charge $40 a dozen,"
+    },
+    {
+      "timestamp": "5:41",
+      "text": "so every time I sell a dozen,"
+    },
+    {
+      "timestamp": "5:42",
+      "text": "I'm gonna make 40 extra dollars.\""
+    },
+    {
+      "timestamp": "5:44",
+      "text": "And if you think about it,"
+    },
+    {
+      "timestamp": "5:45",
+      "text": "and that's not always\ngoing to be the case,"
+    },
+    {
+      "timestamp": "5:47",
+      "text": "sometimes they might make a special deal"
+    },
+    {
+      "timestamp": "5:49",
+      "text": "where your second dozen\nis going to cost more"
+    },
+    {
+      "timestamp": "5:52",
+      "text": "or sorry, cost less to incent\npeople to buy more, et cetera."
+    },
+    {
+      "timestamp": "5:56",
+      "text": "So it's not always a fixed\nmarginal revenue like this."
+    },
+    {
+      "timestamp": "5:59",
+      "text": "But if you think about\nit, it's very rational:"
+    },
+    {
+      "timestamp": "6:02",
+      "text": "for someone to keep producing,"
+    },
+    {
+      "timestamp": "6:04",
+      "text": "as long as their marginal\nrevenue is higher"
+    },
+    {
+      "timestamp": "6:06",
+      "text": "than their marginal cost, as\nlong as that incremental dozen,"
+    },
+    {
+      "timestamp": "6:09",
+      "text": "they're going to be\nable to get more for it"
+    },
+    {
+      "timestamp": "6:11",
+      "text": "than what it costs them to\nmake that incremental dozen,"
+    },
+    {
+      "timestamp": "6:14",
+      "text": "they should keep on doing that."
+    },
+    {
+      "timestamp": "6:16",
+      "text": "Now, business is never that simple."
+    },
+    {
+      "timestamp": "6:18",
+      "text": "Oftentimes you can produce a lot,"
+    },
+    {
+      "timestamp": "6:20",
+      "text": "but you might not be able to sell it all."
+    },
+    {
+      "timestamp": "6:22",
+      "text": "And then maybe some of that\nvariable cost went to waste"
+    },
+    {
+      "timestamp": "6:24",
+      "text": "and you're gonna have\nspoilage, et cetera, et cetera."
+    },
+    {
+      "timestamp": "6:26",
+      "text": "So these are all things\nthat you have to think about"
+    },
+    {
+      "timestamp": "6:28",
+      "text": "as a business owner."
+    },
+    {
+      "timestamp": "6:30",
+      "text": "So when you think about profit,"
+    },
+    {
+      "timestamp": "6:33",
+      "text": "you're thinking about total\nrevenue minus total cost."
+    },
+    {
+      "timestamp": "6:37",
+      "text": "Let me write that down just\nbecause it's important."
+    },
+    {
+      "timestamp": "6:39",
+      "text": "Profit equals total revenue,"
+    },
+    {
+      "timestamp": "6:44",
+      "text": "total revenue minus total cost,"
+    },
+    {
+      "timestamp": "6:48",
+      "text": "total cost, and then total cost"
+    },
+    {
+      "timestamp": "6:51",
+      "text": "can be broken down into fixed cost"
+    },
+    {
+      "timestamp": "6:56",
+      "text": "plus the variable cost, which\nis what we saw over here."
+    },
+    {
+      "timestamp": "7:02",
+      "text": "Now, what would happen if the input costs"
+    },
+    {
+      "timestamp": "7:06",
+      "text": "of Kataleya's cupcakes increase?"
+    },
+    {
+      "timestamp": "7:08",
+      "text": "So that's probably going"
+    },
+    {
+      "timestamp": "7:09",
+      "text": "to be the variable cost right over here."
+    },
+    {
+      "timestamp": "7:11",
+      "text": "Well, if these variable costs go up"
+    },
+    {
+      "timestamp": "7:13",
+      "text": "and Kataleya isn't able to\nget more revenue per cupcake,"
+    },
+    {
+      "timestamp": "7:17",
+      "text": "well, then her profit's going to go down."
+    },
+    {
+      "timestamp": "7:20",
+      "text": "Likewise, if the costs\ndecrease, either the fixed"
+    },
+    {
+      "timestamp": "7:24",
+      "text": "or the variable costs, well,\nthen her profits will go up."
+    },
+    {
+      "timestamp": "7:28",
+      "text": "If she raises prices"
+    },
+    {
+      "timestamp": "7:29",
+      "text": "and still is able to sell the same volume,"
+    },
+    {
+      "timestamp": "7:32",
+      "text": "her profits will go up if her\ncosts stay roughly the same."
+    },
+    {
+      "timestamp": "7:36",
+      "text": "So in a business like this,\nthe motivation is for Kataleya"
+    },
+    {
+      "timestamp": "7:40",
+      "text": "to have the maximum profit over time"
+    },
+    {
+      "timestamp": "7:43",
+      "text": "without doing anything unethical,"
+    },
+    {
+      "timestamp": "7:44",
+      "text": "anything shady, anything unlawful."
+    },
+    {
+      "timestamp": "7:47",
+      "text": "And over time, sometimes\nyou might maximize profit"
+    },
+    {
+      "timestamp": "7:50",
+      "text": "in the short run,"
+    },
+    {
+      "timestamp": "7:51",
+      "text": "but it might hurt your\nprofit in the long run."
+    },
+    {
+      "timestamp": "7:52",
+      "text": "A good business owner's thinking\nabout it over a long period"
+    },
+    {
+      "timestamp": "7:54",
+      "text": "of time, how do they maximize profit?"
+    },
+    {
+      "timestamp": "7:57",
+      "text": "And now you know the basic levers."
+    }
+  ],
+  "full_text": "- [Instructor] What we're\ngonna do in this video is familiarize ourselves with ideas of cost, revenue, and profit. So let's start with cost, and we're primarily going to\nfocus on the point of view of the supplier. You could think of someone\nwho owns a business, and we're gonna think less\nfrom a consumer point of view because one person's cost could\nbe another person's revenue, and I'll talk about that in a second. But generally, when you\ntalk as a consumer of paying for something, you might say,\noh, that cupcake cost me $4. You might also say the\nprice of that cupcake is $4, and those are used interchangeably\nin everyday language. But in economics terms,\nwhen you talk about cost, it's usually what is the opportunity cost? What could you have done? What was your best option\nto do instead of that? But what we're gonna focus\non in this video is primarily what's happening from the\nproducer's point of view, from the supplier's point of view. And there the cost is\nwhat they need to pay in order to have the inputs to production, the land, labor, capital, et cetera, energy that they need to produce things. You could also think about that in terms of opportunity costs. They could have tried to\nuse other resources instead. And so that could be another\nway of perceiving it. And then we're gonna think about revenue. Revenue is what a business brings in, so what people are paying it. But sometimes people get confused between revenue and profit. Revenue is just what\ncomes into the business. Profit is what is left from revenue after paying for costs. So let's dig a little bit\ndeeper with this example. Kataleya's Delightful Cupcake Shop used AI to create an image of\na fancy cupcake shop. And I made it fancy because it looks like Kataleya\nis charging $4 per cupcake, so it better be fancy. But let's break down first\nthe cost side of things. So first up, we have the fixed costs. These are costs that\nKataleya's going to pay, regardless of how many\ndozen cupcakes her store is actually producing. And you can see whether it's\nzero dozen, 10 dozen, 11 dozen, 12, 13, 14, 15, always paying $400, and they're not giving us the time period that these fixed costs are, but let's say this is\nmaybe per week for her rent and supplies and things like that. Or maybe this is just the\namount that she has spent on all of this fancy equipment and\nthe building, et cetera, divided by whatever period this is. But regardless however\nmany cupcakes she produces in that period, you're going\nto have the same fixed costs. Next, we move on to variable costs. Now, these are costs that\nare driven by the number of cupcakes that she actually produces. And these are going to be costs like, these are like flour and sugar and icing. I guess that might be the sugar. But the things that every\ntime you produce a cupcake, it incurs more cost. And you can see that the\nmore cupcakes produced, the more variable cost. Now you have total cost. And total cost is just fixed\ncost plus variable cost is equal to total cost. And you can verify that, that 400 plus zero is 400, 400 plus 20 is 420, 400 plus 25 is 425, and so on and so forth. Now, what are we talking about\nwhen we say marginal cost? Well, that's the cost of producing that incremental next dozen. And so how do we calculate that? Well, look, when you go\nfrom 10 dozen to 11 dozen, now your total cost has increased by $5. So we can see our marginal cost is $5. When we increment by one more dozen, then our total cost has\nbeen incremented by $15. And we see that right over there. So this helps someone running\nthe business say, \"All right, every time I produce another dozen,\" and this is marginal cost\nper dozen, not per cupcake, \"how much more is that going to cost me?\" Well, now let's think about the money that's actually coming in,\nnot the money that's going out of the business, because the whole point of producing these\ncupcakes is to sell them. And so here, actually,\nlet's just go to revenue. I probably would've\nswapped these two if I had to do it over again, but this is fine. Let's go straight to revenue. So the revenue is the\nmoney coming in the door that customers are paying\nto buy these cupcakes. So you sell no cupcakes, you're going to get no revenue, no cupcakes to buy. But we can see here that if Kataleya is producing 10 dozen and sells those 10 dozen for $400 and you can see that's $40 per dozen, then she is bringing in $400 of revenue. But it's still not a great\nbusiness at that level 'cause if you're bringing\nin $400 of revenue and you subtract out\nyour total cost of 420, you're actually losing $20 at that point. So let's see what happens\nwhen we produce more. So if we produce 11\ndozen, well, if we sell that 11th dozen, well, now\nwe're bringing $440 in revenue, and our total cost is 425. We are finally making a profit. What is this marginal revenue telling us? It's how much are we\nmaking per extra dozen? And this to some degree is\ndictated by the business owner where they could say, \"All right, I wanna charge $40 a dozen, so every time I sell a dozen, I'm gonna make 40 extra dollars.\" And if you think about it, and that's not always\ngoing to be the case, sometimes they might make a special deal where your second dozen\nis going to cost more or sorry, cost less to incent\npeople to buy more, et cetera. So it's not always a fixed\nmarginal revenue like this. But if you think about\nit, it's very rational: for someone to keep producing, as long as their marginal\nrevenue is higher than their marginal cost, as\nlong as that incremental dozen, they're going to be\nable to get more for it than what it costs them to\nmake that incremental dozen, they should keep on doing that. Now, business is never that simple. Oftentimes you can produce a lot, but you might not be able to sell it all. And then maybe some of that\nvariable cost went to waste and you're gonna have\nspoilage, et cetera, et cetera. So these are all things\nthat you have to think about as a business owner. So when you think about profit, you're thinking about total\nrevenue minus total cost. Let me write that down just\nbecause it's important. Profit equals total revenue, total revenue minus total cost, total cost, and then total cost can be broken down into fixed cost plus the variable cost, which\nis what we saw over here. Now, what would happen if the input costs of Kataleya's cupcakes increase? So that's probably going to be the variable cost right over here. Well, if these variable costs go up and Kataleya isn't able to\nget more revenue per cupcake, well, then her profit's going to go down. Likewise, if the costs\ndecrease, either the fixed or the variable costs, well,\nthen her profits will go up. If she raises prices and still is able to sell the same volume, her profits will go up if her\ncosts stay roughly the same. So in a business like this,\nthe motivation is for Kataleya to have the maximum profit over time without doing anything unethical, anything shady, anything unlawful. And over time, sometimes\nyou might maximize profit in the short run, but it might hurt your\nprofit in the long run. A good business owner's thinking\nabout it over a long period of time, how do they maximize profit? And now you know the basic levers.",
+  "segment_count": 173
+}

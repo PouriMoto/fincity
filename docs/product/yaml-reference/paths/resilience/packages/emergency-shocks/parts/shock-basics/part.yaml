@@ -1,0 +1,24 @@
+schema_version: 1
+id: resilience.emergency-shocks.shock-basics
+version: 1
+order: 10
+status: active
+title:
+  fa: شوک مالی چیست؟
+  en: What is a financial shock?
+description:
+  fa: شناخت شوک‌های مالی و تفاوت شدت و احتمال آن‌ها.
+  en: Understand financial shocks and their likelihood and impact.
+learning_objectives:
+- id: resilience.emergency-shocks.shock-basics.objective.1
+  text:
+    fa: فرد بتواند شناخت شوک‌های مالی و تفاوت شدت و احتمال آن‌ها.
+    en: Learners can Understand financial shocks and their likelihood and impact.
+  status: draft_for_review
+lesson_ids:
+- income-shock
+activity_ids:
+- resilience.income-shock.worksheet
+- resilience.emergency-fund.simulation
+indicator_ids:
+- shock_scenario_decision

@@ -1,0 +1,16 @@
+{
+ "order": 80,
+ "title": {
+  "fa": "درآمد و توان درآمدزایی",
+  "en": "Income and earning power"
+ },
+ "status": "coming-soon",
+ "lessons": [
+  "job-income",
+  "side-income",
+  "job-return"
+ ],
+ "parts": [],
+ "activities": [],
+ "indicators": []
+}

@@ -1,0 +1,370 @@
+{
+  "url": "https://www.khanacademy.org/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:employment/xa6995ea67a8e9fdd:understanding-your-pay/v/understanding-hourly-vs-salary-pay-conversion",
+  "slug": "understanding-hourly-vs-salary-pay-conversion",
+  "title": "Understanding hourly vs salary pay conversion",
+  "description": "When comparing two jobs, one paid hourly and the other paid salary, how can you tell which one pays more?",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Instructor] Let's say that\nyou just got two job offers,"
+    },
+    {
+      "timestamp": "0:03",
+      "text": "and these jobs are pretty\nidentical to each other,"
+    },
+    {
+      "timestamp": "0:05",
+      "text": "except for how they gave you the offer."
+    },
+    {
+      "timestamp": "0:07",
+      "text": "So the first job, they tell\nyou that it is $30 an hour,"
+    },
+    {
+      "timestamp": "0:12",
+      "text": "and they're going to\nexpect you to be there"
+    },
+    {
+      "timestamp": "0:14",
+      "text": "40 hours per week."
+    },
+    {
+      "timestamp": "0:19",
+      "text": "Then the second job, they're\noffering you $60,000,"
+    },
+    {
+      "timestamp": "0:24",
+      "text": "$60,000 per year,"
+    },
+    {
+      "timestamp": "0:27",
+      "text": "and they're also assuming"
+    },
+    {
+      "timestamp": "0:28",
+      "text": "that you're going to be\nthere 40 hours a week."
+    },
+    {
+      "timestamp": "0:32",
+      "text": "Which one is giving you better pay?"
+    },
+    {
+      "timestamp": "0:35",
+      "text": "Pause this video and see\nif you can figure this out."
+    },
+    {
+      "timestamp": "0:37",
+      "text": "What's better?"
+    },
+    {
+      "timestamp": "0:38",
+      "text": "$30 an hour or $60,000 a year?"
+    },
+    {
+      "timestamp": "0:41",
+      "text": "Alright, now let's work\nthrough this together."
+    },
+    {
+      "timestamp": "0:44",
+      "text": "Now, one way that many\npeople will often do this,"
+    },
+    {
+      "timestamp": "0:48",
+      "text": "and you might have just\ntried to do it this way,"
+    },
+    {
+      "timestamp": "0:50",
+      "text": "but I'll tell you in a\nsecond, is a mistake,"
+    },
+    {
+      "timestamp": "0:52",
+      "text": "is to say, okay, I'm going\nto take my $30 per hour,"
+    },
+    {
+      "timestamp": "1:00",
+      "text": "multiply that times 40 hours per week,"
+    },
+    {
+      "timestamp": "1:06",
+      "text": "multiply that times four weeks in a month,"
+    },
+    {
+      "timestamp": "1:14",
+      "text": "and then multiply that\ntimes 12 months in a year."
+    },
+    {
+      "timestamp": "1:20",
+      "text": "Before I tell you why this is incorrect,"
+    },
+    {
+      "timestamp": "1:22",
+      "text": "let's actually calculate\nwhat we get by doing that."
+    },
+    {
+      "timestamp": "1:26",
+      "text": "If we take 30 times 40,\nthat's going to be 1200,"
+    },
+    {
+      "timestamp": "1:31",
+      "text": "times four weeks is going to be 4,800."
+    },
+    {
+      "timestamp": "1:36",
+      "text": "And then if we want to\nmultiply 4,800 times 12,"
+    },
+    {
+      "timestamp": "1:40",
+      "text": "at the risk of me making\na simple math error"
+    },
+    {
+      "timestamp": "1:42",
+      "text": "while y'all are watching,\nI will just do that here."
+    },
+    {
+      "timestamp": "1:45",
+      "text": "4,800 times 12"
+    },
+    {
+      "timestamp": "1:50",
+      "text": "is equal to 57,600."
+    },
+    {
+      "timestamp": "1:51",
+      "text": "Let me just confirm my math."
+    },
+    {
+      "timestamp": "1:53",
+      "text": "So I took 30 times, lemme do it down here"
+    },
+    {
+      "timestamp": "1:57",
+      "text": "so you can see what I'm,\ntimes 40 hours in a week,"
+    },
+    {
+      "timestamp": "2:01",
+      "text": "times four weeks, times\n12 months in a year."
+    },
+    {
+      "timestamp": "2:06",
+      "text": "I got $57,600."
+    },
+    {
+      "timestamp": "2:09",
+      "text": "$57,600."
+    },
+    {
+      "timestamp": "2:12",
+      "text": "So if you just did that\ncalculation, you might just say,"
+    },
+    {
+      "timestamp": "2:15",
+      "text": "oh wow, this job right\nover here is better."
+    },
+    {
+      "timestamp": "2:16",
+      "text": "$60,000 a year versus 57,600."
+    },
+    {
+      "timestamp": "2:20",
+      "text": "But I just told you there is a mistake."
+    },
+    {
+      "timestamp": "2:22",
+      "text": "Can you spot the mistake?"
+    },
+    {
+      "timestamp": "2:25",
+      "text": "Well, if you think about\nwhat just happened,"
+    },
+    {
+      "timestamp": "2:28",
+      "text": "you didn't realize that most months"
+    },
+    {
+      "timestamp": "2:29",
+      "text": "actually have more than\nfour weeks in them."
+    },
+    {
+      "timestamp": "2:33",
+      "text": "There's actually 52 weeks in a year,"
+    },
+    {
+      "timestamp": "2:35",
+      "text": "and the way we just calculated,"
+    },
+    {
+      "timestamp": "2:36",
+      "text": "we assumed there's 48 weeks in a year."
+    },
+    {
+      "timestamp": "2:39",
+      "text": "So the correct way to do this"
+    },
+    {
+      "timestamp": "2:40",
+      "text": "would actually be to\ntake your $30 an hour,"
+    },
+    {
+      "timestamp": "2:45",
+      "text": "multiply it times 40 hours in a week,"
+    },
+    {
+      "timestamp": "2:50",
+      "text": "and then to get to the year,"
+    },
+    {
+      "timestamp": "2:51",
+      "text": "multiply that times 52 weeks in a year."
+    },
+    {
+      "timestamp": "2:59",
+      "text": "And if we do that, we're going\nto get a different number."
+    },
+    {
+      "timestamp": "3:03",
+      "text": "So now, lemme do it up here."
+    },
+    {
+      "timestamp": "3:05",
+      "text": "$30 an hour times 40 hours in a week"
+    },
+    {
+      "timestamp": "3:11",
+      "text": "times 52 weeks in a year"
+    },
+    {
+      "timestamp": "3:14",
+      "text": "gets us to $62,400."
+    },
+    {
+      "timestamp": "3:19",
+      "text": "$62,400, which gives us\na very different number."
+    },
+    {
+      "timestamp": "3:24",
+      "text": "This is almost $5,000 higher\nthan our previous number."
+    },
+    {
+      "timestamp": "3:27",
+      "text": "And now all of a sudden it looks"
+    },
+    {
+      "timestamp": "3:29",
+      "text": "like the $30 an hour job is better."
+    },
+    {
+      "timestamp": "3:32",
+      "text": "So the big takeaway from this video"
+    },
+    {
+      "timestamp": "3:34",
+      "text": "is if you're trying to convert\nbetween hourly and annual,"
+    },
+    {
+      "timestamp": "3:38",
+      "text": "remember, don't just go for estimate"
+    },
+    {
+      "timestamp": "3:40",
+      "text": "how many weeks are in a month"
+    },
+    {
+      "timestamp": "3:41",
+      "text": "and then multiply you\nby 12 months in a year."
+    },
+    {
+      "timestamp": "3:43",
+      "text": "Or if you're going the other\nway, divide by 12 months"
+    },
+    {
+      "timestamp": "3:45",
+      "text": "and then divide by four weeks."
+    },
+    {
+      "timestamp": "3:47",
+      "text": "Think about multiplying\nby 52 weeks in a year."
+    },
+    {
+      "timestamp": "3:50",
+      "text": "Or if you're going from annual to hourly,"
+    },
+    {
+      "timestamp": "3:52",
+      "text": "think about dividing\nby 52 weeks in a year."
+    },
+    {
+      "timestamp": "3:56",
+      "text": "Now I know what some of y'all are saying."
+    },
+    {
+      "timestamp": "3:58",
+      "text": "Well this might be roughly right."
+    },
+    {
+      "timestamp": "4:00",
+      "text": "This $30 an hour looks better"
+    },
+    {
+      "timestamp": "4:01",
+      "text": "if I just take it all together like that."
+    },
+    {
+      "timestamp": "4:05",
+      "text": "But maybe this job right\nover here that isn't hourly"
+    },
+    {
+      "timestamp": "4:08",
+      "text": "is more salaried,"
+    },
+    {
+      "timestamp": "4:10",
+      "text": "and maybe they're going to\ngive me other vacations."
+    },
+    {
+      "timestamp": "4:12",
+      "text": "I'm going to get national holidays."
+    },
+    {
+      "timestamp": "4:14",
+      "text": "I can take sick leave."
+    },
+    {
+      "timestamp": "4:15",
+      "text": "And that might indeed be the case."
+    },
+    {
+      "timestamp": "4:18",
+      "text": "So what I just showed you"
+    },
+    {
+      "timestamp": "4:19",
+      "text": "is a very superficial quick calculation,"
+    },
+    {
+      "timestamp": "4:23",
+      "text": "which I wanna make sure that\nyou're going to do correctly,"
+    },
+    {
+      "timestamp": "4:25",
+      "text": "but you also have to think\nabout other differences"
+    },
+    {
+      "timestamp": "4:28",
+      "text": "that might exist in the job."
+    },
+    {
+      "timestamp": "4:30",
+      "text": "This job, for example,\nbecause of the vacations,"
+    },
+    {
+      "timestamp": "4:33",
+      "text": "might not actually make you work"
+    },
+    {
+      "timestamp": "4:35",
+      "text": "as many weeks as the calculation implies."
+    }
+  ],
+  "full_text": "- [Instructor] Let's say that\nyou just got two job offers, and these jobs are pretty\nidentical to each other, except for how they gave you the offer. So the first job, they tell\nyou that it is $30 an hour, and they're going to\nexpect you to be there 40 hours per week. Then the second job, they're\noffering you $60,000, $60,000 per year, and they're also assuming that you're going to be\nthere 40 hours a week. Which one is giving you better pay? Pause this video and see\nif you can figure this out. What's better? $30 an hour or $60,000 a year? Alright, now let's work\nthrough this together. Now, one way that many\npeople will often do this, and you might have just\ntried to do it this way, but I'll tell you in a\nsecond, is a mistake, is to say, okay, I'm going\nto take my $30 per hour, multiply that times 40 hours per week, multiply that times four weeks in a month, and then multiply that\ntimes 12 months in a year. Before I tell you why this is incorrect, let's actually calculate\nwhat we get by doing that. If we take 30 times 40,\nthat's going to be 1200, times four weeks is going to be 4,800. And then if we want to\nmultiply 4,800 times 12, at the risk of me making\na simple math error while y'all are watching,\nI will just do that here. 4,800 times 12 is equal to 57,600. Let me just confirm my math. So I took 30 times, lemme do it down here so you can see what I'm,\ntimes 40 hours in a week, times four weeks, times\n12 months in a year. I got $57,600. $57,600. So if you just did that\ncalculation, you might just say, oh wow, this job right\nover here is better. $60,000 a year versus 57,600. But I just told you there is a mistake. Can you spot the mistake? Well, if you think about\nwhat just happened, you didn't realize that most months actually have more than\nfour weeks in them. There's actually 52 weeks in a year, and the way we just calculated, we assumed there's 48 weeks in a year. So the correct way to do this would actually be to\ntake your $30 an hour, multiply it times 40 hours in a week, and then to get to the year, multiply that times 52 weeks in a year. And if we do that, we're going\nto get a different number. So now, lemme do it up here. $30 an hour times 40 hours in a week times 52 weeks in a year gets us to $62,400. $62,400, which gives us\na very different number. This is almost $5,000 higher\nthan our previous number. And now all of a sudden it looks like the $30 an hour job is better. So the big takeaway from this video is if you're trying to convert\nbetween hourly and annual, remember, don't just go for estimate how many weeks are in a month and then multiply you\nby 12 months in a year. Or if you're going the other\nway, divide by 12 months and then divide by four weeks. Think about multiplying\nby 52 weeks in a year. Or if you're going from annual to hourly, think about dividing\nby 52 weeks in a year. Now I know what some of y'all are saying. Well this might be roughly right. This $30 an hour looks better if I just take it all together like that. But maybe this job right\nover here that isn't hourly is more salaried, and maybe they're going to\ngive me other vacations. I'm going to get national holidays. I can take sick leave. And that might indeed be the case. So what I just showed you is a very superficial quick calculation, which I wanna make sure that\nyou're going to do correctly, but you also have to think\nabout other differences that might exist in the job. This job, for example,\nbecause of the vacations, might not actually make you work as many weeks as the calculation implies.",
+  "segment_count": 90
+}

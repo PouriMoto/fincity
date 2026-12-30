@@ -1,0 +1,10 @@
+# 7 audience groups (owner list, 2026-12-14). Strategy: ONE shared learning path; scenarios/examples adapt per group (a scenario "skin" per activity, not 7 copies).
+audience_strategy: mixed
+groups:
+  - {id: beginners_to_intermediate, title: افراد مبتدی تا متوسط, description: افرادی که می‌خواهند دانش و مهارت‌های مالی خود را تقویت کنند}
+  - {id: young_adults, title: جوانان و افراد در شروع زندگی مالی, description: افرادی که در حال شکل‌دادن به عادت‌ها و تصمیم‌های مالی خود هستند}
+  - {id: employees, title: افراد شاغل, description: درآمد شغلی؛ نیازمند مدیریت درآمد، هزینه، پس‌انداز و آینده‌ی مالی}
+  - {id: families, title: خانواده‌ها, description: تصمیم‌های مالی مشترک و مسئولیت‌های خانوادگی}
+  - {id: freelancers, title: فریلنسرها و صاحبان درآمد متغیر, description: درآمد ثابت و قابل‌پیش‌بینی ندارند}
+  - {id: business_owners, title: صاحبان کسب‌وکار, description: تصمیم‌های مالی شخصی و کسب‌وکاری هم‌زمان}
+  - {id: retirees, title: افراد بازنشسته, description: تصمیم‌های مالی برای سال‌های پایانی زندگی؛ درآمدشان باید خرج اواخر عمر را بدهد}

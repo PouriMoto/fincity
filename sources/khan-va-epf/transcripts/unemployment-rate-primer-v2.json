@@ -1,0 +1,678 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/ap-macroeconomics/economic-iondicators-and-the-business-cycle/unemployment/v/unemployment-rate-primer-v2",
+  "slug": "unemployment-rate-primer-v2",
+  "title": "Unemployment rate primer",
+  "description": "Not everyone who isn't working is considered unemployed. Learn how the official rate of unemployment is calculated in this video, and learn what it means to be officially unemployed.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "Voiceover: What I want to do in this\nvideo is think a little bit about"
+    },
+    {
+      "timestamp": "0:02",
+      "text": "how the unemployment\nrate is actually computed"
+    },
+    {
+      "timestamp": "0:07",
+      "text": "by the Bureau of Labor Statistics."
+    },
+    {
+      "timestamp": "0:10",
+      "text": "So to figure that out let's just start\noff with the entire U.S. population."
+    },
+    {
+      "timestamp": "0:14",
+      "text": "So let me draw a big\ncircle here that represents"
+    },
+    {
+      "timestamp": "0:17",
+      "text": "the entire U.S. population."
+    },
+    {
+      "timestamp": "0:20",
+      "text": "U.S. population and right now\nif my numbers are correct,"
+    },
+    {
+      "timestamp": "0:26",
+      "text": "the latest numbers are 304 million people."
+    },
+    {
+      "timestamp": "0:31",
+      "text": "Now, not all of those 304 million\npeople are capable of working,"
+    },
+    {
+      "timestamp": "0:37",
+      "text": "including my two and a half year\nold son or my newborn daughter"
+    },
+    {
+      "timestamp": "0:42",
+      "text": "so you have to think of, when\nyou think about unemployment,"
+    },
+    {
+      "timestamp": "0:44",
+      "text": "you want to think about the\npercentage of these people"
+    },
+    {
+      "timestamp": "0:46",
+      "text": "that are actually old enough to work."
+    },
+    {
+      "timestamp": "0:48",
+      "text": "That actually can be\nemployed theoretically."
+    },
+    {
+      "timestamp": "0:51",
+      "text": "So let's take a subset\nof that U.S. population"
+    },
+    {
+      "timestamp": "0:54",
+      "text": "and let's think about who's essentially\nan adult, who's working age."
+    },
+    {
+      "timestamp": "0:58",
+      "text": "So this subset right over\nhere is 16 years and older,"
+    },
+    {
+      "timestamp": "1:04",
+      "text": "so people who can legally work\nand the numbers I have here"
+    },
+    {
+      "timestamp": "1:08",
+      "text": "is that this is 100-"
+    },
+    {
+      "timestamp": "1:10",
+      "text": "sorry, this right here\nis 237 million people."
+    },
+    {
+      "timestamp": "1:14",
+      "text": "237 million people."
+    },
+    {
+      "timestamp": "1:17",
+      "text": "Now we can't just say all of\nthese people could possibly work"
+    },
+    {
+      "timestamp": "1:21",
+      "text": "because a lot of them are in college,\nsome of them are in high school,"
+    },
+    {
+      "timestamp": "1:24",
+      "text": "some of them might not\nhave the ability to work,"
+    },
+    {
+      "timestamp": "1:27",
+      "text": "some of them might be retired."
+    },
+    {
+      "timestamp": "1:28",
+      "text": "So what we want to do is take\na subset of this population,"
+    },
+    {
+      "timestamp": "1:31",
+      "text": "that is essentially part of the\nlabor force in that they are working"
+    },
+    {
+      "timestamp": "1:37",
+      "text": "or they are actively looking for work."
+    },
+    {
+      "timestamp": "1:40",
+      "text": "So let me draw that right over here."
+    },
+    {
+      "timestamp": "1:43",
+      "text": "So this right over here\nis the labor force."
+    },
+    {
+      "timestamp": "1:48",
+      "text": "Labor force, so these are not\nretirees or people who are in college."
+    },
+    {
+      "timestamp": "1:52",
+      "text": "Those people would be sitting\nright over there assuming"
+    },
+    {
+      "timestamp": "1:55",
+      "text": "they're 16 years or older."
+    },
+    {
+      "timestamp": "1:56",
+      "text": "The labor force, so this is working or-"
+    },
+    {
+      "timestamp": "2:01",
+      "text": "or I should say working and\nactively looking for work,"
+    },
+    {
+      "timestamp": "2:04",
+      "text": "and we'll think about what\nactively looking for work means"
+    },
+    {
+      "timestamp": "2:07",
+      "text": "in a little bit more\ndepth in a few minutes."
+    },
+    {
+      "timestamp": "2:09",
+      "text": "Actively looking for work."
+    },
+    {
+      "timestamp": "2:15",
+      "text": "And that number if my numbers are\ncorrect is right around 154 million"
+    },
+    {
+      "timestamp": "2:19",
+      "text": "although the numbers\nhere aren't so important,"
+    },
+    {
+      "timestamp": "2:21",
+      "text": "the more important thing is\nhow the unemployment rate"
+    },
+    {
+      "timestamp": "2:24",
+      "text": "itself is calculated."
+    },
+    {
+      "timestamp": "2:26",
+      "text": "And so then within the labor\nforce you have a subset,"
+    },
+    {
+      "timestamp": "2:29",
+      "text": "so this is working and actively\nlooking for work, so you have a subset"
+    },
+    {
+      "timestamp": "2:32",
+      "text": "of the labor force that is\nactively looking for work."
+    },
+    {
+      "timestamp": "2:37",
+      "text": "So they don't have a job but\nthey're actively looking."
+    },
+    {
+      "timestamp": "2:40",
+      "text": "So this right here is\nunemployed and actively looking."
+    },
+    {
+      "timestamp": "2:49",
+      "text": "Actively looking and this\nactively looking is probably"
+    },
+    {
+      "timestamp": "2:51",
+      "text": "more important than you\nmight realize at first."
+    },
+    {
+      "timestamp": "2:55",
+      "text": "And this number, let's just\nsay for the sake of argument,"
+    },
+    {
+      "timestamp": "2:57",
+      "text": "this is sitting at\naround 15 million people."
+    },
+    {
+      "timestamp": "3:00",
+      "text": "15 million people."
+    },
+    {
+      "timestamp": "3:02",
+      "text": "So if you have a job\nyou're right over here,"
+    },
+    {
+      "timestamp": "3:05",
+      "text": "if you don't have a job\nbut are actively looking"
+    },
+    {
+      "timestamp": "3:08",
+      "text": "you're going to be right over here."
+    },
+    {
+      "timestamp": "3:10",
+      "text": "What we're going to see in a little\nbit is if you don't have a job"
+    },
+    {
+      "timestamp": "3:15",
+      "text": "but you are not actively looking\nbut you could be working,"
+    },
+    {
+      "timestamp": "3:18",
+      "text": "you would actually be sitting out here."
+    },
+    {
+      "timestamp": "3:20",
+      "text": "This is going to be\ninteresting when we think about"
+    },
+    {
+      "timestamp": "3:22",
+      "text": "trends in the unemployment\nrate when it goes up or down."
+    },
+    {
+      "timestamp": "3:26",
+      "text": "But just to see how the\nunemployment rate is calculated,"
+    },
+    {
+      "timestamp": "3:28",
+      "text": "let's just do it for this example."
+    },
+    {
+      "timestamp": "3:30",
+      "text": "So the unemployment rate-"
+    },
+    {
+      "timestamp": "3:32",
+      "text": "unemployment rate is literally\njust the number of unemployed"
+    },
+    {
+      "timestamp": "3:42",
+      "text": "over the entire labor force."
+    },
+    {
+      "timestamp": "3:45",
+      "text": "So in this situation\nit would be 15 million-"
+    },
+    {
+      "timestamp": "3:49",
+      "text": "so that's just the number of\nunemployed and actively looking"
+    },
+    {
+      "timestamp": "3:52",
+      "text": "over the entire labor force."
+    },
+    {
+      "timestamp": "3:54",
+      "text": "Over 154 million and so if\nwe get my handy TI-85 out,"
+    },
+    {
+      "timestamp": "4:02",
+      "text": "that gives us in this\nexample right over here,"
+    },
+    {
+      "timestamp": "4:05",
+      "text": "an unemployment rate of\n15 divided by 154 million."
+    },
+    {
+      "timestamp": "4:11",
+      "text": "So it's about 9.7, if we write\nit as a decimal it's 0.097,"
+    },
+    {
+      "timestamp": "4:17",
+      "text": "if we write it as a percentage\nthis would be 9.7 percent."
+    },
+    {
+      "timestamp": "4:22",
+      "text": "This is approximately 9.7 percent."
+    },
+    {
+      "timestamp": "4:28",
+      "text": "Now I told you that the details\nare going to be important"
+    },
+    {
+      "timestamp": "4:31",
+      "text": "and the reason why they are is\nbecause interesting things happen"
+    },
+    {
+      "timestamp": "4:34",
+      "text": "when people stop looking for work\nor when they start looking for work."
+    },
+    {
+      "timestamp": "4:38",
+      "text": "So I said unemployed and actively looking\nputs you in this bucket over here."
+    },
+    {
+      "timestamp": "4:43",
+      "text": "If you're unemployed,\nif you don't have a job,"
+    },
+    {
+      "timestamp": "4:44",
+      "text": "and you're not actively looking you're\nactually not in the labor force."
+    },
+    {
+      "timestamp": "4:48",
+      "text": "And so you might be saying,\n\"Sal, what does it mean"
+    },
+    {
+      "timestamp": "4:51",
+      "text": "\"to be actively looking for work?\""
+    },
+    {
+      "timestamp": "4:54",
+      "text": "And this means that you've looked for\na job or you are actively searching"
+    },
+    {
+      "timestamp": "4:57",
+      "text": "in the past, let me do this in a\nnew color, in the past four weeks."
+    },
+    {
+      "timestamp": "5:03",
+      "text": "Past four weeks."
+    },
+    {
+      "timestamp": "5:06",
+      "text": "And you might say, \"Sal, how do they\nknow whether these 15 million people"
+    },
+    {
+      "timestamp": "5:11",
+      "text": "\"have actively searched for\njobs in the past four weeks?\""
+    },
+    {
+      "timestamp": "5:16",
+      "text": "And the answer is they do a survey."
+    },
+    {
+      "timestamp": "5:17",
+      "text": "They're not going to survey every\nhuman being in the labor force"
+    },
+    {
+      "timestamp": "5:20",
+      "text": "or the U.S. population or all\n15 million that are unemployed,"
+    },
+    {
+      "timestamp": "5:24",
+      "text": "that would be logistically impossible."
+    },
+    {
+      "timestamp": "5:26",
+      "text": "What they do is they do a\nsurvey and right now they do"
+    },
+    {
+      "timestamp": "5:28",
+      "text": "about 60,000 people every month\nand they essentially ask them"
+    },
+    {
+      "timestamp": "5:32",
+      "text": "are you employed, are you\nunemployed, if you are unemployed"
+    },
+    {
+      "timestamp": "5:35",
+      "text": "have you looked for a job\nin the past four weeks?"
+    },
+    {
+      "timestamp": "5:38",
+      "text": "If you have looked for a\njob in the past four weeks"
+    },
+    {
+      "timestamp": "5:41",
+      "text": "as an unemployed person you get\nthrown into this bucket right here,"
+    },
+    {
+      "timestamp": "5:44",
+      "text": "you're actively looking."
+    },
+    {
+      "timestamp": "5:45",
+      "text": "You're still part of the labor force."
+    },
+    {
+      "timestamp": "5:47",
+      "text": "But if you've gotten so discouraged\nthat you're no longer looking for work,"
+    },
+    {
+      "timestamp": "5:51",
+      "text": "maybe you've given up, then you\nget thrown out of the labor force."
+    },
+    {
+      "timestamp": "5:58",
+      "text": "And that is what most\npeople don't realize."
+    },
+    {
+      "timestamp": "6:01",
+      "text": "If things get bad enough and\npeople get really discouraged,"
+    },
+    {
+      "timestamp": "6:03",
+      "text": "you have people actually\nexiting the entire labor force."
+    },
+    {
+      "timestamp": "6:10",
+      "text": "To see how that affects the numbers,"
+    },
+    {
+      "timestamp": "6:11",
+      "text": "imagine a situation."
+    },
+    {
+      "timestamp": "6:13",
+      "text": "So this is the unemployment\nrate right now."
+    },
+    {
+      "timestamp": "6:14",
+      "text": "There's 15 million\npeople who are unemployed"
+    },
+    {
+      "timestamp": "6:17",
+      "text": "and actively looking for work."
+    },
+    {
+      "timestamp": "6:19",
+      "text": "Let's say that this is just a\nhorrible recession or depression"
+    },
+    {
+      "timestamp": "6:22",
+      "text": "and five million of these\npeople get so discouraged"
+    },
+    {
+      "timestamp": "6:26",
+      "text": "they don't, in the last four weeks,\nthey do not look for work anymore."
+    },
+    {
+      "timestamp": "6:31",
+      "text": "So they maybe even stop altogether\nor they want to take a break."
+    },
+    {
+      "timestamp": "6:34",
+      "text": "So what we're going to do is we're\ngoing to take five million people"
+    },
+    {
+      "timestamp": "6:37",
+      "text": "out of this bucket over here."
+    },
+    {
+      "timestamp": "6:40",
+      "text": "So we're going to take five\nmillion people and move them"
+    },
+    {
+      "timestamp": "6:42",
+      "text": "out over here, outside of the labor force."
+    },
+    {
+      "timestamp": "6:46",
+      "text": "If you did that, what happens?"
+    },
+    {
+      "timestamp": "6:49",
+      "text": "Well now the official unemployed\nnumber is now going to be 10 million,"
+    },
+    {
+      "timestamp": "6:54",
+      "text": "it's now going to be 10 million."
+    },
+    {
+      "timestamp": "6:56",
+      "text": "And what's the labor force number?"
+    },
+    {
+      "timestamp": "6:58",
+      "text": "Remember they went completely out\nof this green circle over here."
+    },
+    {
+      "timestamp": "7:01",
+      "text": "So they've also left the labor force."
+    },
+    {
+      "timestamp": "7:04",
+      "text": "So the labor force number\nis now 149 million."
+    },
+    {
+      "timestamp": "7:08",
+      "text": "So in this bad situation where\npeople have left the labor force"
+    },
+    {
+      "timestamp": "7:13",
+      "text": "the unemployment rate would\nnow be 10 million people"
+    },
+    {
+      "timestamp": "7:16",
+      "text": "unemployed and actively looking\nfor work over a labor force"
+    },
+    {
+      "timestamp": "7:19",
+      "text": "of 149 million, the labor force has\nshrunk because they're so discouraged."
+    },
+    {
+      "timestamp": "7:25",
+      "text": "So what do we get there\nas our unemployment rate?"
+    },
+    {
+      "timestamp": "7:27",
+      "text": "We have 10 divided by 149,\nit gives us 6.7 percent."
+    },
+    {
+      "timestamp": "7:36",
+      "text": "So this is fascinating."
+    },
+    {
+      "timestamp": "7:38",
+      "text": "If things get bad enough and people\nactually exit the labor force,"
+    },
+    {
+      "timestamp": "7:43",
+      "text": "then the unemployment rate could go down\nbecause the labor force is shrinking."
+    },
+    {
+      "timestamp": "7:48",
+      "text": "The other thing could also happen,\nmaybe things get really good,"
+    },
+    {
+      "timestamp": "7:51",
+      "text": "maybe things get really good\nand you have 10 million people"
+    },
+    {
+      "timestamp": "7:55",
+      "text": "who are sitting out here, they're\neither marginally attached workers"
+    },
+    {
+      "timestamp": "8:01",
+      "text": "which are people who are hoping\nto get a job but haven't looked"
+    },
+    {
+      "timestamp": "8:04",
+      "text": "for a job in the past four weeks,\nor they could be discouraged workers"
+    },
+    {
+      "timestamp": "8:07",
+      "text": "who have altogether, they\nwouldn't mind working,"
+    },
+    {
+      "timestamp": "8:09",
+      "text": "but they've given up altogether\nlooking, but you can imagine it"
+    },
+    {
+      "timestamp": "8:12",
+      "text": "when the economy gets good, let's say\nwe're starting from this baseline here,"
+    },
+    {
+      "timestamp": "8:16",
+      "text": "when the economy gets good and all\nof these people who are unemployed"
+    },
+    {
+      "timestamp": "8:19",
+      "text": "but not part of the labor force all\nof a sudden start looking for work."
+    },
+    {
+      "timestamp": "8:24",
+      "text": "So then they'd be part of\nthe official unemployed."
+    },
+    {
+      "timestamp": "8:27",
+      "text": "So this 10 million would\ngrow to 20 million,"
+    },
+    {
+      "timestamp": "8:30",
+      "text": "20 million so now this\nnumber is 20 million"
+    },
+    {
+      "timestamp": "8:33",
+      "text": "and this green area would\ngo up by 10 million."
+    },
+    {
+      "timestamp": "8:36",
+      "text": "So now this would be 159 million."
+    },
+    {
+      "timestamp": "8:38",
+      "text": "So in this situation, the official\nunemployed would be 20 million,"
+    },
+    {
+      "timestamp": "8:43",
+      "text": "and the entire labor force\nwould be 159 million,"
+    },
+    {
+      "timestamp": "8:47",
+      "text": "and now you would get a situation-"
+    },
+    {
+      "timestamp": "8:50",
+      "text": "so you have 20 divided by 159 million,"
+    },
+    {
+      "timestamp": "8:55",
+      "text": "which is 12.6 percent."
+    },
+    {
+      "timestamp": "8:58",
+      "text": "12.6 percent, approximately 12.6 percent."
+    },
+    {
+      "timestamp": "9:01",
+      "text": "So the whole point of this video, I'm\nnot saying that the unemployment rate,"
+    },
+    {
+      "timestamp": "9:05",
+      "text": "the way it's calculated is wrong or\nthat's it supposed to be misleading,"
+    },
+    {
+      "timestamp": "9:08",
+      "text": "I just want to give you a little\nbit of nuance that it doesn't always"
+    },
+    {
+      "timestamp": "9:12",
+      "text": "give the complete picture, in\nparticular that one number,"
+    },
+    {
+      "timestamp": "9:15",
+      "text": "and there's other unemployment rates\nthat give a little bit more nuance here,"
+    },
+    {
+      "timestamp": "9:18",
+      "text": "but this one headline unemployment rate\nthat is typically given on the news"
+    },
+    {
+      "timestamp": "9:22",
+      "text": "doesn't capture the whole story."
+    },
+    {
+      "timestamp": "9:24",
+      "text": "In particular it doesn't\ncapture the people who might\nbe exiting the labor force"
+    },
+    {
+      "timestamp": "9:28",
+      "text": "when things are bad, so in that\nsituation the unemployment rate"
+    },
+    {
+      "timestamp": "9:32",
+      "text": "would probably be understating\nhow bad things are,"
+    },
+    {
+      "timestamp": "9:35",
+      "text": "and it also doesn't capture the people\nwho are entering the labor force,"
+    },
+    {
+      "timestamp": "9:38",
+      "text": "and that situation the unemployment\nrate would probably make things"
+    },
+    {
+      "timestamp": "9:41",
+      "text": "look worse than they are when\nthings might actually be improving."
+    }
+  ],
+  "full_text": "Voiceover: What I want to do in this\nvideo is think a little bit about how the unemployment\nrate is actually computed by the Bureau of Labor Statistics. So to figure that out let's just start\noff with the entire U.S. population. So let me draw a big\ncircle here that represents the entire U.S. population. U.S. population and right now\nif my numbers are correct, the latest numbers are 304 million people. Now, not all of those 304 million\npeople are capable of working, including my two and a half year\nold son or my newborn daughter so you have to think of, when\nyou think about unemployment, you want to think about the\npercentage of these people that are actually old enough to work. That actually can be\nemployed theoretically. So let's take a subset\nof that U.S. population and let's think about who's essentially\nan adult, who's working age. So this subset right over\nhere is 16 years and older, so people who can legally work\nand the numbers I have here is that this is 100- sorry, this right here\nis 237 million people. 237 million people. Now we can't just say all of\nthese people could possibly work because a lot of them are in college,\nsome of them are in high school, some of them might not\nhave the ability to work, some of them might be retired. So what we want to do is take\na subset of this population, that is essentially part of the\nlabor force in that they are working or they are actively looking for work. So let me draw that right over here. So this right over here\nis the labor force. Labor force, so these are not\nretirees or people who are in college. Those people would be sitting\nright over there assuming they're 16 years or older. The labor force, so this is working or- or I should say working and\nactively looking for work, and we'll think about what\nactively looking for work means in a little bit more\ndepth in a few minutes. Actively looking for work. And that number if my numbers are\ncorrect is right around 154 million although the numbers\nhere aren't so important, the more important thing is\nhow the unemployment rate itself is calculated. And so then within the labor\nforce you have a subset, so this is working and actively\nlooking for work, so you have a subset of the labor force that is\nactively looking for work. So they don't have a job but\nthey're actively looking. So this right here is\nunemployed and actively looking. Actively looking and this\nactively looking is probably more important than you\nmight realize at first. And this number, let's just\nsay for the sake of argument, this is sitting at\naround 15 million people. 15 million people. So if you have a job\nyou're right over here, if you don't have a job\nbut are actively looking you're going to be right over here. What we're going to see in a little\nbit is if you don't have a job but you are not actively looking\nbut you could be working, you would actually be sitting out here. This is going to be\ninteresting when we think about trends in the unemployment\nrate when it goes up or down. But just to see how the\nunemployment rate is calculated, let's just do it for this example. So the unemployment rate- unemployment rate is literally\njust the number of unemployed over the entire labor force. So in this situation\nit would be 15 million- so that's just the number of\nunemployed and actively looking over the entire labor force. Over 154 million and so if\nwe get my handy TI-85 out, that gives us in this\nexample right over here, an unemployment rate of\n15 divided by 154 million. So it's about 9.7, if we write\nit as a decimal it's 0.097, if we write it as a percentage\nthis would be 9.7 percent. This is approximately 9.7 percent. Now I told you that the details\nare going to be important and the reason why they are is\nbecause interesting things happen when people stop looking for work\nor when they start looking for work. So I said unemployed and actively looking\nputs you in this bucket over here. If you're unemployed,\nif you don't have a job, and you're not actively looking you're\nactually not in the labor force. And so you might be saying,\n\"Sal, what does it mean \"to be actively looking for work?\" And this means that you've looked for\na job or you are actively searching in the past, let me do this in a\nnew color, in the past four weeks. Past four weeks. And you might say, \"Sal, how do they\nknow whether these 15 million people \"have actively searched for\njobs in the past four weeks?\" And the answer is they do a survey. They're not going to survey every\nhuman being in the labor force or the U.S. population or all\n15 million that are unemployed, that would be logistically impossible. What they do is they do a\nsurvey and right now they do about 60,000 people every month\nand they essentially ask them are you employed, are you\nunemployed, if you are unemployed have you looked for a job\nin the past four weeks? If you have looked for a\njob in the past four weeks as an unemployed person you get\nthrown into this bucket right here, you're actively looking. You're still part of the labor force. But if you've gotten so discouraged\nthat you're no longer looking for work, maybe you've given up, then you\nget thrown out of the labor force. And that is what most\npeople don't realize. If things get bad enough and\npeople get really discouraged, you have people actually\nexiting the entire labor force. To see how that affects the numbers, imagine a situation. So this is the unemployment\nrate right now. There's 15 million\npeople who are unemployed and actively looking for work. Let's say that this is just a\nhorrible recession or depression and five million of these\npeople get so discouraged they don't, in the last four weeks,\nthey do not look for work anymore. So they maybe even stop altogether\nor they want to take a break. So what we're going to do is we're\ngoing to take five million people out of this bucket over here. So we're going to take five\nmillion people and move them out over here, outside of the labor force. If you did that, what happens? Well now the official unemployed\nnumber is now going to be 10 million, it's now going to be 10 million. And what's the labor force number? Remember they went completely out\nof this green circle over here. So they've also left the labor force. So the labor force number\nis now 149 million. So in this bad situation where\npeople have left the labor force the unemployment rate would\nnow be 10 million people unemployed and actively looking\nfor work over a labor force of 149 million, the labor force has\nshrunk because they're so discouraged. So what do we get there\nas our unemployment rate? We have 10 divided by 149,\nit gives us 6.7 percent. So this is fascinating. If things get bad enough and people\nactually exit the labor force, then the unemployment rate could go down\nbecause the labor force is shrinking. The other thing could also happen,\nmaybe things get really good, maybe things get really good\nand you have 10 million people who are sitting out here, they're\neither marginally attached workers which are people who are hoping\nto get a job but haven't looked for a job in the past four weeks,\nor they could be discouraged workers who have altogether, they\nwouldn't mind working, but they've given up altogether\nlooking, but you can imagine it when the economy gets good, let's say\nwe're starting from this baseline here, when the economy gets good and all\nof these people who are unemployed but not part of the labor force all\nof a sudden start looking for work. So then they'd be part of\nthe official unemployed. So this 10 million would\ngrow to 20 million, 20 million so now this\nnumber is 20 million and this green area would\ngo up by 10 million. So now this would be 159 million. So in this situation, the official\nunemployed would be 20 million, and the entire labor force\nwould be 159 million, and now you would get a situation- so you have 20 divided by 159 million, which is 12.6 percent. 12.6 percent, approximately 12.6 percent. So the whole point of this video, I'm\nnot saying that the unemployment rate, the way it's calculated is wrong or\nthat's it supposed to be misleading, I just want to give you a little\nbit of nuance that it doesn't always give the complete picture, in\nparticular that one number, and there's other unemployment rates\nthat give a little bit more nuance here, but this one headline unemployment rate\nthat is typically given on the news doesn't capture the whole story. In particular it doesn't\ncapture the people who might\nbe exiting the labor force when things are bad, so in that\nsituation the unemployment rate would probably be understating\nhow bad things are, and it also doesn't capture the people\nwho are entering the labor force, and that situation the unemployment\nrate would probably make things look worse than they are when\nthings might actually be improving.",
+  "segment_count": 167
+}

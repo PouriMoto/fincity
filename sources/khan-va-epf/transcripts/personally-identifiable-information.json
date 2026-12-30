@@ -1,0 +1,194 @@
+{
+  "url": "https://www.khanacademy.org/computing/ap-computer-science-principles/x2d2f703b37b450a3:online-data-security/x2d2f703b37b450a3:pii-personally-identifiable-information/v/personally-identifiable-information",
+  "slug": "personally-identifiable-information",
+  "title": "(PII) Personally Identifiable Information ",
+  "description": "Personally Identifiable Information (PII) includes things that can identify you directly, such as your social security number, to things that may help identify you indirectly, such as your phone number or birthday. If that information falls into the wrong hands, you could be tracked without your knowledge or even have your identity stolen.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- Hi everyone."
+    },
+    {
+      "timestamp": "0:01",
+      "text": "Sal Khan here from Khan academy."
+    },
+    {
+      "timestamp": "0:03",
+      "text": "My Social Security Number is 857,"
+    },
+    {
+      "timestamp": "0:06",
+      "text": "- 32"
+    },
+    {
+      "timestamp": "0:07",
+      "text": "- 5567."
+    },
+    {
+      "timestamp": "0:10",
+      "text": "No, it's not."
+    },
+    {
+      "timestamp": "0:11",
+      "text": "I wouldn't tell you my Social\nSecurity Number like that."
+    },
+    {
+      "timestamp": "0:14",
+      "text": "And that's because"
+    },
+    {
+      "timestamp": "0:15",
+      "text": "it is personally identifiable\ninformation, or PII."
+    },
+    {
+      "timestamp": "0:20",
+      "text": "And there's a reason why\nyou want to keep that"
+    },
+    {
+      "timestamp": "0:22",
+      "text": "to yourself, or at least\nlimit who has access to PII."
+    },
+    {
+      "timestamp": "0:27",
+      "text": "Because if someone has access,\nthey can expose your privacy,"
+    },
+    {
+      "timestamp": "0:31",
+      "text": "tell the world where you\nlive, they could track you"
+    },
+    {
+      "timestamp": "0:34",
+      "text": "and they could tell the\nworld what you've been up to,"
+    },
+    {
+      "timestamp": "0:36",
+      "text": "maybe when you should be working"
+    },
+    {
+      "timestamp": "0:37",
+      "text": "what websites you're visiting,"
+    },
+    {
+      "timestamp": "0:38",
+      "text": "or, even worse, potentially,\nthey could steal your identity,"
+    },
+    {
+      "timestamp": "0:43",
+      "text": "take money out of your bank account,"
+    },
+    {
+      "timestamp": "0:44",
+      "text": "take a credit card in your name,"
+    },
+    {
+      "timestamp": "0:46",
+      "text": "do some other form of identity theft"
+    },
+    {
+      "timestamp": "0:48",
+      "text": "that could be embarrassing,\nor super costly."
+    },
+    {
+      "timestamp": "0:52",
+      "text": "So, if you have some type of a service,"
+    },
+    {
+      "timestamp": "0:55",
+      "text": "either online or otherwise,\nthat's asking for something"
+    },
+    {
+      "timestamp": "0:57",
+      "text": "like your Social Security Number,"
+    },
+    {
+      "timestamp": "0:59",
+      "text": "or your birthday, which might\nbe a little bit more indirect,"
+    },
+    {
+      "timestamp": "1:02",
+      "text": "or your email address,\nor your phone number,"
+    },
+    {
+      "timestamp": "1:05",
+      "text": "you might ask why."
+    },
+    {
+      "timestamp": "1:07",
+      "text": "Sometimes there's a legitimate reason"
+    },
+    {
+      "timestamp": "1:09",
+      "text": "why they need to know these things"
+    },
+    {
+      "timestamp": "1:10",
+      "text": "but many times, I'd argue\neven most of the time,"
+    },
+    {
+      "timestamp": "1:13",
+      "text": "there might not be a legitimate reason."
+    },
+    {
+      "timestamp": "1:15",
+      "text": "And so you need to ask yourself, well"
+    },
+    {
+      "timestamp": "1:16",
+      "text": "what are they going to do with it?"
+    },
+    {
+      "timestamp": "1:18",
+      "text": "And if you don't feel comfortable\ngiving that information,"
+    },
+    {
+      "timestamp": "1:21",
+      "text": "ask yourself, do you\nreally need that service?"
+    },
+    {
+      "timestamp": "1:23",
+      "text": "So think seriously about your PII."
+    },
+    {
+      "timestamp": "1:26",
+      "text": "Unfortunately, bad actors\non the Internet are coming"
+    },
+    {
+      "timestamp": "1:28",
+      "text": "up with new ways of\nleveraging both direct PII,"
+    },
+    {
+      "timestamp": "1:32",
+      "text": "personally identifiable information"
+    },
+    {
+      "timestamp": "1:34",
+      "text": "like Social Security Numbers,"
+    },
+    {
+      "timestamp": "1:35",
+      "text": "even biometrics, even your name,"
+    },
+    {
+      "timestamp": "1:38",
+      "text": "and indirect measures, or\nindirect pieces of PII,"
+    },
+    {
+      "timestamp": "1:41",
+      "text": "like your birthday, or your\naddress, or your email address,"
+    },
+    {
+      "timestamp": "1:46",
+      "text": "or your phone number,\nthat can be put together"
+    },
+    {
+      "timestamp": "1:48",
+      "text": "to do shady things with your identity."
+    },
+    {
+      "timestamp": "1:51",
+      "text": "So be very careful."
+    }
+  ],
+  "full_text": "- Hi everyone. Sal Khan here from Khan academy. My Social Security Number is 857, - 32 - 5567. No, it's not. I wouldn't tell you my Social\nSecurity Number like that. And that's because it is personally identifiable\ninformation, or PII. And there's a reason why\nyou want to keep that to yourself, or at least\nlimit who has access to PII. Because if someone has access,\nthey can expose your privacy, tell the world where you\nlive, they could track you and they could tell the\nworld what you've been up to, maybe when you should be working what websites you're visiting, or, even worse, potentially,\nthey could steal your identity, take money out of your bank account, take a credit card in your name, do some other form of identity theft that could be embarrassing,\nor super costly. So, if you have some type of a service, either online or otherwise,\nthat's asking for something like your Social Security Number, or your birthday, which might\nbe a little bit more indirect, or your email address,\nor your phone number, you might ask why. Sometimes there's a legitimate reason why they need to know these things but many times, I'd argue\neven most of the time, there might not be a legitimate reason. And so you need to ask yourself, well what are they going to do with it? And if you don't feel comfortable\ngiving that information, ask yourself, do you\nreally need that service? So think seriously about your PII. Unfortunately, bad actors\non the Internet are coming up with new ways of\nleveraging both direct PII, personally identifiable information like Social Security Numbers, even biometrics, even your name, and indirect measures, or\nindirect pieces of PII, like your birthday, or your\naddress, or your email address, or your phone number,\nthat can be put together to do shady things with your identity. So be very careful.",
+  "segment_count": 46
+}

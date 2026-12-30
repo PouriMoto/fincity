@@ -1,0 +1,23 @@
+schema_version: 1
+id: investing.risk-uncertainty.risk-types
+version: 1
+order: 20
+status: planned
+title:
+  fa: انواع ریسک
+  en: Types of risk
+description:
+  fa: شناخت ریسک بازار، اعتبار، نقدشوندگی و تمرکز.
+  en: Recognise market, credit, liquidity and concentration risks.
+learning_objectives:
+- id: investing.risk-uncertainty.risk-types.objective.1
+  text:
+    fa: فرد بتواند شناخت ریسک بازار، اعتبار، نقدشوندگی و تمرکز.
+    en: Learners can Recognise market, credit, liquidity and concentration risks.
+  status: draft_for_review
+lesson_ids:
+- investment-risk-types
+activity_ids: []
+indicator_ids:
+- risk_return_understanding
+- liquidity_understanding

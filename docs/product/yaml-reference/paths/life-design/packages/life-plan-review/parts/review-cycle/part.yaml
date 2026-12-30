@@ -1,0 +1,22 @@
+schema_version: 1
+id: life-design.life-plan-review.review-cycle
+version: 1
+order: 20
+status: planned
+title:
+  fa: چرخه بازبینی
+  en: Review cycle
+description:
+  fa: طراحی بازبینی دوره‌ای متناسب با فرد.
+  en: Design a review cycle suited to the person.
+learning_objectives:
+- id: life-design.life-plan-review.review-cycle.objective.1
+  text:
+    fa: فرد بتواند طراحی بازبینی دوره‌ای متناسب با فرد.
+    en: Learners can Design a review cycle suited to the person.
+  status: draft_for_review
+lesson_ids:
+- review-system
+activity_ids: []
+indicator_ids:
+- financial_plan_reviewed

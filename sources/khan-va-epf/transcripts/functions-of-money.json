@@ -1,0 +1,706 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/ap-macroeconomics/ap-financial-sector/definition-measurement-and-functions-of-money-ap/v/functions-of-money",
+  "slug": "functions-of-money",
+  "title": "Functions of money",
+  "description": "Money functions as a medium of exchange, allowing individuals to trade goods and services with one another. It also serves as a store of value, allowing people to save wealth over time. Lastly, it functions as a unit of value, enabling people to compare the worth of different items.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Voiceover] Hello, everyone, Grant here."
+    },
+    {
+      "timestamp": "0:01",
+      "text": "So I'd like to talk to you today"
+    },
+    {
+      "timestamp": "0:03",
+      "text": "about the various functions of money."
+    },
+    {
+      "timestamp": "0:06",
+      "text": "Functions of money."
+    },
+    {
+      "timestamp": "0:08",
+      "text": "Now money, of course, is something"
+    },
+    {
+      "timestamp": "0:09",
+      "text": "that we all use every day"
+    },
+    {
+      "timestamp": "0:11",
+      "text": "and we kind of have a\ngeneral feel for what it is,"
+    },
+    {
+      "timestamp": "0:13",
+      "text": "but it's interesting to step back"
+    },
+    {
+      "timestamp": "0:14",
+      "text": "and actually contemplate what is money."
+    },
+    {
+      "timestamp": "0:16",
+      "text": "What gives it its value?"
+    },
+    {
+      "timestamp": "0:17",
+      "text": "What is it that we use it for?"
+    },
+    {
+      "timestamp": "0:19",
+      "text": "Why is it that you can\nuse some things for money"
+    },
+    {
+      "timestamp": "0:21",
+      "text": "throughout history, you\nknow, people have used"
+    },
+    {
+      "timestamp": "0:22",
+      "text": "not just gold and silver"
+    },
+    {
+      "timestamp": "0:23",
+      "text": "but things like salt\nor cigarettes as money,"
+    },
+    {
+      "timestamp": "0:26",
+      "text": "and why other things can't be used."
+    },
+    {
+      "timestamp": "0:28",
+      "text": "And economists generally\ndivide the functions of money,"
+    },
+    {
+      "timestamp": "0:31",
+      "text": "the things that it does for us"
+    },
+    {
+      "timestamp": "0:33",
+      "text": "into three different categories."
+    },
+    {
+      "timestamp": "0:35",
+      "text": "And sometimes people\nadd a fourth in there."
+    },
+    {
+      "timestamp": "0:38",
+      "text": "I won't get to that in this video,"
+    },
+    {
+      "timestamp": "0:39",
+      "text": "I'll talk about it in a different one,"
+    },
+    {
+      "timestamp": "0:41",
+      "text": "but there's kind of three main ones"
+    },
+    {
+      "timestamp": "0:42",
+      "text": "that people usually talk about."
+    },
+    {
+      "timestamp": "0:43",
+      "text": "So if you were an economist,"
+    },
+    {
+      "timestamp": "0:44",
+      "text": "just kind of philosophizing"
+    },
+    {
+      "timestamp": "0:46",
+      "text": "about what the functions of money are,"
+    },
+    {
+      "timestamp": "0:48",
+      "text": "you might start by thinking,"
+    },
+    {
+      "timestamp": "0:49",
+      "text": "well, what does the world\nlook like without money?"
+    },
+    {
+      "timestamp": "0:51",
+      "text": "Like, for example, let's say that you"
+    },
+    {
+      "timestamp": "0:52",
+      "text": "were a lawyer and you provide\nlegal counsel to people"
+    },
+    {
+      "timestamp": "0:56",
+      "text": "and this is the service that you provide"
+    },
+    {
+      "timestamp": "0:59",
+      "text": "and this is the way you\nadd value to the economy,"
+    },
+    {
+      "timestamp": "1:01",
+      "text": "and let's say it's the case\nthat you're refurnishing"
+    },
+    {
+      "timestamp": "1:04",
+      "text": "and you want a chair, you\nwant to go out into the world"
+    },
+    {
+      "timestamp": "1:07",
+      "text": "and you want to buy a chair."
+    },
+    {
+      "timestamp": "1:09",
+      "text": "Well, what that would require\nis that you find someone"
+    },
+    {
+      "timestamp": "1:11",
+      "text": "who happens to produce chairs."
+    },
+    {
+      "timestamp": "1:13",
+      "text": "You find some person out there,"
+    },
+    {
+      "timestamp": "1:14",
+      "text": "and his way of adding value to society"
+    },
+    {
+      "timestamp": "1:17",
+      "text": "is to produce chairs,\nand this is what he does,"
+    },
+    {
+      "timestamp": "1:19",
+      "text": "and he's specialized at\nit and he's very good."
+    },
+    {
+      "timestamp": "1:21",
+      "text": "Now the issue here, because\nmoney doesn't exist,"
+    },
+    {
+      "timestamp": "1:24",
+      "text": "you basically have to trade with him,"
+    },
+    {
+      "timestamp": "1:26",
+      "text": "you have to barter in some way."
+    },
+    {
+      "timestamp": "1:28",
+      "text": "And this is what's\ncalled a barter economy."
+    },
+    {
+      "timestamp": "1:30",
+      "text": "And in order to do that,"
+    },
+    {
+      "timestamp": "1:31",
+      "text": "given that you've specialized in law,"
+    },
+    {
+      "timestamp": "1:33",
+      "text": "is the thing that you\nprovide and add value with,"
+    },
+    {
+      "timestamp": "1:35",
+      "text": "you kind of have to hope\nthat he wants legal services."
+    },
+    {
+      "timestamp": "1:39",
+      "text": "If he happens to be in a situation"
+    },
+    {
+      "timestamp": "1:41",
+      "text": "where he wants the thing that you provide,"
+    },
+    {
+      "timestamp": "1:43",
+      "text": "which in this case is legal services,"
+    },
+    {
+      "timestamp": "1:45",
+      "text": "and if that were true and\nyou had that good fortune,"
+    },
+    {
+      "timestamp": "1:48",
+      "text": "then you would be able to trade"
+    },
+    {
+      "timestamp": "1:49",
+      "text": "some legal services over to him"
+    },
+    {
+      "timestamp": "1:51",
+      "text": "and he would trade you\nsome number of chairs,"
+    },
+    {
+      "timestamp": "1:53",
+      "text": "and all would be well."
+    },
+    {
+      "timestamp": "1:54",
+      "text": "But of course, this is kind of rare,"
+    },
+    {
+      "timestamp": "1:56",
+      "text": "especially given how specialized you are."
+    },
+    {
+      "timestamp": "1:58",
+      "text": "And this idea where you want something"
+    },
+    {
+      "timestamp": "2:00",
+      "text": "and he wants something and\nthose line up with each other"
+    },
+    {
+      "timestamp": "2:02",
+      "text": "actually has a name."
+    },
+    {
+      "timestamp": "2:04",
+      "text": "This is called the double\ncoincidence of wants."
+    },
+    {
+      "timestamp": "2:06",
+      "text": "Double coincidence, and\nit's worth writing down"
+    },
+    {
+      "timestamp": "2:10",
+      "text": "because people kind of reference this"
+    },
+    {
+      "timestamp": "2:12",
+      "text": "when we're talking about\nbarter economies of wants."
+    },
+    {
+      "timestamp": "2:16",
+      "text": "And by barter economy I just mean"
+    },
+    {
+      "timestamp": "2:18",
+      "text": "you know, this kind of set-up,"
+    },
+    {
+      "timestamp": "2:20",
+      "text": "but scaled up to the scale of society"
+    },
+    {
+      "timestamp": "2:22",
+      "text": "where everybody's trading\nbased on their specialty"
+    },
+    {
+      "timestamp": "2:24",
+      "text": "and what someone else needs."
+    },
+    {
+      "timestamp": "2:26",
+      "text": "And in a world of money this seems absurd,"
+    },
+    {
+      "timestamp": "2:29",
+      "text": "because in reality what you do,"
+    },
+    {
+      "timestamp": "2:31",
+      "text": "is you would be over here,"
+    },
+    {
+      "timestamp": "2:32",
+      "text": "and sure you would provide\nyour legal services,"
+    },
+    {
+      "timestamp": "2:35",
+      "text": "you'd kind of provide\nlegal services to someone"
+    },
+    {
+      "timestamp": "2:37",
+      "text": "as your way of adding value,"
+    },
+    {
+      "timestamp": "2:39",
+      "text": "but it would be for just\nanyone who wants it,"
+    },
+    {
+      "timestamp": "2:41",
+      "text": "not based on what they produce,"
+    },
+    {
+      "timestamp": "2:43",
+      "text": "and in response, in exchange for that,"
+    },
+    {
+      "timestamp": "2:45",
+      "text": "they give you cash, they\njust give you money,"
+    },
+    {
+      "timestamp": "2:48",
+      "text": "something that you can then use,"
+    },
+    {
+      "timestamp": "2:50",
+      "text": "that everybody accepts for\nwhatever it is that you want."
+    },
+    {
+      "timestamp": "2:53",
+      "text": "So in this case, if you want chairs,"
+    },
+    {
+      "timestamp": "2:56",
+      "text": "then you bring it over to\nthe guy who produces chairs"
+    },
+    {
+      "timestamp": "2:58",
+      "text": "and that's what he gives\nyou, you know, a chair."
+    },
+    {
+      "timestamp": "3:02",
+      "text": "And in so far as money\nserves this function,"
+    },
+    {
+      "timestamp": "3:05",
+      "text": "where it is kind of the\nuniversal thing to trade,"
+    },
+    {
+      "timestamp": "3:08",
+      "text": "it's called a medium of\nexchange, medium of exchange."
+    },
+    {
+      "timestamp": "3:17",
+      "text": "And what that means is anytime\nthat you want to exchange"
+    },
+    {
+      "timestamp": "3:20",
+      "text": "for something, this is\nthe common thing of value"
+    },
+    {
+      "timestamp": "3:23",
+      "text": "that you use to actually\ntrade with the world."
+    },
+    {
+      "timestamp": "3:26",
+      "text": "But that's not the only thing money does."
+    },
+    {
+      "timestamp": "3:27",
+      "text": "That's a really big part,"
+    },
+    {
+      "timestamp": "3:28",
+      "text": "that kind of allows the\nentire economy to exist,"
+    },
+    {
+      "timestamp": "3:30",
+      "text": "and it allows you to specialize"
+    },
+    {
+      "timestamp": "3:31",
+      "text": "in something like legal services."
+    },
+    {
+      "timestamp": "3:33",
+      "text": "But what else does money do?"
+    },
+    {
+      "timestamp": "3:34",
+      "text": "What else would be harder to\ndo in a world without money?"
+    },
+    {
+      "timestamp": "3:37",
+      "text": "Let's say you produce, as a lawyer,"
+    },
+    {
+      "timestamp": "3:40",
+      "text": "you know, producing legal services,"
+    },
+    {
+      "timestamp": "3:41",
+      "text": "a little bit more that you\nactually wanted to consume,"
+    },
+    {
+      "timestamp": "3:43",
+      "text": "and you're hoping to kind\nof save up some value,"
+    },
+    {
+      "timestamp": "3:46",
+      "text": "so that maybe later on\nyou can buy a house,"
+    },
+    {
+      "timestamp": "3:48",
+      "text": "or you can pay for your kid's education"
+    },
+    {
+      "timestamp": "3:50",
+      "text": "or something like that."
+    },
+    {
+      "timestamp": "3:51",
+      "text": "You want to actually start\nstoring value and saving it up."
+    },
+    {
+      "timestamp": "3:54",
+      "text": "Well, in this barter economy,"
+    },
+    {
+      "timestamp": "3:55",
+      "text": "you would have to find something,"
+    },
+    {
+      "timestamp": "3:57",
+      "text": "since money doesn't exist,"
+    },
+    {
+      "timestamp": "3:58",
+      "text": "you would have to find something of value"
+    },
+    {
+      "timestamp": "4:00",
+      "text": "and start storing that."
+    },
+    {
+      "timestamp": "4:01",
+      "text": "Maybe, you know, chairs\nmight hold their value"
+    },
+    {
+      "timestamp": "4:03",
+      "text": "so you're hoping to store them"
+    },
+    {
+      "timestamp": "4:04",
+      "text": "or maybe you have to buy land or something"
+    },
+    {
+      "timestamp": "4:06",
+      "text": "that you think will store it,"
+    },
+    {
+      "timestamp": "4:08",
+      "text": "but there's not kind of\na good de facto medium"
+    },
+    {
+      "timestamp": "4:10",
+      "text": "that you can do it for."
+    },
+    {
+      "timestamp": "4:11",
+      "text": "So in this sense, since that's something"
+    },
+    {
+      "timestamp": "4:13",
+      "text": "that we usually do with money,"
+    },
+    {
+      "timestamp": "4:14",
+      "text": "it's also called a good store of value."
+    },
+    {
+      "timestamp": "4:18",
+      "text": "So this is considered kind\nof a second use of money,"
+    },
+    {
+      "timestamp": "4:21",
+      "text": "store of value, distinct\nfrom a medium of exchange,"
+    },
+    {
+      "timestamp": "4:24",
+      "text": "because the idea of needing\nsomething to trade with"
+    },
+    {
+      "timestamp": "4:26",
+      "text": "is pretty different from\nwanting to kind of save value."
+    },
+    {
+      "timestamp": "4:30",
+      "text": "And for this third function,"
+    },
+    {
+      "timestamp": "4:31",
+      "text": "think back to this case\nwhere you're hoping to barter"
+    },
+    {
+      "timestamp": "4:33",
+      "text": "legal services for chairs."
+    },
+    {
+      "timestamp": "4:35",
+      "text": "I mean, once you start\ngetting into the specifics,"
+    },
+    {
+      "timestamp": "4:38",
+      "text": "you can start asking the question,"
+    },
+    {
+      "timestamp": "4:39",
+      "text": "well, actually, how many\nhours of legal services"
+    },
+    {
+      "timestamp": "4:43",
+      "text": "correspond to one chair?"
+    },
+    {
+      "timestamp": "4:45",
+      "text": "And if you want to buy\nsomething different,"
+    },
+    {
+      "timestamp": "4:47",
+      "text": "you're going grocery shopping,"
+    },
+    {
+      "timestamp": "4:48",
+      "text": "how many hours of legal services"
+    },
+    {
+      "timestamp": "4:50",
+      "text": "corresponds to buying one apple?"
+    },
+    {
+      "timestamp": "4:52",
+      "text": "And similarly the chair guy,"
+    },
+    {
+      "timestamp": "4:53",
+      "text": "he has to go off and every\ntime he's gonna buy an apple,"
+    },
+    {
+      "timestamp": "4:55",
+      "text": "he has to think how many\nchairs correspond to an apple?"
+    },
+    {
+      "timestamp": "4:57",
+      "text": "And trying to relate values like this"
+    },
+    {
+      "timestamp": "4:59",
+      "text": "starts getting really complicated"
+    },
+    {
+      "timestamp": "5:01",
+      "text": "unless you just have some kind\nof actual unit to deal with,"
+    },
+    {
+      "timestamp": "5:03",
+      "text": "something that you can use\nto actually measure value"
+    },
+    {
+      "timestamp": "5:06",
+      "text": "of everything, like a yardstick for value."
+    },
+    {
+      "timestamp": "5:08",
+      "text": "And of course in the real economy,"
+    },
+    {
+      "timestamp": "5:10",
+      "text": "we just give everything a\ndollar value, or a euro value,"
+    },
+    {
+      "timestamp": "5:13",
+      "text": "or a peso value, depending\non where you are,"
+    },
+    {
+      "timestamp": "5:15",
+      "text": "but you give it a value that\ncorresponds to the currency,"
+    },
+    {
+      "timestamp": "5:17",
+      "text": "to the money that you're dealing with."
+    },
+    {
+      "timestamp": "5:19",
+      "text": "So people will say money\nserves as a unit of value,"
+    },
+    {
+      "timestamp": "5:23",
+      "text": "a unit of value, and basically that means"
+    },
+    {
+      "timestamp": "5:26",
+      "text": "that it gives you the starting number,"
+    },
+    {
+      "timestamp": "5:28",
+      "text": "it gives you the meaning of the number one"
+    },
+    {
+      "timestamp": "5:30",
+      "text": "so that you can say, well\nif this is worth one dollar,"
+    },
+    {
+      "timestamp": "5:32",
+      "text": "then what is worth three dollars?"
+    },
+    {
+      "timestamp": "5:33",
+      "text": "Or maybe an hour of this lawyer's time"
+    },
+    {
+      "timestamp": "5:35",
+      "text": "is worth a hundred dollars,"
+    },
+    {
+      "timestamp": "5:36",
+      "text": "and one of these chairs is worth $50,"
+    },
+    {
+      "timestamp": "5:38",
+      "text": "and you can start actually\ncomparing the values"
+    },
+    {
+      "timestamp": "5:40",
+      "text": "of various different goods that way."
+    },
+    {
+      "timestamp": "5:42",
+      "text": "And I actually think this\nis a pretty interesting one."
+    },
+    {
+      "timestamp": "5:44",
+      "text": "This is the kind of thing"
+    },
+    {
+      "timestamp": "5:45",
+      "text": "that would be easy to underappreciate"
+    },
+    {
+      "timestamp": "5:47",
+      "text": "until you realize how important it is"
+    },
+    {
+      "timestamp": "5:49",
+      "text": "to have something like this."
+    },
+    {
+      "timestamp": "5:50",
+      "text": "And in the next video or two"
+    },
+    {
+      "timestamp": "5:51",
+      "text": "I'm going to talk about\na certain historical case"
+    },
+    {
+      "timestamp": "5:53",
+      "text": "of hyperinflation in Brazil\nwhere basically what happens"
+    },
+    {
+      "timestamp": "5:56",
+      "text": "is money loses some of these functions,"
+    },
+    {
+      "timestamp": "5:59",
+      "text": "and you can see just how much\na society actually breaks down"
+    },
+    {
+      "timestamp": "6:02",
+      "text": "if what is supposed to be money"
+    },
+    {
+      "timestamp": "6:03",
+      "text": "stops serving these functions."
+    },
+    {
+      "timestamp": "6:05",
+      "text": "So with that, I will see you next video."
+    }
+  ],
+  "full_text": "- [Voiceover] Hello, everyone, Grant here. So I'd like to talk to you today about the various functions of money. Functions of money. Now money, of course, is something that we all use every day and we kind of have a\ngeneral feel for what it is, but it's interesting to step back and actually contemplate what is money. What gives it its value? What is it that we use it for? Why is it that you can\nuse some things for money throughout history, you\nknow, people have used not just gold and silver but things like salt\nor cigarettes as money, and why other things can't be used. And economists generally\ndivide the functions of money, the things that it does for us into three different categories. And sometimes people\nadd a fourth in there. I won't get to that in this video, I'll talk about it in a different one, but there's kind of three main ones that people usually talk about. So if you were an economist, just kind of philosophizing about what the functions of money are, you might start by thinking, well, what does the world\nlook like without money? Like, for example, let's say that you were a lawyer and you provide\nlegal counsel to people and this is the service that you provide and this is the way you\nadd value to the economy, and let's say it's the case\nthat you're refurnishing and you want a chair, you\nwant to go out into the world and you want to buy a chair. Well, what that would require\nis that you find someone who happens to produce chairs. You find some person out there, and his way of adding value to society is to produce chairs,\nand this is what he does, and he's specialized at\nit and he's very good. Now the issue here, because\nmoney doesn't exist, you basically have to trade with him, you have to barter in some way. And this is what's\ncalled a barter economy. And in order to do that, given that you've specialized in law, is the thing that you\nprovide and add value with, you kind of have to hope\nthat he wants legal services. If he happens to be in a situation where he wants the thing that you provide, which in this case is legal services, and if that were true and\nyou had that good fortune, then you would be able to trade some legal services over to him and he would trade you\nsome number of chairs, and all would be well. But of course, this is kind of rare, especially given how specialized you are. And this idea where you want something and he wants something and\nthose line up with each other actually has a name. This is called the double\ncoincidence of wants. Double coincidence, and\nit's worth writing down because people kind of reference this when we're talking about\nbarter economies of wants. And by barter economy I just mean you know, this kind of set-up, but scaled up to the scale of society where everybody's trading\nbased on their specialty and what someone else needs. And in a world of money this seems absurd, because in reality what you do, is you would be over here, and sure you would provide\nyour legal services, you'd kind of provide\nlegal services to someone as your way of adding value, but it would be for just\nanyone who wants it, not based on what they produce, and in response, in exchange for that, they give you cash, they\njust give you money, something that you can then use, that everybody accepts for\nwhatever it is that you want. So in this case, if you want chairs, then you bring it over to\nthe guy who produces chairs and that's what he gives\nyou, you know, a chair. And in so far as money\nserves this function, where it is kind of the\nuniversal thing to trade, it's called a medium of\nexchange, medium of exchange. And what that means is anytime\nthat you want to exchange for something, this is\nthe common thing of value that you use to actually\ntrade with the world. But that's not the only thing money does. That's a really big part, that kind of allows the\nentire economy to exist, and it allows you to specialize in something like legal services. But what else does money do? What else would be harder to\ndo in a world without money? Let's say you produce, as a lawyer, you know, producing legal services, a little bit more that you\nactually wanted to consume, and you're hoping to kind\nof save up some value, so that maybe later on\nyou can buy a house, or you can pay for your kid's education or something like that. You want to actually start\nstoring value and saving it up. Well, in this barter economy, you would have to find something, since money doesn't exist, you would have to find something of value and start storing that. Maybe, you know, chairs\nmight hold their value so you're hoping to store them or maybe you have to buy land or something that you think will store it, but there's not kind of\na good de facto medium that you can do it for. So in this sense, since that's something that we usually do with money, it's also called a good store of value. So this is considered kind\nof a second use of money, store of value, distinct\nfrom a medium of exchange, because the idea of needing\nsomething to trade with is pretty different from\nwanting to kind of save value. And for this third function, think back to this case\nwhere you're hoping to barter legal services for chairs. I mean, once you start\ngetting into the specifics, you can start asking the question, well, actually, how many\nhours of legal services correspond to one chair? And if you want to buy\nsomething different, you're going grocery shopping, how many hours of legal services corresponds to buying one apple? And similarly the chair guy, he has to go off and every\ntime he's gonna buy an apple, he has to think how many\nchairs correspond to an apple? And trying to relate values like this starts getting really complicated unless you just have some kind\nof actual unit to deal with, something that you can use\nto actually measure value of everything, like a yardstick for value. And of course in the real economy, we just give everything a\ndollar value, or a euro value, or a peso value, depending\non where you are, but you give it a value that\ncorresponds to the currency, to the money that you're dealing with. So people will say money\nserves as a unit of value, a unit of value, and basically that means that it gives you the starting number, it gives you the meaning of the number one so that you can say, well\nif this is worth one dollar, then what is worth three dollars? Or maybe an hour of this lawyer's time is worth a hundred dollars, and one of these chairs is worth $50, and you can start actually\ncomparing the values of various different goods that way. And I actually think this\nis a pretty interesting one. This is the kind of thing that would be easy to underappreciate until you realize how important it is to have something like this. And in the next video or two I'm going to talk about\na certain historical case of hyperinflation in Brazil\nwhere basically what happens is money loses some of these functions, and you can see just how much\na society actually breaks down if what is supposed to be money stops serving these functions. So with that, I will see you next video.",
+  "segment_count": 174
+}

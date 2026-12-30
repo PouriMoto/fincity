@@ -1,0 +1,171 @@
+---
+title: "A 30-day log: find the leak"
+description: "Log 30 days of spending, spend ten minutes a week reviewing, and close your biggest leak with one small rule, without blame."
+---
+
+import Callout from '@fc/Callout.astro';
+import Say from '@fc/Say.astro';
+import Figure from '@fc/Figure.astro';
+import Spoiler from '@fc/Spoiler.astro';
+import Ask from '@fc/Ask.astro';
+import Think from '@fc/Think.astro';
+import Mission from '@fc/Mission.astro';
+import StudioCTA from '@fc/StudioCTA.astro';
+import Calc from '@fc/Calc.astro';
+import Cards from '@fc/Cards.astro';
+import Worksheet from '@fc/Worksheet.astro';
+import LessonCover from '@fc/LessonCover.astro';
+
+<LessonCover />
+
+The decision for this lesson: **starting today, log every cost the same day for 30 days and book a ten-minute review at the end of each week.**
+
+<Say who="teacher">If I asked how much you spent last month on eating out, subscriptions and rides, would you know the number?</Say>
+<Say who="student">Roughly; but when I add it up it is always more than I thought.</Say>
+
+<Ask id="tl-poll" type="poll" question="How do you follow your spending right now?" options={[
+	{ text: 'I do not log it; I keep it in my head', why: 'A common starting point. Memory drops small repeated costs, and a 30-day log makes exactly those visible.' },
+	{ text: 'Sometimes I glance at the bank statement', why: 'A statement is part of the picture; it misses cash and small payments.' },
+	{ text: 'I log in a notebook or an app', why: 'Great; this lesson simplifies the method and makes the review weekly.' },
+]} />
+
+## Why is guessing not enough?
+
+We know big costs (rent, instalments) precisely, but small repeated costs slip away: a drink, a food order, a subscription, a taxi fare. Each is small on its own; together they can exceed one big cost. A 30-day log makes them **visible**, because to change anything you first have to see it.
+
+<Callout type="myth" title="Common belief">
+"I know where my money goes."
+
+Self-report research shows people underestimate small repeated costs. It is not carelessness; it is how memory works. Logging replaces memory with data.
+</Callout>
+
+## Three methods, one rule
+
+The method matters less than the rule. Three simple methods:
+
+| Method | Good for | Weak point |
+|---|---|---|
+| Paper notebook or printed sheet | People who like writing by hand | Not always with you |
+| Phone note or app | People who always have their phone | Needs a habit |
+| Weekly bank-statement review | People who mostly pay by card | Misses cash |
+
+<Callout type="formula" title="The logging rule">
+Log each cost the same day, at most within 24 hours, with three things: amount, category, one word of explanation.
+</Callout>
+
+<Figure caption="The tracking loop: daily log, weekly review, one small rule and a quarterly rewrite">
+<svg class="fc-svg" viewBox="0 0 340 120" role="img" aria-label="The tracking loop"><rect class="a" x="8" y="30" width="74" height="60" rx="10"/><text class="t" x="45" y="64">Daily log</text><rect class="b" x="92" y="30" width="74" height="60" rx="10"/><text class="t" x="129" y="64">Weekly review</text><rect class="a" x="176" y="30" width="74" height="60" rx="10"/><text class="t" x="213" y="64">One rule</text><rect class="b" x="260" y="30" width="74" height="60" rx="10"/><text class="t" x="297" y="64">Quarterly</text></svg>
+</Figure>
+
+If you miss a day, write that day's costs from memory that night and carry on. The goal is not 30 flawless days; it is enough data to see a pattern.
+
+## Simple categories
+
+Start with eight: housing, food, transport, health, family, leisure and occasions, subscriptions and phone, other. "Other" should not exceed about 10% of the total; if it does, one of its items needs a category of its own. Also map the categories to the three groups from lesson one (essential, flexible, periodic) so your log stays tied to your one-month map.
+
+<Think id="tl-cats">
+Write three costs you made without thinking recently and say which category each belongs to.
+<Fragment slot="answer">They usually land in "leisure", "food" (ordering out) and "subscriptions and phone". If one fits nowhere, you may need a new category, or the cost is better split in two.</Fragment>
+</Think>
+
+<Ask id="tl-quiz1" question="What is the logging rule in this lesson?" options={[
+	{ text: 'Write everything from memory at the end of the month', why: 'Memory underestimates small costs; that is the very problem.' },
+	{ text: 'The same day, within 24 hours: amount, category, one word of explanation', correct: true, why: 'Right: logging close to the moment gives accurate data.' },
+	{ text: 'Only costs above a set amount', why: 'Small repeated costs are exactly the ones that create leaks.' },
+]} />
+
+## The ten-minute weekly review
+
+At the end of each week ask three questions. **What was the biggest cost? Which small cost repeated most? What did I not remember at all?** The third is the most important: a cost you did not remember is the leak. After month one, keep the same review for the next three months; permanent tracking is not required, but a review every few months keeps the numbers fresh.
+
+## A sample week
+
+Sara logged one week on her phone. Saturday: lunch out 180 thousand, taxi 60 thousand; Sunday: food order 150 thousand; Monday: music subscription 200 thousand; Tuesday: lunch out 180 thousand and taxi 60 thousand; Thursday: food order 150 thousand. In the weekly review she saw lunch out and food orders together came to 660 thousand, and that she had not counted the music subscription in her budget at all; the three questions led her straight there. She saw "food orders" as her leak and set one rule: at most twice a week. No blame, no cutting every pleasure.
+
+<Callout type="example">
+If Sara's rule settles at 4 orders a month at 150 thousand each, the monthly cost falls by 600 thousand toman from the current 1.2 million, about 7.2 million a year. The decision is hers; the log only showed the number. (Numbers are illustrative.)
+</Callout>
+
+## After 30 days: what do I change?
+
+Take three outputs from the log. First, **the total of each category**, so your one-month map moves from guesses to real numbers and you see how big your "flexible" spending truly is. Second, **one leak** for a small rule. Third, **one question** for next month, such as "what difference would it make without this subscription?" Then make logging lighter: for example full logging only in the first week of each month, and the three biggest costs only in the other weeks. That keeps the habit sustainable and light.
+
+## Finding the leak
+
+A leak is a small repeated cost whose total is large. The formula is simple.
+
+<Callout type="formula" title="Size of a leak">
+Monthly impact = amount each time × times per month  ·  Yearly impact = monthly impact × 12
+</Callout>
+
+<Callout type="example">
+A restaurant order at 150 thousand toman, 16 times a month: monthly impact = 150 × 16 = 2.4 million toman and yearly roughly 28.8 million. That is about half a month of the minimum wage. It is not necessarily bad; you now know how big it is and can choose deliberately. (Numbers are illustrative.)
+</Callout>
+
+<Calc kind="rate" />
+
+<Ask id="tl-quiz2" question="A subscription costs 200 thousand toman a month. What is its yearly impact?" options={[
+	{ text: '2.4 million toman', correct: true, why: 'Right: 200 thousand × 12 = 2.4 million.' },
+	{ text: '200 thousand toman', why: 'That is just one month; leaks are seen yearly.' },
+	{ text: '1 million toman', why: 'Multiplying by 12 gives 2.4, not 1.' },
+]} />
+
+## An Iranian number, with a date
+
+<Callout type="example" title="An Iranian number, with a date">
+The Statistical Center of Iran reported point-to-point inflation for Mehr 1405 at 88.7% (Trend report, 28 October 2026; the Statistical Center and the Central Bank publish different figures). Where prices move this fast, today's 30-day log is out of date in three months. So review by season: log 30 days again every three months and compare the numbers.
+</Callout>
+
+## Close the leak, without blame
+
+After logging, choose **just one leak** and set one small rule: a weekly cap, a day with no spending, or cancelling one subscription. The aim is not to remove every pleasure; it is to give your money to the things you value. If your logging goes patchy, that is fine; begin again. No "I failed"; just "again from today".
+
+<Callout type="warning">
+Logging is a tool for seeing, not for judging. If it makes you feel bad, make it simpler: only the three biggest costs each day.
+</Callout>
+
+See how much one point helps: <Spoiler id="tl-spoiler">Once you see your costs, one or two usually surprise you; those are your first candidates for a small rule.</Spoiler>
+
+<Ask id="tl-stance" type="poll" question="When you think about seeing your real spending numbers, which is closest to how you are?" options={[
+	{ text: 'I prefer not to look', why: 'This is only a description, neither better nor worse. Many people are here; a small start is fine.' },
+	{ text: 'Curious, but I have not started', why: 'A common description; one week logging just the three biggest costs is enough to begin.' },
+	{ text: 'I look now and then', why: 'That is already a starting point; you can make the gaps more regular or leave it.' },
+	{ text: 'I look regularly', why: 'A description of where you are now, not a score; answer again in a few months to see change.' },
+]} />
+
+## Common mistakes
+
+- Expecting a flawless log and quitting after one missed day.
+- Logging only the amount without a category, which makes review hard.
+- Trying to close every leak at once instead of one.
+- Forgetting the quarterly review when prices change.
+
+<Worksheet />
+
+<Mission id="tl-week1" items={[
+	'Choose a logging method (notebook, phone or statement).',
+	'Write the eight simple categories and map them to essential, flexible and periodic.',
+	'Log your costs the same day for 30 days.',
+	'At the end of each week do the ten-minute review with three questions.',
+	'Pick one leak and set one small rule.',
+]} />
+
+## Quick review
+
+<Cards id="tl-cards" items={[
+	{ front: 'Logging rule', back: 'The same day, within 24 hours: amount, category, one word of explanation.' },
+	{ front: 'Weekly review', back: 'Biggest cost, most repeated small cost, and what you did not remember.' },
+	{ front: 'Leak', back: 'A small repeated cost whose yearly total is large.' },
+	{ front: 'Quarterly rewrite', back: 'Every three months compare your numbers with current prices.' },
+]} />
+
+<StudioCTA />
+
+## Sources
+
+- Khan Academy (Texas Essential Knowledge and Skills: Personal Financial Literacy), unit "Budgeting and saving": the lesson structure follows this unit, rewritten in our own words and adapted for Iran.
+- OECD/INFE, Core Competencies Framework on Financial Literacy for Adults (2016).
+- CFPB, Your Money, Your Goals (budgeting and spending-tracking toolkit).
+- Statistical Center of Iran, point-to-point inflation for Mehr 1405 (88.7%); reported by Trend.az, 28 October 2026. Confirmed by the owner.
+
+Example numbers are illustrative and this lesson is not personal financial advice.

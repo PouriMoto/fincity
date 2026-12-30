@@ -1,0 +1,64 @@
+---
+import { labelsFor, locOf } from '../../lib/i18n';
+const l = locOf(Astro.url, Astro.currentLocale);
+const labels = labelsFor(l, ['noticeTitle', 'noticeNew', 'accountTitle', 'loginToSee', 'displayName', 'save', 'saved2', 'changePassword', 'oldPassword', 'newPassword', 'wrongOld', 'pwChanged', 'deleteAccount', 'deleteWarn', 'deleteConfirm', 'myResults', 'logout', 'email']);
+---
+<section class="fc-account" data-labels={labels} data-base={l === 'en' ? '/en' : '/fa'}></section>
+<script>
+	import { getAuth, logout, updateName, changePassword, deleteAccount } from '../../lib/auth';
+	import { openAuth } from '../../lib/authui';
+	import { API } from '../../lib/fc';
+	const root = document.querySelector<HTMLElement>('.fc-account')!;
+	const L = JSON.parse(root.dataset.labels!);
+	const el = (tag: string, cls = '', text = '') => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
+	const field = (label: string, name: string, type = 'text', value = '') => {
+		const w = el('label'); w.append(el('span', '', label));
+		const i = el('input') as HTMLInputElement; i.name = name; i.type = type; i.value = value; i.autocomplete = type === 'password' ? 'new-password' : 'off'; w.append(i); return { w, i };
+	};
+	let flash1 = '', flash2 = '';
+	function paint() {
+		const a = getAuth();
+		root.replaceChildren();
+		if (!a) {
+			root.append(el('p', '', L.loginToSee));
+			const b = el('button', 'fc-btn', L.login) as HTMLButtonElement; b.type = 'button'; b.addEventListener('click', () => openAuth(L, 'login')); root.append(b);
+			return;
+		}
+		const head = el('div', 'head'); head.append(el('span', 'av', [...(a.user.name || a.user.email)][0].toUpperCase()), el('div', '', a.user.email)); root.append(head);
+		// S11b: notices from the team (warnings)
+		if (API) {
+			const box = el('div', 'card notices'); root.append(box);
+			fetch(`${API}/fc/notices`, { headers: { Authorization: a.token } }).then((r) => r.json()).then((j) => {
+				const items = (j.items ?? []) as { id: string; text: string; read: boolean; created: string }[]; if (!items.length) { box.remove(); return; }
+				box.append(el('h3', '', L.noticeTitle));
+				for (const n of items) {
+					const p = el('p', 'notice' + (n.read ? '' : ' unread'), n.text); if (!n.read) { p.prepend(el('b', '', L.noticeNew + ' · ')); fetch(`${API}/fc/notices/${n.id}/read`, { method: 'POST', headers: { Authorization: a.token } }).catch(() => {}); }
+					box.append(p);
+				}
+			}).catch(() => box.remove());
+		}
+		// name
+		const card1 = el('div', 'card'); const f1 = field(L.displayName, 'name', 'text', a.user.name);
+		const save = el('button', 'fc-btn', L.save) as HTMLButtonElement; save.type = 'button'; const m1 = el('p', 'msg', flash1); flash1 = '';
+		save.addEventListener('click', async () => { flash1 = L.saved2; if (!(await updateName(f1.i.value.trim()))) { flash1 = ''; m1.textContent = L.errNet; } });
+		card1.append(f1.w, save, m1); root.append(card1);
+		// password
+		const card2 = el('div', 'card'); card2.append(el('h3', '', L.changePassword));
+		const o = field(L.oldPassword, 'old', 'password'), n = field(L.newPassword, 'new', 'password');
+		const b2 = el('button', 'fc-btn', L.changePassword) as HTMLButtonElement; b2.type = 'button'; const m2 = el('p', 'msg', flash2); flash2 = '';
+		b2.addEventListener('click', async () => { flash2 = L.pwChanged; if (!(await changePassword(o.i.value, n.i.value))) { flash2 = ''; m2.textContent = L.wrongOld; } });
+		card2.append(o.w, n.w, b2, m2); root.append(card2);
+		// actions
+		const row = el('div', 'row');
+		const res = el('a', 'fc-btn ghost', L.myResults) as HTMLAnchorElement; res.href = `${root.dataset.base}/me/`;
+		const out = el('button', 'fc-btn ghost', L.logout) as HTMLButtonElement; out.type = 'button'; out.addEventListener('click', logout);
+		row.append(res, out); root.append(row);
+		// delete
+		const card3 = el('div', 'card danger'); card3.append(el('h3', '', L.deleteAccount), el('p', 'fc-note', L.deleteWarn));
+		const del = el('button', 'fc-btn danger', L.deleteAccount) as HTMLButtonElement; del.type = 'button'; let armed = false;
+		del.addEventListener('click', async () => { if (!armed) { armed = true; del.textContent = L.deleteConfirm; return; } if (!(await deleteAccount())) del.textContent = L.errNet; });
+		card3.append(del); root.append(card3);
+	}
+	paint();
+	window.addEventListener('fc:auth', paint);
+</script>

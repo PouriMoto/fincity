@@ -1,0 +1,22 @@
+schema_version: 1
+id: investing.risk-uncertainty.risk-return
+version: 1
+order: 10
+status: planned
+title:
+  fa: ریسک در برابر بازده
+  en: Risk and return
+description:
+  fa: فهم رابطه ریسک و بازده و پرهیز از وعده بازده قطعی.
+  en: Understand risk-return trade-offs and avoid guaranteed-return claims.
+learning_objectives:
+- id: investing.risk-uncertainty.risk-return.objective.1
+  text:
+    fa: فرد بتواند فهم رابطه ریسک و بازده و پرهیز از وعده بازده قطعی.
+    en: Learners can Understand risk-return trade-offs and avoid guaranteed-return claims.
+  status: draft_for_review
+lesson_ids:
+- return-risk
+activity_ids: []
+indicator_ids:
+- risk_return_understanding

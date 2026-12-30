@@ -1,0 +1,47 @@
+schema_version: 1
+id: resilience.debt
+version: 1
+order: 40
+status: active
+title:
+  fa: مدیریت بدهی و تعهدات
+  en: Debt and Obligations
+description:
+  fa: فهم هزینه بدهی، اولویت‌بندی تعهدات و شناخت گزینه‌های تصمیم‌گیری.
+  en: A structured learning package covering debt and obligations.
+problem_statement:
+  fa: فهم هزینه بدهی، اولویت‌بندی تعهدات و شناخت گزینه‌های تصمیم‌گیری.
+  en: A learner needs a structured way to understand and apply debt and obligations.
+prerequisites: []
+learning_objectives:
+- id: resilience.debt.objective.1
+  text:
+    fa: فرد بتواند مفاهیم اصلی «مدیریت بدهی و تعهدات» را در یک موقعیت آموزشی توضیح دهد و به کار گیرد.
+    en: Learners can explain and apply the core ideas of debt and obligations in a learning scenario.
+parts:
+- debt-types
+- debt-cost
+- repayment
+- debt-prevention
+lesson_ids:
+- debt
+- debt-cost
+- repayment-options
+- debt-review
+measurement_dimensions:
+- debt_management
+indicator_ids:
+- debt_concepts_knowledge
+- obligations_mapped
+- repayment_plan_created
+- debt_review_followthrough
+activity_ids:
+- resilience.debt.worksheet
+completion:
+  required_parts: all
+  final_review: null
+  completion_does_not_imply_real_world_financial_improvement: true
+estimated_minutes: null
+content_quality:
+  evidence_review_required: true
+  expert_review_required_for_high_stakes_topics: true

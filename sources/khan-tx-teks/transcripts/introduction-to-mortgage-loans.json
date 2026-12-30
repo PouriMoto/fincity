@@ -1,0 +1,1478 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/core-finance/housing/mortgages-tutorial/v/introduction-to-mortgage-loans",
+  "slug": "introduction-to-mortgage-loans",
+  "title": "Introduction to mortgage loans",
+  "description": "Learn how mortgages work, how to use a mortgage calculator, and how to use a spreadsheet to show the payoff of a mortgage over time and the interest paid each year. Click here to download the spreadsheet from the video.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Voiceover] What I\nwant to do in this video"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "is explain what a mortgage is."
+    },
+    {
+      "timestamp": "0:03",
+      "text": "I think most of us have at\nleast a general sense of it,"
+    },
+    {
+      "timestamp": "0:05",
+      "text": "but even better than that,\nactually go into the numbers"
+    },
+    {
+      "timestamp": "0:07",
+      "text": "and understand a little bit\nof what you are actually doing"
+    },
+    {
+      "timestamp": "0:11",
+      "text": "when you're paying a\nmortgage, what it's made up of"
+    },
+    {
+      "timestamp": "0:13",
+      "text": "and how much of it is interest"
+    },
+    {
+      "timestamp": "0:15",
+      "text": "versus how much of it is\nactually paying down the loan."
+    },
+    {
+      "timestamp": "0:18",
+      "text": "Let's just start with a little example."
+    },
+    {
+      "timestamp": "0:20",
+      "text": "Let's say that there\nis a house that I like."
+    },
+    {
+      "timestamp": "0:24",
+      "text": "Let's say that that is the house"
+    },
+    {
+      "timestamp": "0:26",
+      "text": "that I would like to purchase."
+    },
+    {
+      "timestamp": "0:28",
+      "text": "It has a price tag of, let's say that"
+    },
+    {
+      "timestamp": "0:31",
+      "text": "I need to pay $500,000 to buy that house."
+    },
+    {
+      "timestamp": "0:36",
+      "text": "This is the seller of\nthe house right here."
+    },
+    {
+      "timestamp": "0:39",
+      "text": "And they have a mustache."
+    },
+    {
+      "timestamp": "0:41",
+      "text": "That's the seller of the house."
+    },
+    {
+      "timestamp": "0:43",
+      "text": "I would like to buy it."
+    },
+    {
+      "timestamp": "0:45",
+      "text": "I would like to buy the\nhouse. This is me right here."
+    },
+    {
+      "timestamp": "0:50",
+      "text": "And I've been able to\nsave up $125,000 dollars."
+    },
+    {
+      "timestamp": "0:54",
+      "text": "I've been able to save up\n$125,000 but I would really like"
+    },
+    {
+      "timestamp": "0:57",
+      "text": "to live in that house so I go to a bank."
+    },
+    {
+      "timestamp": "1:00",
+      "text": "I go to a bank, let me get\na good color for a bank."
+    },
+    {
+      "timestamp": "1:04",
+      "text": "That is the bank right there."
+    },
+    {
+      "timestamp": "1:07",
+      "text": "And I say, \"Mr. Bank, can you lend me"
+    },
+    {
+      "timestamp": "1:09",
+      "text": "\"the rest of the amount\nI need for that house?\""
+    },
+    {
+      "timestamp": "1:12",
+      "text": "Which is essentially $375,000."
+    },
+    {
+      "timestamp": "1:15",
+      "text": "I'm putting 25% down.\nThis number right here,"
+    },
+    {
+      "timestamp": "1:19",
+      "text": "that is 25% of $500,000."
+    },
+    {
+      "timestamp": "1:25",
+      "text": "So I ask the bank, \"Can I\nhave a loan for the balance?"
+    },
+    {
+      "timestamp": "1:27",
+      "text": "Can I have $375,000 loan?\""
+    },
+    {
+      "timestamp": "1:30",
+      "text": "And the bank says, \"Sure.\nYou seem like a nice guy"
+    },
+    {
+      "timestamp": "1:34",
+      "text": "\"with a good job who\nhas good credit rating."
+    },
+    {
+      "timestamp": "1:37",
+      "text": "\"I will give you the loan but while you're"
+    },
+    {
+      "timestamp": "1:40",
+      "text": "paying off the loan you can't\nhave the title of that house."
+    },
+    {
+      "timestamp": "1:43",
+      "text": "\"We have to have that title of the house"
+    },
+    {
+      "timestamp": "1:45",
+      "text": "\"and once you pay off the loan,"
+    },
+    {
+      "timestamp": "1:47",
+      "text": "\"we're going to give you\nthe title of the house.\""
+    },
+    {
+      "timestamp": "1:50",
+      "text": "What's gonna happen here is\nthe loan is gonna go to me,"
+    },
+    {
+      "timestamp": "1:55",
+      "text": "so it's $375,000."
+    },
+    {
+      "timestamp": "1:59",
+      "text": "$375,000 loan."
+    },
+    {
+      "timestamp": "2:03",
+      "text": "Then I can go and buy the house."
+    },
+    {
+      "timestamp": "2:06",
+      "text": "I'm gonna give the total $500,000,"
+    },
+    {
+      "timestamp": "2:09",
+      "text": "$500,000 to the seller of the house,"
+    },
+    {
+      "timestamp": "2:12",
+      "text": "and I'll actually move\ninto the house myself,"
+    },
+    {
+      "timestamp": "2:15",
+      "text": "assuming I'm using it\nfor my own residence."
+    },
+    {
+      "timestamp": "2:17",
+      "text": "But the title of the house, the document"
+    },
+    {
+      "timestamp": "2:20",
+      "text": "that says who actually owns the house."
+    },
+    {
+      "timestamp": "2:24",
+      "text": "This is the home title."
+    },
+    {
+      "timestamp": "2:27",
+      "text": "This is the title of the house."
+    },
+    {
+      "timestamp": "2:29",
+      "text": "Home title."
+    },
+    {
+      "timestamp": "2:33",
+      "text": "It will not go to me.\nIt will go to the bank."
+    },
+    {
+      "timestamp": "2:38",
+      "text": "The home title will go from the seller,"
+    },
+    {
+      "timestamp": "2:39",
+      "text": "or maybe even the seller's bank,"
+    },
+    {
+      "timestamp": "2:41",
+      "text": "because maybe they haven't\npaid off their mortgage."
+    },
+    {
+      "timestamp": "2:43",
+      "text": "It will go to the bank\nthat I'm borrowing from."
+    },
+    {
+      "timestamp": "2:47",
+      "text": "This transferring of the\ntitle to secure a loan."
+    },
+    {
+      "timestamp": "2:50",
+      "text": "When I say \"secure a\nloan,\" I'm saying I need to"
+    },
+    {
+      "timestamp": "2:53",
+      "text": "give something to the\nlender in case I don't"
+    },
+    {
+      "timestamp": "2:55",
+      "text": "pay back the loan or if I just disappear."
+    },
+    {
+      "timestamp": "2:57",
+      "text": "This is the security right here."
+    },
+    {
+      "timestamp": "3:00",
+      "text": "That is technically what a mortgage is."
+    },
+    {
+      "timestamp": "3:04",
+      "text": "This pledging of the title\nas the security for the loan,"
+    },
+    {
+      "timestamp": "3:10",
+      "text": "that's what a mortgage is."
+    },
+    {
+      "timestamp": "3:13",
+      "text": "It actually comes from old French."
+    },
+    {
+      "timestamp": "3:15",
+      "text": "Mort means dead, and\nthe gage means pledge."
+    },
+    {
+      "timestamp": "3:21",
+      "text": "I'm 100% sure I'm mispronouncing it,"
+    },
+    {
+      "timestamp": "3:24",
+      "text": "but it comes from dead pledge"
+    },
+    {
+      "timestamp": "3:25",
+      "text": "because I'm pledging it\nnow but that pledge will"
+    },
+    {
+      "timestamp": "3:28",
+      "text": "eventually die once I pay off the loan."
+    },
+    {
+      "timestamp": "3:31",
+      "text": "Once I pay off the loan this\npledge of the title to the bank"
+    },
+    {
+      "timestamp": "3:35",
+      "text": "will die and it will come back to me."
+    },
+    {
+      "timestamp": "3:37",
+      "text": "That's why it's called a\ndead pledge, or a mortgage."
+    },
+    {
+      "timestamp": "3:41",
+      "text": "And probably because it\ncomes from old French"
+    },
+    {
+      "timestamp": "3:43",
+      "text": "is the reason we don't say\nmort-gage, we say mortgage."
+    },
+    {
+      "timestamp": "3:46",
+      "text": "But anyway, this is a\nlittle bit technical,"
+    },
+    {
+      "timestamp": "3:48",
+      "text": "but normally when people\nrefer to a mortgage"
+    },
+    {
+      "timestamp": "3:50",
+      "text": "they're really referring\nto the loan itself."
+    },
+    {
+      "timestamp": "3:53",
+      "text": "They're really referring\nto the mortgage loan."
+    },
+    {
+      "timestamp": "3:59",
+      "text": "What I want to do in\nthe rest of this video"
+    },
+    {
+      "timestamp": "4:01",
+      "text": "is use a screenshot from\na spreadsheet I made"
+    },
+    {
+      "timestamp": "4:04",
+      "text": "to actually show you the math,"
+    },
+    {
+      "timestamp": "4:06",
+      "text": "or actually show you what your\nmortgage payment is going to."
+    },
+    {
+      "timestamp": "4:10",
+      "text": "You can download this\nspreadsheet at khanacademy,"
+    },
+    {
+      "timestamp": "4:16",
+      "text": "khanacademy.org/downloads/mortgagecalculator"
+    },
+    {
+      "timestamp": "4:31",
+      "text": "Or actually, even better, just\ngo to the downloads folder"
+    },
+    {
+      "timestamp": "4:36",
+      "text": "and on your web browser\nyou'll see a bunch of files,"
+    },
+    {
+      "timestamp": "4:38",
+      "text": "and it will be the file\ncalled MortgageCalculator,"
+    },
+    {
+      "timestamp": "4:42",
+      "text": "MortgageCalculator.xlsx."
+    },
+    {
+      "timestamp": "4:51",
+      "text": "It's a Microsoft 2007 format."
+    },
+    {
+      "timestamp": "4:53",
+      "text": "Just go to this URL, then\nyou'll see all the files there"
+    },
+    {
+      "timestamp": "4:56",
+      "text": "and you can just download this file"
+    },
+    {
+      "timestamp": "4:58",
+      "text": "if you want to play with it."
+    },
+    {
+      "timestamp": "4:59",
+      "text": "What it does here, in this\nkind of dark brown color,"
+    },
+    {
+      "timestamp": "5:02",
+      "text": "these are the assumptions\nthat you can input"
+    },
+    {
+      "timestamp": "5:04",
+      "text": "and then you can change these\ncells in your spreadsheet"
+    },
+    {
+      "timestamp": "5:06",
+      "text": "without breaking the whole spreadsheet."
+    },
+    {
+      "timestamp": "5:09",
+      "text": "Here I've assumed a 5.5% interest rate."
+    },
+    {
+      "timestamp": "5:12",
+      "text": "I'm buying a $500,000 home."
+    },
+    {
+      "timestamp": "5:17",
+      "text": "It's a 25% down payment,"
+    },
+    {
+      "timestamp": "5:19",
+      "text": "that's the $125,000 that I had saved up,"
+    },
+    {
+      "timestamp": "5:23",
+      "text": "that I talked about right over there."
+    },
+    {
+      "timestamp": "5:27",
+      "text": "And then the loan amount."
+    },
+    {
+      "timestamp": "5:29",
+      "text": "Well, I have 125, I'm\ngonna have to borrow 375,"
+    },
+    {
+      "timestamp": "5:31",
+      "text": "it calculates it for us."
+    },
+    {
+      "timestamp": "5:33",
+      "text": "And then I'm gonna get a\npretty plain vanilla loan."
+    },
+    {
+      "timestamp": "5:35",
+      "text": "This is gonna be a 30 year."
+    },
+    {
+      "timestamp": "5:37",
+      "text": "When I say term in years, this\nis how long the loan is for."
+    },
+    {
+      "timestamp": "5:40",
+      "text": "So 30 years."
+    },
+    {
+      "timestamp": "5:42",
+      "text": "It's gonna be a 30 year\nfixed-rate mortgage."
+    },
+    {
+      "timestamp": "5:45",
+      "text": "Fixed rate, which means the\ninterest rate won't change."
+    },
+    {
+      "timestamp": "5:49",
+      "text": "We'll talk about that a little bit."
+    },
+    {
+      "timestamp": "5:50",
+      "text": "This 5.5% that I'm paying\non the money that I borrowed"
+    },
+    {
+      "timestamp": "5:55",
+      "text": "will not change over the\ncourse of the 30 years."
+    },
+    {
+      "timestamp": "5:58",
+      "text": "We will see that the amount I've borrowed"
+    },
+    {
+      "timestamp": "5:59",
+      "text": "changes as I pay down some of the loan."
+    },
+    {
+      "timestamp": "6:02",
+      "text": "This little tax rate that I have here,"
+    },
+    {
+      "timestamp": "6:04",
+      "text": "this is to actually figure\nout what is the tax savings"
+    },
+    {
+      "timestamp": "6:07",
+      "text": "of the interest deduction on my loan."
+    },
+    {
+      "timestamp": "6:09",
+      "text": "We'll talk about that in a second,"
+    },
+    {
+      "timestamp": "6:10",
+      "text": "you can ignore it for now."
+    },
+    {
+      "timestamp": "6:12",
+      "text": "Then these other things\nthat aren't in brown,"
+    },
+    {
+      "timestamp": "6:13",
+      "text": "you shouldn't mess with these if you"
+    },
+    {
+      "timestamp": "6:15",
+      "text": "actually do open up the\nspreadsheet yourself."
+    },
+    {
+      "timestamp": "6:17",
+      "text": "These are automatically calculated."
+    },
+    {
+      "timestamp": "6:19",
+      "text": "This right here is a\nmonthly interest rate."
+    },
+    {
+      "timestamp": "6:21",
+      "text": "So it's literally the\nannual interest rate, 5.5%,"
+    },
+    {
+      "timestamp": "6:25",
+      "text": "divided by 12."
+    },
+    {
+      "timestamp": "6:26",
+      "text": "And most mortgage loans are\ncompounded on a monthly basis"
+    },
+    {
+      "timestamp": "6:30",
+      "text": "so at the end of every month\nthey see how much money you owe"
+    },
+    {
+      "timestamp": "6:33",
+      "text": "and they will charge you"
+    },
+    {
+      "timestamp": "6:34",
+      "text": "this much interest on that for the month."
+    },
+    {
+      "timestamp": "6:37",
+      "text": "Now given all of these assumptions,"
+    },
+    {
+      "timestamp": "6:38",
+      "text": "there's a little bit of\nbehind-the-scenes math,"
+    },
+    {
+      "timestamp": "6:40",
+      "text": "and in a future video I\nmight actually show you"
+    },
+    {
+      "timestamp": "6:42",
+      "text": "how to calculate what the\nactual mortgage payment is."
+    },
+    {
+      "timestamp": "6:45",
+      "text": "It's actually a pretty\ninteresting problem."
+    },
+    {
+      "timestamp": "6:47",
+      "text": "But for a $500,000 loan--\nWell, a $500,000 house,"
+    },
+    {
+      "timestamp": "6:51",
+      "text": "a $375,000 loan over 30 years\nat a 5.5% interest rate,"
+    },
+    {
+      "timestamp": "6:56",
+      "text": "my mortgage payment is\ngoing to be roughly $2,100."
+    },
+    {
+      "timestamp": "7:03",
+      "text": "Right when I bought the house,"
+    },
+    {
+      "timestamp": "7:05",
+      "text": "I want to introduce a\nlittle bit of vocabulary,"
+    },
+    {
+      "timestamp": "7:07",
+      "text": "and we've talked about this\nin some of the other videos."
+    },
+    {
+      "timestamp": "7:09",
+      "text": "There's a asset in question\nright here, it's called a house."
+    },
+    {
+      "timestamp": "7:14",
+      "text": "And we're assuming it's worth $500,000."
+    },
+    {
+      "timestamp": "7:17",
+      "text": "We're assuming it's worth\n$500,000. That is an asset."
+    },
+    {
+      "timestamp": "7:22",
+      "text": "It's an asset because it\ngives you future benefit;"
+    },
+    {
+      "timestamp": "7:23",
+      "text": "The future benefit of\nbeing able to live in it."
+    },
+    {
+      "timestamp": "7:26",
+      "text": "Now there's a liability\nagainst that asset,"
+    },
+    {
+      "timestamp": "7:28",
+      "text": "that's the mortgage loan."
+    },
+    {
+      "timestamp": "7:30",
+      "text": "That's a $375,000 liability."
+    },
+    {
+      "timestamp": "7:34",
+      "text": "$375,000 loan or debt."
+    },
+    {
+      "timestamp": "7:39",
+      "text": "If this was your balance sheet,"
+    },
+    {
+      "timestamp": "7:41",
+      "text": "if this was all of your assets\nand this is all of your debt,"
+    },
+    {
+      "timestamp": "7:45",
+      "text": "and you were essentially\nto sell the assets"
+    },
+    {
+      "timestamp": "7:47",
+      "text": "and pay off the debt,"
+    },
+    {
+      "timestamp": "7:48",
+      "text": "if you sell the house you get the title,"
+    },
+    {
+      "timestamp": "7:49",
+      "text": "you can get the money, then\nyou pay it back to the bank."
+    },
+    {
+      "timestamp": "7:52",
+      "text": "Well actually, it doesn't\nnecessarily go into that order"
+    },
+    {
+      "timestamp": "7:54",
+      "text": "but I won't get too technical."
+    },
+    {
+      "timestamp": "7:55",
+      "text": "But if you were to unwind\nthis transaction immediately"
+    },
+    {
+      "timestamp": "7:57",
+      "text": "after doing it, then you\nwould have a $500,000 house,"
+    },
+    {
+      "timestamp": "8:01",
+      "text": "you'd pay off your $375,000 in debt,"
+    },
+    {
+      "timestamp": "8:04",
+      "text": "and you would get, in\nyour pocket, $125,000,"
+    },
+    {
+      "timestamp": "8:10",
+      "text": "which is exactly what your\noriginal down payment was."
+    },
+    {
+      "timestamp": "8:12",
+      "text": "But this is your equity."
+    },
+    {
+      "timestamp": "8:14",
+      "text": "The reason why I'm pointing it out now is,"
+    },
+    {
+      "timestamp": "8:17",
+      "text": "in this video I'm not\ngonna assume anything"
+    },
+    {
+      "timestamp": "8:19",
+      "text": "about the house price,\nwhether it goes up or down,"
+    },
+    {
+      "timestamp": "8:21",
+      "text": "we're assuming it's constant."
+    },
+    {
+      "timestamp": "8:23",
+      "text": "But you could not assume it's constant"
+    },
+    {
+      "timestamp": "8:24",
+      "text": "and play with the\nspreadsheet a little bit."
+    },
+    {
+      "timestamp": "8:26",
+      "text": "But I'm introducing this\nbecause as we pay down the debt"
+    },
+    {
+      "timestamp": "8:30",
+      "text": "this number's going to get smaller."
+    },
+    {
+      "timestamp": "8:32",
+      "text": "So this number is getting smaller."
+    },
+    {
+      "timestamp": "8:34",
+      "text": "Let's say at some point\nthis is only 300,000."
+    },
+    {
+      "timestamp": "8:36",
+      "text": "Then my equity is going to get bigger."
+    },
+    {
+      "timestamp": "8:38",
+      "text": "So you could do equity is\nhow much value you have"
+    },
+    {
+      "timestamp": "8:41",
+      "text": "after you pay off the debt for your house."
+    },
+    {
+      "timestamp": "8:44",
+      "text": "If you were to sell the\nhouse, pay off the debt,"
+    },
+    {
+      "timestamp": "8:45",
+      "text": "what do you have left over for yourself."
+    },
+    {
+      "timestamp": "8:50",
+      "text": "This is the real wealth in the\nhouse, this is what you own."
+    },
+    {
+      "timestamp": "8:54",
+      "text": "Wealth in house, or the\nactual what the owner has."
+    },
+    {
+      "timestamp": "8:57",
+      "text": "What I've done here is--"
+    },
+    {
+      "timestamp": "9:01",
+      "text": "Actually before I get to\nthe chart let me actually"
+    },
+    {
+      "timestamp": "9:02",
+      "text": "show you how I calculate the chart."
+    },
+    {
+      "timestamp": "9:04",
+      "text": "I do this over the course of\n30 years, and it goes by month."
+    },
+    {
+      "timestamp": "9:07",
+      "text": "So you can imagine that there's actually"
+    },
+    {
+      "timestamp": "9:09",
+      "text": "360 rows here in the actual spreadsheet,"
+    },
+    {
+      "timestamp": "9:11",
+      "text": "and you'll see that if\nyou go and open it up."
+    },
+    {
+      "timestamp": "9:14",
+      "text": "But I just want to show you what I did."
+    },
+    {
+      "timestamp": "9:16",
+      "text": "On month 0, which I don't show\nhere, you borrow $375,000."
+    },
+    {
+      "timestamp": "9:21",
+      "text": "Now, over the course of that month"
+    },
+    {
+      "timestamp": "9:23",
+      "text": "they're going to charge you .46% interest."
+    },
+    {
+      "timestamp": "9:26",
+      "text": "Remember, that was 5.5% divided by 12."
+    },
+    {
+      "timestamp": "9:30",
+      "text": ".46% interest on $375,000 is $1,718.75."
+    },
+    {
+      "timestamp": "9:38",
+      "text": "So I haven't made any\nmortgage payments yet."
+    },
+    {
+      "timestamp": "9:40",
+      "text": "I've borrowed 375,000."
+    },
+    {
+      "timestamp": "9:43",
+      "text": "This much interest essentially\ngot built up on top of that,"
+    },
+    {
+      "timestamp": "9:47",
+      "text": "it got accrued."
+    },
+    {
+      "timestamp": "9:48",
+      "text": "So now before I've paid\nany of my payments,"
+    },
+    {
+      "timestamp": "9:50",
+      "text": "instead of owing 375,000 at\nthe end of the first month,"
+    },
+    {
+      "timestamp": "9:53",
+      "text": "I owe $376,718."
+    },
+    {
+      "timestamp": "9:58",
+      "text": "Now, I'm a good guy, I'm not\ngonna default on my mortgage"
+    },
+    {
+      "timestamp": "10:02",
+      "text": "so I make that first mortgage payment that"
+    },
+    {
+      "timestamp": "10:04",
+      "text": "we calculated right over here."
+    },
+    {
+      "timestamp": "10:09",
+      "text": "After I make that payment\nthen I'm essentially,"
+    },
+    {
+      "timestamp": "10:12",
+      "text": "what's my loan balance\nafter making that payment?"
+    },
+    {
+      "timestamp": "10:15",
+      "text": "Well, this was before making the payment,"
+    },
+    {
+      "timestamp": "10:17",
+      "text": "so you subtract the payment from it."
+    },
+    {
+      "timestamp": "10:18",
+      "text": "This is my loan balance after the payment."
+    },
+    {
+      "timestamp": "10:21",
+      "text": "Now this right here, the\nlittle asterisk here,"
+    },
+    {
+      "timestamp": "10:24",
+      "text": "this is my equity now."
+    },
+    {
+      "timestamp": "10:25",
+      "text": "So remember, I started\nwith $125,000 of equity."
+    },
+    {
+      "timestamp": "10:29",
+      "text": "After paying one loan balance,\nafter my first payment,"
+    },
+    {
+      "timestamp": "10:33",
+      "text": "I now have $125,410 in equity,"
+    },
+    {
+      "timestamp": "10:38",
+      "text": "so my equity has gone up by exactly $410."
+    },
+    {
+      "timestamp": "10:42",
+      "text": "Now you're probably saying,\n\"Gee. I made a $2,000 payment,"
+    },
+    {
+      "timestamp": "10:45",
+      "text": "\"roughly a $2,000 payment,"
+    },
+    {
+      "timestamp": "10:48",
+      "text": "\"and my equity only went up by $410"
+    },
+    {
+      "timestamp": "10:51",
+      "text": "\"Shouldn't this debt\nhave gone down by $2,000"
+    },
+    {
+      "timestamp": "10:54",
+      "text": "\"and my equity have gone up by $2,000?\""
+    },
+    {
+      "timestamp": "10:56",
+      "text": "And the answer is no because you"
+    },
+    {
+      "timestamp": "10:58",
+      "text": "had to pay all of this interest."
+    },
+    {
+      "timestamp": "11:00",
+      "text": "So at the very beginning, your payment,"
+    },
+    {
+      "timestamp": "11:03",
+      "text": "your $2,000 payment, is mostly interest."
+    },
+    {
+      "timestamp": "11:07",
+      "text": "Only $410 of it is principal."
+    },
+    {
+      "timestamp": "11:12",
+      "text": "So as your loan balance goes down"
+    },
+    {
+      "timestamp": "11:15",
+      "text": "you're going to pay less interest here,"
+    },
+    {
+      "timestamp": "11:17",
+      "text": "so each of your payments are going to be"
+    },
+    {
+      "timestamp": "11:18",
+      "text": "more weighted towards principal,"
+    },
+    {
+      "timestamp": "11:20",
+      "text": "and less weighted towards interest."
+    },
+    {
+      "timestamp": "11:22",
+      "text": "And then to figure out the next line,"
+    },
+    {
+      "timestamp": "11:24",
+      "text": "this interest accrued right here,"
+    },
+    {
+      "timestamp": "11:25",
+      "text": "I took your loan balance\nexiting the last month,"
+    },
+    {
+      "timestamp": "11:29",
+      "text": "multiplied that times .46%."
+    },
+    {
+      "timestamp": "11:33",
+      "text": "You get this new interest accrued."
+    },
+    {
+      "timestamp": "11:35",
+      "text": "This is your new pre-payment balance."
+    },
+    {
+      "timestamp": "11:36",
+      "text": "I pay my mortgage again.\nThis is my new loan balance."
+    },
+    {
+      "timestamp": "11:40",
+      "text": "And notice, already by month\ntwo, $2 more went to principal."
+    },
+    {
+      "timestamp": "11:44",
+      "text": "and $2 less went to interest."
+    },
+    {
+      "timestamp": "11:46",
+      "text": "And over the course of 360\nmonths you're going to see that"
+    },
+    {
+      "timestamp": "11:49",
+      "text": "it's an actual, sizable difference,"
+    },
+    {
+      "timestamp": "11:51",
+      "text": "and that's what this\nchart shows us right here."
+    },
+    {
+      "timestamp": "11:53",
+      "text": "This is the interest\nand principal portions"
+    },
+    {
+      "timestamp": "11:55",
+      "text": "of our mortgage payment."
+    },
+    {
+      "timestamp": "11:57",
+      "text": "So this entire height\nright here, this is--"
+    },
+    {
+      "timestamp": "12:00",
+      "text": "Let me scroll down a little bit."
+    },
+    {
+      "timestamp": "12:02",
+      "text": "This is by month. So this\nentire height, you notice,"
+    },
+    {
+      "timestamp": "12:04",
+      "text": "this is exactly our mortgage\npayment, this $2,129."
+    },
+    {
+      "timestamp": "12:10",
+      "text": "Now, on that very first month\nyou saw that of my $2,100,"
+    },
+    {
+      "timestamp": "12:16",
+      "text": "only $400 of it, this is the $400."
+    },
+    {
+      "timestamp": "12:20",
+      "text": "Only $400 of it went to\nactually pay down the principal,"
+    },
+    {
+      "timestamp": "12:24",
+      "text": "the actual loan amount."
+    },
+    {
+      "timestamp": "12:26",
+      "text": "The rest of it went to pay down interest,"
+    },
+    {
+      "timestamp": "12:29",
+      "text": "the interest for that month."
+    },
+    {
+      "timestamp": "12:32",
+      "text": "Most of it went for the\ninterest of the month."
+    },
+    {
+      "timestamp": "12:33",
+      "text": "But as I start paying down the loan,"
+    },
+    {
+      "timestamp": "12:35",
+      "text": "as the loan balance gets\nsmaller and smaller,"
+    },
+    {
+      "timestamp": "12:37",
+      "text": "each of my payments, there's\nless interest to pay."
+    },
+    {
+      "timestamp": "12:41",
+      "text": "Let me do a better color than that."
+    },
+    {
+      "timestamp": "12:42",
+      "text": "There's less interest. We go\nout here, this is month 198,"
+    },
+    {
+      "timestamp": "12:46",
+      "text": "over there that last month\nthere was less interest,"
+    },
+    {
+      "timestamp": "12:49",
+      "text": "so more of my $2,100 actually\ngoes to pay off the loan"
+    },
+    {
+      "timestamp": "12:56",
+      "text": "until we get all the way to month 360."
+    },
+    {
+      "timestamp": "12:58",
+      "text": "You can see this in\nthe actual spreadsheet."
+    },
+    {
+      "timestamp": "13:00",
+      "text": "At month 360 my final payment"
+    },
+    {
+      "timestamp": "13:02",
+      "text": "is all going to pay off the principal."
+    },
+    {
+      "timestamp": "13:04",
+      "text": "Very little, if anything,\nof that is interest."
+    },
+    {
+      "timestamp": "13:07",
+      "text": "Now, the last thing I want\nto talk about in this video,"
+    },
+    {
+      "timestamp": "13:09",
+      "text": "without making it too long,"
+    },
+    {
+      "timestamp": "13:11",
+      "text": "is this idea of a interest tax deduction."
+    },
+    {
+      "timestamp": "13:14",
+      "text": "A lot of times you'll hear\nfinancial planners or realtors"
+    },
+    {
+      "timestamp": "13:16",
+      "text": "tell you the benefit of buying your house"
+    },
+    {
+      "timestamp": "13:19",
+      "text": "is it has tax advantages, and it does."
+    },
+    {
+      "timestamp": "13:22",
+      "text": "Your interest is tax deductible."
+    },
+    {
+      "timestamp": "13:25",
+      "text": "Your interest, not your whole payment."
+    },
+    {
+      "timestamp": "13:26",
+      "text": "Your interest is tax deductible."
+    },
+    {
+      "timestamp": "13:34",
+      "text": "I want to be very clear\nwhat deductible means."
+    },
+    {
+      "timestamp": "13:36",
+      "text": "First let's talk about\nwhat the interest means."
+    },
+    {
+      "timestamp": "13:38",
+      "text": "This whole time over 30 years\nI am paying $2,100 a month,"
+    },
+    {
+      "timestamp": "13:42",
+      "text": "or $2129.21 a month."
+    },
+    {
+      "timestamp": "13:46",
+      "text": "Now the beginning, a\nlot of that is interest."
+    },
+    {
+      "timestamp": "13:49",
+      "text": "So on month one, 1,700\nof that was interest."
+    },
+    {
+      "timestamp": "13:52",
+      "text": "That $1,700 is tax deductible."
+    },
+    {
+      "timestamp": "13:56",
+      "text": "As we go further and further,"
+    },
+    {
+      "timestamp": "13:57",
+      "text": "each month I get smaller and\nsmaller tax deductible portion"
+    },
+    {
+      "timestamp": "14:01",
+      "text": "of my actual mortgage payment."
+    },
+    {
+      "timestamp": "14:04",
+      "text": "Out here the tax deduction\nis actually very small,"
+    },
+    {
+      "timestamp": "14:06",
+      "text": "as I'm getting ready to\npay off my entire mortgage"
+    },
+    {
+      "timestamp": "14:10",
+      "text": "and get the title of my house."
+    },
+    {
+      "timestamp": "14:11",
+      "text": "I want to be very clear on this notion"
+    },
+    {
+      "timestamp": "14:13",
+      "text": "of what tax deductible even means,"
+    },
+    {
+      "timestamp": "14:15",
+      "text": "because I think it is\nmisunderstood very often."
+    },
+    {
+      "timestamp": "14:20",
+      "text": "Let's say in one year\nI paid, I don't know,"
+    },
+    {
+      "timestamp": "14:25",
+      "text": "I'm gonna make up a number,"
+    },
+    {
+      "timestamp": "14:26",
+      "text": "I didn't calculate it on the spreadsheet."
+    },
+    {
+      "timestamp": "14:28",
+      "text": "Let's say in year one I\npay $10,000 in interest."
+    },
+    {
+      "timestamp": "14:36",
+      "text": "10,000 in interest."
+    },
+    {
+      "timestamp": "14:39",
+      "text": "Remember, my actual payments\nwill be higher than that"
+    },
+    {
+      "timestamp": "14:42",
+      "text": "because some of my payments went"
+    },
+    {
+      "timestamp": "14:44",
+      "text": "to actually paying down the loan."
+    },
+    {
+      "timestamp": "14:45",
+      "text": "But let's say 10,000 went to interest."
+    },
+    {
+      "timestamp": "14:49",
+      "text": "And let's say before this,"
+    },
+    {
+      "timestamp": "14:50",
+      "text": "let's say before this\nI was making 100,000,"
+    },
+    {
+      "timestamp": "14:54",
+      "text": "let's put the loan aside."
+    },
+    {
+      "timestamp": "14:55",
+      "text": "Let's say I was making $100,000 a year,"
+    },
+    {
+      "timestamp": "14:59",
+      "text": "and let's say I was paying\nroughly 35% on that 100,000."
+    },
+    {
+      "timestamp": "15:03",
+      "text": "I won't go into the whole tax structure"
+    },
+    {
+      "timestamp": "15:05",
+      "text": "and the different\nbrackets and all of that."
+    },
+    {
+      "timestamp": "15:07",
+      "text": "Let's say if I didn't have this mortgage"
+    },
+    {
+      "timestamp": "15:09",
+      "text": "I would pay 35% taxes,"
+    },
+    {
+      "timestamp": "15:13",
+      "text": "which would be about $35,000\nin taxes for that year."
+    },
+    {
+      "timestamp": "15:19",
+      "text": "This is just a rough estimate."
+    },
+    {
+      "timestamp": "15:21",
+      "text": "When you say that $10,000\nis tax deductible,"
+    },
+    {
+      "timestamp": "15:25",
+      "text": "the interest is tax deductible,"
+    },
+    {
+      "timestamp": "15:26",
+      "text": "that does not mean that I can\njust take it from the $35,000"
+    },
+    {
+      "timestamp": "15:31",
+      "text": "that I would have normally\nowed and only pay 25,000."
+    },
+    {
+      "timestamp": "15:34",
+      "text": "What it means is I can deduct\nthis amount from my income."
+    },
+    {
+      "timestamp": "15:38",
+      "text": "When I tell the IRS how\nmuch did I make this year,"
+    },
+    {
+      "timestamp": "15:41",
+      "text": "instead of saying I made $100,000,\nI say that I made $90,000"
+    },
+    {
+      "timestamp": "15:46",
+      "text": "because I was able to deduct this,"
+    },
+    {
+      "timestamp": "15:48",
+      "text": "not directly from my taxes,"
+    },
+    {
+      "timestamp": "15:50",
+      "text": "I was able to deduct it from my income."
+    },
+    {
+      "timestamp": "15:53",
+      "text": "So now if I only made $90,000 --"
+    },
+    {
+      "timestamp": "15:56",
+      "text": "and this is, I'm doing a\ngross oversimplification"
+    },
+    {
+      "timestamp": "15:58",
+      "text": "of how taxes actually get calculated --"
+    },
+    {
+      "timestamp": "16:00",
+      "text": "and I pay 35% of that, let's\nget the calculator out."
+    },
+    {
+      "timestamp": "16:06",
+      "text": "Let's get the calculator."
+    },
+    {
+      "timestamp": "16:08",
+      "text": "So 90 times .35 is equal to 31,500."
+    },
+    {
+      "timestamp": "16:15",
+      "text": "So this will be equal to $31,500."
+    },
+    {
+      "timestamp": "16:23",
+      "text": "$31,500."
+    },
+    {
+      "timestamp": "16:25",
+      "text": "Off of a 10,000 deduction,\n$10,000 of deductible interest,"
+    },
+    {
+      "timestamp": "16:30",
+      "text": "I essentially saved $3,500.\nI did not save $10,000."
+    },
+    {
+      "timestamp": "16:35",
+      "text": "Another way to think about it,"
+    },
+    {
+      "timestamp": "16:37",
+      "text": "if I paid 10,000 interest\nand my tax rate is 35%,"
+    },
+    {
+      "timestamp": "16:40",
+      "text": "I'm gonna save 35% of\nthis in actual taxes."
+    },
+    {
+      "timestamp": "16:45",
+      "text": "This is what people mean\nwhen they say deductible."
+    },
+    {
+      "timestamp": "16:47",
+      "text": "You're deducting it from the income"
+    },
+    {
+      "timestamp": "16:48",
+      "text": "that you report to the IRS."
+    },
+    {
+      "timestamp": "16:50",
+      "text": "If there's something that\nyou could take straight"
+    },
+    {
+      "timestamp": "16:52",
+      "text": "from your taxes, that's\ncalled a tax credit."
+    },
+    {
+      "timestamp": "16:55",
+      "text": "If there was some special\nthing that you could actually"
+    },
+    {
+      "timestamp": "16:57",
+      "text": "deduct it straight from your\ntaxes, that's a tax credit."
+    },
+    {
+      "timestamp": "17:02",
+      "text": "But a deduction just\ntakes it from your income."
+    },
+    {
+      "timestamp": "17:05",
+      "text": "On this spreadsheet I\njust want to show you"
+    },
+    {
+      "timestamp": "17:07",
+      "text": "that I actually calculated, in that month,"
+    },
+    {
+      "timestamp": "17:09",
+      "text": "how much of a tax deduction do you get."
+    },
+    {
+      "timestamp": "17:12",
+      "text": "So for example, just off\nof the first month you paid"
+    },
+    {
+      "timestamp": "17:15",
+      "text": "$1,700 in interest of your\n$2,100 mortgage payment,"
+    },
+    {
+      "timestamp": "17:21",
+      "text": "so 35% of that, and I got 35%\nas one of your assumptions,"
+    },
+    {
+      "timestamp": "17:25",
+      "text": "35% of $1,700, I will save\n$600 in taxes on that month."
+    },
+    {
+      "timestamp": "17:31",
+      "text": "So roughly over the\ncourse of the first year"
+    },
+    {
+      "timestamp": "17:34",
+      "text": "I'm gonna save about $7,000 in taxes,"
+    },
+    {
+      "timestamp": "17:37",
+      "text": "so that's nothing to sneeze at."
+    },
+    {
+      "timestamp": "17:39",
+      "text": "Anyway, hopefully you found this helpful"
+    },
+    {
+      "timestamp": "17:41",
+      "text": "and I encourage you to\ngo to that spreadsheet,"
+    },
+    {
+      "timestamp": "17:44",
+      "text": "and play with the assumptions,"
+    },
+    {
+      "timestamp": "17:46",
+      "text": "only the assumptions in this brown color"
+    },
+    {
+      "timestamp": "17:47",
+      "text": "unless you really know what\nyou're doing with a spreadsheet,"
+    },
+    {
+      "timestamp": "17:49",
+      "text": "and you can see how this\nactually changes based on"
+    },
+    {
+      "timestamp": "17:53",
+      "text": "different interest rates,\ndifferent loan amounts,"
+    },
+    {
+      "timestamp": "17:55",
+      "text": "different down payments, different terms."
+    },
+    {
+      "timestamp": "17:57",
+      "text": "Different tax rates,"
+    },
+    {
+      "timestamp": "17:58",
+      "text": "that will actually change the tax savings,"
+    },
+    {
+      "timestamp": "18:01",
+      "text": "and you can play around\nwith the different types"
+    },
+    {
+      "timestamp": "18:03",
+      "text": "of fixed mortgages on this spreadsheet."
+    }
+  ],
+  "full_text": "- [Voiceover] What I\nwant to do in this video is explain what a mortgage is. I think most of us have at\nleast a general sense of it, but even better than that,\nactually go into the numbers and understand a little bit\nof what you are actually doing when you're paying a\nmortgage, what it's made up of and how much of it is interest versus how much of it is\nactually paying down the loan. Let's just start with a little example. Let's say that there\nis a house that I like. Let's say that that is the house that I would like to purchase. It has a price tag of, let's say that I need to pay $500,000 to buy that house. This is the seller of\nthe house right here. And they have a mustache. That's the seller of the house. I would like to buy it. I would like to buy the\nhouse. This is me right here. And I've been able to\nsave up $125,000 dollars. I've been able to save up\n$125,000 but I would really like to live in that house so I go to a bank. I go to a bank, let me get\na good color for a bank. That is the bank right there. And I say, \"Mr. Bank, can you lend me \"the rest of the amount\nI need for that house?\" Which is essentially $375,000. I'm putting 25% down.\nThis number right here, that is 25% of $500,000. So I ask the bank, \"Can I\nhave a loan for the balance? Can I have $375,000 loan?\" And the bank says, \"Sure.\nYou seem like a nice guy \"with a good job who\nhas good credit rating. \"I will give you the loan but while you're paying off the loan you can't\nhave the title of that house. \"We have to have that title of the house \"and once you pay off the loan, \"we're going to give you\nthe title of the house.\" What's gonna happen here is\nthe loan is gonna go to me, so it's $375,000. $375,000 loan. Then I can go and buy the house. I'm gonna give the total $500,000, $500,000 to the seller of the house, and I'll actually move\ninto the house myself, assuming I'm using it\nfor my own residence. But the title of the house, the document that says who actually owns the house. This is the home title. This is the title of the house. Home title. It will not go to me.\nIt will go to the bank. The home title will go from the seller, or maybe even the seller's bank, because maybe they haven't\npaid off their mortgage. It will go to the bank\nthat I'm borrowing from. This transferring of the\ntitle to secure a loan. When I say \"secure a\nloan,\" I'm saying I need to give something to the\nlender in case I don't pay back the loan or if I just disappear. This is the security right here. That is technically what a mortgage is. This pledging of the title\nas the security for the loan, that's what a mortgage is. It actually comes from old French. Mort means dead, and\nthe gage means pledge. I'm 100% sure I'm mispronouncing it, but it comes from dead pledge because I'm pledging it\nnow but that pledge will eventually die once I pay off the loan. Once I pay off the loan this\npledge of the title to the bank will die and it will come back to me. That's why it's called a\ndead pledge, or a mortgage. And probably because it\ncomes from old French is the reason we don't say\nmort-gage, we say mortgage. But anyway, this is a\nlittle bit technical, but normally when people\nrefer to a mortgage they're really referring\nto the loan itself. They're really referring\nto the mortgage loan. What I want to do in\nthe rest of this video is use a screenshot from\na spreadsheet I made to actually show you the math, or actually show you what your\nmortgage payment is going to. You can download this\nspreadsheet at khanacademy, khanacademy.org/downloads/mortgagecalculator Or actually, even better, just\ngo to the downloads folder and on your web browser\nyou'll see a bunch of files, and it will be the file\ncalled MortgageCalculator, MortgageCalculator.xlsx. It's a Microsoft 2007 format. Just go to this URL, then\nyou'll see all the files there and you can just download this file if you want to play with it. What it does here, in this\nkind of dark brown color, these are the assumptions\nthat you can input and then you can change these\ncells in your spreadsheet without breaking the whole spreadsheet. Here I've assumed a 5.5% interest rate. I'm buying a $500,000 home. It's a 25% down payment, that's the $125,000 that I had saved up, that I talked about right over there. And then the loan amount. Well, I have 125, I'm\ngonna have to borrow 375, it calculates it for us. And then I'm gonna get a\npretty plain vanilla loan. This is gonna be a 30 year. When I say term in years, this\nis how long the loan is for. So 30 years. It's gonna be a 30 year\nfixed-rate mortgage. Fixed rate, which means the\ninterest rate won't change. We'll talk about that a little bit. This 5.5% that I'm paying\non the money that I borrowed will not change over the\ncourse of the 30 years. We will see that the amount I've borrowed changes as I pay down some of the loan. This little tax rate that I have here, this is to actually figure\nout what is the tax savings of the interest deduction on my loan. We'll talk about that in a second, you can ignore it for now. Then these other things\nthat aren't in brown, you shouldn't mess with these if you actually do open up the\nspreadsheet yourself. These are automatically calculated. This right here is a\nmonthly interest rate. So it's literally the\nannual interest rate, 5.5%, divided by 12. And most mortgage loans are\ncompounded on a monthly basis so at the end of every month\nthey see how much money you owe and they will charge you this much interest on that for the month. Now given all of these assumptions, there's a little bit of\nbehind-the-scenes math, and in a future video I\nmight actually show you how to calculate what the\nactual mortgage payment is. It's actually a pretty\ninteresting problem. But for a $500,000 loan--\nWell, a $500,000 house, a $375,000 loan over 30 years\nat a 5.5% interest rate, my mortgage payment is\ngoing to be roughly $2,100. Right when I bought the house, I want to introduce a\nlittle bit of vocabulary, and we've talked about this\nin some of the other videos. There's a asset in question\nright here, it's called a house. And we're assuming it's worth $500,000. We're assuming it's worth\n$500,000. That is an asset. It's an asset because it\ngives you future benefit; The future benefit of\nbeing able to live in it. Now there's a liability\nagainst that asset, that's the mortgage loan. That's a $375,000 liability. $375,000 loan or debt. If this was your balance sheet, if this was all of your assets\nand this is all of your debt, and you were essentially\nto sell the assets and pay off the debt, if you sell the house you get the title, you can get the money, then\nyou pay it back to the bank. Well actually, it doesn't\nnecessarily go into that order but I won't get too technical. But if you were to unwind\nthis transaction immediately after doing it, then you\nwould have a $500,000 house, you'd pay off your $375,000 in debt, and you would get, in\nyour pocket, $125,000, which is exactly what your\noriginal down payment was. But this is your equity. The reason why I'm pointing it out now is, in this video I'm not\ngonna assume anything about the house price,\nwhether it goes up or down, we're assuming it's constant. But you could not assume it's constant and play with the\nspreadsheet a little bit. But I'm introducing this\nbecause as we pay down the debt this number's going to get smaller. So this number is getting smaller. Let's say at some point\nthis is only 300,000. Then my equity is going to get bigger. So you could do equity is\nhow much value you have after you pay off the debt for your house. If you were to sell the\nhouse, pay off the debt, what do you have left over for yourself. This is the real wealth in the\nhouse, this is what you own. Wealth in house, or the\nactual what the owner has. What I've done here is-- Actually before I get to\nthe chart let me actually show you how I calculate the chart. I do this over the course of\n30 years, and it goes by month. So you can imagine that there's actually 360 rows here in the actual spreadsheet, and you'll see that if\nyou go and open it up. But I just want to show you what I did. On month 0, which I don't show\nhere, you borrow $375,000. Now, over the course of that month they're going to charge you .46% interest. Remember, that was 5.5% divided by 12. .46% interest on $375,000 is $1,718.75. So I haven't made any\nmortgage payments yet. I've borrowed 375,000. This much interest essentially\ngot built up on top of that, it got accrued. So now before I've paid\nany of my payments, instead of owing 375,000 at\nthe end of the first month, I owe $376,718. Now, I'm a good guy, I'm not\ngonna default on my mortgage so I make that first mortgage payment that we calculated right over here. After I make that payment\nthen I'm essentially, what's my loan balance\nafter making that payment? Well, this was before making the payment, so you subtract the payment from it. This is my loan balance after the payment. Now this right here, the\nlittle asterisk here, this is my equity now. So remember, I started\nwith $125,000 of equity. After paying one loan balance,\nafter my first payment, I now have $125,410 in equity, so my equity has gone up by exactly $410. Now you're probably saying,\n\"Gee. I made a $2,000 payment, \"roughly a $2,000 payment, \"and my equity only went up by $410 \"Shouldn't this debt\nhave gone down by $2,000 \"and my equity have gone up by $2,000?\" And the answer is no because you had to pay all of this interest. So at the very beginning, your payment, your $2,000 payment, is mostly interest. Only $410 of it is principal. So as your loan balance goes down you're going to pay less interest here, so each of your payments are going to be more weighted towards principal, and less weighted towards interest. And then to figure out the next line, this interest accrued right here, I took your loan balance\nexiting the last month, multiplied that times .46%. You get this new interest accrued. This is your new pre-payment balance. I pay my mortgage again.\nThis is my new loan balance. And notice, already by month\ntwo, $2 more went to principal. and $2 less went to interest. And over the course of 360\nmonths you're going to see that it's an actual, sizable difference, and that's what this\nchart shows us right here. This is the interest\nand principal portions of our mortgage payment. So this entire height\nright here, this is-- Let me scroll down a little bit. This is by month. So this\nentire height, you notice, this is exactly our mortgage\npayment, this $2,129. Now, on that very first month\nyou saw that of my $2,100, only $400 of it, this is the $400. Only $400 of it went to\nactually pay down the principal, the actual loan amount. The rest of it went to pay down interest, the interest for that month. Most of it went for the\ninterest of the month. But as I start paying down the loan, as the loan balance gets\nsmaller and smaller, each of my payments, there's\nless interest to pay. Let me do a better color than that. There's less interest. We go\nout here, this is month 198, over there that last month\nthere was less interest, so more of my $2,100 actually\ngoes to pay off the loan until we get all the way to month 360. You can see this in\nthe actual spreadsheet. At month 360 my final payment is all going to pay off the principal. Very little, if anything,\nof that is interest. Now, the last thing I want\nto talk about in this video, without making it too long, is this idea of a interest tax deduction. A lot of times you'll hear\nfinancial planners or realtors tell you the benefit of buying your house is it has tax advantages, and it does. Your interest is tax deductible. Your interest, not your whole payment. Your interest is tax deductible. I want to be very clear\nwhat deductible means. First let's talk about\nwhat the interest means. This whole time over 30 years\nI am paying $2,100 a month, or $2129.21 a month. Now the beginning, a\nlot of that is interest. So on month one, 1,700\nof that was interest. That $1,700 is tax deductible. As we go further and further, each month I get smaller and\nsmaller tax deductible portion of my actual mortgage payment. Out here the tax deduction\nis actually very small, as I'm getting ready to\npay off my entire mortgage and get the title of my house. I want to be very clear on this notion of what tax deductible even means, because I think it is\nmisunderstood very often. Let's say in one year\nI paid, I don't know, I'm gonna make up a number, I didn't calculate it on the spreadsheet. Let's say in year one I\npay $10,000 in interest. 10,000 in interest. Remember, my actual payments\nwill be higher than that because some of my payments went to actually paying down the loan. But let's say 10,000 went to interest. And let's say before this, let's say before this\nI was making 100,000, let's put the loan aside. Let's say I was making $100,000 a year, and let's say I was paying\nroughly 35% on that 100,000. I won't go into the whole tax structure and the different\nbrackets and all of that. Let's say if I didn't have this mortgage I would pay 35% taxes, which would be about $35,000\nin taxes for that year. This is just a rough estimate. When you say that $10,000\nis tax deductible, the interest is tax deductible, that does not mean that I can\njust take it from the $35,000 that I would have normally\nowed and only pay 25,000. What it means is I can deduct\nthis amount from my income. When I tell the IRS how\nmuch did I make this year, instead of saying I made $100,000,\nI say that I made $90,000 because I was able to deduct this, not directly from my taxes, I was able to deduct it from my income. So now if I only made $90,000 -- and this is, I'm doing a\ngross oversimplification of how taxes actually get calculated -- and I pay 35% of that, let's\nget the calculator out. Let's get the calculator. So 90 times .35 is equal to 31,500. So this will be equal to $31,500. $31,500. Off of a 10,000 deduction,\n$10,000 of deductible interest, I essentially saved $3,500.\nI did not save $10,000. Another way to think about it, if I paid 10,000 interest\nand my tax rate is 35%, I'm gonna save 35% of\nthis in actual taxes. This is what people mean\nwhen they say deductible. You're deducting it from the income that you report to the IRS. If there's something that\nyou could take straight from your taxes, that's\ncalled a tax credit. If there was some special\nthing that you could actually deduct it straight from your\ntaxes, that's a tax credit. But a deduction just\ntakes it from your income. On this spreadsheet I\njust want to show you that I actually calculated, in that month, how much of a tax deduction do you get. So for example, just off\nof the first month you paid $1,700 in interest of your\n$2,100 mortgage payment, so 35% of that, and I got 35%\nas one of your assumptions, 35% of $1,700, I will save\n$600 in taxes on that month. So roughly over the\ncourse of the first year I'm gonna save about $7,000 in taxes, so that's nothing to sneeze at. Anyway, hopefully you found this helpful and I encourage you to\ngo to that spreadsheet, and play with the assumptions, only the assumptions in this brown color unless you really know what\nyou're doing with a spreadsheet, and you can see how this\nactually changes based on different interest rates,\ndifferent loan amounts, different down payments, different terms. Different tax rates, that will actually change the tax savings, and you can play around\nwith the different types of fixed mortgages on this spreadsheet.",
+  "segment_count": 367
+}

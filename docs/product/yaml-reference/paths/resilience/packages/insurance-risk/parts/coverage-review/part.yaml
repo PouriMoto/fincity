@@ -1,0 +1,23 @@
+schema_version: 1
+id: resilience.insurance-risk.coverage-review
+version: 1
+order: 30
+status: planned
+title:
+  fa: بررسی نیاز و پوشش
+  en: Reviewing needs and coverage
+description:
+  fa: ساخت پرسش‌های لازم برای بررسی آگاهانه پوشش.
+  en: Build questions for informed coverage review.
+learning_objectives:
+- id: resilience.insurance-risk.coverage-review.objective.1
+  text:
+    fa: فرد بتواند ساخت پرسش‌های لازم برای بررسی آگاهانه پوشش.
+    en: Learners can Build questions for informed coverage review.
+  status: draft_for_review
+lesson_ids:
+- coverage-checklist
+activity_ids:
+- resilience.insurance.worksheet
+indicator_ids:
+- risk_review_completed

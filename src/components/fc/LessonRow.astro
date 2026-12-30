@@ -1,0 +1,28 @@
+---
+// L1: horizontal scroll row of lesson cards (thumbnail = lesson cover, fallback = colored tile).
+import { getCollection } from 'astro:content';
+import { PATHS, plans } from '../../data';
+import { t } from '../../lib/i18n';
+import Pic from './Pic.astro';
+interface Props { lang: 'fa' | 'en' }
+const { lang } = Astro.props;
+const ids = new Set((await getCollection('docs')).map((d) => d.id));
+const cards = PATHS.flatMap((p) => [...p.topics].filter((x) => ids.has(`${lang}/learn/${p.id}/${x.slug}`)).map((x) => ({ p, x })));
+const tile = { teal: '#0e7c86', amber: '#f2a900', coral: '#e4572e' } as Record<string, string>;
+---
+<section class="fc-row not-content" dir={lang === 'fa' ? 'rtl' : 'ltr'}>
+	<header><h2>{t(lang, 'l1Row')}</h2><small>{t(lang, 'l1RowSub')}</small></header>
+	<ul>
+		{cards.map(({ p, x }) => (
+			<li>
+				<a href={`/${lang}/learn/${p.id}/${x.slug}/`} data-home={`row-${x.slug}`}>
+					<Pic name={`lessons/${p.id}/${x.slug}-cover`} alt={x.title[lang]} w={320} h={140}>
+						<svg viewBox="0 0 320 140" aria-hidden="true"><rect width="320" height="140" fill={tile[p.color]} opacity=".85" /><circle cx="270" cy="30" r="60" fill="#fff" opacity=".2" /></svg>
+					</Pic>
+					<b>{x.title[lang]}</b>
+					<small><span class={`chip lv-${x.access}`}>{plans.levels.find((l) => l.id === x.access)!.label[lang]}</span>{x.minutes ? ` ${x.minutes} ${t(lang, 'l1Minutes')}` : ''}</small>
+				</a>
+			</li>
+		))}
+	</ul>
+</section>

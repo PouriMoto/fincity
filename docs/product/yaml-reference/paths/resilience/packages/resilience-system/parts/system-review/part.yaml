@@ -1,0 +1,23 @@
+schema_version: 1
+id: resilience.resilience-system.system-review
+version: 1
+order: 40
+status: planned
+title:
+  fa: ارزیابی و بازبینی
+  en: Assessment and review
+description:
+  fa: مرور برنامه و تعیین موعد بازبینی بعدی.
+  en: Review the plan and set the next review date.
+learning_objectives:
+- id: resilience.resilience-system.system-review.objective.1
+  text:
+    fa: فرد بتواند مرور برنامه و تعیین موعد بازبینی بعدی.
+    en: Learners can Review the plan and set the next review date.
+  status: draft_for_review
+lesson_ids:
+- resilience-review
+activity_ids:
+- resilience.resilience-system.worksheet
+indicator_ids:
+- financial_habit_followthrough

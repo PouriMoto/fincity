@@ -1,0 +1,23 @@
+schema_version: 1
+id: resilience.budgeting.budget-purpose
+version: 1
+order: 10
+status: active
+title:
+  fa: بودجه به‌عنوان ابزار تصمیم
+  en: Budget as a decision tool
+description:
+  fa: فهم بودجه به‌عنوان ابزار انتخاب و نه محدودیت صرف.
+  en: Understand budgeting as a choice tool, not merely restriction.
+learning_objectives:
+- id: resilience.budgeting.budget-purpose.objective.1
+  text:
+    fa: فرد بتواند فهم بودجه به‌عنوان ابزار انتخاب و نه محدودیت صرف.
+    en: Learners can Understand budgeting as a choice tool, not merely restriction.
+  status: draft_for_review
+lesson_ids:
+- budgeting
+activity_ids:
+- resilience.budgeting.worksheet
+indicator_ids:
+- budget_plan_created

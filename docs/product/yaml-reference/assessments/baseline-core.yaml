@@ -1,0 +1,94 @@
+id: profile.baseline.core
+version: 1
+status: draft_for_review
+title:
+  fa: نقطه شروع من
+  en: My Starting Point
+purpose:
+  fa: ثبت زمینه و اولویت اولیه برای شخصی‌سازی تجربه؛ نه تشخیص یا ارزیابی جامع سلامت مالی.
+  en: Capture context and initial priorities for tailoring the experience, not to diagnose or comprehensively score
+    financial health.
+required: false
+estimated_minutes: 3
+sections:
+- id: current_goal
+  kind: single_select
+  required: false
+  options:
+  - understand_behavior
+  - manage_cashflow
+  - build_emergency_reserve
+  - manage_debt
+  - learn_investing
+  - plan_life_goals
+  storage: sync_optional
+  sensitivity: personal
+- id: life_stage
+  kind: single_select
+  required: false
+  options:
+  - student
+  - early_career
+  - employed
+  - self_employed
+  - business_owner
+  - caregiver
+  - retired
+  - other
+  - prefer_not_to_say
+  storage: sync_optional
+  sensitivity: personal
+- id: income_pattern
+  kind: single_select
+  required: false
+  options:
+  - regular
+  - variable
+  - project_based
+  - currently_no_personal_income
+  - prefer_not_to_say
+  storage: sync_optional
+  sensitivity: personal
+- id: responsibility_context
+  kind: single_select
+  required: false
+  options:
+  - individual
+  - shared_household
+  - family_dependents
+  - business_and_personal
+  - prefer_not_to_say
+  storage: sync_optional
+  sensitivity: personal
+- id: focus_area
+  kind: multi_select
+  required: false
+  options:
+  - behavior
+  - cashflow
+  - budgeting
+  - debt
+  - emergency_fund
+  - risk
+  - investing_basics
+  - life_goals
+  storage: sync_optional
+  sensitivity: personal
+excluded_by_default:
+- exact_income
+- account_balance
+- account_number
+- exact_debt_amount
+- portfolio_holdings
+- free_text_financial_details
+outputs:
+- profile_context_snapshot
+- recommended_start_package
+does_not_measure:
+- actual_financial_health
+- investment_suitability
+- psychological_traits
+privacy:
+  default_storage: local_first
+  sync_requires_consent: true
+  free_text: local_only

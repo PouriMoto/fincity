@@ -1,0 +1,14 @@
+{
+ "version": 1,
+ "type": "worksheet",
+ "status": "live",
+ "title": { "fa": "کاربرگ صندوق اضطراری", "en": "Emergency fund worksheet" },
+ "entry": {
+  "fa": "/worksheets/resilience/emergency-fund-fa.html",
+  "en": "/worksheets/resilience/emergency-fund-en.html"
+ },
+ "measures": ["emergency_target_defined"],
+ "completion": "all_required_fields",
+ "bands": ["months"],
+ "storage": "bands_only"
+}

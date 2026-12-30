@@ -1,0 +1,1166 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/ap-macroeconomics/economic-iondicators-and-the-business-cycle/21/v/parsing-gross-domestic-product",
+  "slug": "parsing-gross-domestic-product",
+  "title": "Parsing gross domestic product",
+  "description": "In this video, we break down GDP into its components to better understand what's counted in GDP and what's not counted. ",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "Narrator: In the last\nvideo we took a look at"
+    },
+    {
+      "timestamp": "0:02",
+      "text": "what is probably the\nsimplest possible economy"
+    },
+    {
+      "timestamp": "0:05",
+      "text": "and it's not even clear\nthat this economy is"
+    },
+    {
+      "timestamp": "0:07",
+      "text": "even possible; this one person economy."
+    },
+    {
+      "timestamp": "0:10",
+      "text": "To make it more analogous\nto the real world"
+    },
+    {
+      "timestamp": "0:13",
+      "text": "where we have household and we have firms."
+    },
+    {
+      "timestamp": "0:16",
+      "text": "In this one island this guy set up a firm"
+    },
+    {
+      "timestamp": "0:19",
+      "text": "and he essentially leashed\nout all of the factors"
+    },
+    {
+      "timestamp": "0:21",
+      "text": "of production to that firm,\nincluding his own labor."
+    },
+    {
+      "timestamp": "0:25",
+      "text": "He leased it out, the rent on his labor"
+    },
+    {
+      "timestamp": "0:27",
+      "text": "is essentially his\nwages and then he bought"
+    },
+    {
+      "timestamp": "0:29",
+      "text": "all of the goods and services he needed"
+    },
+    {
+      "timestamp": "0:31",
+      "text": "from that same firm."
+    },
+    {
+      "timestamp": "0:33",
+      "text": "So, his expenditures would be the revenue"
+    },
+    {
+      "timestamp": "0:37",
+      "text": "of that firm and then\nthe revenue of that firm"
+    },
+    {
+      "timestamp": "0:40",
+      "text": "would be turned into the expenses"
+    },
+    {
+      "timestamp": "0:42",
+      "text": "and the profit of the\nfirm, so whatever the"
+    },
+    {
+      "timestamp": "0:45",
+      "text": "revenue wasn't used in expenses ended up"
+    },
+    {
+      "timestamp": "0:47",
+      "text": "being profit."
+    },
+    {
+      "timestamp": "0:48",
+      "text": "Then all of that went back to that one"
+    },
+    {
+      "timestamp": "0:50",
+      "text": "household as income."
+    },
+    {
+      "timestamp": "0:52",
+      "text": "When we talked about how we would measure"
+    },
+    {
+      "timestamp": "0:54",
+      "text": "the economic activity in this island"
+    },
+    {
+      "timestamp": "0:57",
+      "text": "right over here, how would we measure its"
+    },
+    {
+      "timestamp": "0:58",
+      "text": "gross domestic product, we said,"
+    },
+    {
+      "timestamp": "1:00",
+      "text": "well look we could measure it in multiple"
+    },
+    {
+      "timestamp": "1:02",
+      "text": "different ways."
+    },
+    {
+      "timestamp": "1:03",
+      "text": "As it's leaving his\nhands, the dollars that is"
+    },
+    {
+      "timestamp": "1:05",
+      "text": "going to the firm, you\ncould view it as the"
+    },
+    {
+      "timestamp": "1:07",
+      "text": "total expenditures, or as it's approaching"
+    },
+    {
+      "timestamp": "1:09",
+      "text": "the firm that's the\nsame thing as the total"
+    },
+    {
+      "timestamp": "1:11",
+      "text": "revenue for this firm,\ntotal revenue for this"
+    },
+    {
+      "timestamp": "1:15",
+      "text": "simplified, one firm economy."
+    },
+    {
+      "timestamp": "1:18",
+      "text": "That total revenue is\nthe same thing as the"
+    },
+    {
+      "timestamp": "1:21",
+      "text": "total expenses plus the\nprofit for that firm."
+    },
+    {
+      "timestamp": "1:24",
+      "text": "That's the same thing as this one"
+    },
+    {
+      "timestamp": "1:27",
+      "text": "households income."
+    },
+    {
+      "timestamp": "1:28",
+      "text": "So, let me write this down."
+    },
+    {
+      "timestamp": "1:29",
+      "text": "The way we looked at it in the last video,"
+    },
+    {
+      "timestamp": "1:30",
+      "text": "in the very simple\nexample, GDP was equal to"
+    },
+    {
+      "timestamp": "1:34",
+      "text": "household, household\nexpenditures which was equal"
+    },
+    {
+      "timestamp": "1:39",
+      "text": "to firm, firm revenues\nwhich was equal to firm"
+    },
+    {
+      "timestamp": "1:46",
+      "text": "expenses, expenses plus profit,"
+    },
+    {
+      "timestamp": "1:51",
+      "text": "which is equal to household income."
+    },
+    {
+      "timestamp": "1:54",
+      "text": "(writing) household income, household .."
+    },
+    {
+      "timestamp": "1:57",
+      "text": "I'll just write inc for\nincome, household income."
+    },
+    {
+      "timestamp": "2:00",
+      "text": "and of course household income is then,"
+    },
+    {
+      "timestamp": "2:02",
+      "text": "at least in this case right over here,"
+    },
+    {
+      "timestamp": "2:04",
+      "text": "it ended up being equal\nto household expenses."
+    },
+    {
+      "timestamp": "2:08",
+      "text": "What I want to do in this video now is"
+    },
+    {
+      "timestamp": "2:10",
+      "text": "think about it in more general terms."
+    },
+    {
+      "timestamp": "2:11",
+      "text": "Let's extend it to a more complex economy,"
+    },
+    {
+      "timestamp": "2:13",
+      "text": "to the world we live in and\nwith that I want to look"
+    },
+    {
+      "timestamp": "2:16",
+      "text": "at the more formal definition for GDP."
+    },
+    {
+      "timestamp": "2:19",
+      "text": "This is the more formal definition of GDP,"
+    },
+    {
+      "timestamp": "2:23",
+      "text": "or I guess you could say\nthe definition of GDP"
+    },
+    {
+      "timestamp": "2:25",
+      "text": "and it's the market\nvalue of all final goods"
+    },
+    {
+      "timestamp": "2:29",
+      "text": "and services, and we're\ngoing to talk about what"
+    },
+    {
+      "timestamp": "2:31",
+      "text": "each of these things\nmean ... of all, of all"
+    },
+    {
+      "timestamp": "2:34",
+      "text": "final goods and services."
+    },
+    {
+      "timestamp": "2:36",
+      "text": "I'll underline all\nseparately, all final goods"
+    },
+    {
+      "timestamp": "2:40",
+      "text": "and services."
+    },
+    {
+      "timestamp": "2:42",
+      "text": "Let me do that in a different color."
+    },
+    {
+      "timestamp": "2:44",
+      "text": "... all final goods and\nservices produced within"
+    },
+    {
+      "timestamp": "2:48",
+      "text": "a country, produced within a country"
+    },
+    {
+      "timestamp": "2:51",
+      "text": "in a given period."
+    },
+    {
+      "timestamp": "2:52",
+      "text": "You can have a GDP for a month,"
+    },
+    {
+      "timestamp": "2:54",
+      "text": "you could have a GDP\nfor a quarter of a year"
+    },
+    {
+      "timestamp": "2:57",
+      "text": "which would be three\nmonths or you could have"
+    },
+    {
+      "timestamp": "2:59",
+      "text": "the GDP in a given year."
+    },
+    {
+      "timestamp": "3:01",
+      "text": "I guess you could even have GDP over a"
+    },
+    {
+      "timestamp": "3:02",
+      "text": "10 year period, but it tends to be"
+    },
+    {
+      "timestamp": "3:04",
+      "text": "we always think of GDP\nin terms of annual GDP"
+    },
+    {
+      "timestamp": "3:06",
+      "text": "or quarterly GDP or sometimes even ..."
+    },
+    {
+      "timestamp": "3:08",
+      "text": "so there are some estimates\nof even monthly GDP"
+    },
+    {
+      "timestamp": "3:10",
+      "text": "but it tends to be annually or quarterly."
+    },
+    {
+      "timestamp": "3:13",
+      "text": "Let's parse a little\nbit more because these"
+    },
+    {
+      "timestamp": "3:15",
+      "text": "little terms can be interesting."
+    },
+    {
+      "timestamp": "3:16",
+      "text": "The first one I'd like\nto parse is the idea of"
+    },
+    {
+      "timestamp": "3:19",
+      "text": "market value."
+    },
+    {
+      "timestamp": "3:20",
+      "text": "(writing) Market value."
+    },
+    {
+      "timestamp": "3:22",
+      "text": "What this is saying is we\nneed someway to measure"
+    },
+    {
+      "timestamp": "3:25",
+      "text": "what we've produced\nand the best way we can"
+    },
+    {
+      "timestamp": "3:28",
+      "text": "do it is say, how much\nbenefit are people getting"
+    },
+    {
+      "timestamp": "3:29",
+      "text": "and what they're willing\nto pay for it in the"
+    },
+    {
+      "timestamp": "3:31",
+      "text": "market is the best way that we can measure"
+    },
+    {
+      "timestamp": "3:32",
+      "text": "how much benefit they're actually getting"
+    },
+    {
+      "timestamp": "3:34",
+      "text": "out of it."
+    },
+    {
+      "timestamp": "3:35",
+      "text": "For example, if someone in the year,"
+    },
+    {
+      "timestamp": "3:40",
+      "text": "I don't know, if an avocado was produced,"
+    },
+    {
+      "timestamp": "3:46",
+      "text": "if an avocado is produced in some farm"
+    },
+    {
+      "timestamp": "3:49",
+      "text": "and also an orange is produced,"
+    },
+    {
+      "timestamp": "3:53",
+      "text": "and an orange is produced,"
+    },
+    {
+      "timestamp": "3:55",
+      "text": "we won't say that for each of these,"
+    },
+    {
+      "timestamp": "3:58",
+      "text": "we won't say, oh GDP is\nincreased to buy one fruit"
+    },
+    {
+      "timestamp": "4:00",
+      "text": "we'd look at the market value for it."
+    },
+    {
+      "timestamp": "4:02",
+      "text": "If the market value of this avocado is"
+    },
+    {
+      "timestamp": "4:04",
+      "text": "$1 and the market value of\nthis orange is 0.50 cents"
+    },
+    {
+      "timestamp": "4:08",
+      "text": "then by producing this fruit the GDP has"
+    },
+    {
+      "timestamp": "4:13",
+      "text": "increased by 0.50 cents by producing this"
+    },
+    {
+      "timestamp": "4:15",
+      "text": "avocado its GDP has increased by a dollar."
+    },
+    {
+      "timestamp": "4:18",
+      "text": "In the next year, maybe there's whatever,"
+    },
+    {
+      "timestamp": "4:22",
+      "text": "demand for avocado's goes down or whatever"
+    },
+    {
+      "timestamp": "4:25",
+      "text": "and people pay less for\nit and the market value"
+    },
+    {
+      "timestamp": "4:27",
+      "text": "of an incremental avocado is 0.50 cents,"
+    },
+    {
+      "timestamp": "4:30",
+      "text": "then in the next year\neven though the actual"
+    },
+    {
+      "timestamp": "4:32",
+      "text": "number of fruit that\nwas produced is the same"
+    },
+    {
+      "timestamp": "4:35",
+      "text": "as the previous year, now all of a sudden"
+    },
+    {
+      "timestamp": "4:37",
+      "text": "the contribution from\navocado's might be the same"
+    },
+    {
+      "timestamp": "4:39",
+      "text": "as a contribution from oranges."
+    },
+    {
+      "timestamp": "4:41",
+      "text": "It really depends on the market value."
+    },
+    {
+      "timestamp": "4:44",
+      "text": "Then we can focus on this\nall, the market value of all"
+    },
+    {
+      "timestamp": "4:48",
+      "text": "goods and services,\nall goods and services."
+    },
+    {
+      "timestamp": "4:51",
+      "text": "We would do all the different avocado's"
+    },
+    {
+      "timestamp": "4:53",
+      "text": "and oranges, but we would do computers,"
+    },
+    {
+      "timestamp": "4:55",
+      "text": "we would do cars, we would do tires,"
+    },
+    {
+      "timestamp": "4:59",
+      "text": "and we're doing services,\nso if you have help"
+    },
+    {
+      "timestamp": "5:02",
+      "text": "at home, if you go to the doctor;"
+    },
+    {
+      "timestamp": "5:04",
+      "text": "the market value of all of\nthose things are going to"
+    },
+    {
+      "timestamp": "5:07",
+      "text": "be put in to GDP."
+    },
+    {
+      "timestamp": "5:10",
+      "text": "This won't include some things."
+    },
+    {
+      "timestamp": "5:12",
+      "text": "This does not include,\nthis does not include"
+    },
+    {
+      "timestamp": "5:16",
+      "text": "illegal things."
+    },
+    {
+      "timestamp": "5:17",
+      "text": "If someone sells someone else drugs"
+    },
+    {
+      "timestamp": "5:19",
+      "text": "we're not keeping track of it."
+    },
+    {
+      "timestamp": "5:19",
+      "text": "Some would argue that maybe it should be"
+    },
+    {
+      "timestamp": "5:21",
+      "text": "kept track of in some\nway, that you have this"
+    },
+    {
+      "timestamp": "5:23",
+      "text": "kind of black market in things,"
+    },
+    {
+      "timestamp": "5:25",
+      "text": "but you're not keeping track of illegal,"
+    },
+    {
+      "timestamp": "5:28",
+      "text": "(writing) illegal activity."
+    },
+    {
+      "timestamp": "5:30",
+      "text": "And you're also not keeping track of goods"
+    },
+    {
+      "timestamp": "5:32",
+      "text": "and services that are produced within"
+    },
+    {
+      "timestamp": "5:34",
+      "text": "the household and consumed\nwithin the household."
+    },
+    {
+      "timestamp": "5:37",
+      "text": "For example, if you hire an outside person"
+    },
+    {
+      "timestamp": "5:42",
+      "text": "to babysit your child\nthat would be considered"
+    },
+    {
+      "timestamp": "5:46",
+      "text": "part of GDP, that is\na service that you are"
+    },
+    {
+      "timestamp": "5:49",
+      "text": "paying for, but if you,\nyourself, are babysitting"
+    },
+    {
+      "timestamp": "5:52",
+      "text": "your children that is not\ngoing to be considered"
+    },
+    {
+      "timestamp": "5:54",
+      "text": "in GDP."
+    },
+    {
+      "timestamp": "5:56",
+      "text": "If I start a lawn-mowing business"
+    },
+    {
+      "timestamp": "5:58",
+      "text": "and I go mow other people's lawns,"
+    },
+    {
+      "timestamp": "5:59",
+      "text": "or maybe before my wife and I were dating,"
+    },
+    {
+      "timestamp": "6:03",
+      "text": "she used to pay me to mow my lawns"
+    },
+    {
+      "timestamp": "6:05",
+      "text": "then it would be included in GDP,"
+    },
+    {
+      "timestamp": "6:07",
+      "text": "but maybe once we get\nmarried I just mow her lawn"
+    },
+    {
+      "timestamp": "6:09",
+      "text": "because we're in the same family now"
+    },
+    {
+      "timestamp": "6:12",
+      "text": "then it will not be included in GDP."
+    },
+    {
+      "timestamp": "6:15",
+      "text": "All does include pretty\nmuch everything that"
+    },
+    {
+      "timestamp": "6:18",
+      "text": "can be tracked, anything where there is an"
+    },
+    {
+      "timestamp": "6:21",
+      "text": "exchange of money, there's some payment"
+    },
+    {
+      "timestamp": "6:24",
+      "text": "between two parties for\nthat good or service."
+    },
+    {
+      "timestamp": "6:27",
+      "text": "Now a really interesting thing"
+    },
+    {
+      "timestamp": "6:28",
+      "text": "and this is something I\nused to find confusing"
+    },
+    {
+      "timestamp": "6:30",
+      "text": "when I first got exposed to GDP,"
+    },
+    {
+      "timestamp": "6:32",
+      "text": "is the whole notion of\nfinal goods and services."
+    },
+    {
+      "timestamp": "6:35",
+      "text": "To understand this, let's think about,"
+    },
+    {
+      "timestamp": "6:37",
+      "text": "let's think about how\njeans might be produced."
+    },
+    {
+      "timestamp": "6:41",
+      "text": "You have a cotton farmer, a cotton farmer"
+    },
+    {
+      "timestamp": "6:45",
+      "text": "and there's some service\nthat needs to be performed"
+    },
+    {
+      "timestamp": "6:48",
+      "text": "so whatever some farming,\nsome labor that needs"
+    },
+    {
+      "timestamp": "6:52",
+      "text": "to be performed."
+    },
+    {
+      "timestamp": "6:53",
+      "text": "Let's say that that is $5 of labor"
+    },
+    {
+      "timestamp": "6:55",
+      "text": "and let's say that some\nland has to be rented."
+    },
+    {
+      "timestamp": "6:58",
+      "text": "Let's say that that is $5\nof ... I'll just make it"
+    },
+    {
+      "timestamp": "7:01",
+      "text": "a different number, $4 of land."
+    },
+    {
+      "timestamp": "7:04",
+      "text": "(writing) $4 of land."
+    },
+    {
+      "timestamp": "7:05",
+      "text": "There are other inputs,\nbut we don't have to"
+    },
+    {
+      "timestamp": "7:06",
+      "text": "go into all the details."
+    },
+    {
+      "timestamp": "7:07",
+      "text": "With that, there's going\nto be some electricity"
+    },
+    {
+      "timestamp": "7:09",
+      "text": "and things like that, but\nwe won't count all of it."
+    },
+    {
+      "timestamp": "7:11",
+      "text": "You can produce some cotton,\njust the plant cotton."
+    },
+    {
+      "timestamp": "7:15",
+      "text": "(writing) you can produce,\nyou can produce some"
+    },
+    {
+      "timestamp": "7:17",
+      "text": "cotton, some raw cotton."
+    },
+    {
+      "timestamp": "7:18",
+      "text": "That raw cotton is worth,\nthe market value of that"
+    },
+    {
+      "timestamp": "7:22",
+      "text": "raw cotton is worth,\nlet's say it's worth $10."
+    },
+    {
+      "timestamp": "7:25",
+      "text": "So, it's $10 worth of raw cotton."
+    },
+    {
+      "timestamp": "7:28",
+      "text": "Then you can take that raw cotton"
+    },
+    {
+      "timestamp": "7:32",
+      "text": "and you could combine\nit with some more labor"
+    },
+    {
+      "timestamp": "7:35",
+      "text": "(writing) with some more labor"
+    },
+    {
+      "timestamp": "7:37",
+      "text": "so let's say you combine\nthat with another,"
+    },
+    {
+      "timestamp": "7:39",
+      "text": "I don't know, $6 of labor."
+    },
+    {
+      "timestamp": "7:41",
+      "text": "(writing) $6 of labor"
+    },
+    {
+      "timestamp": "7:44",
+      "text": "and it would also probably require some"
+    },
+    {
+      "timestamp": "7:45",
+      "text": "machinery and electricity\nand things like that,"
+    },
+    {
+      "timestamp": "7:47",
+      "text": "but I won't factor all of\nthose things in just now."
+    },
+    {
+      "timestamp": "7:50",
+      "text": "We don't need them to\nget the point across."
+    },
+    {
+      "timestamp": "7:52",
+      "text": "If I do that, if I combine the $10,"
+    },
+    {
+      "timestamp": "7:54",
+      "text": "this intermediate good\nwith the $6 of labor"
+    },
+    {
+      "timestamp": "7:58",
+      "text": "then all of a sudden I\ncan produce cotton thread."
+    },
+    {
+      "timestamp": "8:01",
+      "text": "(writing) I can produce, I\ncan produce cotton thread."
+    },
+    {
+      "timestamp": "8:05",
+      "text": "That cotton, the worth of the market value"
+    },
+    {
+      "timestamp": "8:07",
+      "text": "of that cotton thread\nlet's say is now $20."
+    },
+    {
+      "timestamp": "8:10",
+      "text": "(writing) is now $20"
+    },
+    {
+      "timestamp": "8:12",
+      "text": "And maybe there is another\nintermediate good there,"
+    },
+    {
+      "timestamp": "8:13",
+      "text": "maybe it's some dye."
+    },
+    {
+      "timestamp": "8:15",
+      "text": "We'll put the dye in\nlater, let's do the dye"
+    },
+    {
+      "timestamp": "8:18",
+      "text": "in later."
+    },
+    {
+      "timestamp": "8:19",
+      "text": "I have a $20 thread,\nand let's say I can take"
+    },
+    {
+      "timestamp": "8:21",
+      "text": "that $20 thread."
+    },
+    {
+      "timestamp": "8:22",
+      "text": "(writing) I can take that $20 thread,"
+    },
+    {
+      "timestamp": "8:25",
+      "text": "stay with white just\nbecause I started there."
+    },
+    {
+      "timestamp": "8:28",
+      "text": "I can take that $20\nthread and I can put in"
+    },
+    {
+      "timestamp": "8:31",
+      "text": "some more labor, maybe\nI can take $10 of labor"
+    },
+    {
+      "timestamp": "8:34",
+      "text": "(writing) $10 of labor"
+    },
+    {
+      "timestamp": "8:36",
+      "text": "and then I can essentially create,"
+    },
+    {
+      "timestamp": "8:39",
+      "text": "it will essentially create $30 worth of,"
+    },
+    {
+      "timestamp": "8:42",
+      "text": "$30 of cotton fabric."
+    },
+    {
+      "timestamp": "8:44",
+      "text": "(writing) $30 worth of cotton fabric."
+    },
+    {
+      "timestamp": "8:47",
+      "text": "Then I can take that $30\nworth of cotton fabric"
+    },
+    {
+      "timestamp": "8:49",
+      "text": "(writing) $30 worth of cotton fabric"
+    },
+    {
+      "timestamp": "8:51",
+      "text": "plus some more labor, let's\nsay another $5 of labor."
+    },
+    {
+      "timestamp": "8:55",
+      "text": "(writing) $5 of labor"
+    },
+    {
+      "timestamp": "8:57",
+      "text": "and let's say we're also going to put in"
+    },
+    {
+      "timestamp": "8:59",
+      "text": "$1 of dye."
+    },
+    {
+      "timestamp": "9:01",
+      "text": "(writing) $1 of dye right over here."
+    },
+    {
+      "timestamp": "9:04",
+      "text": "In the process I can create,"
+    },
+    {
+      "timestamp": "9:06",
+      "text": "I can create the market value,"
+    },
+    {
+      "timestamp": "9:09",
+      "text": "let's say this is $50 worth of blue jeans."
+    },
+    {
+      "timestamp": "9:11",
+      "text": "(writing) $50 worth, worth of, blue jeans,"
+    },
+    {
+      "timestamp": "9:16",
+      "text": "blue jeans."
+    },
+    {
+      "timestamp": "9:18",
+      "text": "I do this all over the course of the year,"
+    },
+    {
+      "timestamp": "9:21",
+      "text": "so the period in question."
+    },
+    {
+      "timestamp": "9:22",
+      "text": "So the period for this\none I'll assume the period"
+    },
+    {
+      "timestamp": "9:24",
+      "text": "is a year, so it's all\nhappening over the course"
+    },
+    {
+      "timestamp": "9:26",
+      "text": "of the period in question."
+    },
+    {
+      "timestamp": "9:28",
+      "text": "We're talking about the GDP in 2012,"
+    },
+    {
+      "timestamp": "9:31",
+      "text": "this is all happening in 2012."
+    },
+    {
+      "timestamp": "9:33",
+      "text": "What would be the contribution to GDP."
+    },
+    {
+      "timestamp": "9:36",
+      "text": "If we didn't have the word final here,"
+    },
+    {
+      "timestamp": "9:38",
+      "text": "we just had the market value of all goods"
+    },
+    {
+      "timestamp": "9:40",
+      "text": "and services then we would add this $5"
+    },
+    {
+      "timestamp": "9:42",
+      "text": "to this $4 to this $10 to this $6"
+    },
+    {
+      "timestamp": "9:45",
+      "text": "and because of the\nproduction of this jeans"
+    },
+    {
+      "timestamp": "9:48",
+      "text": "we would get a very, very large number,"
+    },
+    {
+      "timestamp": "9:50",
+      "text": "a very, very large contribution to GDP."
+    },
+    {
+      "timestamp": "9:52",
+      "text": "But that would be, not\neven double counting"
+    },
+    {
+      "timestamp": "9:54",
+      "text": "that would be triple, or quadrupling,"
+    },
+    {
+      "timestamp": "9:56",
+      "text": "or quintuple counting\nthe value that's actually"
+    },
+    {
+      "timestamp": "9:58",
+      "text": "being created because all of this value"
+    },
+    {
+      "timestamp": "9:59",
+      "text": "is essentially being\ncreated for in this end $50."
+    },
+    {
+      "timestamp": "10:04",
+      "text": "The actual contribution\nto GDP you would only put"
+    },
+    {
+      "timestamp": "10:07",
+      "text": "the final good, so you\nwouldn't include all of these"
+    },
+    {
+      "timestamp": "10:10",
+      "text": "other intermediary goods and services,"
+    },
+    {
+      "timestamp": "10:12",
+      "text": "you would just say this\nwhole chain of event"
+    },
+    {
+      "timestamp": "10:15",
+      "text": "results in a $50 increase in GDP."
+    },
+    {
+      "timestamp": "10:20",
+      "text": "In another video we'll\ntalk about what happens"
+    },
+    {
+      "timestamp": "10:21",
+      "text": "if they don't get to this\npoint during the course"
+    },
+    {
+      "timestamp": "10:24",
+      "text": "of the year, if we just stop at one of the"
+    },
+    {
+      "timestamp": "10:26",
+      "text": "intermediary goods."
+    },
+    {
+      "timestamp": "10:27",
+      "text": "Assuming you get to this\npoint, you just include"
+    },
+    {
+      "timestamp": "10:29",
+      "text": "the final good in GDP."
+    },
+    {
+      "timestamp": "10:31",
+      "text": "This last part of it is,\nproduced within a country."
+    },
+    {
+      "timestamp": "10:36",
+      "text": "(writing) produced within a country."
+    },
+    {
+      "timestamp": "10:38",
+      "text": "This is, you might have heard GNP,"
+    },
+    {
+      "timestamp": "10:40",
+      "text": "gross national product and that's the"
+    },
+    {
+      "timestamp": "10:41",
+      "text": "main difference."
+    },
+    {
+      "timestamp": "10:42",
+      "text": "GDP says, let's say\nwe're talking about the"
+    },
+    {
+      "timestamp": "10:45",
+      "text": "United States, that's my best attempt at"
+    },
+    {
+      "timestamp": "10:48",
+      "text": "drawing the United States."
+    },
+    {
+      "timestamp": "10:49",
+      "text": "GDP says look, if it was produced inside"
+    },
+    {
+      "timestamp": "10:51",
+      "text": "the country, if it was\nproduced inside the country,"
+    },
+    {
+      "timestamp": "10:54",
+      "text": "we don't care who it was produced by."
+    },
+    {
+      "timestamp": "10:56",
+      "text": "It could have been\nproduced by someone from"
+    },
+    {
+      "timestamp": "10:57",
+      "text": "Mexico, or it could have been produced by"
+    },
+    {
+      "timestamp": "10:59",
+      "text": "someone from Canada, it\ncould have been a factory"
+    },
+    {
+      "timestamp": "11:01",
+      "text": "that's owned by the Chinese, but if it was"
+    },
+    {
+      "timestamp": "11:03",
+      "text": "produced within the borders\nof the United States"
+    },
+    {
+      "timestamp": "11:06",
+      "text": "it gets counted as GDP."
+    },
+    {
+      "timestamp": "11:08",
+      "text": "(writing) It gets counted as GDP."
+    },
+    {
+      "timestamp": "11:11",
+      "text": "If an American, if an American who's an"
+    },
+    {
+      "timestamp": "11:13",
+      "text": "American national goes overseas"
+    },
+    {
+      "timestamp": "11:15",
+      "text": "and produces something,\nthat is not counted"
+    },
+    {
+      "timestamp": "11:18",
+      "text": "as GDP."
+    },
+    {
+      "timestamp": "11:19",
+      "text": "If an American owns a\nfirm in another country"
+    },
+    {
+      "timestamp": "11:21",
+      "text": "and that firm in the\nother country produces"
+    },
+    {
+      "timestamp": "11:24",
+      "text": "something, that is not the GDP."
+    },
+    {
+      "timestamp": "11:26",
+      "text": "When you focus on peoples' nationality"
+    },
+    {
+      "timestamp": "11:28",
+      "text": "that is GNP."
+    },
+    {
+      "timestamp": "11:30",
+      "text": "Not to confuse things,\nbut if you wanted to"
+    },
+    {
+      "timestamp": "11:32",
+      "text": "focus on GNP then you do\ncare about the earnings"
+    },
+    {
+      "timestamp": "11:36",
+      "text": "of American nationals and so you wouldn't"
+    },
+    {
+      "timestamp": "11:38",
+      "text": "count the Canadian, but you would include"
+    },
+    {
+      "timestamp": "11:40",
+      "text": "the American who's making money overseas."
+    },
+    {
+      "timestamp": "11:43",
+      "text": "GDP fairly simple idea,\nyou say what's being"
+    },
+    {
+      "timestamp": "11:46",
+      "text": "produced within these boundaries,"
+    },
+    {
+      "timestamp": "11:47",
+      "text": "we don't care who's doing the producing"
+    },
+    {
+      "timestamp": "11:50",
+      "text": "and what their actual nationality is,"
+    },
+    {
+      "timestamp": "11:52",
+      "text": "and we're going to ignore production by"
+    },
+    {
+      "timestamp": "11:54",
+      "text": "that nationality outside of these borders."
+    }
+  ],
+  "full_text": "Narrator: In the last\nvideo we took a look at what is probably the\nsimplest possible economy and it's not even clear\nthat this economy is even possible; this one person economy. To make it more analogous\nto the real world where we have household and we have firms. In this one island this guy set up a firm and he essentially leashed\nout all of the factors of production to that firm,\nincluding his own labor. He leased it out, the rent on his labor is essentially his\nwages and then he bought all of the goods and services he needed from that same firm. So, his expenditures would be the revenue of that firm and then\nthe revenue of that firm would be turned into the expenses and the profit of the\nfirm, so whatever the revenue wasn't used in expenses ended up being profit. Then all of that went back to that one household as income. When we talked about how we would measure the economic activity in this island right over here, how would we measure its gross domestic product, we said, well look we could measure it in multiple different ways. As it's leaving his\nhands, the dollars that is going to the firm, you\ncould view it as the total expenditures, or as it's approaching the firm that's the\nsame thing as the total revenue for this firm,\ntotal revenue for this simplified, one firm economy. That total revenue is\nthe same thing as the total expenses plus the\nprofit for that firm. That's the same thing as this one households income. So, let me write this down. The way we looked at it in the last video, in the very simple\nexample, GDP was equal to household, household\nexpenditures which was equal to firm, firm revenues\nwhich was equal to firm expenses, expenses plus profit, which is equal to household income. (writing) household income, household .. I'll just write inc for\nincome, household income. and of course household income is then, at least in this case right over here, it ended up being equal\nto household expenses. What I want to do in this video now is think about it in more general terms. Let's extend it to a more complex economy, to the world we live in and\nwith that I want to look at the more formal definition for GDP. This is the more formal definition of GDP, or I guess you could say\nthe definition of GDP and it's the market\nvalue of all final goods and services, and we're\ngoing to talk about what each of these things\nmean ... of all, of all final goods and services. I'll underline all\nseparately, all final goods and services. Let me do that in a different color. ... all final goods and\nservices produced within a country, produced within a country in a given period. You can have a GDP for a month, you could have a GDP\nfor a quarter of a year which would be three\nmonths or you could have the GDP in a given year. I guess you could even have GDP over a 10 year period, but it tends to be we always think of GDP\nin terms of annual GDP or quarterly GDP or sometimes even ... so there are some estimates\nof even monthly GDP but it tends to be annually or quarterly. Let's parse a little\nbit more because these little terms can be interesting. The first one I'd like\nto parse is the idea of market value. (writing) Market value. What this is saying is we\nneed someway to measure what we've produced\nand the best way we can do it is say, how much\nbenefit are people getting and what they're willing\nto pay for it in the market is the best way that we can measure how much benefit they're actually getting out of it. For example, if someone in the year, I don't know, if an avocado was produced, if an avocado is produced in some farm and also an orange is produced, and an orange is produced, we won't say that for each of these, we won't say, oh GDP is\nincreased to buy one fruit we'd look at the market value for it. If the market value of this avocado is $1 and the market value of\nthis orange is 0.50 cents then by producing this fruit the GDP has increased by 0.50 cents by producing this avocado its GDP has increased by a dollar. In the next year, maybe there's whatever, demand for avocado's goes down or whatever and people pay less for\nit and the market value of an incremental avocado is 0.50 cents, then in the next year\neven though the actual number of fruit that\nwas produced is the same as the previous year, now all of a sudden the contribution from\navocado's might be the same as a contribution from oranges. It really depends on the market value. Then we can focus on this\nall, the market value of all goods and services,\nall goods and services. We would do all the different avocado's and oranges, but we would do computers, we would do cars, we would do tires, and we're doing services,\nso if you have help at home, if you go to the doctor; the market value of all of\nthose things are going to be put in to GDP. This won't include some things. This does not include,\nthis does not include illegal things. If someone sells someone else drugs we're not keeping track of it. Some would argue that maybe it should be kept track of in some\nway, that you have this kind of black market in things, but you're not keeping track of illegal, (writing) illegal activity. And you're also not keeping track of goods and services that are produced within the household and consumed\nwithin the household. For example, if you hire an outside person to babysit your child\nthat would be considered part of GDP, that is\na service that you are paying for, but if you,\nyourself, are babysitting your children that is not\ngoing to be considered in GDP. If I start a lawn-mowing business and I go mow other people's lawns, or maybe before my wife and I were dating, she used to pay me to mow my lawns then it would be included in GDP, but maybe once we get\nmarried I just mow her lawn because we're in the same family now then it will not be included in GDP. All does include pretty\nmuch everything that can be tracked, anything where there is an exchange of money, there's some payment between two parties for\nthat good or service. Now a really interesting thing and this is something I\nused to find confusing when I first got exposed to GDP, is the whole notion of\nfinal goods and services. To understand this, let's think about, let's think about how\njeans might be produced. You have a cotton farmer, a cotton farmer and there's some service\nthat needs to be performed so whatever some farming,\nsome labor that needs to be performed. Let's say that that is $5 of labor and let's say that some\nland has to be rented. Let's say that that is $5\nof ... I'll just make it a different number, $4 of land. (writing) $4 of land. There are other inputs,\nbut we don't have to go into all the details. With that, there's going\nto be some electricity and things like that, but\nwe won't count all of it. You can produce some cotton,\njust the plant cotton. (writing) you can produce,\nyou can produce some cotton, some raw cotton. That raw cotton is worth,\nthe market value of that raw cotton is worth,\nlet's say it's worth $10. So, it's $10 worth of raw cotton. Then you can take that raw cotton and you could combine\nit with some more labor (writing) with some more labor so let's say you combine\nthat with another, I don't know, $6 of labor. (writing) $6 of labor and it would also probably require some machinery and electricity\nand things like that, but I won't factor all of\nthose things in just now. We don't need them to\nget the point across. If I do that, if I combine the $10, this intermediate good\nwith the $6 of labor then all of a sudden I\ncan produce cotton thread. (writing) I can produce, I\ncan produce cotton thread. That cotton, the worth of the market value of that cotton thread\nlet's say is now $20. (writing) is now $20 And maybe there is another\nintermediate good there, maybe it's some dye. We'll put the dye in\nlater, let's do the dye in later. I have a $20 thread,\nand let's say I can take that $20 thread. (writing) I can take that $20 thread, stay with white just\nbecause I started there. I can take that $20\nthread and I can put in some more labor, maybe\nI can take $10 of labor (writing) $10 of labor and then I can essentially create, it will essentially create $30 worth of, $30 of cotton fabric. (writing) $30 worth of cotton fabric. Then I can take that $30\nworth of cotton fabric (writing) $30 worth of cotton fabric plus some more labor, let's\nsay another $5 of labor. (writing) $5 of labor and let's say we're also going to put in $1 of dye. (writing) $1 of dye right over here. In the process I can create, I can create the market value, let's say this is $50 worth of blue jeans. (writing) $50 worth, worth of, blue jeans, blue jeans. I do this all over the course of the year, so the period in question. So the period for this\none I'll assume the period is a year, so it's all\nhappening over the course of the period in question. We're talking about the GDP in 2012, this is all happening in 2012. What would be the contribution to GDP. If we didn't have the word final here, we just had the market value of all goods and services then we would add this $5 to this $4 to this $10 to this $6 and because of the\nproduction of this jeans we would get a very, very large number, a very, very large contribution to GDP. But that would be, not\neven double counting that would be triple, or quadrupling, or quintuple counting\nthe value that's actually being created because all of this value is essentially being\ncreated for in this end $50. The actual contribution\nto GDP you would only put the final good, so you\nwouldn't include all of these other intermediary goods and services, you would just say this\nwhole chain of event results in a $50 increase in GDP. In another video we'll\ntalk about what happens if they don't get to this\npoint during the course of the year, if we just stop at one of the intermediary goods. Assuming you get to this\npoint, you just include the final good in GDP. This last part of it is,\nproduced within a country. (writing) produced within a country. This is, you might have heard GNP, gross national product and that's the main difference. GDP says, let's say\nwe're talking about the United States, that's my best attempt at drawing the United States. GDP says look, if it was produced inside the country, if it was\nproduced inside the country, we don't care who it was produced by. It could have been\nproduced by someone from Mexico, or it could have been produced by someone from Canada, it\ncould have been a factory that's owned by the Chinese, but if it was produced within the borders\nof the United States it gets counted as GDP. (writing) It gets counted as GDP. If an American, if an American who's an American national goes overseas and produces something,\nthat is not counted as GDP. If an American owns a\nfirm in another country and that firm in the\nother country produces something, that is not the GDP. When you focus on peoples' nationality that is GNP. Not to confuse things,\nbut if you wanted to focus on GNP then you do\ncare about the earnings of American nationals and so you wouldn't count the Canadian, but you would include the American who's making money overseas. GDP fairly simple idea,\nyou say what's being produced within these boundaries, we don't care who's doing the producing and what their actual nationality is, and we're going to ignore production by that nationality outside of these borders.",
+  "segment_count": 289
+}

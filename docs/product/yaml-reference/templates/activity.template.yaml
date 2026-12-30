@@ -1,0 +1,30 @@
+schema_version: 1
+id: path.activity-id
+version: 1
+activity_schema_version: 1
+status: draft
+type: worksheet
+locale: fa
+locales:
+- fa
+- en
+title:
+  fa: عنوان فعالیت
+  en: Activity title
+entry:
+  fa: /worksheets/path/activity-fa.html
+  en: /worksheets/path/activity-en.html
+standalone: true
+printable: true
+measures: []
+inputs: []
+outputs: []
+completion:
+  rule: user_submitted
+  required: true
+creates_actions: false
+privacy:
+  default_storage: local_first
+  server_sync: allowlisted_fields_only
+  free_text: local_only
+  exact_financial_values: local_only

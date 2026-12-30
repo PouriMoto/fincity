@@ -1,0 +1,550 @@
+{
+  "url": "https://www.khanacademy.org/math/financial-mathematics-tx-teks/x647545bbd61df4a7:investments-and-retirement/x647545bbd61df4a7:saving-for-retirement/v/saving-enough-for-retirement",
+  "slug": "saving-enough-for-retirement",
+  "title": "Saving enough for retirement",
+  "description": "Starting to save for retirement early with smaller amounts often yields better results than starting later with larger amounts due to the benefits of compound interest. While aiming for a million dollars might seem like a solid goal, factors like taxes, healthcare costs, inflation, the 4% withdrawal rule, and lifestyle changes can significantly impact whether that amount is sufficient for a comfortable retirement.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Instructor] So let's talk a little bit"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "about saving enough for retirement."
+    },
+    {
+      "timestamp": "0:05",
+      "text": "So I'll start emphasizing\nhow important it is"
+    },
+    {
+      "timestamp": "0:08",
+      "text": "to start early versus,\nlet's call it not early."
+    },
+    {
+      "timestamp": "0:13",
+      "text": "And I'll give you a scenario here."
+    },
+    {
+      "timestamp": "0:16",
+      "text": "Let's say that in the early scenario,"
+    },
+    {
+      "timestamp": "0:20",
+      "text": "you are going to put in $100 per month."
+    },
+    {
+      "timestamp": "0:24",
+      "text": "And you're going to do this for,"
+    },
+    {
+      "timestamp": "0:26",
+      "text": "let's call that 40 years."
+    },
+    {
+      "timestamp": "0:28",
+      "text": "40 years."
+    },
+    {
+      "timestamp": "0:32",
+      "text": "And you're going to get 8% per year"
+    },
+    {
+      "timestamp": "0:35",
+      "text": "return on your investment."
+    },
+    {
+      "timestamp": "0:38",
+      "text": "So if you think about\n$100 a month for 40 years,"
+    },
+    {
+      "timestamp": "0:40",
+      "text": "that's going to be $48,000 in total"
+    },
+    {
+      "timestamp": "0:43",
+      "text": "is what you directly contribute."
+    },
+    {
+      "timestamp": "0:45",
+      "text": "But you also get this growth."
+    },
+    {
+      "timestamp": "0:47",
+      "text": "Now, the not early scenario,"
+    },
+    {
+      "timestamp": "0:48",
+      "text": "let's say you double your contribution,"
+    },
+    {
+      "timestamp": "0:51",
+      "text": "so you're doing $200 a month."
+    },
+    {
+      "timestamp": "0:53",
+      "text": "But you're doing it for half as much time."
+    },
+    {
+      "timestamp": "0:55",
+      "text": "You're doing it for 20 years."
+    },
+    {
+      "timestamp": "0:57",
+      "text": "And you're getting the\nsame investment return."
+    },
+    {
+      "timestamp": "1:00",
+      "text": "So you're not making different choices"
+    },
+    {
+      "timestamp": "1:02",
+      "text": "on how you invest your money."
+    },
+    {
+      "timestamp": "1:04",
+      "text": "And once again, you are also\nputting in $48,000 in total."
+    },
+    {
+      "timestamp": "1:09",
+      "text": "What's your gut sense\nof at the end of this,"
+    },
+    {
+      "timestamp": "1:12",
+      "text": "of either of these periods,"
+    },
+    {
+      "timestamp": "1:14",
+      "text": "who's going to have more\nmoney or less money,"
+    },
+    {
+      "timestamp": "1:16",
+      "text": "or whether it might be similar?"
+    },
+    {
+      "timestamp": "1:18",
+      "text": "Well, it turns out,"
+    },
+    {
+      "timestamp": "1:19",
+      "text": "and there are many\ncalculators on the internet,"
+    },
+    {
+      "timestamp": "1:21",
+      "text": "or you could get a spreadsheet"
+    },
+    {
+      "timestamp": "1:22",
+      "text": "out to actually calculate this,"
+    },
+    {
+      "timestamp": "1:24",
+      "text": "the person in the the\nearly saving category"
+    },
+    {
+      "timestamp": "1:27",
+      "text": "is going to save $349,100.78."
+    },
+    {
+      "timestamp": "1:34",
+      "text": "Versus the person in\nthe not early category"
+    },
+    {
+      "timestamp": "1:36",
+      "text": "is only $117,000,"
+    },
+    {
+      "timestamp": "1:39",
+      "text": "or $117,804.08."
+    },
+    {
+      "timestamp": "1:43",
+      "text": "So even though they contributed\nthe same amount of money,"
+    },
+    {
+      "timestamp": "1:47",
+      "text": "the early saver, because of\nthat compounding for longer,"
+    },
+    {
+      "timestamp": "1:50",
+      "text": "especially those early contributions,"
+    },
+    {
+      "timestamp": "1:53",
+      "text": "is getting roughly three\ntimes as much saved up."
+    },
+    {
+      "timestamp": "1:58",
+      "text": "Now, another misconception..."
+    },
+    {
+      "timestamp": "2:00",
+      "text": "Hopefully, now you are very clear."
+    },
+    {
+      "timestamp": "2:01",
+      "text": "However old you are,\nstart, start investing,"
+    },
+    {
+      "timestamp": "2:04",
+      "text": "start putting money away."
+    },
+    {
+      "timestamp": "2:06",
+      "text": "Now, another big question is,"
+    },
+    {
+      "timestamp": "2:07",
+      "text": "how much money do you need to put away?"
+    },
+    {
+      "timestamp": "2:09",
+      "text": "And that will depend on\nthe standard of living"
+    },
+    {
+      "timestamp": "2:12",
+      "text": "you have, your capability of saving,"
+    },
+    {
+      "timestamp": "2:15",
+      "text": "how much you're bringing in,"
+    },
+    {
+      "timestamp": "2:16",
+      "text": "how much you're spending, your budgets."
+    },
+    {
+      "timestamp": "2:17",
+      "text": "And we have many, many videos\non all of those things."
+    },
+    {
+      "timestamp": "2:20",
+      "text": "But some people might imagine,"
+    },
+    {
+      "timestamp": "2:21",
+      "text": "well, maybe $1 million is\nmore than I would ever need."
+    },
+    {
+      "timestamp": "2:25",
+      "text": "I'm a millionaire after all."
+    },
+    {
+      "timestamp": "2:28",
+      "text": "But you have to remember,"
+    },
+    {
+      "timestamp": "2:29",
+      "text": "retirement is when you\nare no longer working,"
+    },
+    {
+      "timestamp": "2:32",
+      "text": "or at least working in\nthe traditional sense."
+    },
+    {
+      "timestamp": "2:34",
+      "text": "So you're no longer bringing in income."
+    },
+    {
+      "timestamp": "2:35",
+      "text": "So you have to essentially\nlive off of this money."
+    },
+    {
+      "timestamp": "2:37",
+      "text": "You might get some other things."
+    },
+    {
+      "timestamp": "2:39",
+      "text": "Maybe you have a pension."
+    },
+    {
+      "timestamp": "2:40",
+      "text": "Maybe, well, likely to have"
+    },
+    {
+      "timestamp": "2:41",
+      "text": "Social Security benefits,\nthings like that."
+    },
+    {
+      "timestamp": "2:43",
+      "text": "But for the most part,"
+    },
+    {
+      "timestamp": "2:44",
+      "text": "you're going to try to live\noff of this $1 million."
+    },
+    {
+      "timestamp": "2:47",
+      "text": "And you don't know how\nlong you're gonna live."
+    },
+    {
+      "timestamp": "2:49",
+      "text": "Hopefully, you live a very\nlong and healthy life."
+    },
+    {
+      "timestamp": "2:51",
+      "text": "So if you retire at 65, it's\npossible that you might,"
+    },
+    {
+      "timestamp": "2:54",
+      "text": "you might need this money\nfor 25, 30, 35 years."
+    },
+    {
+      "timestamp": "2:57",
+      "text": "Lifespans are getting longer."
+    },
+    {
+      "timestamp": "2:59",
+      "text": "Healthcare is getting better."
+    },
+    {
+      "timestamp": "3:00",
+      "text": "Now, a rule of thumb that a lot"
+    },
+    {
+      "timestamp": "3:02",
+      "text": "of retirement planners would say,"
+    },
+    {
+      "timestamp": "3:04",
+      "text": "they would say the 4% rule."
+    },
+    {
+      "timestamp": "3:06",
+      "text": "That however much money you have,"
+    },
+    {
+      "timestamp": "3:08",
+      "text": "you need to be able to live\noff of 4% of that money."
+    },
+    {
+      "timestamp": "3:11",
+      "text": "So for example, if you were to have"
+    },
+    {
+      "timestamp": "3:13",
+      "text": "$1 million when you start retiring,"
+    },
+    {
+      "timestamp": "3:16",
+      "text": "that means that you should be able"
+    },
+    {
+      "timestamp": "3:17",
+      "text": "to live off of 4% of that,\nwhich would be $40,000."
+    },
+    {
+      "timestamp": "3:21",
+      "text": "Now, in some places,\nsome parts of the world,"
+    },
+    {
+      "timestamp": "3:23",
+      "text": "that is doable."
+    },
+    {
+      "timestamp": "3:24",
+      "text": "And some parts, not so doable."
+    },
+    {
+      "timestamp": "3:26",
+      "text": "And you have to keep in mind,"
+    },
+    {
+      "timestamp": "3:27",
+      "text": "where's this money being saved?"
+    },
+    {
+      "timestamp": "3:28",
+      "text": "If it was a 401(k), you didn't\npay taxes when it went in."
+    },
+    {
+      "timestamp": "3:32",
+      "text": "You didn't pay taxes while\nyou were investing it."
+    },
+    {
+      "timestamp": "3:33",
+      "text": "But as you start taking it\nout, you will pay taxes on it."
+    },
+    {
+      "timestamp": "3:36",
+      "text": "So you're not even going to get"
+    },
+    {
+      "timestamp": "3:37",
+      "text": "necessarily the full $40,000."
+    },
+    {
+      "timestamp": "3:41",
+      "text": "And so if you said, \"I needed 80,000,\""
+    },
+    {
+      "timestamp": "3:42",
+      "text": "well, you're gonna have\nto put $2 million in."
+    },
+    {
+      "timestamp": "3:44",
+      "text": "And if you go back to\nthese calculations before,"
+    },
+    {
+      "timestamp": "3:46",
+      "text": "if you're this early saver,"
+    },
+    {
+      "timestamp": "3:48",
+      "text": "if you wanna save $1 million,"
+    },
+    {
+      "timestamp": "3:49",
+      "text": "or even $1 million after 40 years,"
+    },
+    {
+      "timestamp": "3:53",
+      "text": "so you have to start early."
+    },
+    {
+      "timestamp": "3:54",
+      "text": "You gotta start in your early 20s there."
+    },
+    {
+      "timestamp": "3:55",
+      "text": "You would have to not put $100 a month"
+    },
+    {
+      "timestamp": "3:57",
+      "text": "and get an 8% per year."
+    },
+    {
+      "timestamp": "3:58",
+      "text": "You'd have to put about $300 a month,"
+    },
+    {
+      "timestamp": "4:01",
+      "text": "so approximately 300 per month."
+    },
+    {
+      "timestamp": "4:04",
+      "text": "And this person who didn't\nstart quite as early,"
+    },
+    {
+      "timestamp": "4:06",
+      "text": "although 20 years isn't horrible,"
+    },
+    {
+      "timestamp": "4:08",
+      "text": "well, this person is going to need almost,"
+    },
+    {
+      "timestamp": "4:12",
+      "text": "is going to need almost, what is this,"
+    },
+    {
+      "timestamp": "4:15",
+      "text": "eight, nine times as much money put in."
+    },
+    {
+      "timestamp": "4:19",
+      "text": "So if they only got a 117,"
+    },
+    {
+      "timestamp": "4:21",
+      "text": "and if they actually\nwant to get to 1 million,"
+    },
+    {
+      "timestamp": "4:23",
+      "text": "so if I were to multiply this times eight,"
+    },
+    {
+      "timestamp": "4:25",
+      "text": "you're looking at more like $1,600 a month"
+    },
+    {
+      "timestamp": "4:30",
+      "text": "that they're going to need to put in."
+    },
+    {
+      "timestamp": "4:32",
+      "text": "So keep all of this in mind."
+    },
+    {
+      "timestamp": "4:34",
+      "text": "Keep in mind your cost of living."
+    },
+    {
+      "timestamp": "4:35",
+      "text": "Keep in mind that the costs\nthat are likely to decrease."
+    },
+    {
+      "timestamp": "4:38",
+      "text": "Hopefully, your car and housing expenses"
+    },
+    {
+      "timestamp": "4:41",
+      "text": "go down when you retire."
+    },
+    {
+      "timestamp": "4:42",
+      "text": "Maybe it even gets paid off."
+    },
+    {
+      "timestamp": "4:44",
+      "text": "You're less likely to have\nchildcare costs, college costs."
+    },
+    {
+      "timestamp": "4:48",
+      "text": "Your tax rate might go down."
+    },
+    {
+      "timestamp": "4:50",
+      "text": "But there's other things that might go up."
+    },
+    {
+      "timestamp": "4:51",
+      "text": "Things like healthcare costs, inflation."
+    },
+    {
+      "timestamp": "4:55",
+      "text": "Remember, this money, you're\nspending it in the future."
+    },
+    {
+      "timestamp": "4:58",
+      "text": "And things get more expensive."
+    },
+    {
+      "timestamp": "5:00",
+      "text": "Even a good inflation rate\nis two or 3% and the not..."
+    },
+    {
+      "timestamp": "5:03",
+      "text": "And in many years, sometimes you have"
+    },
+    {
+      "timestamp": "5:05",
+      "text": "inflation rates a lot higher than that."
+    },
+    {
+      "timestamp": "5:07",
+      "text": "So you have to make sure that that's"
+    },
+    {
+      "timestamp": "5:08",
+      "text": "not just in today's money, $40,000."
+    },
+    {
+      "timestamp": "5:10",
+      "text": "You have to say, \"Okay,"
+    },
+    {
+      "timestamp": "5:11",
+      "text": "what would it be like\nin 40 years or 20 years?"
+    },
+    {
+      "timestamp": "5:14",
+      "text": "How far will $40,000 go?\""
+    },
+    {
+      "timestamp": "5:15",
+      "text": "And it might not go that far."
+    }
+  ],
+  "full_text": "- [Instructor] So let's talk a little bit about saving enough for retirement. So I'll start emphasizing\nhow important it is to start early versus,\nlet's call it not early. And I'll give you a scenario here. Let's say that in the early scenario, you are going to put in $100 per month. And you're going to do this for, let's call that 40 years. 40 years. And you're going to get 8% per year return on your investment. So if you think about\n$100 a month for 40 years, that's going to be $48,000 in total is what you directly contribute. But you also get this growth. Now, the not early scenario, let's say you double your contribution, so you're doing $200 a month. But you're doing it for half as much time. You're doing it for 20 years. And you're getting the\nsame investment return. So you're not making different choices on how you invest your money. And once again, you are also\nputting in $48,000 in total. What's your gut sense\nof at the end of this, of either of these periods, who's going to have more\nmoney or less money, or whether it might be similar? Well, it turns out, and there are many\ncalculators on the internet, or you could get a spreadsheet out to actually calculate this, the person in the the\nearly saving category is going to save $349,100.78. Versus the person in\nthe not early category is only $117,000, or $117,804.08. So even though they contributed\nthe same amount of money, the early saver, because of\nthat compounding for longer, especially those early contributions, is getting roughly three\ntimes as much saved up. Now, another misconception... Hopefully, now you are very clear. However old you are,\nstart, start investing, start putting money away. Now, another big question is, how much money do you need to put away? And that will depend on\nthe standard of living you have, your capability of saving, how much you're bringing in, how much you're spending, your budgets. And we have many, many videos\non all of those things. But some people might imagine, well, maybe $1 million is\nmore than I would ever need. I'm a millionaire after all. But you have to remember, retirement is when you\nare no longer working, or at least working in\nthe traditional sense. So you're no longer bringing in income. So you have to essentially\nlive off of this money. You might get some other things. Maybe you have a pension. Maybe, well, likely to have Social Security benefits,\nthings like that. But for the most part, you're going to try to live\noff of this $1 million. And you don't know how\nlong you're gonna live. Hopefully, you live a very\nlong and healthy life. So if you retire at 65, it's\npossible that you might, you might need this money\nfor 25, 30, 35 years. Lifespans are getting longer. Healthcare is getting better. Now, a rule of thumb that a lot of retirement planners would say, they would say the 4% rule. That however much money you have, you need to be able to live\noff of 4% of that money. So for example, if you were to have $1 million when you start retiring, that means that you should be able to live off of 4% of that,\nwhich would be $40,000. Now, in some places,\nsome parts of the world, that is doable. And some parts, not so doable. And you have to keep in mind, where's this money being saved? If it was a 401(k), you didn't\npay taxes when it went in. You didn't pay taxes while\nyou were investing it. But as you start taking it\nout, you will pay taxes on it. So you're not even going to get necessarily the full $40,000. And so if you said, \"I needed 80,000,\" well, you're gonna have\nto put $2 million in. And if you go back to\nthese calculations before, if you're this early saver, if you wanna save $1 million, or even $1 million after 40 years, so you have to start early. You gotta start in your early 20s there. You would have to not put $100 a month and get an 8% per year. You'd have to put about $300 a month, so approximately 300 per month. And this person who didn't\nstart quite as early, although 20 years isn't horrible, well, this person is going to need almost, is going to need almost, what is this, eight, nine times as much money put in. So if they only got a 117, and if they actually\nwant to get to 1 million, so if I were to multiply this times eight, you're looking at more like $1,600 a month that they're going to need to put in. So keep all of this in mind. Keep in mind your cost of living. Keep in mind that the costs\nthat are likely to decrease. Hopefully, your car and housing expenses go down when you retire. Maybe it even gets paid off. You're less likely to have\nchildcare costs, college costs. Your tax rate might go down. But there's other things that might go up. Things like healthcare costs, inflation. Remember, this money, you're\nspending it in the future. And things get more expensive. Even a good inflation rate\nis two or 3% and the not... And in many years, sometimes you have inflation rates a lot higher than that. So you have to make sure that that's not just in today's money, $40,000. You have to say, \"Okay, what would it be like\nin 40 years or 20 years? How far will $40,000 go?\" And it might not go that far.",
+  "segment_count": 135
+}

@@ -1,0 +1,16 @@
+# Decisions
+- D1 Starlight chosen as template (built-in i18n, RTL, Pagefind, content collections).
+- D2 fa is default locale with URL prefix (`/fa/`, `/en/`); `/` redirects to `/fa/`.
+- D3 No UI framework: Astro components + small scripts; keep tool count small (8 components).
+- D4 Local-first: all state in localStorage; backend optional (graceful without PUBLIC_FC_API).
+- D5 (superseded 2026-12-12 by UPGRADE_PLAN D1) Games/simulations live on this site; StudioCTA links to the lesson worksheet.
+- D6 Font Vazirmatn served locally from npm package (no CDN).
+- D7 Percent of others' choices hidden below 30 votes.
+- D8 Think answers are private (device only), only length is tracked.
+- D9 Highlights are local-only for now (text-match re-apply inside one text node).
+- D10 llms-full.txt includes public lessons only; member lessons list description only.
+- D11 (superseded by D12) curriculum lived in code; now in src/data/courses.json.
+- D12 Data in `src/data/*.json`, zod-validated; DB only for state/events/accounts/comments.
+- D13 Public assets mirror `<path>/<slug>`; worksheet/cover/engineLink derived from the slug.
+- D14 Icons: Tabler (MIT), inlined at build from names in JSON (S8).
+- D15 Comments first-party in PocketBase (S11). D16 First-party analytics is the source of truth; GA4 optional behind consent (S10). D17 Worksheet numeric values stay on device by default.

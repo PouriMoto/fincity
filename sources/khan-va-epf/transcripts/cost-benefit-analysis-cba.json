@@ -1,0 +1,566 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/economics-personal-finance-va/x3ed8f3aede624754:foundations-of-economics/x3ed8f3aede624754:decision-making-and-unintended-consequences/v/cost-benefit-analysis-cba",
+  "slug": "cost-benefit-analysis-cba",
+  "title": "Cost-benefit analysis (CBA)",
+  "description": "Cost-benefit analysis (CBA) is a method used to evaluate the pros and cons of a decision.  It involves comparing the costs and benefits to determine if a decision or project is worth pursuing.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Instructor] So let's think a little bit"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "about cost-benefit analysis."
+    },
+    {
+      "timestamp": "0:03",
+      "text": "And this helps you make decisions."
+    },
+    {
+      "timestamp": "0:05",
+      "text": "So let's start with an example."
+    },
+    {
+      "timestamp": "0:06",
+      "text": "Let's say that you have\n5 hours some evening"
+    },
+    {
+      "timestamp": "0:11",
+      "text": "and you have two different things"
+    },
+    {
+      "timestamp": "0:12",
+      "text": "that you can do at those 5 hours."
+    },
+    {
+      "timestamp": "0:14",
+      "text": "You can study for a test or you can work."
+    },
+    {
+      "timestamp": "0:20",
+      "text": "And you know that if you\nstudy 5 hours for that test,"
+    },
+    {
+      "timestamp": "0:23",
+      "text": "you will get an A in that class."
+    },
+    {
+      "timestamp": "0:26",
+      "text": "Or let's say you somehow know"
+    },
+    {
+      "timestamp": "0:27",
+      "text": "that you will get 100 on that test."
+    },
+    {
+      "timestamp": "0:29",
+      "text": "So you will get 100% on that test."
+    },
+    {
+      "timestamp": "0:31",
+      "text": "And you know that if instead\nyou were to go to work"
+    },
+    {
+      "timestamp": "0:34",
+      "text": "for those 5 hours, you will make $100."
+    },
+    {
+      "timestamp": "0:39",
+      "text": "So you have to decide how do you want"
+    },
+    {
+      "timestamp": "0:41",
+      "text": "to spend those 5 hours."
+    },
+    {
+      "timestamp": "0:43",
+      "text": "And to do that, you\ncould think about, well,"
+    },
+    {
+      "timestamp": "0:44",
+      "text": "what is the cost and benefit?"
+    },
+    {
+      "timestamp": "0:46",
+      "text": "So let's think about these two scenarios."
+    },
+    {
+      "timestamp": "0:48",
+      "text": "So we have study,"
+    },
+    {
+      "timestamp": "0:50",
+      "text": "and then we have work."
+    },
+    {
+      "timestamp": "0:54",
+      "text": "And let's think about,"
+    },
+    {
+      "timestamp": "0:55",
+      "text": "I'll write the benefit\nright over here, benefit."
+    },
+    {
+      "timestamp": "0:58",
+      "text": "And then let's think about the cost."
+    },
+    {
+      "timestamp": "1:01",
+      "text": "I could make it into a\nlittle bit of a table here"
+    },
+    {
+      "timestamp": "1:04",
+      "text": "with some columns and some rows."
+    },
+    {
+      "timestamp": "1:08",
+      "text": "So study, you get an A,\nget a plus on the test."
+    },
+    {
+      "timestamp": "1:14",
+      "text": "I'll get to the cost in a second."
+    },
+    {
+      "timestamp": "1:15",
+      "text": "The work, the benefit is you get $100."
+    },
+    {
+      "timestamp": "1:21",
+      "text": "Now, so what do you think is the cost"
+    },
+    {
+      "timestamp": "1:23",
+      "text": "to studying to get that A?"
+    },
+    {
+      "timestamp": "1:25",
+      "text": "Well, you could think about it in terms"
+    },
+    {
+      "timestamp": "1:27",
+      "text": "of opportunity costs, which is the benefit"
+    },
+    {
+      "timestamp": "1:30",
+      "text": "that you would've gotten from\nyour next best alternative."
+    },
+    {
+      "timestamp": "1:33",
+      "text": "So one way to think about it"
+    },
+    {
+      "timestamp": "1:34",
+      "text": "is you're missing out on that $100."
+    },
+    {
+      "timestamp": "1:38",
+      "text": "And similarly, what is the cost of working"
+    },
+    {
+      "timestamp": "1:40",
+      "text": "and getting that $100?"
+    },
+    {
+      "timestamp": "1:42",
+      "text": "Well, maybe not getting A on test."
+    },
+    {
+      "timestamp": "1:49",
+      "text": "So we've just done a\ncost-benefit analysis."
+    },
+    {
+      "timestamp": "1:52",
+      "text": "Which benefit matters more and which cost,"
+    },
+    {
+      "timestamp": "1:54",
+      "text": "I guess you could say matters less to you"
+    },
+    {
+      "timestamp": "1:56",
+      "text": "to pick what you're going to do."
+    },
+    {
+      "timestamp": "1:58",
+      "text": "Now in this example, I just\ndid studying for 5 hours"
+    },
+    {
+      "timestamp": "2:02",
+      "text": "or working for 5 hours."
+    },
+    {
+      "timestamp": "2:04",
+      "text": "But in many situations you're not thinking"
+    },
+    {
+      "timestamp": "2:06",
+      "text": "about not studying at all\nor not working at all,"
+    },
+    {
+      "timestamp": "2:09",
+      "text": "but you're trying to figure\nout how much to study"
+    },
+    {
+      "timestamp": "2:11",
+      "text": "or how much to work."
+    },
+    {
+      "timestamp": "2:12",
+      "text": "And for that, we can think\nabout the marginal benefit"
+    },
+    {
+      "timestamp": "2:15",
+      "text": "and the marginal cost."
+    },
+    {
+      "timestamp": "2:17",
+      "text": "So the word marginal,"
+    },
+    {
+      "timestamp": "2:19",
+      "text": "let me just put this in quotes before,"
+    },
+    {
+      "timestamp": "2:20",
+      "text": "what do you think that even means?"
+    },
+    {
+      "timestamp": "2:23",
+      "text": "Well, when you're formatting\na document, the margin,"
+    },
+    {
+      "timestamp": "2:27",
+      "text": "you could have the\ndocument right over there,"
+    },
+    {
+      "timestamp": "2:29",
+      "text": "the margin is the things\non the side or at the top."
+    },
+    {
+      "timestamp": "2:32",
+      "text": "So I like to think the margin\nis things on the edges."
+    },
+    {
+      "timestamp": "2:35",
+      "text": "And when people are thinking\nabout marginal benefit"
+    },
+    {
+      "timestamp": "2:37",
+      "text": "or marginal cost,"
+    },
+    {
+      "timestamp": "2:38",
+      "text": "they're not thinking\nabout the total benefit"
+    },
+    {
+      "timestamp": "2:40",
+      "text": "or the total cost like we\njust thought about here,"
+    },
+    {
+      "timestamp": "2:42",
+      "text": "they think about the benefit"
+    },
+    {
+      "timestamp": "2:44",
+      "text": "or the cost for the next\nincrement of doing something."
+    },
+    {
+      "timestamp": "2:48",
+      "text": "So instead of saying 5 total hours,"
+    },
+    {
+      "timestamp": "2:49",
+      "text": "you might say, what's the marginal benefit"
+    },
+    {
+      "timestamp": "2:51",
+      "text": "or the marginal cost for an extra minute"
+    },
+    {
+      "timestamp": "2:54",
+      "text": "or an extra hour of studying\nversus an extra hour of work."
+    },
+    {
+      "timestamp": "2:58",
+      "text": "So another way you could think\nabout is the incremental,"
+    },
+    {
+      "timestamp": "3:02",
+      "text": "the incremental benefit\nor the incremental cost."
+    },
+    {
+      "timestamp": "3:06",
+      "text": "So let's say, let me\nmake another table here"
+    },
+    {
+      "timestamp": "3:09",
+      "text": "that thinks of things in a marginal way."
+    },
+    {
+      "timestamp": "3:11",
+      "text": "So I'll make the same table\nactually here, study and work."
+    },
+    {
+      "timestamp": "3:17",
+      "text": "And I will say marginal benefit, marginal,"
+    },
+    {
+      "timestamp": "3:23",
+      "text": "I'm going into that row, marginal benefit,"
+    },
+    {
+      "timestamp": "3:28",
+      "text": "and marginal, marginal cost."
+    },
+    {
+      "timestamp": "3:34",
+      "text": "And let me make the table here."
+    },
+    {
+      "timestamp": "3:37",
+      "text": "So there, and then there,\nall right, the table is made."
+    },
+    {
+      "timestamp": "3:42",
+      "text": "And so let's say we're thinking\nabout the marginal benefit"
+    },
+    {
+      "timestamp": "3:45",
+      "text": "or that incremental\nbenefit on an hourly basis."
+    },
+    {
+      "timestamp": "3:48",
+      "text": "So let's say that gives you\n20 points on test per hour,"
+    },
+    {
+      "timestamp": "3:57",
+      "text": "per hour."
+    },
+    {
+      "timestamp": "3:58",
+      "text": "And in the real world,\nyou don't know for sure"
+    },
+    {
+      "timestamp": "4:01",
+      "text": "that if you study an extra hour"
+    },
+    {
+      "timestamp": "4:02",
+      "text": "you'll get a 20 point\nimprovement on your test,"
+    },
+    {
+      "timestamp": "4:04",
+      "text": "but let's just say for\nthe sake of an example,"
+    },
+    {
+      "timestamp": "4:05",
+      "text": "you do know that."
+    },
+    {
+      "timestamp": "4:07",
+      "text": "And let's say when you work,\nyou get paid $20 an hour."
+    },
+    {
+      "timestamp": "4:11",
+      "text": "And a good clue that we're\ntalking about incremental benefit"
+    },
+    {
+      "timestamp": "4:14",
+      "text": "or cost or marginal benefit or\ncost is it's given as a rate."
+    },
+    {
+      "timestamp": "4:17",
+      "text": "If you do it per hour,\nwhat's going to happen?"
+    },
+    {
+      "timestamp": "4:21",
+      "text": "So by the same logic,\nevery time you decide"
+    },
+    {
+      "timestamp": "4:23",
+      "text": "to study an extra hour, you\naren't working that extra hour."
+    },
+    {
+      "timestamp": "4:28",
+      "text": "So your marginal cost is\ngonna be your opportunity cost"
+    },
+    {
+      "timestamp": "4:30",
+      "text": "of your next best alternative."
+    },
+    {
+      "timestamp": "4:32",
+      "text": "In the real world we have\nmany different alternatives"
+    },
+    {
+      "timestamp": "4:34",
+      "text": "this could get very complicated"
+    },
+    {
+      "timestamp": "4:35",
+      "text": "but for the sake of a simple example"
+    },
+    {
+      "timestamp": "4:37",
+      "text": "in a world where you can\nonly do two different things"
+    },
+    {
+      "timestamp": "4:39",
+      "text": "your cost is $20 an hour,"
+    },
+    {
+      "timestamp": "4:41",
+      "text": "'cause that's the opportunity\ncost of not working."
+    },
+    {
+      "timestamp": "4:43",
+      "text": "And similarly if you\ndo work that extra hour"
+    },
+    {
+      "timestamp": "4:45",
+      "text": "that's an opportunity\ncost of not studying."
+    },
+    {
+      "timestamp": "4:47",
+      "text": "So you're going to lose 20\npoints on test per hour."
+    },
+    {
+      "timestamp": "4:54",
+      "text": "That's what it's costing you,"
+    },
+    {
+      "timestamp": "4:55",
+      "text": "you're not going to be\nable to get that 20 points."
+    },
+    {
+      "timestamp": "4:58",
+      "text": "So how would you think\nabout this decision here?"
+    },
+    {
+      "timestamp": "5:00",
+      "text": "Well, this decision, it\nactually makes a big difference"
+    },
+    {
+      "timestamp": "5:02",
+      "text": "on what situation you are already in."
+    },
+    {
+      "timestamp": "5:06",
+      "text": "If for example, you are already confident"
+    },
+    {
+      "timestamp": "5:09",
+      "text": "that you're going to get a 90 on your test"
+    },
+    {
+      "timestamp": "5:13",
+      "text": "and you have no money,\nespecially if you have no money"
+    },
+    {
+      "timestamp": "5:17",
+      "text": "and you need to make some purchase"
+    },
+    {
+      "timestamp": "5:19",
+      "text": "and maybe a 90 is already an A,"
+    },
+    {
+      "timestamp": "5:21",
+      "text": "well then the marginal benefit of working"
+    },
+    {
+      "timestamp": "5:25",
+      "text": "probably outweighs the marginal cost."
+    },
+    {
+      "timestamp": "5:27",
+      "text": "Hey, I have no money, $20 for\nthat extra hour makes sense,"
+    },
+    {
+      "timestamp": "5:31",
+      "text": "and I'm already in a pretty\ngood range on my test."
+    },
+    {
+      "timestamp": "5:34",
+      "text": "Now on the other hand,\nif you were in a scenario"
+    },
+    {
+      "timestamp": "5:37",
+      "text": "where you have right now\nthought you were only gonna get"
+    },
+    {
+      "timestamp": "5:41",
+      "text": "a 20% on that test, and let's\nsay that you won the lottery,"
+    },
+    {
+      "timestamp": "5:45",
+      "text": "and you have $1M, not a realistic example"
+    },
+    {
+      "timestamp": "5:48",
+      "text": "but we can daydream,\nwell then you might say,"
+    },
+    {
+      "timestamp": "5:50",
+      "text": "\"Alright, there's a lot\nmore benefit for me,"
+    },
+    {
+      "timestamp": "5:55",
+      "text": "I need to get the score up\nin order to pass the class."
+    },
+    {
+      "timestamp": "5:58",
+      "text": "I probably have to get much higher"
+    },
+    {
+      "timestamp": "6:00",
+      "text": "than even a 40 or 60 or an 80,"
+    },
+    {
+      "timestamp": "6:01",
+      "text": "I wanna get to 100 here,\""
+    },
+    {
+      "timestamp": "6:02",
+      "text": "much more marginal benefit to study"
+    },
+    {
+      "timestamp": "6:04",
+      "text": "that incremental hour than maybe $20"
+    },
+    {
+      "timestamp": "6:07",
+      "text": "doesn't mean that much to me now."
+    },
+    {
+      "timestamp": "6:09",
+      "text": "I don't need it as badly."
+    },
+    {
+      "timestamp": "6:11",
+      "text": "But this is just the beginning."
+    },
+    {
+      "timestamp": "6:13",
+      "text": "Hopefully you learned a\nlittle bit more structure"
+    },
+    {
+      "timestamp": "6:15",
+      "text": "of how to think about\ncost-benefit analysis"
+    },
+    {
+      "timestamp": "6:17",
+      "text": "and also the word marginal."
+    },
+    {
+      "timestamp": "6:19",
+      "text": "I was much older than many of y'all are"
+    },
+    {
+      "timestamp": "6:21",
+      "text": "before I learned this idea and\nnow I use it all of the time."
+    }
+  ],
+  "full_text": "- [Instructor] So let's think a little bit about cost-benefit analysis. And this helps you make decisions. So let's start with an example. Let's say that you have\n5 hours some evening and you have two different things that you can do at those 5 hours. You can study for a test or you can work. And you know that if you\nstudy 5 hours for that test, you will get an A in that class. Or let's say you somehow know that you will get 100 on that test. So you will get 100% on that test. And you know that if instead\nyou were to go to work for those 5 hours, you will make $100. So you have to decide how do you want to spend those 5 hours. And to do that, you\ncould think about, well, what is the cost and benefit? So let's think about these two scenarios. So we have study, and then we have work. And let's think about, I'll write the benefit\nright over here, benefit. And then let's think about the cost. I could make it into a\nlittle bit of a table here with some columns and some rows. So study, you get an A,\nget a plus on the test. I'll get to the cost in a second. The work, the benefit is you get $100. Now, so what do you think is the cost to studying to get that A? Well, you could think about it in terms of opportunity costs, which is the benefit that you would've gotten from\nyour next best alternative. So one way to think about it is you're missing out on that $100. And similarly, what is the cost of working and getting that $100? Well, maybe not getting A on test. So we've just done a\ncost-benefit analysis. Which benefit matters more and which cost, I guess you could say matters less to you to pick what you're going to do. Now in this example, I just\ndid studying for 5 hours or working for 5 hours. But in many situations you're not thinking about not studying at all\nor not working at all, but you're trying to figure\nout how much to study or how much to work. And for that, we can think\nabout the marginal benefit and the marginal cost. So the word marginal, let me just put this in quotes before, what do you think that even means? Well, when you're formatting\na document, the margin, you could have the\ndocument right over there, the margin is the things\non the side or at the top. So I like to think the margin\nis things on the edges. And when people are thinking\nabout marginal benefit or marginal cost, they're not thinking\nabout the total benefit or the total cost like we\njust thought about here, they think about the benefit or the cost for the next\nincrement of doing something. So instead of saying 5 total hours, you might say, what's the marginal benefit or the marginal cost for an extra minute or an extra hour of studying\nversus an extra hour of work. So another way you could think\nabout is the incremental, the incremental benefit\nor the incremental cost. So let's say, let me\nmake another table here that thinks of things in a marginal way. So I'll make the same table\nactually here, study and work. And I will say marginal benefit, marginal, I'm going into that row, marginal benefit, and marginal, marginal cost. And let me make the table here. So there, and then there,\nall right, the table is made. And so let's say we're thinking\nabout the marginal benefit or that incremental\nbenefit on an hourly basis. So let's say that gives you\n20 points on test per hour, per hour. And in the real world,\nyou don't know for sure that if you study an extra hour you'll get a 20 point\nimprovement on your test, but let's just say for\nthe sake of an example, you do know that. And let's say when you work,\nyou get paid $20 an hour. And a good clue that we're\ntalking about incremental benefit or cost or marginal benefit or\ncost is it's given as a rate. If you do it per hour,\nwhat's going to happen? So by the same logic,\nevery time you decide to study an extra hour, you\naren't working that extra hour. So your marginal cost is\ngonna be your opportunity cost of your next best alternative. In the real world we have\nmany different alternatives this could get very complicated but for the sake of a simple example in a world where you can\nonly do two different things your cost is $20 an hour, 'cause that's the opportunity\ncost of not working. And similarly if you\ndo work that extra hour that's an opportunity\ncost of not studying. So you're going to lose 20\npoints on test per hour. That's what it's costing you, you're not going to be\nable to get that 20 points. So how would you think\nabout this decision here? Well, this decision, it\nactually makes a big difference on what situation you are already in. If for example, you are already confident that you're going to get a 90 on your test and you have no money,\nespecially if you have no money and you need to make some purchase and maybe a 90 is already an A, well then the marginal benefit of working probably outweighs the marginal cost. Hey, I have no money, $20 for\nthat extra hour makes sense, and I'm already in a pretty\ngood range on my test. Now on the other hand,\nif you were in a scenario where you have right now\nthought you were only gonna get a 20% on that test, and let's\nsay that you won the lottery, and you have $1M, not a realistic example but we can daydream,\nwell then you might say, \"Alright, there's a lot\nmore benefit for me, I need to get the score up\nin order to pass the class. I probably have to get much higher than even a 40 or 60 or an 80, I wanna get to 100 here,\" much more marginal benefit to study that incremental hour than maybe $20 doesn't mean that much to me now. I don't need it as badly. But this is just the beginning. Hopefully you learned a\nlittle bit more structure of how to think about\ncost-benefit analysis and also the word marginal. I was much older than many of y'all are before I learned this idea and\nnow I use it all of the time.",
+  "segment_count": 139
+}

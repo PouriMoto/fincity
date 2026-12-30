@@ -1,0 +1,414 @@
+{
+  "url": "https://www.khanacademy.org/math/financial-mathematics-tx-teks/x647545bbd61df4a7:loans-and-debt/x647545bbd61df4a7:debt/v/amortization-schedules-and-time-to-pay-off",
+  "slug": "amortization-schedules-and-time-to-pay-off",
+  "title": "Amortization schedules and time to pay off",
+  "description": "For fixed-term loans, an amortization schedule shows how each payment is split between paying interest and reducing the principal. This helps you see how your loan balance goes down over time, influenced by the interest rate and loan length.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Instructor] The goal of this video"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "is to help you appreciate\nhow debt gets paid down"
+    },
+    {
+      "timestamp": "0:05",
+      "text": "and how if you increase your payment"
+    },
+    {
+      "timestamp": "0:07",
+      "text": "or the amount that\nyou're paying each month,"
+    },
+    {
+      "timestamp": "0:08",
+      "text": "it gets paid down a lot faster."
+    },
+    {
+      "timestamp": "0:11",
+      "text": "So, the first thing you see in this title"
+    },
+    {
+      "timestamp": "0:13",
+      "text": "is amortization schedule,"
+    },
+    {
+      "timestamp": "0:14",
+      "text": "and that's a very fancy\nword for a very simple idea."
+    },
+    {
+      "timestamp": "0:18",
+      "text": "The idea is, when you amortize something,"
+    },
+    {
+      "timestamp": "0:20",
+      "text": "you're just splitting it up,"
+    },
+    {
+      "timestamp": "0:22",
+      "text": "usually over some period of time."
+    },
+    {
+      "timestamp": "0:25",
+      "text": "So, when we're talking about\nan amortization schedule,"
+    },
+    {
+      "timestamp": "0:27",
+      "text": "we're usually talking about\nhow are we splitting up"
+    },
+    {
+      "timestamp": "0:30",
+      "text": "the paying down of debt,"
+    },
+    {
+      "timestamp": "0:32",
+      "text": "and it's usually related"
+    },
+    {
+      "timestamp": "0:33",
+      "text": "to how much we are paying each month."
+    },
+    {
+      "timestamp": "0:36",
+      "text": "So here's an example of two folks"
+    },
+    {
+      "timestamp": "0:38",
+      "text": "that each took out the\nsame amount of debt,"
+    },
+    {
+      "timestamp": "0:41",
+      "text": "$12,000, but they're making\na slightly different payment."
+    },
+    {
+      "timestamp": "0:45",
+      "text": "Sophia's making $350 a month,"
+    },
+    {
+      "timestamp": "0:48",
+      "text": "while Lisa here is making $340 a month."
+    },
+    {
+      "timestamp": "0:51",
+      "text": "What you're seeing here in these charts,"
+    },
+    {
+      "timestamp": "0:53",
+      "text": "you could view as an\namortization schedule."
+    },
+    {
+      "timestamp": "0:56",
+      "text": "Now, even though they're paying\na fixed amount each month,"
+    },
+    {
+      "timestamp": "0:59",
+      "text": "how much of that goes to interest"
+    },
+    {
+      "timestamp": "1:00",
+      "text": "versus how much of that\ngoes to principal changes."
+    },
+    {
+      "timestamp": "1:03",
+      "text": "For example, in this\nfirst month of that $350"
+    },
+    {
+      "timestamp": "1:06",
+      "text": "that Sophia is paying,"
+    },
+    {
+      "timestamp": "1:07",
+      "text": "$90 goes to interest,"
+    },
+    {
+      "timestamp": "1:09",
+      "text": "and $260 goes to principal."
+    },
+    {
+      "timestamp": "1:12",
+      "text": "This $260 that goes to principal,"
+    },
+    {
+      "timestamp": "1:14",
+      "text": "this is literally taken from the balance."
+    },
+    {
+      "timestamp": "1:16",
+      "text": "That $12,000 initial loan,"
+    },
+    {
+      "timestamp": "1:18",
+      "text": "that was not only the remaining balance"
+    },
+    {
+      "timestamp": "1:21",
+      "text": "or how much you're taking out,"
+    },
+    {
+      "timestamp": "1:22",
+      "text": "you could view that as\nthe principal of the loan."
+    },
+    {
+      "timestamp": "1:25",
+      "text": "So, you have to pay some interest"
+    },
+    {
+      "timestamp": "1:27",
+      "text": "'cause they're charging\nyou to borrow that loan,"
+    },
+    {
+      "timestamp": "1:28",
+      "text": "but some of that is paying down that loan."
+    },
+    {
+      "timestamp": "1:30",
+      "text": "Notice, 12,000 minus\n$260 is exactly 11,740."
+    },
+    {
+      "timestamp": "1:36",
+      "text": "Now, you might be wondering,"
+    },
+    {
+      "timestamp": "1:37",
+      "text": "why does this change every time?"
+    },
+    {
+      "timestamp": "1:39",
+      "text": "The next month, when Lisa pays $350,"
+    },
+    {
+      "timestamp": "1:42",
+      "text": "why is the interest a little bit lower"
+    },
+    {
+      "timestamp": "1:43",
+      "text": "and the principal's a little bit higher?"
+    },
+    {
+      "timestamp": "1:45",
+      "text": "Well, think about it."
+    },
+    {
+      "timestamp": "1:46",
+      "text": "In month two, the interest\nisn't being charged"
+    },
+    {
+      "timestamp": "1:49",
+      "text": "on $12,000 anymore,"
+    },
+    {
+      "timestamp": "1:50",
+      "text": "it's being charged on $11,740."
+    },
+    {
+      "timestamp": "1:53",
+      "text": "So, the faster that you\npay down that principal,"
+    },
+    {
+      "timestamp": "1:56",
+      "text": "the faster that interest will come down."
+    },
+    {
+      "timestamp": "1:58",
+      "text": "And then, for every month\nthat you pay a fixed amount,"
+    },
+    {
+      "timestamp": "2:02",
+      "text": "you're going to pay more\nand more towards principal."
+    },
+    {
+      "timestamp": "2:04",
+      "text": "You can see that over here,"
+    },
+    {
+      "timestamp": "2:06",
+      "text": "where the amount being paid to principal"
+    },
+    {
+      "timestamp": "2:09",
+      "text": "for Sophia is higher than\nthe amount being paid"
+    },
+    {
+      "timestamp": "2:14",
+      "text": "to principal than Lisa,"
+    },
+    {
+      "timestamp": "2:16",
+      "text": "and it increases at a faster rate"
+    },
+    {
+      "timestamp": "2:19",
+      "text": "because she's paying down the loan faster."
+    },
+    {
+      "timestamp": "2:23",
+      "text": "Now, another way that you\ncould think about this is"
+    },
+    {
+      "timestamp": "2:25",
+      "text": "how long does it take\nyou to pay down a loan?"
+    },
+    {
+      "timestamp": "2:28",
+      "text": "And to help us understand this,"
+    },
+    {
+      "timestamp": "2:29",
+      "text": "I have this time-to-pay-off\ncalculator on Khan Academy."
+    },
+    {
+      "timestamp": "2:34",
+      "text": "Now let's say you borrowed $10,000"
+    },
+    {
+      "timestamp": "2:35",
+      "text": "at a 22.99% interest\nrate, and you might say,"
+    },
+    {
+      "timestamp": "2:38",
+      "text": "\"Hey, that's a ridiculously\nhigh interest rate.\""
+    },
+    {
+      "timestamp": "2:39",
+      "text": "Well, it turns out that that could easily"
+    },
+    {
+      "timestamp": "2:41",
+      "text": "be your credit card interest rate."
+    },
+    {
+      "timestamp": "2:43",
+      "text": "Now, if you pay $100 a month,"
+    },
+    {
+      "timestamp": "2:45",
+      "text": "which is sometimes more\nthan the minimum payment,"
+    },
+    {
+      "timestamp": "2:48",
+      "text": "notice it says, \"With\nthis monthly payment,"
+    },
+    {
+      "timestamp": "2:49",
+      "text": "the loan will never be paid off.\""
+    },
+    {
+      "timestamp": "2:52",
+      "text": "That is not a good situation,"
+    },
+    {
+      "timestamp": "2:53",
+      "text": "to be paying 22.99% in perpetuity forever."
+    },
+    {
+      "timestamp": "2:59",
+      "text": "In fact, the loan amount might increase"
+    },
+    {
+      "timestamp": "3:02",
+      "text": "because you aren't even\npaying off the interest here."
+    },
+    {
+      "timestamp": "3:05",
+      "text": "So, we could try out different amounts."
+    },
+    {
+      "timestamp": "3:07",
+      "text": "If we were to pay $200 a month,"
+    },
+    {
+      "timestamp": "3:09",
+      "text": "it'll take us 167 months."
+    },
+    {
+      "timestamp": "3:12",
+      "text": "Now, that still is not so pleasant."
+    },
+    {
+      "timestamp": "3:15",
+      "text": "167 months, that's what?"
+    },
+    {
+      "timestamp": "3:17",
+      "text": "Over 13, 14 years."
+    },
+    {
+      "timestamp": "3:19",
+      "text": "You don't wanna take that\nlong to pay down debt."
+    },
+    {
+      "timestamp": "3:22",
+      "text": "Let's see if you paid 300 a month."
+    },
+    {
+      "timestamp": "3:24",
+      "text": "Notice, it came down dramatically."
+    },
+    {
+      "timestamp": "3:26",
+      "text": "Only paying 50% more."
+    },
+    {
+      "timestamp": "3:28",
+      "text": "I shouldn't say \"only\", 50% is a lot,"
+    },
+    {
+      "timestamp": "3:30",
+      "text": "but the time to pay off went\ndown to under five years."
+    },
+    {
+      "timestamp": "3:35",
+      "text": "If you were to do $400 a month,"
+    },
+    {
+      "timestamp": "3:37",
+      "text": "now you're under three years."
+    },
+    {
+      "timestamp": "3:39",
+      "text": "If you were to go to $600 a month,"
+    },
+    {
+      "timestamp": "3:41",
+      "text": "now you're a little bit\nmore than a year and a half."
+    },
+    {
+      "timestamp": "3:45",
+      "text": "And then, if you were to go to,"
+    },
+    {
+      "timestamp": "3:46",
+      "text": "let's call it 1,000 a month,"
+    },
+    {
+      "timestamp": "3:49",
+      "text": "well, now you are under a year."
+    },
+    {
+      "timestamp": "3:51",
+      "text": "So, use these time-to-pay-off calculators"
+    },
+    {
+      "timestamp": "3:54",
+      "text": "to see how quickly you\ncan pay down your debt."
+    },
+    {
+      "timestamp": "3:56",
+      "text": "And, in general, especially when you"
+    },
+    {
+      "timestamp": "3:57",
+      "text": "have a very high-interest rate like this,"
+    },
+    {
+      "timestamp": "4:00",
+      "text": "you should try to pay that\ndown as much as possible,"
+    },
+    {
+      "timestamp": "4:02",
+      "text": "and don't just focus\non the minimum payment."
+    }
+  ],
+  "full_text": "- [Instructor] The goal of this video is to help you appreciate\nhow debt gets paid down and how if you increase your payment or the amount that\nyou're paying each month, it gets paid down a lot faster. So, the first thing you see in this title is amortization schedule, and that's a very fancy\nword for a very simple idea. The idea is, when you amortize something, you're just splitting it up, usually over some period of time. So, when we're talking about\nan amortization schedule, we're usually talking about\nhow are we splitting up the paying down of debt, and it's usually related to how much we are paying each month. So here's an example of two folks that each took out the\nsame amount of debt, $12,000, but they're making\na slightly different payment. Sophia's making $350 a month, while Lisa here is making $340 a month. What you're seeing here in these charts, you could view as an\namortization schedule. Now, even though they're paying\na fixed amount each month, how much of that goes to interest versus how much of that\ngoes to principal changes. For example, in this\nfirst month of that $350 that Sophia is paying, $90 goes to interest, and $260 goes to principal. This $260 that goes to principal, this is literally taken from the balance. That $12,000 initial loan, that was not only the remaining balance or how much you're taking out, you could view that as\nthe principal of the loan. So, you have to pay some interest 'cause they're charging\nyou to borrow that loan, but some of that is paying down that loan. Notice, 12,000 minus\n$260 is exactly 11,740. Now, you might be wondering, why does this change every time? The next month, when Lisa pays $350, why is the interest a little bit lower and the principal's a little bit higher? Well, think about it. In month two, the interest\nisn't being charged on $12,000 anymore, it's being charged on $11,740. So, the faster that you\npay down that principal, the faster that interest will come down. And then, for every month\nthat you pay a fixed amount, you're going to pay more\nand more towards principal. You can see that over here, where the amount being paid to principal for Sophia is higher than\nthe amount being paid to principal than Lisa, and it increases at a faster rate because she's paying down the loan faster. Now, another way that you\ncould think about this is how long does it take\nyou to pay down a loan? And to help us understand this, I have this time-to-pay-off\ncalculator on Khan Academy. Now let's say you borrowed $10,000 at a 22.99% interest\nrate, and you might say, \"Hey, that's a ridiculously\nhigh interest rate.\" Well, it turns out that that could easily be your credit card interest rate. Now, if you pay $100 a month, which is sometimes more\nthan the minimum payment, notice it says, \"With\nthis monthly payment, the loan will never be paid off.\" That is not a good situation, to be paying 22.99% in perpetuity forever. In fact, the loan amount might increase because you aren't even\npaying off the interest here. So, we could try out different amounts. If we were to pay $200 a month, it'll take us 167 months. Now, that still is not so pleasant. 167 months, that's what? Over 13, 14 years. You don't wanna take that\nlong to pay down debt. Let's see if you paid 300 a month. Notice, it came down dramatically. Only paying 50% more. I shouldn't say \"only\", 50% is a lot, but the time to pay off went\ndown to under five years. If you were to do $400 a month, now you're under three years. If you were to go to $600 a month, now you're a little bit\nmore than a year and a half. And then, if you were to go to, let's call it 1,000 a month, well, now you are under a year. So, use these time-to-pay-off calculators to see how quickly you\ncan pay down your debt. And, in general, especially when you have a very high-interest rate like this, you should try to pay that\ndown as much as possible, and don't just focus\non the minimum payment.",
+  "segment_count": 101
+}

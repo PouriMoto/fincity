@@ -1,0 +1,710 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/ap-macroeconomics/basic-economics-concepts-macro/supply/v/law-of-supply",
+  "slug": "law-of-supply",
+  "title": "Law of supply",
+  "description": "In this video we explore the law of supply which states that quantity supplied increases as price increases. We use a supply schedule to describe the quantities a seller is willing to sell at different prices, and then translate the supply schedule into a supply curve that illustrates the law of supply.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "We've talked a lot about demand."
+    },
+    {
+      "timestamp": "0:02",
+      "text": "So now let's talk\nabout supply, and we'll"
+    },
+    {
+      "timestamp": "0:05",
+      "text": "use grapes as this example."
+    },
+    {
+      "timestamp": "0:06",
+      "text": "We'll pretend to be grape\nfarmers of some sort."
+    },
+    {
+      "timestamp": "0:09",
+      "text": "So I will start by\nintroducing you--"
+    },
+    {
+      "timestamp": "0:11",
+      "text": "and maybe I'll do it in purple\nin honor of the grapes--"
+    },
+    {
+      "timestamp": "0:13",
+      "text": "to the law of supply, which\nlike the law of demand,"
+    },
+    {
+      "timestamp": "0:19",
+      "text": "makes a lot of intuitive sense."
+    },
+    {
+      "timestamp": "0:20",
+      "text": "If we hold all else equal--\nin the next few videos,"
+    },
+    {
+      "timestamp": "0:23",
+      "text": "we'll talk about\nwhat happens when"
+    },
+    {
+      "timestamp": "0:24",
+      "text": "we change some of\nthose things that we're"
+    },
+    {
+      "timestamp": "0:26",
+      "text": "going to hold equal right\nnow-- but if you hold all else"
+    },
+    {
+      "timestamp": "0:28",
+      "text": "equal and the only\nthing that you're doing"
+    },
+    {
+      "timestamp": "0:31",
+      "text": "is you're changing price,\nthen the law of supply"
+    },
+    {
+      "timestamp": "0:34",
+      "text": "says that if the price\ngoes up-- I'll just say p"
+    },
+    {
+      "timestamp": "0:37",
+      "text": "for price-- if\nthe price goes up,"
+    },
+    {
+      "timestamp": "0:40",
+      "text": "then the supply-- now,\nlet me be careful--"
+    },
+    {
+      "timestamp": "0:42",
+      "text": "the quantity supplied goes up."
+    },
+    {
+      "timestamp": "0:49",
+      "text": "And then you can imagine,\nif the price goes down,"
+    },
+    {
+      "timestamp": "0:52",
+      "text": "the quantity supplied goes down."
+    },
+    {
+      "timestamp": "0:56",
+      "text": "And you might\nalready notice that I"
+    },
+    {
+      "timestamp": "0:58",
+      "text": "was careful to say\nquantity supplied."
+    },
+    {
+      "timestamp": "1:02",
+      "text": "And it's just like\nwe saw with demand."
+    },
+    {
+      "timestamp": "1:05",
+      "text": "When we talk about\ndemand going up or down,"
+    },
+    {
+      "timestamp": "1:07",
+      "text": "we're talking about the entire\nprice-quantity relationship"
+    },
+    {
+      "timestamp": "1:11",
+      "text": "shifting."
+    },
+    {
+      "timestamp": "1:12",
+      "text": "When we talk about a\nparticular quantity demanded,"
+    },
+    {
+      "timestamp": "1:15",
+      "text": "we say quantity demanded."
+    },
+    {
+      "timestamp": "1:17",
+      "text": "We don't just say demand."
+    },
+    {
+      "timestamp": "1:18",
+      "text": "This is the exact\nsame thing for supply."
+    },
+    {
+      "timestamp": "1:19",
+      "text": "When we're talking about\na particular quantity,"
+    },
+    {
+      "timestamp": "1:21",
+      "text": "we'll be careful\nto say quantity."
+    },
+    {
+      "timestamp": "1:23",
+      "text": "If we talk about\nsupply increasing,"
+    },
+    {
+      "timestamp": "1:25",
+      "text": "we're talking about the entire\nrelationship shifting either up"
+    },
+    {
+      "timestamp": "1:28",
+      "text": "or down."
+    },
+    {
+      "timestamp": "1:30",
+      "text": "So let's just make\nsure that this"
+    },
+    {
+      "timestamp": "1:31",
+      "text": "makes intuitive sense for us."
+    },
+    {
+      "timestamp": "1:33",
+      "text": "And I think it probably does."
+    },
+    {
+      "timestamp": "1:35",
+      "text": "Let's think about\nourselves as grape farmers."
+    },
+    {
+      "timestamp": "1:37",
+      "text": "And I'll make a little supply\nschedule right over here."
+    },
+    {
+      "timestamp": "1:41",
+      "text": "So Grape Supply Schedule, which\nis really just a table showing"
+    },
+    {
+      "timestamp": "1:46",
+      "text": "the relationship\nbetween, all else"
+    },
+    {
+      "timestamp": "1:48",
+      "text": "equal, the price and\nthe quantity supplied."
+    },
+    {
+      "timestamp": "1:52",
+      "text": "So let's label some\nscenarios over here,"
+    },
+    {
+      "timestamp": "1:54",
+      "text": "just like we did with\nthe demand schedule."
+    },
+    {
+      "timestamp": "1:56",
+      "text": "Scenarios."
+    },
+    {
+      "timestamp": "1:59",
+      "text": "And then let's put\nour Price over here."
+    },
+    {
+      "timestamp": "2:03",
+      "text": "This will be in price per pound,\nthe per pound price of grapes."
+    },
+    {
+      "timestamp": "2:07",
+      "text": "And then this is the quantity\nproduced over the time period."
+    },
+    {
+      "timestamp": "2:11",
+      "text": "And whenever we do any of these\nsupply or demand schedules,"
+    },
+    {
+      "timestamp": "2:14",
+      "text": "we're talking over a\nparticular time period."
+    },
+    {
+      "timestamp": "2:16",
+      "text": "It could be per day,\nit could be per month,"
+    },
+    {
+      "timestamp": "2:18",
+      "text": "it could be per year."
+    },
+    {
+      "timestamp": "2:20",
+      "text": "But that's the only way\nto make some sense of, OK,"
+    },
+    {
+      "timestamp": "2:22",
+      "text": "what is the quantity\nper day going"
+    },
+    {
+      "timestamp": "2:24",
+      "text": "to be produced if\nthat's the price?"
+    },
+    {
+      "timestamp": "2:25",
+      "text": "So if we didn't say\nper day, we don't"
+    },
+    {
+      "timestamp": "2:27",
+      "text": "know what we're\nreally talking about."
+    },
+    {
+      "timestamp": "2:30",
+      "text": "Quantity Supplied."
+    },
+    {
+      "timestamp": "2:36",
+      "text": "And so let's just\nsay Scenario A,"
+    },
+    {
+      "timestamp": "2:41",
+      "text": "if the price per pound\nof grapes is $0.50--"
+    },
+    {
+      "timestamp": "2:46",
+      "text": "if it's $0.50 per\npound-- actually,"
+    },
+    {
+      "timestamp": "2:48",
+      "text": "let me just do round numbers,\nbut you get the idea."
+    },
+    {
+      "timestamp": "2:53",
+      "text": "If the price per pound is\n$1, let's just say for us,"
+    },
+    {
+      "timestamp": "2:56",
+      "text": "we consider that to be\na relatively low price."
+    },
+    {
+      "timestamp": "2:59",
+      "text": "And so we'll only kind\nof do the easiest land,"
+    },
+    {
+      "timestamp": "3:04",
+      "text": "our most fertile land, where\nit's easy to produce grapes."
+    },
+    {
+      "timestamp": "3:07",
+      "text": "And maybe the fertile--\nand cheap land."
+    },
+    {
+      "timestamp": "3:09",
+      "text": "So no one else wants to use\nthat land for other things."
+    },
+    {
+      "timestamp": "3:11",
+      "text": "It's only good for\ngrowing grapes."
+    },
+    {
+      "timestamp": "3:13",
+      "text": "And so we will provide--\nso this is price per pound."
+    },
+    {
+      "timestamp": "3:22",
+      "text": "And in that situation,\nwe can produce"
+    },
+    {
+      "timestamp": "3:24",
+      "text": "1,000 pounds in this year."
+    },
+    {
+      "timestamp": "3:26",
+      "text": "And I've never been\na grape farmer,"
+    },
+    {
+      "timestamp": "3:28",
+      "text": "so I actually don't know if\nthat's a reasonable amount"
+    },
+    {
+      "timestamp": "3:30",
+      "text": "or not, but I'll just go\nwith it, 1,000 pounds."
+    },
+    {
+      "timestamp": "3:33",
+      "text": "Now, let's take\nScenario B. Let's"
+    },
+    {
+      "timestamp": "3:35",
+      "text": "say the price goes up to $2."
+    },
+    {
+      "timestamp": "3:38",
+      "text": "Well now, not only\nwould we produce"
+    },
+    {
+      "timestamp": "3:39",
+      "text": "what we were producing\nbefore, but we might now"
+    },
+    {
+      "timestamp": "3:41",
+      "text": "want to maybe buy\nsome more land, land"
+    },
+    {
+      "timestamp": "3:44",
+      "text": "that might have had other\nuses, land that's maybe not"
+    },
+    {
+      "timestamp": "3:47",
+      "text": "as productive for grapes."
+    },
+    {
+      "timestamp": "3:49",
+      "text": "But we would, because now\nwe can get more for grapes."
+    },
+    {
+      "timestamp": "3:52",
+      "text": "And so maybe now we are willing\nto produce 2,000 pounds."
+    },
+    {
+      "timestamp": "4:02",
+      "text": "And we can keep going."
+    },
+    {
+      "timestamp": "4:03",
+      "text": "The same dynamics\nkeep happening."
+    },
+    {
+      "timestamp": "4:06",
+      "text": "So let's say the price-- if\nthe price were $3 per pound,"
+    },
+    {
+      "timestamp": "4:12",
+      "text": "now we do want to produce more."
+    },
+    {
+      "timestamp": "4:14",
+      "text": "Maybe we're even willing to work\na little harder or plant things"
+    },
+    {
+      "timestamp": "4:18",
+      "text": "closer to each\nother, or maybe I'll"
+    },
+    {
+      "timestamp": "4:21",
+      "text": "get even more land involved\nthan I would have otherwise used"
+    },
+    {
+      "timestamp": "4:24",
+      "text": "for other crops."
+    },
+    {
+      "timestamp": "4:25",
+      "text": "And so then I'm going\nto produce 2,500 pounds."
+    },
+    {
+      "timestamp": "4:30",
+      "text": "And I'll do one more scenario."
+    },
+    {
+      "timestamp": "4:33",
+      "text": "Let's say Scenario D, the\nprice goes to $4 a pound."
+    },
+    {
+      "timestamp": "4:36",
+      "text": "Same dynamic, I will stop\nplanting other crops,"
+    },
+    {
+      "timestamp": "4:40",
+      "text": "use them now for grapes, because\ngrape prices are so high."
+    },
+    {
+      "timestamp": "4:43",
+      "text": "And so I will\nproduce 2,750 pounds."
+    },
+    {
+      "timestamp": "4:50",
+      "text": "And so we can draw\na supply curve"
+    },
+    {
+      "timestamp": "4:52",
+      "text": "just like we have\ndrawn demand curves."
+    },
+    {
+      "timestamp": "4:57",
+      "text": "And it's the same\nexact convention,"
+    },
+    {
+      "timestamp": "4:59",
+      "text": "which I'm not a fan of, putting\nprice on the vertical axis."
+    },
+    {
+      "timestamp": "5:02",
+      "text": "Because as you see, we\ntend to talk about price"
+    },
+    {
+      "timestamp": "5:05",
+      "text": "as the independent variable."
+    },
+    {
+      "timestamp": "5:07",
+      "text": "We don't always talk\nabout it that way."
+    },
+    {
+      "timestamp": "5:08",
+      "text": "And in most of math\nand science, you"
+    },
+    {
+      "timestamp": "5:10",
+      "text": "put the independent variable\non the horizontal axis."
+    },
+    {
+      "timestamp": "5:12",
+      "text": "But the convention\nin economics is"
+    },
+    {
+      "timestamp": "5:14",
+      "text": "to put it on the vertical axis."
+    },
+    {
+      "timestamp": "5:16",
+      "text": "So price on the vertical axis."
+    },
+    {
+      "timestamp": "5:17",
+      "text": "So then this is really\nPrice per pound."
+    },
+    {
+      "timestamp": "5:22",
+      "text": "And then in the\nhorizontal axis, Quantity"
+    },
+    {
+      "timestamp": "5:25",
+      "text": "Produced, or-- let\nme just write it."
+    },
+    {
+      "timestamp": "5:28",
+      "text": "Quantity Produced, I'll\nsay in the next year."
+    },
+    {
+      "timestamp": "5:33",
+      "text": "We're assuming all of\nthis is for the next year,"
+    },
+    {
+      "timestamp": "5:35",
+      "text": "so next year."
+    },
+    {
+      "timestamp": "5:38",
+      "text": "And it's in thousands\nof pounds, so I'll"
+    },
+    {
+      "timestamp": "5:40",
+      "text": "put it in thousands of pounds."
+    },
+    {
+      "timestamp": "5:45",
+      "text": "And so let's see, we go\nall the way from 1,000"
+    },
+    {
+      "timestamp": "5:47",
+      "text": "to close to 3,000."
+    },
+    {
+      "timestamp": "5:48",
+      "text": "So let's say this\nis 1,000, that's"
+    },
+    {
+      "timestamp": "5:52",
+      "text": "1 for 1,000, that's\n2,000, and that is 3,000."
+    },
+    {
+      "timestamp": "5:56",
+      "text": "And then the price goes\nall the way up to 4."
+    },
+    {
+      "timestamp": "5:58",
+      "text": "So it's 1, 2, 3, and then 4."
+    },
+    {
+      "timestamp": "6:03",
+      "text": "So we can just\nplot these points."
+    },
+    {
+      "timestamp": "6:05",
+      "text": "These are specific points\non the supply curve."
+    },
+    {
+      "timestamp": "6:09",
+      "text": "So at $1, we would supply 1,000\npounds, at $1, 1,000 pounds."
+    },
+    {
+      "timestamp": "6:15",
+      "text": "That's Scenario A."
+    },
+    {
+      "timestamp": "6:17",
+      "text": "At $2, we would supply\n2,000 pounds, $2,"
+    },
+    {
+      "timestamp": "6:21",
+      "text": "we'd supply 2,000 pounds."
+    },
+    {
+      "timestamp": "6:23",
+      "text": "That's scenario B. At $3, we'd\nsupply 2,500 pounds, $3-- oh,"
+    },
+    {
+      "timestamp": "6:31",
+      "text": "sorry."
+    },
+    {
+      "timestamp": "6:31",
+      "text": "Now, when we look up-- See, now\nnotice, I get my axes confused."
+    },
+    {
+      "timestamp": "6:35",
+      "text": "This is Price."
+    },
+    {
+      "timestamp": "6:36",
+      "text": "This isn't, when we\ntalk about it this way,"
+    },
+    {
+      "timestamp": "6:39",
+      "text": "that we're viewing the\nthing that's changing."
+    },
+    {
+      "timestamp": "6:41",
+      "text": "Although, you don't always\nhave to do it that way."
+    },
+    {
+      "timestamp": "6:43",
+      "text": "So at one $1, 1,000\npounds. $1, 1,000 pounds."
+    },
+    {
+      "timestamp": "6:46",
+      "text": "$2, 2,000 pounds.\n$2, 2,000 pounds."
+    },
+    {
+      "timestamp": "6:50",
+      "text": "$3-- this isn't $3, this is $3."
+    },
+    {
+      "timestamp": "6:54",
+      "text": "$3, 2,500 pounds."
+    },
+    {
+      "timestamp": "6:57",
+      "text": "So right about there."
+    },
+    {
+      "timestamp": "6:59",
+      "text": "That's about 2,500."
+    },
+    {
+      "timestamp": "7:00",
+      "text": "But I want to do it\nin that blue color,"
+    },
+    {
+      "timestamp": "7:02",
+      "text": "so we don't get confused."
+    },
+    {
+      "timestamp": "7:04",
+      "text": "So $3, 2,500 pounds."
+    },
+    {
+      "timestamp": "7:08",
+      "text": "That's about right."
+    },
+    {
+      "timestamp": "7:09",
+      "text": "So this is Scenario C."
+    },
+    {
+      "timestamp": "7:10",
+      "text": "And then Scenario\nD, at $4-- actually,"
+    },
+    {
+      "timestamp": "7:14",
+      "text": "let me be a little\nbit clearer with that,"
+    },
+    {
+      "timestamp": "7:15",
+      "text": "because we're getting close."
+    },
+    {
+      "timestamp": "7:17",
+      "text": "So this is 2,500 pounds,\ngets us right over here."
+    },
+    {
+      "timestamp": "7:21",
+      "text": "This is Scenario C. And then\nScenario D at $4, 2,750."
+    },
+    {
+      "timestamp": "7:28",
+      "text": "So 2,750 is like\nright over there."
+    },
+    {
+      "timestamp": "7:31",
+      "text": "So that is $4."
+    },
+    {
+      "timestamp": "7:33",
+      "text": "That is Scenario D."
+    },
+    {
+      "timestamp": "7:34",
+      "text": "And if we connect\nthem, they should all"
+    },
+    {
+      "timestamp": "7:37",
+      "text": "be on our supply curve."
+    },
+    {
+      "timestamp": "7:41",
+      "text": "So they will all be-- it will\nlook something like that."
+    },
+    {
+      "timestamp": "7:47",
+      "text": "And there's some\nminimum price we"
+    },
+    {
+      "timestamp": "7:50",
+      "text": "would need to supply\nsome grapes at all."
+    },
+    {
+      "timestamp": "7:52",
+      "text": "We wouldn't give\nthem away for free."
+    },
+    {
+      "timestamp": "7:53",
+      "text": "So maybe that's something--\nthat minimum price is over here,"
+    },
+    {
+      "timestamp": "7:56",
+      "text": "that just even gets\nstarted producing grapes."
+    },
+    {
+      "timestamp": "7:59",
+      "text": "So this right over here\nis what our supply curve"
+    },
+    {
+      "timestamp": "8:01",
+      "text": "would look like."
+    },
+    {
+      "timestamp": "8:02",
+      "text": "Now remember, the only\nthing we're varying here"
+    },
+    {
+      "timestamp": "8:04",
+      "text": "is the price."
+    },
+    {
+      "timestamp": "8:06",
+      "text": "So if the price were to\nchange, all else equal,"
+    },
+    {
+      "timestamp": "8:09",
+      "text": "we would move along\nthis curve here."
+    },
+    {
+      "timestamp": "8:11",
+      "text": "Now, in the next\nfew videos, I'll"
+    },
+    {
+      "timestamp": "8:13",
+      "text": "talk about all those other\nthings we've been holding equal"
+    },
+    {
+      "timestamp": "8:16",
+      "text": "and what they would do at any\ngiven price point to this curve"
+    },
+    {
+      "timestamp": "8:19",
+      "text": "or, in general, what they\nwould do to the curve."
+    }
+  ],
+  "full_text": "We've talked a lot about demand. So now let's talk\nabout supply, and we'll use grapes as this example. We'll pretend to be grape\nfarmers of some sort. So I will start by\nintroducing you-- and maybe I'll do it in purple\nin honor of the grapes-- to the law of supply, which\nlike the law of demand, makes a lot of intuitive sense. If we hold all else equal--\nin the next few videos, we'll talk about\nwhat happens when we change some of\nthose things that we're going to hold equal right\nnow-- but if you hold all else equal and the only\nthing that you're doing is you're changing price,\nthen the law of supply says that if the price\ngoes up-- I'll just say p for price-- if\nthe price goes up, then the supply-- now,\nlet me be careful-- the quantity supplied goes up. And then you can imagine,\nif the price goes down, the quantity supplied goes down. And you might\nalready notice that I was careful to say\nquantity supplied. And it's just like\nwe saw with demand. When we talk about\ndemand going up or down, we're talking about the entire\nprice-quantity relationship shifting. When we talk about a\nparticular quantity demanded, we say quantity demanded. We don't just say demand. This is the exact\nsame thing for supply. When we're talking about\na particular quantity, we'll be careful\nto say quantity. If we talk about\nsupply increasing, we're talking about the entire\nrelationship shifting either up or down. So let's just make\nsure that this makes intuitive sense for us. And I think it probably does. Let's think about\nourselves as grape farmers. And I'll make a little supply\nschedule right over here. So Grape Supply Schedule, which\nis really just a table showing the relationship\nbetween, all else equal, the price and\nthe quantity supplied. So let's label some\nscenarios over here, just like we did with\nthe demand schedule. Scenarios. And then let's put\nour Price over here. This will be in price per pound,\nthe per pound price of grapes. And then this is the quantity\nproduced over the time period. And whenever we do any of these\nsupply or demand schedules, we're talking over a\nparticular time period. It could be per day,\nit could be per month, it could be per year. But that's the only way\nto make some sense of, OK, what is the quantity\nper day going to be produced if\nthat's the price? So if we didn't say\nper day, we don't know what we're\nreally talking about. Quantity Supplied. And so let's just\nsay Scenario A, if the price per pound\nof grapes is $0.50-- if it's $0.50 per\npound-- actually, let me just do round numbers,\nbut you get the idea. If the price per pound is\n$1, let's just say for us, we consider that to be\na relatively low price. And so we'll only kind\nof do the easiest land, our most fertile land, where\nit's easy to produce grapes. And maybe the fertile--\nand cheap land. So no one else wants to use\nthat land for other things. It's only good for\ngrowing grapes. And so we will provide--\nso this is price per pound. And in that situation,\nwe can produce 1,000 pounds in this year. And I've never been\na grape farmer, so I actually don't know if\nthat's a reasonable amount or not, but I'll just go\nwith it, 1,000 pounds. Now, let's take\nScenario B. Let's say the price goes up to $2. Well now, not only\nwould we produce what we were producing\nbefore, but we might now want to maybe buy\nsome more land, land that might have had other\nuses, land that's maybe not as productive for grapes. But we would, because now\nwe can get more for grapes. And so maybe now we are willing\nto produce 2,000 pounds. And we can keep going. The same dynamics\nkeep happening. So let's say the price-- if\nthe price were $3 per pound, now we do want to produce more. Maybe we're even willing to work\na little harder or plant things closer to each\nother, or maybe I'll get even more land involved\nthan I would have otherwise used for other crops. And so then I'm going\nto produce 2,500 pounds. And I'll do one more scenario. Let's say Scenario D, the\nprice goes to $4 a pound. Same dynamic, I will stop\nplanting other crops, use them now for grapes, because\ngrape prices are so high. And so I will\nproduce 2,750 pounds. And so we can draw\na supply curve just like we have\ndrawn demand curves. And it's the same\nexact convention, which I'm not a fan of, putting\nprice on the vertical axis. Because as you see, we\ntend to talk about price as the independent variable. We don't always talk\nabout it that way. And in most of math\nand science, you put the independent variable\non the horizontal axis. But the convention\nin economics is to put it on the vertical axis. So price on the vertical axis. So then this is really\nPrice per pound. And then in the\nhorizontal axis, Quantity Produced, or-- let\nme just write it. Quantity Produced, I'll\nsay in the next year. We're assuming all of\nthis is for the next year, so next year. And it's in thousands\nof pounds, so I'll put it in thousands of pounds. And so let's see, we go\nall the way from 1,000 to close to 3,000. So let's say this\nis 1,000, that's 1 for 1,000, that's\n2,000, and that is 3,000. And then the price goes\nall the way up to 4. So it's 1, 2, 3, and then 4. So we can just\nplot these points. These are specific points\non the supply curve. So at $1, we would supply 1,000\npounds, at $1, 1,000 pounds. That's Scenario A. At $2, we would supply\n2,000 pounds, $2, we'd supply 2,000 pounds. That's scenario B. At $3, we'd\nsupply 2,500 pounds, $3-- oh, sorry. Now, when we look up-- See, now\nnotice, I get my axes confused. This is Price. This isn't, when we\ntalk about it this way, that we're viewing the\nthing that's changing. Although, you don't always\nhave to do it that way. So at one $1, 1,000\npounds. $1, 1,000 pounds. $2, 2,000 pounds.\n$2, 2,000 pounds. $3-- this isn't $3, this is $3. $3, 2,500 pounds. So right about there. That's about 2,500. But I want to do it\nin that blue color, so we don't get confused. So $3, 2,500 pounds. That's about right. So this is Scenario C. And then Scenario\nD, at $4-- actually, let me be a little\nbit clearer with that, because we're getting close. So this is 2,500 pounds,\ngets us right over here. This is Scenario C. And then\nScenario D at $4, 2,750. So 2,750 is like\nright over there. So that is $4. That is Scenario D. And if we connect\nthem, they should all be on our supply curve. So they will all be-- it will\nlook something like that. And there's some\nminimum price we would need to supply\nsome grapes at all. We wouldn't give\nthem away for free. So maybe that's something--\nthat minimum price is over here, that just even gets\nstarted producing grapes. So this right over here\nis what our supply curve would look like. Now remember, the only\nthing we're varying here is the price. So if the price were to\nchange, all else equal, we would move along\nthis curve here. Now, in the next\nfew videos, I'll talk about all those other\nthings we've been holding equal and what they would do at any\ngiven price point to this curve or, in general, what they\nwould do to the curve.",
+  "segment_count": 175
+}

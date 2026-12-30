@@ -1,0 +1,582 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/economics-personal-finance-va/x3ed8f3aede624754:macroeconomic-challenges/x3ed8f3aede624754:business-cycles/v/changes-in-the-business-cycle",
+  "slug": "changes-in-the-business-cycle",
+  "title": "Changes in the business cycle",
+  "description": "Reduced economic growth can be caused by factors like decreased consumer spending, high interest rates, or global events that disrupt markets. These issues contribute to fluctuations in the business cycle, leading to periods of expansion and contraction. Throughout the business cycle, economic indicators such as GDP, unemployment rates, and inflation change, rising during economic booms and falling during downturns, providing insights into the overall economic health.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Instructor] So let's\ntalk about Economic Cycles."
+    },
+    {
+      "timestamp": "0:03",
+      "text": "So let me make a bigger graph here."
+    },
+    {
+      "timestamp": "0:06",
+      "text": "So on the vertical axis, I'll put GDP,"
+    },
+    {
+      "timestamp": "0:10",
+      "text": "which you might remember stands\nfor Gross Domestic Product."
+    },
+    {
+      "timestamp": "0:14",
+      "text": "You can imagine that as just\na way of accounting for,"
+    },
+    {
+      "timestamp": "0:17",
+      "text": "for adding up all of the\nproductivity of an economy."
+    },
+    {
+      "timestamp": "0:22",
+      "text": "And then in the horizontal axis,"
+    },
+    {
+      "timestamp": "0:25",
+      "text": "I will put time."
+    },
+    {
+      "timestamp": "0:28",
+      "text": "Now you imagine an economy,"
+    },
+    {
+      "timestamp": "0:30",
+      "text": "let's say, we're at time zero"
+    },
+    {
+      "timestamp": "0:32",
+      "text": "or, whatever year that is."
+    },
+    {
+      "timestamp": "0:34",
+      "text": "Let's say it's over here\nand the population grows."
+    },
+    {
+      "timestamp": "0:39",
+      "text": "So it's able to produce more,"
+    },
+    {
+      "timestamp": "0:40",
+      "text": "people become more productive."
+    },
+    {
+      "timestamp": "0:42",
+      "text": "Maybe they discover resources,"
+    },
+    {
+      "timestamp": "0:44",
+      "text": "all of these inputs that allow them"
+    },
+    {
+      "timestamp": "0:46",
+      "text": "to become more and more productive."
+    },
+    {
+      "timestamp": "0:48",
+      "text": "And so you might imagine,"
+    },
+    {
+      "timestamp": "0:50",
+      "text": "that GDP might grow something like this."
+    },
+    {
+      "timestamp": "0:54",
+      "text": "And you can imagine this\nline really representing"
+    },
+    {
+      "timestamp": "0:57",
+      "text": "the economic potential of this economy."
+    },
+    {
+      "timestamp": "1:02",
+      "text": "Or you could even imagine it\nbeing the economic reality"
+    },
+    {
+      "timestamp": "1:06",
+      "text": "of that economy in a perfect world."
+    },
+    {
+      "timestamp": "1:09",
+      "text": "Well, it turns out that the\nworld is not quite this perfect."
+    },
+    {
+      "timestamp": "1:13",
+      "text": "This would be very nice."
+    },
+    {
+      "timestamp": "1:14",
+      "text": "We wouldn't have any ups\nand downs, so to speak."
+    },
+    {
+      "timestamp": "1:17",
+      "text": "But it turns out that we do,"
+    },
+    {
+      "timestamp": "1:18",
+      "text": "and that's why we're going\nto talk about cycles."
+    },
+    {
+      "timestamp": "1:21",
+      "text": "What typically might happen is,"
+    },
+    {
+      "timestamp": "1:23",
+      "text": "let's say that we are..."
+    },
+    {
+      "timestamp": "1:26",
+      "text": "That the economy is right over here."
+    },
+    {
+      "timestamp": "1:28",
+      "text": "Let me do this in a different color."
+    },
+    {
+      "timestamp": "1:29",
+      "text": "Let's say the economy is right over here"
+    },
+    {
+      "timestamp": "1:32",
+      "text": "and things become more productive"
+    },
+    {
+      "timestamp": "1:34",
+      "text": "and there's a lot of\nconfidence in what's going on."
+    },
+    {
+      "timestamp": "1:38",
+      "text": "People get more hopeful, more\nand more people get hired."
+    },
+    {
+      "timestamp": "1:41",
+      "text": "Those people spend more and more money."
+    },
+    {
+      "timestamp": "1:43",
+      "text": "So the economy grows even faster\nthan this potential curve."
+    },
+    {
+      "timestamp": "1:46",
+      "text": "And then it even overshoots it."
+    },
+    {
+      "timestamp": "1:48",
+      "text": "And so people keep getting hired."
+    },
+    {
+      "timestamp": "1:50",
+      "text": "And because there's so\nmany demand for goods"
+    },
+    {
+      "timestamp": "1:53",
+      "text": "and maybe there's more demand,"
+    },
+    {
+      "timestamp": "1:54",
+      "text": "than even what the output can supply"
+    },
+    {
+      "timestamp": "1:57",
+      "text": "so that prices go higher and higher."
+    },
+    {
+      "timestamp": "1:59",
+      "text": "Maybe the prices go so high, that it,"
+    },
+    {
+      "timestamp": "2:01",
+      "text": "at least it decreased consumer spending."
+    },
+    {
+      "timestamp": "2:03",
+      "text": "People start to lose confidence."
+    },
+    {
+      "timestamp": "2:05",
+      "text": "And so maybe people pull back."
+    },
+    {
+      "timestamp": "2:08",
+      "text": "People start pulling back on hiring."
+    },
+    {
+      "timestamp": "2:10",
+      "text": "And people lose even more confidence"
+    },
+    {
+      "timestamp": "2:13",
+      "text": "'cause they say, \"Oh,\nthings are getting bad.\""
+    },
+    {
+      "timestamp": "2:14",
+      "text": "So they start maybe saving\nmore, spending less,"
+    },
+    {
+      "timestamp": "2:17",
+      "text": "and then the economy starts to\ngo down below the potential."
+    },
+    {
+      "timestamp": "2:21",
+      "text": "Now down here, you have a lot of capacity."
+    },
+    {
+      "timestamp": "2:24",
+      "text": "The price increases."
+    },
+    {
+      "timestamp": "2:25",
+      "text": "Maybe you might even have price..."
+    },
+    {
+      "timestamp": "2:26",
+      "text": "The price increase is slow,"
+    },
+    {
+      "timestamp": "2:27",
+      "text": "you might even have price decreases."
+    },
+    {
+      "timestamp": "2:30",
+      "text": "Maybe the government gets involved"
+    },
+    {
+      "timestamp": "2:32",
+      "text": "and tries to stimulate\nthe economy somehow."
+    },
+    {
+      "timestamp": "2:34",
+      "text": "Maybe confidence builds for other reason."
+    },
+    {
+      "timestamp": "2:36",
+      "text": "And then we go back up\nand we do that cycle."
+    },
+    {
+      "timestamp": "2:40",
+      "text": "And then that cycle tends to\nhappen over and over again."
+    },
+    {
+      "timestamp": "2:43",
+      "text": "And it tends to be in most\neconomies, in cycles of"
+    },
+    {
+      "timestamp": "2:47",
+      "text": "5, 7, 10 years, depending\non what you look at it,"
+    },
+    {
+      "timestamp": "2:50",
+      "text": "of going from peak to\npeak or trough to trough."
+    },
+    {
+      "timestamp": "2:53",
+      "text": "It's not always the case,"
+    },
+    {
+      "timestamp": "2:54",
+      "text": "but that's just a general rule of thumb"
+    },
+    {
+      "timestamp": "2:55",
+      "text": "that you have these cycles."
+    },
+    {
+      "timestamp": "2:57",
+      "text": "And we generally call this\nphase right over here,"
+    },
+    {
+      "timestamp": "3:02",
+      "text": "you would call that expansion."
+    },
+    {
+      "timestamp": "3:06",
+      "text": "When the economy is for sure growing and,"
+    },
+    {
+      "timestamp": "3:09",
+      "text": "in this case, it's actually growing"
+    },
+    {
+      "timestamp": "3:11",
+      "text": "even faster than its economic potential."
+    },
+    {
+      "timestamp": "3:13",
+      "text": "You would call this phase,"
+    },
+    {
+      "timestamp": "3:15",
+      "text": "right over here, where it's decreasing,"
+    },
+    {
+      "timestamp": "3:17",
+      "text": "you would call that contraction."
+    },
+    {
+      "timestamp": "3:21",
+      "text": "Contraction."
+    },
+    {
+      "timestamp": "3:22",
+      "text": "And then, of course,"
+    },
+    {
+      "timestamp": "3:23",
+      "text": "we have these peaks right over here."
+    },
+    {
+      "timestamp": "3:25",
+      "text": "So that is a peak."
+    },
+    {
+      "timestamp": "3:28",
+      "text": "And then something like\nthis, right over there."
+    },
+    {
+      "timestamp": "3:31",
+      "text": "Over here, that would be a trough."
+    },
+    {
+      "timestamp": "3:36",
+      "text": "And as I talked about it,"
+    },
+    {
+      "timestamp": "3:38",
+      "text": "as we go through these cycles,"
+    },
+    {
+      "timestamp": "3:40",
+      "text": "when you are expanding, that lead..."
+    },
+    {
+      "timestamp": "3:42",
+      "text": "Tends to lead to higher prices"
+    },
+    {
+      "timestamp": "3:46",
+      "text": "because you have more and\nmore demand for goods."
+    },
+    {
+      "timestamp": "3:51",
+      "text": "So, inflation tends to go up."
+    },
+    {
+      "timestamp": "3:54",
+      "text": "And because people want\nto produce more and more,"
+    },
+    {
+      "timestamp": "3:57",
+      "text": "they're hiring more and more people."
+    },
+    {
+      "timestamp": "3:59",
+      "text": "So unemployment..."
+    },
+    {
+      "timestamp": "4:01",
+      "text": "Unemployment."
+    },
+    {
+      "timestamp": "4:06",
+      "text": "Tends to go down."
+    },
+    {
+      "timestamp": "4:08",
+      "text": "And then the opposite happens\nwhen we are in contractions."
+    },
+    {
+      "timestamp": "4:11",
+      "text": "In a contraction, you have inflation..."
+    },
+    {
+      "timestamp": "4:14",
+      "text": "I'll just write \"inf\" for that."
+    },
+    {
+      "timestamp": "4:17",
+      "text": "Inflation tends to be lower."
+    },
+    {
+      "timestamp": "4:19",
+      "text": "You still might have some inflation,"
+    },
+    {
+      "timestamp": "4:20",
+      "text": "but it tends to be lower, not as high."
+    },
+    {
+      "timestamp": "4:22",
+      "text": "And then unemployment..."
+    },
+    {
+      "timestamp": "4:25",
+      "text": "Unemployment."
+    },
+    {
+      "timestamp": "4:28",
+      "text": "Tends to go up."
+    },
+    {
+      "timestamp": "4:30",
+      "text": "And there's oftentimes reasons"
+    },
+    {
+      "timestamp": "4:33",
+      "text": "for this turning one direction to another."
+    },
+    {
+      "timestamp": "4:35",
+      "text": "I mentioned inflation as a cause."
+    },
+    {
+      "timestamp": "4:37",
+      "text": "It could be decreased consumer confidence."
+    },
+    {
+      "timestamp": "4:39",
+      "text": "It might be the political environment."
+    },
+    {
+      "timestamp": "4:41",
+      "text": "There might be things in the world"
+    },
+    {
+      "timestamp": "4:42",
+      "text": "that just make people worried up here."
+    },
+    {
+      "timestamp": "4:44",
+      "text": "And for the most part it\nmight just be unsustainable."
+    },
+    {
+      "timestamp": "4:47",
+      "text": "And then down here, there\nmight be other things"
+    },
+    {
+      "timestamp": "4:49",
+      "text": "that turn things around."
+    },
+    {
+      "timestamp": "4:51",
+      "text": "And sometimes geopolitical\nevents can turn things around."
+    },
+    {
+      "timestamp": "4:53",
+      "text": "World War II did that."
+    },
+    {
+      "timestamp": "4:54",
+      "text": "It took us out of The Great Depression,"
+    },
+    {
+      "timestamp": "4:55",
+      "text": "amongst other things."
+    },
+    {
+      "timestamp": "4:56",
+      "text": "You might have government stimulus,"
+    },
+    {
+      "timestamp": "4:58",
+      "text": "where the government spends money"
+    },
+    {
+      "timestamp": "5:00",
+      "text": "in order to get that economy going."
+    },
+    {
+      "timestamp": "5:02",
+      "text": "You might have monetary policy where,"
+    },
+    {
+      "timestamp": "5:05",
+      "text": "essentially money is fed into the system"
+    },
+    {
+      "timestamp": "5:07",
+      "text": "to loosen things so that people"
+    },
+    {
+      "timestamp": "5:09",
+      "text": "start spending and start investing again."
+    },
+    {
+      "timestamp": "5:12",
+      "text": "But generally speaking,\nthese cycles happen"
+    },
+    {
+      "timestamp": "5:15",
+      "text": "and it's good to know\nbecause a lot of times,"
+    },
+    {
+      "timestamp": "5:17",
+      "text": "there's been famous studies"
+    },
+    {
+      "timestamp": "5:18",
+      "text": "where at any given point in the cycle,"
+    },
+    {
+      "timestamp": "5:20",
+      "text": "you ask economists\nwhat's likely to happen,"
+    },
+    {
+      "timestamp": "5:22",
+      "text": "and some people just always extrapolate"
+    },
+    {
+      "timestamp": "5:24",
+      "text": "to where we already are."
+    },
+    {
+      "timestamp": "5:26",
+      "text": "So if things were going\nup, people just extrapolate"
+    },
+    {
+      "timestamp": "5:28",
+      "text": "that they'll just keep going up."
+    },
+    {
+      "timestamp": "5:29",
+      "text": "Or if things are going\ndown, they extrapolate,"
+    },
+    {
+      "timestamp": "5:31",
+      "text": "they'll just keep going down."
+    },
+    {
+      "timestamp": "5:32",
+      "text": "But history showed us that\nit tends to be a cycle"
+    },
+    {
+      "timestamp": "5:35",
+      "text": "and you tend to pick up\nfrom your low points,"
+    },
+    {
+      "timestamp": "5:38",
+      "text": "so it won't be low forever."
+    },
+    {
+      "timestamp": "5:39",
+      "text": "And you tend to not always\nbe in peak conditions,"
+    },
+    {
+      "timestamp": "5:44",
+      "text": "even though that's when people\nare often at peak confidence."
+    },
+    {
+      "timestamp": "5:46",
+      "text": "And in a healthy economy, you tend to have"
+    },
+    {
+      "timestamp": "5:49",
+      "text": "this general upward trend\nof economic expansion,"
+    },
+    {
+      "timestamp": "5:52",
+      "text": "even though you have\nthese cycles around it."
+    }
+  ],
+  "full_text": "- [Instructor] So let's\ntalk about Economic Cycles. So let me make a bigger graph here. So on the vertical axis, I'll put GDP, which you might remember stands\nfor Gross Domestic Product. You can imagine that as just\na way of accounting for, for adding up all of the\nproductivity of an economy. And then in the horizontal axis, I will put time. Now you imagine an economy, let's say, we're at time zero or, whatever year that is. Let's say it's over here\nand the population grows. So it's able to produce more, people become more productive. Maybe they discover resources, all of these inputs that allow them to become more and more productive. And so you might imagine, that GDP might grow something like this. And you can imagine this\nline really representing the economic potential of this economy. Or you could even imagine it\nbeing the economic reality of that economy in a perfect world. Well, it turns out that the\nworld is not quite this perfect. This would be very nice. We wouldn't have any ups\nand downs, so to speak. But it turns out that we do, and that's why we're going\nto talk about cycles. What typically might happen is, let's say that we are... That the economy is right over here. Let me do this in a different color. Let's say the economy is right over here and things become more productive and there's a lot of\nconfidence in what's going on. People get more hopeful, more\nand more people get hired. Those people spend more and more money. So the economy grows even faster\nthan this potential curve. And then it even overshoots it. And so people keep getting hired. And because there's so\nmany demand for goods and maybe there's more demand, than even what the output can supply so that prices go higher and higher. Maybe the prices go so high, that it, at least it decreased consumer spending. People start to lose confidence. And so maybe people pull back. People start pulling back on hiring. And people lose even more confidence 'cause they say, \"Oh,\nthings are getting bad.\" So they start maybe saving\nmore, spending less, and then the economy starts to\ngo down below the potential. Now down here, you have a lot of capacity. The price increases. Maybe you might even have price... The price increase is slow, you might even have price decreases. Maybe the government gets involved and tries to stimulate\nthe economy somehow. Maybe confidence builds for other reason. And then we go back up\nand we do that cycle. And then that cycle tends to\nhappen over and over again. And it tends to be in most\neconomies, in cycles of 5, 7, 10 years, depending\non what you look at it, of going from peak to\npeak or trough to trough. It's not always the case, but that's just a general rule of thumb that you have these cycles. And we generally call this\nphase right over here, you would call that expansion. When the economy is for sure growing and, in this case, it's actually growing even faster than its economic potential. You would call this phase, right over here, where it's decreasing, you would call that contraction. Contraction. And then, of course, we have these peaks right over here. So that is a peak. And then something like\nthis, right over there. Over here, that would be a trough. And as I talked about it, as we go through these cycles, when you are expanding, that lead... Tends to lead to higher prices because you have more and\nmore demand for goods. So, inflation tends to go up. And because people want\nto produce more and more, they're hiring more and more people. So unemployment... Unemployment. Tends to go down. And then the opposite happens\nwhen we are in contractions. In a contraction, you have inflation... I'll just write \"inf\" for that. Inflation tends to be lower. You still might have some inflation, but it tends to be lower, not as high. And then unemployment... Unemployment. Tends to go up. And there's oftentimes reasons for this turning one direction to another. I mentioned inflation as a cause. It could be decreased consumer confidence. It might be the political environment. There might be things in the world that just make people worried up here. And for the most part it\nmight just be unsustainable. And then down here, there\nmight be other things that turn things around. And sometimes geopolitical\nevents can turn things around. World War II did that. It took us out of The Great Depression, amongst other things. You might have government stimulus, where the government spends money in order to get that economy going. You might have monetary policy where, essentially money is fed into the system to loosen things so that people start spending and start investing again. But generally speaking,\nthese cycles happen and it's good to know\nbecause a lot of times, there's been famous studies where at any given point in the cycle, you ask economists\nwhat's likely to happen, and some people just always extrapolate to where we already are. So if things were going\nup, people just extrapolate that they'll just keep going up. Or if things are going\ndown, they extrapolate, they'll just keep going down. But history showed us that\nit tends to be a cycle and you tend to pick up\nfrom your low points, so it won't be low forever. And you tend to not always\nbe in peak conditions, even though that's when people\nare often at peak confidence. And in a healthy economy, you tend to have this general upward trend\nof economic expansion, even though you have\nthese cycles around it.",
+  "segment_count": 143
+}

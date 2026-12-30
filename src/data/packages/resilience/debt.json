@@ -1,0 +1,94 @@
+{
+ "order": 40,
+ "title": {
+  "fa": "مدیریت بدهی و تعهدات",
+  "en": "Debt and Obligations"
+ },
+ "status": "active",
+ "lessons": [
+  "debt"
+ ],
+ "parts": [
+  {
+   "id": "debt-is-a-tool-not-an-identity",
+   "lesson": "debt",
+   "title": {
+    "fa": "بدهی ابزار است، نه هویت",
+    "en": "Debt is a tool, not an identity"
+   },
+   "anchor": {
+    "fa": "بدهی-ابزار-است-نه-هویت",
+    "en": "debt-is-a-tool-not-an-identity"
+   }
+  },
+  {
+   "id": "the-obligations-map",
+   "lesson": "debt",
+   "title": {
+    "fa": "نقشه‌ی تعهدات",
+    "en": "The obligations map"
+   },
+   "anchor": {
+    "fa": "نقشهی-تعهدات",
+    "en": "the-obligations-map"
+   }
+  },
+  {
+   "id": "the-instalment-to-income-ratio",
+   "lesson": "debt",
+   "title": {
+    "fa": "نسبت اقساط به درآمد",
+    "en": "The instalment-to-income ratio"
+   },
+   "anchor": {
+    "fa": "نسبت-اقساط-به-درآمد",
+    "en": "the-instalment-to-income-ratio"
+   }
+  },
+  {
+   "id": "order-of-priorities",
+   "lesson": "debt",
+   "title": {
+    "fa": "ترتیب اولویت‌ها",
+    "en": "Order of priorities"
+   },
+   "anchor": {
+    "fa": "ترتیب-اولویتها",
+    "en": "order-of-priorities"
+   }
+  },
+  {
+   "id": "snowball-or-avalanche",
+   "lesson": "debt",
+   "title": {
+    "fa": "گلوله‌ی برفی یا بهمن؟",
+    "en": "Snowball or avalanche?"
+   },
+   "anchor": {
+    "fa": "گلولهی-برفی-یا-بهمن",
+    "en": "snowball-or-avalanche"
+   }
+  },
+  {
+   "id": "talk-to-the-counterparty-early",
+   "lesson": "debt",
+   "title": {
+    "fa": "با طرف حساب زود صحبت کن",
+    "en": "Talk to the counterparty early"
+   },
+   "anchor": {
+    "fa": "با-طرف-حساب-زود-صحبت-کن",
+    "en": "talk-to-the-counterparty-early"
+   }
+  }
+ ],
+ "activities": [
+  "resilience.debt.worksheet"
+ ],
+ "indicators": [
+  "debt_concepts_knowledge",
+  "obligations_mapped",
+  "repayment_plan_created",
+  "debt_review_followthrough"
+ ]
+}

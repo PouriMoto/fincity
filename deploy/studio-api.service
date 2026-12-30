@@ -1,0 +1,18 @@
+# systemd unit: sudo cp deploy/studio-api.service /etc/systemd/system/ && sudo systemctl enable --now studio-api
+[Unit]
+Description=Finance City Studio API
+After=network.target
+
+[Service]
+User=fcstudio
+WorkingDirectory=/srv/finance-city
+EnvironmentFile=/etc/finance-city/studio.env
+ExecStart=/usr/bin/node server/studio-api.mjs
+Restart=on-failure
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/srv/finance-city /var/www/finance-city
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

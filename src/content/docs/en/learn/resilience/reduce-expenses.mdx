@@ -1,0 +1,148 @@
+---
+title: "Cutting spending without a cage"
+description: "Pick three costs, compare unit prices, find forgotten subscriptions and use the ten-percent rule to cut spending without locking up your life."
+---
+
+import Callout from '@fc/Callout.astro';
+import Say from '@fc/Say.astro';
+import Figure from '@fc/Figure.astro';
+import Spoiler from '@fc/Spoiler.astro';
+import Ask from '@fc/Ask.astro';
+import Think from '@fc/Think.astro';
+import Mission from '@fc/Mission.astro';
+import StudioCTA from '@fc/StudioCTA.astro';
+import Calc from '@fc/Calc.astro';
+import Cards from '@fc/Cards.astro';
+import Worksheet from '@fc/Worksheet.astro';
+import LessonCover from '@fc/LessonCover.astro';
+import Pic from '@fc/Pic.astro';
+
+<LessonCover />
+
+This lesson’s decision: **this week pick three costs and write one small change for each.**
+
+<Say who="teacher">Cutting spending means choosing, not depriving.</Say>
+<Say who="student">But every time I start, two weeks later I am back at square one.</Say>
+
+<Ask id="bu2-poll" type="poll" question="When you need to cut spending, where do you go first?" options={[
+	{ text: 'Small daily costs', why: 'They are visible but usually low-impact; the lesson shows the big ones.' },
+	{ text: 'One big cost', why: 'Usually more impact; it just has to last.' },
+	{ text: 'I do not cut, I raise income', why: 'A valid route but slow; keep cutting alongside it.' },
+	{ text: 'I do not know where', why: 'No problem; we start by sorting costs from big to small.' },
+]} />
+
+## See the biggest first
+
+Sort last month’s costs from big to small. Usually three categories carry most of the weight, and a 10% change there beats removing every small cost.
+
+<Callout type="myth" title="Common belief">
+“If I stop buying coffee and snacks, the problem is solved.”
+
+Small costs matter but have low impact. A 10% change in the three big categories usually beats cutting ten small costs completely.
+</Callout>
+
+<Think id="bu2-top3">
+Write last month’s three biggest categories. Which could be cut by ten percent?
+<Fragment slot="answer">Usually housing, food and transport lead. Housing changes slowly; food and transport are the more practical places to start.</Fragment>
+</Think>
+
+## Unit price, not package price
+
+A bigger label is not always cheaper. Divide price by quantity so two packages become comparable.
+
+<Callout type="formula" title="Unit price">
+Unit price = package price ÷ package quantity
+</Callout>
+
+<Callout type="example">
+A 5 kg rice bag costs 1.25 million and a 10 kg bag 2.1 million. Unit prices: 250 thousand and 210 thousand toman per kg. The large bag is 40 thousand per kg cheaper, provided you really use it and have room to store it. (Numbers are illustrative.)
+</Callout>
+
+<Ask id="bu2-quiz1" question="A 4-pack costs 2.4 million and a 6-pack costs 3.0 million toman. Which unit price is cheaper?" options={[
+	{ text: '4-pack: 600 thousand', why: 'Your division is right (2.4 ÷ 4) but the 6-pack comes to 500 thousand.' },
+	{ text: '6-pack: 500 thousand', correct: true, why: 'Right: 3.0 ÷ 6 = 0.5 million, cheaper than 600 thousand.' },
+	{ text: 'They are equal', why: 'Do the division; 600 and 500 thousand are not equal.' },
+]} />
+
+## Subscriptions and automatic costs
+
+Costs that leave your account on their own go unseen. List them once: apps, gym, data packs, supplementary insurance, domains. Give each one of three labels: **needed, enjoy, forgotten**.
+
+<Think id="bu2-subs">
+How many automatic costs do you have that you have not used in the last three months?
+<Fragment slot="answer">Usually one or two turn up. Cancelling them frees money with no change in your life.</Fragment>
+</Think>
+
+<Callout type="warning">
+Cheaper is not always better. If a weak product is replaced twice or the trip costs more, the “saving” was a loss. Compare price against lifetime.
+</Callout>
+
+## The ten-percent rule
+
+Do not go from zero to one hundred. Instead of deleting a category, **cut it 10%** and add a substitute: buy cheaper or less rather than none. A small change is easier to keep.
+
+<Figure caption="Each pair is before and after a 10% cut; the biggest cost frees the most money">
+<svg class="fc-svg" viewBox="0 0 340 170" role="img" aria-label="Before and after a ten percent cut"><rect class="b" x="30" y="40" width="40" height="90" rx="6"/><rect class="a" x="76" y="49" width="40" height="81" rx="6"/><rect class="b" x="150" y="64" width="40" height="66" rx="6"/><rect class="a" x="196" y="70" width="40" height="60" rx="6"/><rect class="b" x="260" y="90" width="26" height="40" rx="6"/><rect class="a" x="290" y="94" width="26" height="36" rx="6"/><text class="s" x="73" y="152">Cost 1</text><text class="s" x="193" y="152">Cost 2</text><text class="s" x="288" y="152">Cost 3</text><text class="foot" x="170" y="24">Before and after</text></svg>
+</Figure>
+
+<Callout type="example">
+Three monthly costs: 2 million, 1.5 million and 1 million; total 4.5 million. Cutting ten percent frees 450 thousand a month and 5.4 million a year. (Numbers are illustrative.)
+</Callout>
+
+Try it: enter income and total spending after the cut and see what is left.
+
+<Calc kind="rate" />
+
+<Ask id="bu2-quiz2" question="Three costs total 6 million a month. How much does a 10% cut free in a year?" options={[
+	{ text: '600 thousand toman', why: 'That is one month’s saving, not a year’s.' },
+	{ text: '7.2 million toman', correct: true, why: 'Right: 600 thousand × 12 = 7.2 million.' },
+	{ text: '72 million toman', why: 'That is the three categories’ whole yearly cost, not ten percent of it.' },
+]} />
+
+<Ask id="bu2-stance" type="poll" question="About reviewing your spending, which is closest to you?" options={[
+	{ text: 'Only when money runs short', why: 'A common description, not better or worse.' },
+	{ text: 'Sometimes, without a plan', why: 'A fixed date makes it regular.' },
+	{ text: 'Every few months', why: 'A good start; you can keep it.' },
+	{ text: 'Every month', why: 'A description of today; answer again in a few months to see change.' },
+]} />
+
+## Common mistakes
+
+- Deleting a whole category instead of trimming it; you are back in two weeks.
+- Comparing package price instead of unit price.
+- Buying in bulk what you will not use.
+- Ignoring subscriptions that leave your account automatically.
+
+<Spoiler id="bu2-spoiler">Money freed by cancelling a forgotten subscription changes nothing in your life; it is the easiest saving there is.</Spoiler>
+
+<Pic name="lessons/resilience/reduce-expenses-scene" alt="A scale with two packages and a unit-price tag" w={1200} h={675} optional />
+
+<Worksheet />
+
+<Mission id="bu2-week1" items={[
+	'Sort last month’s costs from big to small.',
+	'Pick the three biggest costs.',
+	'Write one ten-percent change for each.',
+	'List every subscription and label each one.',
+	'Cancel one forgotten subscription this week.',
+]} />
+
+## Quick review
+
+<Cards id="bu2-cards" items={[
+	{ front: 'Unit price', back: 'Package price ÷ package quantity; the basis for comparison.' },
+	{ front: '10% cut', back: 'A small change with a substitute that you can keep.' },
+	{ front: 'Forgotten subscription', back: 'An automatic cost unused for three months; cancel it first.' },
+	{ front: 'Cheaper is not always better', back: 'Weigh price against lifetime and side costs.' },
+]} />
+
+<StudioCTA />
+
+## Sources
+
+- Khan Academy (Texas Essential Knowledge and Skills: Personal Financial Literacy), Budgeting and saving unit; lesson structure rewritten and adapted for Iran.
+- Khan Academy (Virginia EPF), lessons on buying decisions and budgeting.
+- OECD/INFE, Core Competencies Framework on Financial Literacy for Adults (2016).
+- CFPB, Your Money, Your Goals (budgeting and spending-control tools).
+
+Example numbers are illustrative; this lesson is not personal financial advice and does not claim real product prices.

@@ -1,0 +1,148 @@
+---
+title: "Pay yourself first: saving by rule"
+description: "Set aside the savings share on payday, pick a small percentage, give your goal a name and date, and see what inflation does to money that is only set aside."
+---
+
+import Callout from '@fc/Callout.astro';
+import Say from '@fc/Say.astro';
+import Figure from '@fc/Figure.astro';
+import Spoiler from '@fc/Spoiler.astro';
+import Ask from '@fc/Ask.astro';
+import Think from '@fc/Think.astro';
+import Mission from '@fc/Mission.astro';
+import StudioCTA from '@fc/StudioCTA.astro';
+import Calc from '@fc/Calc.astro';
+import Cards from '@fc/Cards.astro';
+import Worksheet from '@fc/Worksheet.astro';
+import LessonCover from '@fc/LessonCover.astro';
+import Pic from '@fc/Pic.astro';
+
+<LessonCover />
+
+This lesson’s decision: **this week choose your savings percentage and move the transfer to payday.**
+
+<Say who="teacher">Saving is not what is left after spending; it is the month’s first expense.</Say>
+<Say who="student">But nothing is ever left at month end.</Say>
+
+<Ask id="bu3-poll" type="poll" question="How is your saving set aside right now?" options={[
+	{ text: 'Automatic, on payday', why: 'The best case; you decide once, not every month.' },
+	{ text: 'Manual, start of month', why: 'Good if it stays steady; one forgotten month breaks the habit.' },
+	{ text: 'Whatever is left at month end', why: 'That usually leaves nothing; flip the order.' },
+	{ text: 'I do not set aside', why: 'No problem; start with a small amount.' },
+]} />
+
+## What is left, or pay first?
+
+There are two paths. In the first you spend and save what is left; usually nothing is. In the second you set the future share aside on payday and live on the rest.
+
+<Figure caption="Top: spend, then what is left. Bottom: future first, then spend. Only the order changed">
+<svg class="fc-svg" viewBox="0 0 340 170" role="img" aria-label="Two saving orders"><text class="s" x="170" y="22">Saving order</text><rect class="b" x="20" y="34" width="86" height="38" rx="8"/><text class="v" x="63" y="58" style="font-size:12px">Income</text><rect class="c" x="126" y="34" width="86" height="38" rx="8"/><text class="v" x="169" y="58" style="font-size:12px">Spend</text><rect class="a" x="232" y="34" width="86" height="38" rx="8"/><text class="v" x="275" y="58" style="font-size:12px">Leftover</text><rect class="b" x="20" y="96" width="86" height="38" rx="8"/><text class="v" x="63" y="120" style="font-size:12px">Income</text><rect class="a" x="126" y="96" width="86" height="38" rx="8"/><text class="v" x="169" y="120" style="font-size:12px">Future first</text><rect class="c" x="232" y="96" width="86" height="38" rx="8"/><text class="v" x="275" y="120" style="font-size:12px">Then spend</text></svg>
+</Figure>
+
+<Callout type="myth" title="Common belief">
+“When my income rises, I will start saving.”
+
+Spending usually rises with income. Build the pay-first habit on a small amount now; the amount grows later.
+</Callout>
+
+## What percentage? Start small
+
+Pick a percentage that is not hard in month one; staying steady matters more than the amount.
+
+| Income 20 million | 5% | 10% | 15% | 20% |
+|---|---|---|---|---|
+| Monthly | 1 | 2 | 3 | 4 million |
+| Yearly | 12 | 24 | 36 | 48 million |
+
+<Callout type="formula" title="The rule">
+Monthly amount = income × percentage
+</Callout>
+
+<Callout type="example">
+Income 20 million at 10% is 2 million a month. If month one is hard, start at 5% (1 million) and move to 10% after three months; the point is not to quit in month two. (Numbers are illustrative.)
+</Callout>
+
+<Ask id="bu3-quiz1" question="Income is 25 million and your chosen rate is 10%. How much is set aside each month?" options={[
+	{ text: '2.5 million', correct: true, why: 'Right: 25 × 0.1 = 2.5 million.' },
+	{ text: '250 thousand', why: 'That is one percent of income, not ten.' },
+	{ text: '10 million', why: 'That treats the 10 in 10% as the amount.' },
+]} />
+
+## A named goal with a date
+
+Saving with no name is easy to spend. For each goal write a name, an amount and a month. Then work out the months.
+
+<Calc kind="fundplan" />
+
+<Think id="bu3-name">
+Write one specific goal for your saving: a name, a rough amount and the month you want to reach it.
+<Fragment slot="answer">For example “car repair, 18 million, by September.” If the months come out too long, split the goal in two or raise the percentage a little.</Fragment>
+</Think>
+
+## Saving under inflation
+
+Money that is only set aside loses buying power in an inflationary economy. That does not make setting aside pointless; it means you should know what the money is for and for how long.
+
+<Callout type="example" title="An Iranian number, dated">
+The Statistical Centre of Iran put point-to-point inflation for Mehr 1405 at 88.7% (Trend report, 28 October 2026; the Centre and the central bank publish different figures). If 100 million sat unchanged for a year at that rate, buying the same basket would need about 188.7 million. Takeaway: keep short-term money close to the spending it is for, and for longer goals get informed advice on keeping value; this lesson recommends no product or market.
+</Callout>
+
+<Calc kind="inflation" />
+
+<Callout type="warning">
+This lesson is not about choosing an investment product. It only says that money you set aside should have a goal and a time frame.
+</Callout>
+
+<Ask id="bu3-quiz2" question="With 50% inflation over a year, what does 100 million left unchanged buy?" options={[
+	{ text: '50 million’s worth', why: 'That subtracts 50%; the correct step is dividing by 1.5.' },
+	{ text: 'About 67 million’s worth', correct: true, why: 'Right: 100 ÷ 1.5 ≈ 66.7 million.' },
+	{ text: 'The same 100 million’s worth', why: 'The balance is unchanged but what it buys has shrunk.' },
+]} />
+
+<Ask id="bu3-stance" type="poll" question="About setting money aside for the future, which is closest to you?" options={[
+	{ text: 'Whenever there is extra', why: 'A common description, not better or worse.' },
+	{ text: 'Sometimes a small amount', why: 'A good start; staying steady matters more than the amount.' },
+	{ text: 'A set percentage', why: 'A good starting point; you can keep it.' },
+	{ text: 'Automatic, on payday', why: 'A description of today; answer again in a few months to see change.' },
+]} />
+
+## Common mistakes
+
+- Setting money aside at month end when nothing is left.
+- Starting with a big percentage and quitting in month two.
+- Keeping savings in the same account daily spending comes from.
+- A goal with no name and no date.
+
+<Spoiler id="bu3-spoiler">An automatic transfer turns a monthly decision into a one-time one; that is its main value.</Spoiler>
+
+<Pic name="lessons/resilience/save-wisely-scene" alt="Two separate accounts with an automatic payday arrow" w={1200} h={675} optional />
+
+<Worksheet />
+
+<Mission id="bu3-week1" items={[
+	'Pick a small percentage that is not hard in month one.',
+	'Work out the monthly amount as income × percentage.',
+	'Choose a separate account or notebook for it.',
+	'Move the transfer to payday or the day after.',
+	'Write one goal with a name, an amount and a month.',
+]} />
+
+## Quick review
+
+<Cards id="bu3-cards" items={[
+	{ front: 'Pay first', back: 'Set the future share aside on payday, not at month end.' },
+	{ front: 'Monthly amount', back: 'Income × percentage.' },
+	{ front: 'Named goal', back: 'A name, an amount and a month; then work out the months.' },
+	{ front: 'Inflation', back: 'Same balance, less buying power; so purpose and time frame matter.' },
+]} />
+
+<StudioCTA />
+
+## Sources
+
+- Khan Academy (Texas Essential Knowledge and Skills: Personal Financial Literacy), Budgeting and saving unit; lesson structure rewritten and adapted for Iran.
+- Thaler, R. and Benartzi, S. (2004). Save More Tomorrow. Journal of Political Economy, 112(S1).
+- Statistical Centre of Iran, consumer price index, point-to-point inflation for Mehr 1405 (88.7%); Trend.az, 28 October 2026. Confirmed by the owner.
+- OECD/INFE, Core Competencies Framework on Financial Literacy for Adults (2016).
+
+Example numbers are illustrative; this lesson is not personal financial or investment advice.

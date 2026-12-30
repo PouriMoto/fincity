@@ -1,0 +1,22 @@
+schema_version: 1
+id: investing.risk-uncertainty.risk-capacity
+version: 1
+order: 30
+status: planned
+title:
+  fa: تحمل ریسک و ظرفیت تحمل زیان
+  en: Risk tolerance and risk capacity
+description:
+  fa: تمایز نگرش به ریسک از ظرفیت مالی تحمل زیان.
+  en: Distinguish risk attitude from financial capacity for loss.
+learning_objectives:
+- id: investing.risk-uncertainty.risk-capacity.objective.1
+  text:
+    fa: فرد بتواند تمایز نگرش به ریسک از ظرفیت مالی تحمل زیان.
+    en: Learners can Distinguish risk attitude from financial capacity for loss.
+  status: draft_for_review
+lesson_ids:
+- risk-capacity
+activity_ids: []
+indicator_ids:
+- risk_return_understanding

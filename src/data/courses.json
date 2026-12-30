@@ -1,0 +1,67 @@
+{
+ "paths": [
+  {
+   "id": "resilience",
+   "icon": "shield-check",
+   "color": "teal",
+   "title": {
+    "fa": "تاب‌آوری مالی",
+    "en": "Financial Resilience"
+   },
+   "desc": {
+    "fa": "اول زندگی مالی‌ات را در برابر شوک‌ها محکم کن.",
+    "en": "First make your financial life hold up against shocks."
+   },
+   "cover": {
+    "alt": {
+     "fa": "سپر مالی که خانه را در برابر شوک‌ها محافظت می‌کند",
+     "en": "A financial shield protecting a home from shocks"
+    },
+    "desc": "یک سپر بزرگ فیروزه‌ای جلوی یک خانه‌ی کوچک؛ دور آن چند «شوک» (رعد، قبض، چرخ‌دنده‌ی خراب) که از سپر برمی‌گردند. پس‌زمینه فیروزه‌ای روشن. حس: امنیت و آرامش.",
+    "prompt": "flat vector illustration, large teal shield in front of a small house, small lightning bolts and bills bouncing off the shield, soft teal background, calm secure mood, no text, 16:10"
+   }
+  },
+  {
+   "id": "investing",
+   "icon": "trending-up",
+   "color": "amber",
+   "title": {
+    "fa": "سواد سرمایه‌گذاری",
+    "en": "Investment Literacy"
+   },
+   "desc": {
+    "fa": "بعد از تاب‌آوری، منطق بازده و ریسک را یاد بگیر.",
+    "en": "After resilience, learn the logic of return and risk."
+   },
+   "cover": {
+    "alt": {
+     "fa": "درختی که از یک سکه رشد می‌کند و زمان کنارش است",
+     "en": "A tree growing from a coin, with an hourglass beside it"
+    },
+    "desc": "یک درخت کوچک که از یک سکه می‌روید، کنار نمودار ساده‌ی پله‌ای صعودی و یک ساعت شنی. پس‌زمینه کهربایی روشن. حس: رشد با صبر، نه شانس.",
+    "prompt": "flat vector illustration, small tree growing out of a gold coin, stepped upward chart and an hourglass, warm amber background, patient growth mood, no text, 16:10"
+   }
+  },
+  {
+   "id": "life-design",
+   "icon": "compass",
+   "color": "coral",
+   "title": {
+    "fa": "طراحی زندگی مالی",
+    "en": "Financial Life Design"
+   },
+   "desc": {
+    "fa": "تصمیم‌های بزرگ و برنامه‌ی بلندمدت.",
+    "en": "Big decisions and the long-term plan."
+   },
+   "cover": {
+    "alt": {
+     "fa": "نقشه و قطب‌نمای تصمیم‌های بزرگ زندگی",
+     "en": "A map and compass for big life decisions"
+    },
+    "desc": "یک قطب‌نما و نقشه‌ی تاشده با مسیری که از یک خانه به چند مقصد (خانه، تحصیل، سفر) می‌رود. پس‌زمینه مرجانی ملایم. حس: انتخاب و جهت‌گیری.",
+    "prompt": "flat vector illustration, compass over a folded map with a route linking a house, a graduation cap and a suitcase, soft coral background, directional mood, no text, 16:10"
+   }
+  }
+ ]
+}

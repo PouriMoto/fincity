@@ -1,0 +1,139 @@
+---
+import Default from '@astrojs/starlight/components/Footer.astro';
+import Highlighter from './Highlighter.astro';
+import { locate, site } from '../data';
+import BrandIcon from './BrandIcon.astro';
+import QuizPopup from './fc/QuizPopup.astro';
+import HabitNudge from './fc/HabitNudge.astro';
+import { locOf, labelsFor, t } from '../lib/i18n';
+const l = locOf(Astro.url, Astro.currentLocale);
+const access = locate(Astro.locals.starlightRoute?.entry?.id ?? '')?.topic.access ?? 'public';
+const lang = l === 'en' ? 'en' : 'fa';
+const href = (h: string) => h.replace('{lang}', lang);
+const year = new Date().getFullYear().toLocaleString(lang === 'en' ? 'en-US' : 'fa-IR', { useGrouping: false });
+const noticeLabels = labelsFor(l, ['dataNotice', 'noticeOk', 'privacy', 'consentText', 'consentAccept', 'consentDecline']);
+const labels = labelsFor(l, ['login', 'register', 'email', 'password', 'name', 'haveAccount', 'noAccount', 'errCred', 'errExists', 'errNet', 'offline']);
+---
+<Default {...Astro.props}><slot /></Default>
+<Highlighter />
+<QuizPopup lang={lang} />
+<HabitNudge lang={lang} />
+<footer class="fc-footer not-content">
+	<div class="cols">
+		<div class="brand">
+			<strong>{site.name[lang]}</strong>
+			<p>{site.tagline[lang]}</p>
+			{site.social.length > 0 && <ul class="soc">{site.social.map((s) => <li><a href={s.href} rel="noopener" aria-label={s.name}><BrandIcon name={s.icon ?? 'link'} size={20} /></a></li>)}</ul>}
+		</div>
+		{site.footer.columns.map((c) => (
+			<nav aria-label={c.title[lang]}>
+				<h4>{c.title[lang]}</h4>
+				<ul>{c.links.map((k) => <li><a href={href(k.href)}>{k.label[lang]}</a></li>)}</ul>
+			</nav>
+		))}
+	</div>
+	<p class="note">{site.footer.note[lang]} · © {year} {site.name[lang]}{site.analytics.ga4 && <> · <button type="button" class="fc-link" data-consent-open>{t(l, 'consentManage')}</button></>}</p>
+<script type="application/json" id="fc-analytics" is:inline set:html={JSON.stringify(site.analytics)} />
+</footer>
+<aside class="fc-notice" data-labels={noticeLabels} data-privacy={href('/{lang}/legal/privacy/')} hidden></aside>
+{access !== 'public' && (
+	<aside class="fc-gate" data-labels={labels} hidden>
+		<h3>{t(l, 'lockedTitle')}</h3>
+		<p>{t(l, 'lockedText')}</p>
+		<div class="row">
+			<button class="fc-btn" type="button" data-open="register">{t(l, 'register')}</button>
+			<button class="fc-btn ghost" type="button" data-open="login">{t(l, 'login')}</button>
+		</div>
+	</aside>
+)}
+{access === 'premium' && (
+	<aside class="fc-gate fc-gate-premium" hidden>
+		<h3>{t(l, 'premiumGateTitle')}</h3>
+		<p>{t(l, 'premiumGateText')}</p>
+		<div class="row"><a class="fc-btn amber" href={href('/{lang}/plans/')}>{t(l, 'premiumSee')}</a></div>
+	</aside>
+)}
+<script>
+	import { track, load, save, recordResult, API, setConsent, consentState } from '../lib/fc';
+	import { getAuth } from '../lib/auth';
+	import { syncPlan } from '../lib/plan';
+	import { openAuth } from '../lib/authui';
+	import { faDigits, sourcesBox } from '../lib/uipolish';
+	sourcesBox(); faDigits();
+
+	// --- data notice (first visit) + analytics consent (only when site.json analytics.ga4 is set; GA4 never loads before "granted")
+	const notice = document.querySelector<HTMLElement>('.fc-notice');
+	const cfg = (() => { try { return JSON.parse(document.getElementById('fc-analytics')?.textContent || 'null'); } catch { return null; } })() as { ga4: string | null; consentRequired: boolean } | null;
+	const asksConsent = !!cfg?.ga4 && cfg.consentRequired;
+	function showNotice() {
+		if (!notice) return;
+		const L = JSON.parse(notice.dataset.labels!);
+		const p = document.createElement('p'); p.textContent = L.dataNotice + (asksConsent ? ' ' + L.consentText : '') + ' ';
+		const a = document.createElement('a'); a.href = notice.dataset.privacy!; a.textContent = L.privacy; p.append(a);
+		const row = document.createElement('div'); row.className = 'row';
+		const done = (v?: 'granted' | 'denied') => () => { try { localStorage.setItem('fc:notice', '1'); } catch { /* ignore */ } if (v) setConsent(v); notice.hidden = true; };
+		const mk = (txt: string, cls: string, fn: () => void) => { const b = document.createElement('button'); b.type = 'button'; b.className = cls; b.textContent = txt; b.addEventListener('click', fn); return b; };
+		if (asksConsent) row.append(mk(L.consentAccept, 'fc-btn sm', done('granted')), mk(L.consentDecline, 'fc-btn sm ghost', done('denied')));
+		else row.append(mk(L.noticeOk, 'fc-btn sm', done()));
+		notice.replaceChildren(p, row); notice.hidden = false;
+	}
+	if (!localStorage.getItem('fc:notice') || (asksConsent && consentState() === null)) showNotice();
+	document.querySelector('[data-consent-open]')?.addEventListener('click', showNotice);
+
+	// --- soft gate for `access: member` lessons (content is still in the HTML: see docs/ai/HANDOFF.md)
+	const gate = document.querySelector<HTMLElement>('.fc-gate');
+	const pgate = document.querySelector<HTMLElement>('.fc-gate-premium'); // B1: premium lessons need login AND the premium plan (cache of the server answer from fc_plans)
+	function applyGate() {
+		if (!gate) return;
+		const locked = !!API && !getAuth(); // no backend configured = never lock (dev / preview)
+		gate.hidden = !locked;
+		const needPlan = !!API && !!pgate && !locked && (() => { try { return JSON.parse(localStorage.getItem('fc:plan') || 'null')?.id !== 'premium'; } catch { return true; } })();
+		if (pgate) pgate.hidden = !needPlan;
+		document.documentElement.classList.toggle('fc-locked', locked || needPlan);
+	}
+	if (gate) {
+		applyGate();
+		window.addEventListener('fc:auth', () => { applyGate(); void syncPlan(); });
+		window.addEventListener('fc:plan', applyGate);
+		if (API && getAuth()) void syncPlan();
+		gate.addEventListener('click', (e) => {
+			const b = (e.target as HTMLElement).closest<HTMLElement>('[data-open]');
+			if (b) openAuth(JSON.parse(gate.dataset.labels!), b.dataset.open as 'login' | 'register');
+		});
+	}
+
+	// --- page-level tracking: view, scroll depth, dwell; lesson completion at 100% scroll
+	// S9: remember that this lesson was opened and which one is the latest (progress panel + continue button)
+	if (location.pathname.includes('/learn/') && !document.documentElement.classList.contains('fc-locked')) { save('seen:' + location.pathname, true); save('last', location.pathname); }
+	track('page_view', { ref: document.referrer ? new URL(document.referrer).pathname : null });
+	// S10: which section (## heading) of a lesson was reached -> drop-off per section
+	if (location.pathname.includes('/learn/') && 'IntersectionObserver' in window && !document.documentElement.classList.contains('fc-locked')) {
+		const seenSec = new Set<string>();
+		const io = new IntersectionObserver((es) => es.forEach((en) => {
+			const id = (en.target as HTMLElement).id;
+			if (en.isIntersecting && !seenSec.has(id)) { seenSec.add(id); io.unobserve(en.target); track('section_view', { id, i: seenSec.size }); }
+		}), { rootMargin: '0px 0px -35% 0px' });
+		document.querySelectorAll('.sl-markdown-content h2[id]').forEach((h) => io.observe(h));
+	}
+	const marks = [25, 50, 75, 100];
+	const hit = new Set<number>();
+	// U8.1: a lesson counts as done only after real presence: reached the end AND >= MIN_SEC seconds on the page (Asks are checked separately)
+	const MIN_SEC = 20; let reachedEnd = false;
+	function maybeDone() {
+		const lp = location.pathname;
+		if (!reachedEnd || sec < MIN_SEC || !lp.includes('/learn/') || document.documentElement.classList.contains('fc-locked') || load('lesson:' + lp, false)) return;
+		save('lesson:' + lp, true); recordResult('lesson', lp, { done: true, at: Date.now() });
+	}
+	addEventListener('scroll', () => {
+		const h = document.documentElement;
+		const pct = ((h.scrollTop + innerHeight) / h.scrollHeight) * 100;
+		marks.forEach((m) => {
+			if (pct < m || hit.has(m)) return;
+			hit.add(m); track('scroll_depth', { pct: m });
+			if (m === 100) { reachedEnd = true; maybeDone(); }
+		});
+	}, { passive: true });
+	let sec = 0;
+	setInterval(() => { if (document.visibilityState === 'visible') { sec++; if (reachedEnd) maybeDone(); } }, 1000);
+	addEventListener('pagehide', () => track('dwell', { sec }));
+</script>

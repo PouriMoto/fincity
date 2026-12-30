@@ -1,0 +1,22 @@
+schema_version: 1
+id: investing.inflation-time-value.compounding
+version: 1
+order: 30
+status: planned
+title:
+  fa: سود ساده و مرکب
+  en: Simple and compound growth
+description:
+  fa: شناخت تفاوت رشد ساده و مرکب.
+  en: Understand simple versus compound growth.
+learning_objectives:
+- id: investing.inflation-time-value.compounding.objective.1
+  text:
+    fa: فرد بتواند شناخت تفاوت رشد ساده و مرکب.
+    en: Learners can Understand simple versus compound growth.
+  status: draft_for_review
+lesson_ids:
+- time-value
+activity_ids: []
+indicator_ids:
+- time_horizon_understanding

@@ -1,0 +1,974 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/ap-macroeconomics/basic-economics-concepts-macro/production-possibilities-curve-scarcity-choice-and-opportunity-cost-macro/v/production-possibilities-frontier",
+  "slug": "production-possibilities-frontier",
+  "title": "Production possibilities curve",
+  "description": "The production possibilities curve (PPC) is a graph that shows all of the different combinations of output that can be produced given current resources and technology. Sometimes called the production possibilities frontier (PPF), the PPC illustrates scarcity and tradeoffs. We can model tradeoffs and scarcity using the example of a hunter-gatherer who can split their time between two activities.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "Let's say you're some\ntype of a hunter gatherer"
+    },
+    {
+      "timestamp": "0:02",
+      "text": "and you're trying to figure\nout how much of your time"
+    },
+    {
+      "timestamp": "0:05",
+      "text": "to spend hunting and how much\nof your time to spend gathering."
+    },
+    {
+      "timestamp": "0:09",
+      "text": "So let's think about the\ndifferent scenarios here"
+    },
+    {
+      "timestamp": "0:12",
+      "text": "and the tradeoffs\nthat they involve."
+    },
+    {
+      "timestamp": "0:13",
+      "text": "And just for\nsimplicity we're going"
+    },
+    {
+      "timestamp": "0:15",
+      "text": "to assume that when you're\ntalking about hunting,"
+    },
+    {
+      "timestamp": "0:17",
+      "text": "the only animal\naround you to hunt for"
+    },
+    {
+      "timestamp": "0:18",
+      "text": "are these little rabbits."
+    },
+    {
+      "timestamp": "0:20",
+      "text": "And when we're talking\nabout gathering,"
+    },
+    {
+      "timestamp": "0:21",
+      "text": "the only thing you can gather\nare some type of berries."
+    },
+    {
+      "timestamp": "0:24",
+      "text": "That'll keep our conversation\na little bit simpler."
+    },
+    {
+      "timestamp": "0:26",
+      "text": "So let's think about\nall of the scenarios."
+    },
+    {
+      "timestamp": "0:27",
+      "text": "So first, let's call this\nfirst scenario Scenario A."
+    },
+    {
+      "timestamp": "0:31",
+      "text": "And let's say--\nso let's call this"
+    },
+    {
+      "timestamp": "0:34",
+      "text": "the number of\nrabbits you can get"
+    },
+    {
+      "timestamp": "0:38",
+      "text": "and then let's call this\nthe number of berries."
+    },
+    {
+      "timestamp": "0:41",
+      "text": "Let's do this column as\nthe number of berries"
+    },
+    {
+      "timestamp": "0:44",
+      "text": "that you can get."
+    },
+    {
+      "timestamp": "0:45",
+      "text": "So if you were to spend your\nentire day going after rabbits,"
+    },
+    {
+      "timestamp": "0:48",
+      "text": "all your free time\nout-- making sure"
+    },
+    {
+      "timestamp": "0:50",
+      "text": "you have time to\nsleep, and get dressed,"
+    },
+    {
+      "timestamp": "0:52",
+      "text": "and all those type of things."
+    },
+    {
+      "timestamp": "0:54",
+      "text": "Let's say that you can actually\nget five rabbits, on average,"
+    },
+    {
+      "timestamp": "0:56",
+      "text": "in a given day."
+    },
+    {
+      "timestamp": "0:58",
+      "text": "But if you spend all\nyour time getting rabbits"
+    },
+    {
+      "timestamp": "1:00",
+      "text": "you're not going to have\nany time to get berries."
+    },
+    {
+      "timestamp": "1:02",
+      "text": "So you're going to be\nable to get 0 berries."
+    },
+    {
+      "timestamp": "1:06",
+      "text": "Now let's say that you were\nto allocate a little bit more"
+    },
+    {
+      "timestamp": "1:10",
+      "text": "time to get berries and a little\nbit less time to get rabbits."
+    },
+    {
+      "timestamp": "1:13",
+      "text": "So we'll call that\nScenario B. We'll"
+    },
+    {
+      "timestamp": "1:15",
+      "text": "call scenario B the reality\nwhere you have enough time"
+    },
+    {
+      "timestamp": "1:19",
+      "text": "to get 4 rabbits on average."
+    },
+    {
+      "timestamp": "1:22",
+      "text": "And when you do that,\nall of a sudden you're"
+    },
+    {
+      "timestamp": "1:24",
+      "text": "able to get 100 berries."
+    },
+    {
+      "timestamp": "1:28",
+      "text": "And when we do these\ndifferent scenarios,"
+    },
+    {
+      "timestamp": "1:30",
+      "text": "we're assuming that\neverything else is equal."
+    },
+    {
+      "timestamp": "1:33",
+      "text": "You're not changing\nthe amount of time"
+    },
+    {
+      "timestamp": "1:35",
+      "text": "you have either\nhunting or gathering."
+    },
+    {
+      "timestamp": "1:37",
+      "text": "You're not changing\nthe amount of sleep."
+    },
+    {
+      "timestamp": "1:38",
+      "text": "You're not changing your\ntechniques for hunting rabbits,"
+    },
+    {
+      "timestamp": "1:42",
+      "text": "or hunting berries,\nor you're not somehow"
+    },
+    {
+      "timestamp": "1:44",
+      "text": "looking to do other\nthings with your time."
+    },
+    {
+      "timestamp": "1:45",
+      "text": "So all other things are equal."
+    },
+    {
+      "timestamp": "1:48",
+      "text": "And the general term for\nthis, and it sounds very fancy"
+    },
+    {
+      "timestamp": "1:50",
+      "text": "if you were to say\nit in a conversation,"
+    },
+    {
+      "timestamp": "1:52",
+      "text": "is ceteris paribus."
+    },
+    {
+      "timestamp": "1:58",
+      "text": "Which literally means-- so any\ntime someone says, oh ceteris"
+    },
+    {
+      "timestamp": "2:02",
+      "text": "parabus, we assume\nthis variable changes"
+    },
+    {
+      "timestamp": "2:04",
+      "text": "or whatever else--\nthey're saying"
+    },
+    {
+      "timestamp": "2:05",
+      "text": "we're assuming everything\nelse is being held equal."
+    },
+    {
+      "timestamp": "2:08",
+      "text": "So ceteris means\nall other things."
+    },
+    {
+      "timestamp": "2:17",
+      "text": "You're probably\nfamiliar with et cetera."
+    },
+    {
+      "timestamp": "2:19",
+      "text": "It's the same word, essentially."
+    },
+    {
+      "timestamp": "2:21",
+      "text": "Other things in paribus,\nother things equal."
+    },
+    {
+      "timestamp": "2:26",
+      "text": "So when you're going\nfrom Scenario A"
+    },
+    {
+      "timestamp": "2:28",
+      "text": "to Scenario B you're not\nchanging the amount of time"
+    },
+    {
+      "timestamp": "2:30",
+      "text": "you're sleeping."
+    },
+    {
+      "timestamp": "2:30",
+      "text": "You're not changing\nsomehow the geography"
+    },
+    {
+      "timestamp": "2:33",
+      "text": "where you are in a dramatic way."
+    },
+    {
+      "timestamp": "2:35",
+      "text": "You're not changing the tools\nyou use or the technology."
+    },
+    {
+      "timestamp": "2:39",
+      "text": "Everything else is equal."
+    },
+    {
+      "timestamp": "2:40",
+      "text": "The only variable\nyou're changing"
+    },
+    {
+      "timestamp": "2:41",
+      "text": "is how much time you\nallocate to finding"
+    },
+    {
+      "timestamp": "2:43",
+      "text": "rabbits versus finding berries."
+    },
+    {
+      "timestamp": "2:46",
+      "text": "So let's do some more scenarios\nassuming ceteris paribus."
+    },
+    {
+      "timestamp": "2:50",
+      "text": "So let me do Scenario C.\nYou could, on average, have"
+    },
+    {
+      "timestamp": "2:54",
+      "text": "enough time to get 3 rabbits."
+    },
+    {
+      "timestamp": "2:56",
+      "text": "But if you get 3 rabbits\nthen all of a sudden"
+    },
+    {
+      "timestamp": "2:59",
+      "text": "you will to get-- or if\nyou're only getting 3 rabbits,"
+    },
+    {
+      "timestamp": "3:04",
+      "text": "you're now able to\nget 180 berries."
+    },
+    {
+      "timestamp": "3:06",
+      "text": "And let's do a couple more."
+    },
+    {
+      "timestamp": "3:07",
+      "text": "I'm going to do\ntwo more scenarios."
+    },
+    {
+      "timestamp": "3:09",
+      "text": "So let's say Scenario D, if\nyou reduce the amount of time"
+    },
+    {
+      "timestamp": "3:13",
+      "text": "you spend getting rabbits\nso you get 2 rabbits,"
+    },
+    {
+      "timestamp": "3:17",
+      "text": "now all of a sudden you\nhave enough time on average"
+    },
+    {
+      "timestamp": "3:20",
+      "text": "to get 240 berries."
+    },
+    {
+      "timestamp": "3:23",
+      "text": "And then, let's say you\nspend even less time hunting"
+    },
+    {
+      "timestamp": "3:30",
+      "text": "for rabbits, on average."
+    },
+    {
+      "timestamp": "3:32",
+      "text": "Then you have even\nmore time for berries."
+    },
+    {
+      "timestamp": "3:34",
+      "text": "And so you're able\nto get to 280 berries"
+    },
+    {
+      "timestamp": "3:38",
+      "text": "and I'll do one\nmore scenario here."
+    },
+    {
+      "timestamp": "3:40",
+      "text": "So let's say Scenario F-- and\nlet's call these the scenarios."
+    },
+    {
+      "timestamp": "3:44",
+      "text": "Scenarios A through\nF. So Scenario F"
+    },
+    {
+      "timestamp": "3:48",
+      "text": "is you spend all your\ntime looking for berries."
+    },
+    {
+      "timestamp": "3:50",
+      "text": "In which case, on\naverage, you're"
+    },
+    {
+      "timestamp": "3:52",
+      "text": "going to be able to\nget 300 berries a day."
+    },
+    {
+      "timestamp": "3:54",
+      "text": "But since you have\nno time for rabbits"
+    },
+    {
+      "timestamp": "3:57",
+      "text": "you aren't going\nto get any rabbits."
+    },
+    {
+      "timestamp": "4:00",
+      "text": "So what I want to\ndo is plot these."
+    },
+    {
+      "timestamp": "4:02",
+      "text": "And on one axis I'll have\nthe number of rabbits."
+    },
+    {
+      "timestamp": "4:04",
+      "text": "And on the other axis I'll\nhave the number of berries."
+    },
+    {
+      "timestamp": "4:07",
+      "text": "So let me do it right over here."
+    },
+    {
+      "timestamp": "4:10",
+      "text": "So this axis, I will call\nthis my rabbit axis, rabbits."
+    },
+    {
+      "timestamp": "4:16",
+      "text": "And we'll start."
+    },
+    {
+      "timestamp": "4:17",
+      "text": "That will be 0."
+    },
+    {
+      "timestamp": "4:19",
+      "text": "And then this will\nbe 1, 2, 3, 4,"
+    },
+    {
+      "timestamp": "4:24",
+      "text": "and then that will be 5 rabbits."
+    },
+    {
+      "timestamp": "4:27",
+      "text": "And then in this axis\nI will do the berries."
+    },
+    {
+      "timestamp": "4:34",
+      "text": "So this right over here,\nlet's make this 100 berries."
+    },
+    {
+      "timestamp": "4:38",
+      "text": "This is 200 berries."
+    },
+    {
+      "timestamp": "4:42",
+      "text": "And then this is 300 berries."
+    },
+    {
+      "timestamp": "4:45",
+      "text": "And so this is my berries axis."
+    },
+    {
+      "timestamp": "4:49",
+      "text": "Now let's plot these points,\nthese different scenarios."
+    },
+    {
+      "timestamp": "4:52",
+      "text": "So first we have\nScenario A. Maybe"
+    },
+    {
+      "timestamp": "4:55",
+      "text": "I should've done all these\ncolors in that Scenario A"
+    },
+    {
+      "timestamp": "4:57",
+      "text": "color."
+    },
+    {
+      "timestamp": "4:58",
+      "text": "Scenario A, 5\nrabbits, 0 berries."
+    },
+    {
+      "timestamp": "5:04",
+      "text": "We are right over there."
+    },
+    {
+      "timestamp": "5:05",
+      "text": "That is Scenario A."
+    },
+    {
+      "timestamp": "5:08",
+      "text": "Scenario B, 4\nrabbits, 100 berries."
+    },
+    {
+      "timestamp": "5:15",
+      "text": "That's right over there."
+    },
+    {
+      "timestamp": "5:16",
+      "text": "That's 100 berries."
+    },
+    {
+      "timestamp": "5:17",
+      "text": "So that is Scenario B."
+    },
+    {
+      "timestamp": "5:19",
+      "text": "Scenario C, 3\nrabbits, 180 berries."
+    },
+    {
+      "timestamp": "5:25",
+      "text": "3 rabbits, 180."
+    },
+    {
+      "timestamp": "5:27",
+      "text": "Let's see this would be 150."
+    },
+    {
+      "timestamp": "5:28",
+      "text": "180 will be like\nright over there."
+    },
+    {
+      "timestamp": "5:31",
+      "text": "So 3, if you have\ntime for 3 rabbits"
+    },
+    {
+      "timestamp": "5:34",
+      "text": "you have time for about\n180 berries on average."
+    },
+    {
+      "timestamp": "5:37",
+      "text": "So this is Scenario C. And then\nScenario D we have in white."
+    },
+    {
+      "timestamp": "5:42",
+      "text": "If you have time for 2 rabbits,\nyou have time for 240 berries."
+    },
+    {
+      "timestamp": "5:47",
+      "text": "So that is right around there."
+    },
+    {
+      "timestamp": "5:49",
+      "text": "So this is Scenario D."
+    },
+    {
+      "timestamp": "5:51",
+      "text": "Actually, a little bit lower."
+    },
+    {
+      "timestamp": "5:53",
+      "text": "So this would be 250, so 240 is\na little bit lower than that."
+    },
+    {
+      "timestamp": "5:57",
+      "text": "So it'll be right over there."
+    },
+    {
+      "timestamp": "6:00",
+      "text": "That is Scenario D."
+    },
+    {
+      "timestamp": "6:02",
+      "text": "Scenario E, if you\nhave time for 1 rabbit,"
+    },
+    {
+      "timestamp": "6:05",
+      "text": "you have time for 280 berries."
+    },
+    {
+      "timestamp": "6:08",
+      "text": "So that gets us\nright about there."
+    },
+    {
+      "timestamp": "6:11",
+      "text": "That is Scenario E."
+    },
+    {
+      "timestamp": "6:13",
+      "text": "And then finally\nScenario F. You are"
+    },
+    {
+      "timestamp": "6:15",
+      "text": "spending all of your\ntime looking for berries."
+    },
+    {
+      "timestamp": "6:17",
+      "text": "You have no time for rabbits."
+    },
+    {
+      "timestamp": "6:19",
+      "text": "So all of your time for\nberries, no time for rabbits."
+    },
+    {
+      "timestamp": "6:22",
+      "text": "0 rabbits, 300 berries."
+    },
+    {
+      "timestamp": "6:24",
+      "text": "That's right over there."
+    },
+    {
+      "timestamp": "6:26",
+      "text": "So this is Scenario F."
+    },
+    {
+      "timestamp": "6:28",
+      "text": "So what all of these\npoints represent,"
+    },
+    {
+      "timestamp": "6:30",
+      "text": "these are all points-- now this\nis going to be a fancy word,"
+    },
+    {
+      "timestamp": "6:33",
+      "text": "but it's a very simple idea."
+    },
+    {
+      "timestamp": "6:35",
+      "text": "These are all points on\nyou, as a hunter gatherer,"
+    },
+    {
+      "timestamp": "6:38",
+      "text": "on your production\npossibilities frontier."
+    },
+    {
+      "timestamp": "6:41",
+      "text": "Because if we draw\na line-- I just"
+    },
+    {
+      "timestamp": "6:43",
+      "text": "arbitrarily picked\nthese scenarios."
+    },
+    {
+      "timestamp": "6:45",
+      "text": "Although I guess you could on\naverage get 4 and 1/2 rabbits"
+    },
+    {
+      "timestamp": "6:48",
+      "text": "on average, on average\nget 3 and 1/2 rabbits,"
+    },
+    {
+      "timestamp": "6:50",
+      "text": "and then you'd have a\ndifferent number of berries."
+    },
+    {
+      "timestamp": "6:52",
+      "text": "So these are all points on\nthe different combinations"
+    },
+    {
+      "timestamp": "6:55",
+      "text": "between the trade offs\nof rabbits and berries."
+    },
+    {
+      "timestamp": "6:57",
+      "text": "So let me connect all of these."
+    },
+    {
+      "timestamp": "6:59",
+      "text": "Let me connect them in a\ncolor that I haven't used it."
+    },
+    {
+      "timestamp": "7:01",
+      "text": "So let me connect them."
+    },
+    {
+      "timestamp": "7:02",
+      "text": "And do you see-- this\nshould just be one curve."
+    },
+    {
+      "timestamp": "7:06",
+      "text": "So I'll do it as a dotted line."
+    },
+    {
+      "timestamp": "7:07",
+      "text": "It's easier for me to\ndraw a dotted curve"
+    },
+    {
+      "timestamp": "7:09",
+      "text": "than a straight curve."
+    },
+    {
+      "timestamp": "7:10",
+      "text": "So this right over here,\nthis curve right over here,"
+    },
+    {
+      "timestamp": "7:15",
+      "text": "represents all the\npossible possibilities"
+    },
+    {
+      "timestamp": "7:18",
+      "text": "of combinations of\nrabbits and berries."
+    },
+    {
+      "timestamp": "7:20",
+      "text": "I've only picked\ncertain of them,"
+    },
+    {
+      "timestamp": "7:22",
+      "text": "but you could have a\nscenario right over here."
+    },
+    {
+      "timestamp": "7:25",
+      "text": "Maybe we could call\nthat Scenario G, where"
+    },
+    {
+      "timestamp": "7:27",
+      "text": "on average the amount of\ntime you've allocated,"
+    },
+    {
+      "timestamp": "7:29",
+      "text": "on average you would\nget 4 and 1/2 rabbits."
+    },
+    {
+      "timestamp": "7:31",
+      "text": "So some days you would get 4\nrabbits and every other day"
+    },
+    {
+      "timestamp": "7:34",
+      "text": "you would get 5\nrabbits, so maybe it"
+    },
+    {
+      "timestamp": "7:35",
+      "text": "averages out to 4\nand 1/2 rabbits."
+    },
+    {
+      "timestamp": "7:37",
+      "text": "And then maybe it\nlooks like you would"
+    },
+    {
+      "timestamp": "7:38",
+      "text": "get about 50 berries\nin that situation."
+    },
+    {
+      "timestamp": "7:41",
+      "text": "So all of these\nare possibilities."
+    },
+    {
+      "timestamp": "7:42",
+      "text": "You don't have to just jump\nfrom 4 rabbits to 5 rabbits."
+    },
+    {
+      "timestamp": "7:45",
+      "text": "Or maybe in this scenario\nyou're spending 7 hours"
+    },
+    {
+      "timestamp": "7:50",
+      "text": "and in this scenario\nyou spend 8 hours."
+    },
+    {
+      "timestamp": "7:52",
+      "text": "But you could spend\n7 hours and a minute,"
+    },
+    {
+      "timestamp": "7:53",
+      "text": "or 7 hours and a second."
+    },
+    {
+      "timestamp": "7:54",
+      "text": "So anything in\nbetween is possible"
+    },
+    {
+      "timestamp": "7:57",
+      "text": "and all of those possibilities\nare on this curve."
+    },
+    {
+      "timestamp": "8:01",
+      "text": "So these five scenarios,\nactually these six scenarios"
+    },
+    {
+      "timestamp": "8:04",
+      "text": "that we've talked\nabout so far these"
+    },
+    {
+      "timestamp": "8:07",
+      "text": "are just scenarios\non this curve."
+    },
+    {
+      "timestamp": "8:11",
+      "text": "And that curve we call,\nonce again-- fancy term,"
+    },
+    {
+      "timestamp": "8:15",
+      "text": "simple idea-- our production\npossibilities frontier."
+    },
+    {
+      "timestamp": "8:33",
+      "text": "Because it shows all of\nthe different possibilities"
+    },
+    {
+      "timestamp": "8:36",
+      "text": "we can do, we can get."
+    },
+    {
+      "timestamp": "8:38",
+      "text": "3 rabbits, and 180 berries."
+    },
+    {
+      "timestamp": "8:40",
+      "text": "2 rabbits and 240 berries."
+    },
+    {
+      "timestamp": "8:44",
+      "text": "What we cannot do is\nsomething that's beyond this."
+    },
+    {
+      "timestamp": "8:47",
+      "text": "So for example, we can't\nget a scenario like this."
+    },
+    {
+      "timestamp": "8:51",
+      "text": "So this right over here\nwould be impossible"
+    },
+    {
+      "timestamp": "8:55",
+      "text": "Let me scroll over to\nthe right a little bit."
+    },
+    {
+      "timestamp": "8:58",
+      "text": "Let me scroll, see\nmy scrolling thing."
+    },
+    {
+      "timestamp": "9:00",
+      "text": "OK, so this right over\nhere is impossible,"
+    },
+    {
+      "timestamp": "9:03",
+      "text": "this point right\nover here where I'm"
+    },
+    {
+      "timestamp": "9:05",
+      "text": "getting 5 rabbits\nand 200 berries."
+    },
+    {
+      "timestamp": "9:08",
+      "text": "If I'm getting five rabbits,\nI'm spending all my time"
+    },
+    {
+      "timestamp": "9:10",
+      "text": "on rabbits."
+    },
+    {
+      "timestamp": "9:11",
+      "text": "I have no time for berries."
+    },
+    {
+      "timestamp": "9:12",
+      "text": "Or another way to think about\nit, if I'm getting 200 berries"
+    },
+    {
+      "timestamp": "9:15",
+      "text": "I don't have enough\ntime to get 5 rabbits."
+    },
+    {
+      "timestamp": "9:17",
+      "text": "So this point is impossible."
+    },
+    {
+      "timestamp": "9:19",
+      "text": "This point would be impossible."
+    },
+    {
+      "timestamp": "9:20",
+      "text": "Any point that's on this side\nof the curve is impossible."
+    },
+    {
+      "timestamp": "9:26",
+      "text": "Now any point that's on\nthis side of the curve,"
+    },
+    {
+      "timestamp": "9:29",
+      "text": "you can kind of view\nit as inside the curve,"
+    },
+    {
+      "timestamp": "9:31",
+      "text": "or below the curve, or to\nthe left of the curve-- all"
+    },
+    {
+      "timestamp": "9:33",
+      "text": "of these points right\nover here are possible."
+    },
+    {
+      "timestamp": "9:37",
+      "text": "All of these points\nright over here"
+    },
+    {
+      "timestamp": "9:39",
+      "text": "are-- these points, for\nexample, it is very easy for me"
+    },
+    {
+      "timestamp": "9:43",
+      "text": "to get 1 rabbit and 200 berries."
+    },
+    {
+      "timestamp": "9:46",
+      "text": "So that right over\nthere is possible."
+    },
+    {
+      "timestamp": "9:49",
+      "text": "Now, is that optimal?"
+    },
+    {
+      "timestamp": "9:49",
+      "text": "No, because if I were\nto really work properly,"
+    },
+    {
+      "timestamp": "9:52",
+      "text": "I could get many more berries."
+    },
+    {
+      "timestamp": "9:55",
+      "text": "Or I could get more rabbits."
+    },
+    {
+      "timestamp": "9:57",
+      "text": "If I have 200 berries, I\ncould get more rabbits."
+    },
+    {
+      "timestamp": "9:59",
+      "text": "Or if I'm concerned, if\nI only want one rabbit,"
+    },
+    {
+      "timestamp": "10:02",
+      "text": "I can get more berries."
+    },
+    {
+      "timestamp": "10:03",
+      "text": "So this is possible."
+    },
+    {
+      "timestamp": "10:04",
+      "text": "All of the points down\nhere are possible."
+    },
+    {
+      "timestamp": "10:07",
+      "text": "But they aren't optimal."
+    },
+    {
+      "timestamp": "10:08",
+      "text": "They are not efficient."
+    },
+    {
+      "timestamp": "10:10",
+      "text": "So the points in here, we'll\nsay that they are not efficient."
+    },
+    {
+      "timestamp": "10:17",
+      "text": "Maybe somehow I'm not using\nmy resources optimally"
+    },
+    {
+      "timestamp": "10:21",
+      "text": "to do this type of thing,\nwhen I'm over here."
+    },
+    {
+      "timestamp": "10:24",
+      "text": "Or maybe I'm just not\nbeing optimally focused,"
+    },
+    {
+      "timestamp": "10:27",
+      "text": "or whatever it might be."
+    },
+    {
+      "timestamp": "10:28",
+      "text": "If you're talking about\na factory setting,"
+    },
+    {
+      "timestamp": "10:30",
+      "text": "when you're talking\nabout maybe deciding"
+    },
+    {
+      "timestamp": "10:32",
+      "text": "to make one thing or\nanother, then maybe"
+    },
+    {
+      "timestamp": "10:34",
+      "text": "you just aren't using the\nresources in an optimal way."
+    },
+    {
+      "timestamp": "10:38",
+      "text": "Now all the points on the\nfrontier-- these are efficient."
+    },
+    {
+      "timestamp": "10:43",
+      "text": "You're doing the\nmost you can do."
+    },
+    {
+      "timestamp": "10:44",
+      "text": "Right now we're not\nmaking any judgment"
+    },
+    {
+      "timestamp": "10:46",
+      "text": "between whether any\nof these possibilities"
+    },
+    {
+      "timestamp": "10:48",
+      "text": "are better than any\nother possibility."
+    },
+    {
+      "timestamp": "10:51",
+      "text": "All we are saying\nis that you are"
+    },
+    {
+      "timestamp": "10:52",
+      "text": "doing the most that you can do."
+    },
+    {
+      "timestamp": "10:54",
+      "text": "Any of these things,\nyou are making"
+    },
+    {
+      "timestamp": "10:55",
+      "text": "the most use of your time."
+    }
+  ],
+  "full_text": "Let's say you're some\ntype of a hunter gatherer and you're trying to figure\nout how much of your time to spend hunting and how much\nof your time to spend gathering. So let's think about the\ndifferent scenarios here and the tradeoffs\nthat they involve. And just for\nsimplicity we're going to assume that when you're\ntalking about hunting, the only animal\naround you to hunt for are these little rabbits. And when we're talking\nabout gathering, the only thing you can gather\nare some type of berries. That'll keep our conversation\na little bit simpler. So let's think about\nall of the scenarios. So first, let's call this\nfirst scenario Scenario A. And let's say--\nso let's call this the number of\nrabbits you can get and then let's call this\nthe number of berries. Let's do this column as\nthe number of berries that you can get. So if you were to spend your\nentire day going after rabbits, all your free time\nout-- making sure you have time to\nsleep, and get dressed, and all those type of things. Let's say that you can actually\nget five rabbits, on average, in a given day. But if you spend all\nyour time getting rabbits you're not going to have\nany time to get berries. So you're going to be\nable to get 0 berries. Now let's say that you were\nto allocate a little bit more time to get berries and a little\nbit less time to get rabbits. So we'll call that\nScenario B. We'll call scenario B the reality\nwhere you have enough time to get 4 rabbits on average. And when you do that,\nall of a sudden you're able to get 100 berries. And when we do these\ndifferent scenarios, we're assuming that\neverything else is equal. You're not changing\nthe amount of time you have either\nhunting or gathering. You're not changing\nthe amount of sleep. You're not changing your\ntechniques for hunting rabbits, or hunting berries,\nor you're not somehow looking to do other\nthings with your time. So all other things are equal. And the general term for\nthis, and it sounds very fancy if you were to say\nit in a conversation, is ceteris paribus. Which literally means-- so any\ntime someone says, oh ceteris parabus, we assume\nthis variable changes or whatever else--\nthey're saying we're assuming everything\nelse is being held equal. So ceteris means\nall other things. You're probably\nfamiliar with et cetera. It's the same word, essentially. Other things in paribus,\nother things equal. So when you're going\nfrom Scenario A to Scenario B you're not\nchanging the amount of time you're sleeping. You're not changing\nsomehow the geography where you are in a dramatic way. You're not changing the tools\nyou use or the technology. Everything else is equal. The only variable\nyou're changing is how much time you\nallocate to finding rabbits versus finding berries. So let's do some more scenarios\nassuming ceteris paribus. So let me do Scenario C.\nYou could, on average, have enough time to get 3 rabbits. But if you get 3 rabbits\nthen all of a sudden you will to get-- or if\nyou're only getting 3 rabbits, you're now able to\nget 180 berries. And let's do a couple more. I'm going to do\ntwo more scenarios. So let's say Scenario D, if\nyou reduce the amount of time you spend getting rabbits\nso you get 2 rabbits, now all of a sudden you\nhave enough time on average to get 240 berries. And then, let's say you\nspend even less time hunting for rabbits, on average. Then you have even\nmore time for berries. And so you're able\nto get to 280 berries and I'll do one\nmore scenario here. So let's say Scenario F-- and\nlet's call these the scenarios. Scenarios A through\nF. So Scenario F is you spend all your\ntime looking for berries. In which case, on\naverage, you're going to be able to\nget 300 berries a day. But since you have\nno time for rabbits you aren't going\nto get any rabbits. So what I want to\ndo is plot these. And on one axis I'll have\nthe number of rabbits. And on the other axis I'll\nhave the number of berries. So let me do it right over here. So this axis, I will call\nthis my rabbit axis, rabbits. And we'll start. That will be 0. And then this will\nbe 1, 2, 3, 4, and then that will be 5 rabbits. And then in this axis\nI will do the berries. So this right over here,\nlet's make this 100 berries. This is 200 berries. And then this is 300 berries. And so this is my berries axis. Now let's plot these points,\nthese different scenarios. So first we have\nScenario A. Maybe I should've done all these\ncolors in that Scenario A color. Scenario A, 5\nrabbits, 0 berries. We are right over there. That is Scenario A. Scenario B, 4\nrabbits, 100 berries. That's right over there. That's 100 berries. So that is Scenario B. Scenario C, 3\nrabbits, 180 berries. 3 rabbits, 180. Let's see this would be 150. 180 will be like\nright over there. So 3, if you have\ntime for 3 rabbits you have time for about\n180 berries on average. So this is Scenario C. And then\nScenario D we have in white. If you have time for 2 rabbits,\nyou have time for 240 berries. So that is right around there. So this is Scenario D. Actually, a little bit lower. So this would be 250, so 240 is\na little bit lower than that. So it'll be right over there. That is Scenario D. Scenario E, if you\nhave time for 1 rabbit, you have time for 280 berries. So that gets us\nright about there. That is Scenario E. And then finally\nScenario F. You are spending all of your\ntime looking for berries. You have no time for rabbits. So all of your time for\nberries, no time for rabbits. 0 rabbits, 300 berries. That's right over there. So this is Scenario F. So what all of these\npoints represent, these are all points-- now this\nis going to be a fancy word, but it's a very simple idea. These are all points on\nyou, as a hunter gatherer, on your production\npossibilities frontier. Because if we draw\na line-- I just arbitrarily picked\nthese scenarios. Although I guess you could on\naverage get 4 and 1/2 rabbits on average, on average\nget 3 and 1/2 rabbits, and then you'd have a\ndifferent number of berries. So these are all points on\nthe different combinations between the trade offs\nof rabbits and berries. So let me connect all of these. Let me connect them in a\ncolor that I haven't used it. So let me connect them. And do you see-- this\nshould just be one curve. So I'll do it as a dotted line. It's easier for me to\ndraw a dotted curve than a straight curve. So this right over here,\nthis curve right over here, represents all the\npossible possibilities of combinations of\nrabbits and berries. I've only picked\ncertain of them, but you could have a\nscenario right over here. Maybe we could call\nthat Scenario G, where on average the amount of\ntime you've allocated, on average you would\nget 4 and 1/2 rabbits. So some days you would get 4\nrabbits and every other day you would get 5\nrabbits, so maybe it averages out to 4\nand 1/2 rabbits. And then maybe it\nlooks like you would get about 50 berries\nin that situation. So all of these\nare possibilities. You don't have to just jump\nfrom 4 rabbits to 5 rabbits. Or maybe in this scenario\nyou're spending 7 hours and in this scenario\nyou spend 8 hours. But you could spend\n7 hours and a minute, or 7 hours and a second. So anything in\nbetween is possible and all of those possibilities\nare on this curve. So these five scenarios,\nactually these six scenarios that we've talked\nabout so far these are just scenarios\non this curve. And that curve we call,\nonce again-- fancy term, simple idea-- our production\npossibilities frontier. Because it shows all of\nthe different possibilities we can do, we can get. 3 rabbits, and 180 berries. 2 rabbits and 240 berries. What we cannot do is\nsomething that's beyond this. So for example, we can't\nget a scenario like this. So this right over here\nwould be impossible Let me scroll over to\nthe right a little bit. Let me scroll, see\nmy scrolling thing. OK, so this right over\nhere is impossible, this point right\nover here where I'm getting 5 rabbits\nand 200 berries. If I'm getting five rabbits,\nI'm spending all my time on rabbits. I have no time for berries. Or another way to think about\nit, if I'm getting 200 berries I don't have enough\ntime to get 5 rabbits. So this point is impossible. This point would be impossible. Any point that's on this side\nof the curve is impossible. Now any point that's on\nthis side of the curve, you can kind of view\nit as inside the curve, or below the curve, or to\nthe left of the curve-- all of these points right\nover here are possible. All of these points\nright over here are-- these points, for\nexample, it is very easy for me to get 1 rabbit and 200 berries. So that right over\nthere is possible. Now, is that optimal? No, because if I were\nto really work properly, I could get many more berries. Or I could get more rabbits. If I have 200 berries, I\ncould get more rabbits. Or if I'm concerned, if\nI only want one rabbit, I can get more berries. So this is possible. All of the points down\nhere are possible. But they aren't optimal. They are not efficient. So the points in here, we'll\nsay that they are not efficient. Maybe somehow I'm not using\nmy resources optimally to do this type of thing,\nwhen I'm over here. Or maybe I'm just not\nbeing optimally focused, or whatever it might be. If you're talking about\na factory setting, when you're talking\nabout maybe deciding to make one thing or\nanother, then maybe you just aren't using the\nresources in an optimal way. Now all the points on the\nfrontier-- these are efficient. You're doing the\nmost you can do. Right now we're not\nmaking any judgment between whether any\nof these possibilities are better than any\nother possibility. All we are saying\nis that you are doing the most that you can do. Any of these things,\nyou are making the most use of your time.",
+  "segment_count": 241
+}

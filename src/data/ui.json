@@ -1,0 +1,906 @@
+{
+ "callout": {
+  "myth": {
+   "fa": "افسانه",
+   "en": "Myth"
+  },
+  "story": {
+   "fa": "داستان",
+   "en": "Story"
+  },
+  "example": {
+   "fa": "مثال",
+   "en": "Example"
+  },
+  "formula": {
+   "fa": "فرمول",
+   "en": "Formula"
+  },
+  "warning": {
+   "fa": "مراقب باش",
+   "en": "Watch out"
+  },
+  "tip": {
+   "fa": "نکته",
+   "en": "Tip"
+  },
+  "teacher": {
+   "fa": "معلم",
+   "en": "Teacher"
+  },
+  "student": {
+   "fa": "دانش‌آموز",
+   "en": "Student"
+  }
+ },
+ "interact": {
+  "answer": {
+   "fa": "پاسخ بده",
+   "en": "Answer"
+  },
+  "check": {
+   "fa": "بررسی",
+   "en": "Check"
+  },
+  "correct": {
+   "fa": "درست!",
+   "en": "Correct!"
+  },
+  "wrong": {
+   "fa": "نه دقیقاً",
+   "en": "Not quite"
+  },
+  "others": {
+   "fa": "درصد انتخاب دیگران",
+   "en": "What others chose"
+  },
+  "votes": {
+   "fa": "رأی",
+   "en": "votes"
+  },
+  "yourThought": {
+   "fa": "اول خودت فکر کن…",
+   "en": "Think first…"
+  },
+  "reveal": {
+   "fa": "پاسخ معلم را ببین",
+   "en": "Show the teacher's answer"
+  },
+  "saved": {
+   "fa": "ذخیره شد روی همین دستگاه",
+   "en": "Saved on this device"
+  },
+  "tapReveal": {
+   "fa": "لمس کن تا دیده شود",
+   "en": "Tap to reveal"
+  },
+  "mission": {
+   "fa": "مأموریت",
+   "en": "Mission"
+  },
+  "done": {
+   "fa": "انجام شد",
+   "en": "Done"
+  },
+  "studio": {
+   "fa": "تمرینش را همین‌جا انجام بده",
+   "en": "Practice it right here"
+  },
+  "close": {
+   "fa": "بستن",
+   "en": "Close"
+  },
+  "answered": {
+   "fa": "سؤال پاسخ‌داده",
+   "en": "Questions answered"
+  },
+  "worksheet": {
+   "fa": "دانلود کاربرگ",
+   "en": "Download worksheet"
+  },
+  "highlight": {
+   "fa": "هایلایت",
+   "en": "Highlight"
+  },
+  "notes": {
+   "fa": "یادداشت‌های من",
+   "en": "My notes"
+  },
+  "noNotes": {
+   "fa": "هنوز چیزی هایلایت نکرده‌ای. در درس‌ها متن را انتخاب کن.",
+   "en": "Nothing highlighted yet. Select text inside a lesson."
+  },
+  "remove": {
+   "fa": "حذف",
+   "en": "Remove"
+  },
+  "flip": {
+   "fa": "بچرخان",
+   "en": "Flip"
+  }
+ },
+ "account": {
+  "account": {
+   "fa": "حساب",
+   "en": "Account"
+  },
+  "hello": {
+   "fa": "سلام",
+   "en": "Hello"
+  },
+  "accountTitle": {
+   "fa": "حساب من",
+   "en": "My account"
+  },
+  "displayName": {
+   "fa": "نام نمایشی",
+   "en": "Display name"
+  },
+  "save": {
+   "fa": "ذخیره",
+   "en": "Save"
+  },
+  "saved2": {
+   "fa": "ذخیره شد",
+   "en": "Saved"
+  },
+  "changePassword": {
+   "fa": "تغییر رمز",
+   "en": "Change password"
+  },
+  "oldPassword": {
+   "fa": "رمز فعلی",
+   "en": "Current password"
+  },
+  "newPassword": {
+   "fa": "رمز جدید (حداقل ۸ کاراکتر)",
+   "en": "New password (min 8 characters)"
+  },
+  "wrongOld": {
+   "fa": "رمز فعلی درست نیست یا رمز جدید کوتاه است",
+   "en": "Current password is wrong or the new one is too short"
+  },
+  "pwChanged": {
+   "fa": "رمز تغییر کرد",
+   "en": "Password changed"
+  },
+  "deleteAccount": {
+   "fa": "حذف حساب",
+   "en": "Delete account"
+  },
+  "deleteWarn": {
+   "fa": "با حذف حساب، نتایجت از حسابت جدا و ناشناس می‌شود. این کار برگشت‌پذیر نیست.",
+   "en": "Deleting your account detaches your results from it and makes them anonymous. This cannot be undone."
+  },
+  "deleteConfirm": {
+   "fa": "مطمئنی؟ برای حذف دوباره بزن",
+   "en": "Sure? Press again to delete"
+  },
+  "noticeTitle": {
+   "fa": "پیام‌های مدیریت",
+   "en": "Messages from the team"
+  },
+  "noticeNew": {
+   "fa": "جدید",
+   "en": "New"
+  }
+ },
+ "auth": {
+  "login": {
+   "fa": "ورود",
+   "en": "Log in"
+  },
+  "register": {
+   "fa": "ثبت‌نام",
+   "en": "Sign up"
+  },
+  "logout": {
+   "fa": "خروج",
+   "en": "Log out"
+  },
+  "email": {
+   "fa": "ایمیل",
+   "en": "Email"
+  },
+  "password": {
+   "fa": "رمز عبور (حداقل ۸ کاراکتر)",
+   "en": "Password (min 8 characters)"
+  },
+  "name": {
+   "fa": "نام (اختیاری)",
+   "en": "Name (optional)"
+  },
+  "lockedTitle": {
+   "fa": "ادامه‌ی این درس برای اعضاست",
+   "en": "The rest of this lesson is for members"
+  },
+  "lockedText": {
+   "fa": "با ثبت‌نام رایگان، بقیه‌ی درس باز می‌شود و نتایجت روی همه دستگاه‌ها می‌ماند.",
+   "en": "Sign up for free to unlock it and keep your results on every device."
+  },
+  "haveAccount": {
+   "fa": "حساب داری؟ وارد شو",
+   "en": "Have an account? Log in"
+  },
+  "noAccount": {
+   "fa": "حساب نداری؟ ثبت‌نام کن",
+   "en": "No account? Sign up"
+  },
+  "errCred": {
+   "fa": "ایمیل یا رمز اشتباه است",
+   "en": "Wrong email or password"
+  },
+  "errExists": {
+   "fa": "این ایمیل قبلاً ثبت شده یا رمز کوتاه است",
+   "en": "Email already registered, or password too short"
+  },
+  "errNet": {
+   "fa": "اتصال به سرور برقرار نشد",
+   "en": "Could not reach the server"
+  },
+  "offline": {
+   "fa": "سرویس حساب کاربری هنوز فعال نیست",
+   "en": "Accounts are not enabled yet"
+  },
+  "member": {
+   "fa": "اعضا",
+   "en": "Members"
+  },
+  "loginForSave": {
+   "fa": "برای نگهداری نتایج روی همه دستگاه‌ها ثبت‌نام کن.",
+   "en": "Sign up to keep your results on every device."
+  },
+  "close2": {
+   "fa": "بستن",
+   "en": "Close"
+  },
+  "memberBadge": {
+   "fa": "ثبت‌نام",
+   "en": "Sign up"
+  },
+  "authBenefitsTitle": {
+   "fa": "با یک حساب رایگان:",
+   "en": "With a free account:"
+  },
+  "benefit1": {
+   "fa": "نتایج و پیشرفتت روی همه دستگاه‌ها می‌ماند",
+   "en": "Your results and progress follow you across devices"
+  },
+  "benefit2": {
+   "fa": "درس‌های ویژه‌ی اعضا باز می‌شوند",
+   "en": "Members-only lessons unlock"
+  },
+  "benefit3": {
+   "fa": "تاریخچه‌ی سؤال‌ها و مأموریت‌هایت را می‌بینی",
+   "en": "You can review your question and mission history"
+  },
+  "forgot": {
+   "fa": "رمز را فراموش کرده‌ای؟",
+   "en": "Forgot your password?"
+  },
+  "resetSent": {
+   "fa": "اگر این ایمیل ثبت شده باشد، لینک بازیابی برایش ارسال می‌شود.",
+   "en": "If this email is registered, a reset link will be sent to it."
+  },
+  "loginToSee": {
+   "fa": "برای دیدن حسابت وارد شو.",
+   "en": "Log in to see your account."
+  },
+  "closeDialog": {
+   "fa": "بستن",
+   "en": "Close"
+  }
+ },
+ "results": {
+  "myResults": {
+   "fa": "نتایج من",
+   "en": "My results"
+  },
+  "lessonsDone": {
+   "fa": "درس‌های تمام‌شده",
+   "en": "Lessons completed"
+  },
+  "missionsDone": {
+   "fa": "مأموریت‌های کامل",
+   "en": "Missions completed"
+  },
+  "quizCorrect": {
+   "fa": "پاسخ درست",
+   "en": "Correct answers"
+  },
+  "empty": {
+   "fa": "هنوز نتیجه‌ای ثبت نشده.",
+   "en": "No results yet."
+  }
+ },
+ "calc": {
+  "calcCost": {
+   "fa": "هزینه ضروری ماهانه",
+   "en": "Essential monthly cost"
+  },
+  "calcMonths": {
+   "fa": "ماه‌های پوشش",
+   "en": "Months of cover"
+  },
+  "calcTarget": {
+   "fa": "هدف صندوق",
+   "en": "Fund target"
+  },
+  "calcAmount": {
+   "fa": "مبلغ امروز",
+   "en": "Amount today"
+  },
+  "calcRate": {
+   "fa": "تورم سالانه (٪)",
+   "en": "Annual inflation (%)"
+  },
+  "calcYears": {
+   "fa": "سال",
+   "en": "Years"
+  },
+  "calcFuture": {
+   "fa": "برای خرید همان چیز لازم است",
+   "en": "Buying the same thing then needs"
+  },
+  "calcPower": {
+   "fa": "قدرت خرید مبلغ امروز می‌شود",
+   "en": "Purchasing power of today’s amount becomes"
+  },
+  "calcNote": {
+   "fa": "عددها فقط برای تمرین‌اند، نه پیش‌بینی.",
+   "en": "Numbers are for practice, not a forecast."
+  }
+ },
+ "course": {
+  "lessonCoverAlt": {
+   "fa": "تصویر درس",
+   "en": "Lesson cover"
+  },
+  "navOutline": {
+   "fa": "فهرست درس‌های این مسیر",
+   "en": "Lessons in this path"
+  },
+  "progTitle": {
+   "fa": "پیشرفت تو در این مسیر",
+   "en": "Your progress in this path"
+  },
+  "progDone": {
+   "fa": "کامل‌شده",
+   "en": "Completed"
+  },
+  "progReading": {
+   "fa": "در حال مطالعه",
+   "en": "In progress"
+  },
+  "progLeft": {
+   "fa": "باقی‌مانده",
+   "en": "Remaining"
+  },
+  "progNote": {
+   "fa": "درس «کامل‌شده» یعنی تا انتها خوانده‌ای و به همه‌ی پرسش‌هایش پاسخ داده‌ای. درصدها بر پایه‌ی درس‌های منتشرشده است.",
+   "en": "A completed lesson is read to the end with every question answered. Percentages count published lessons."
+  },
+  "stCurrent": {
+   "fa": "درس فعلی",
+   "en": "Current lesson"
+  },
+  "soon": {
+   "fa": "به‌زودی",
+   "en": "Coming soon"
+  },
+  "minShort": {
+   "fa": "دقیقه",
+   "en": "min"
+  },
+  "hasExercise": {
+   "fa": "تمرین دارد",
+   "en": "Has exercise"
+  },
+  "levelBeginner": {
+   "fa": "مقدماتی",
+   "en": "Beginner"
+  },
+  "levelIntermediate": {
+   "fa": "متوسط",
+   "en": "Intermediate"
+  },
+  "levelAdvanced": {
+   "fa": "پیشرفته",
+   "en": "Advanced"
+  },
+  "freeSample": {
+   "fa": "نمونه‌ی رایگان",
+   "en": "Free sample"
+  },
+  "btnStart": {
+   "fa": "شروع",
+   "en": "Start"
+  },
+  "btnContinue": {
+   "fa": "ادامه",
+   "en": "Continue"
+  },
+  "btnReview": {
+   "fa": "مرور",
+   "en": "Review"
+  },
+  "continueLabel": {
+   "fa": "ادامه از جایی که بودی",
+   "en": "Continue where you left off"
+  },
+  "startPath": {
+   "fa": "شروع این مسیر",
+   "en": "Start this path"
+  },
+  "nextLesson": {
+   "fa": "درس بعدی",
+   "en": "Next lesson"
+  },
+  "nextStartBtn": {
+   "fa": "شروع درس بعدی",
+   "en": "Start next lesson"
+  },
+  "nextEndTitle": {
+   "fa": "تا آخرین درس منتشرشده‌ی این مسیر رسیدی",
+   "en": "You reached the last published lesson of this path"
+  },
+  "nextEndText": {
+   "fa": "درس‌های بعدی به‌زودی می‌آیند. تا آن موقع فهرست مسیر را مرور کن.",
+   "en": "More lessons are coming soon. Meanwhile, review the path outline."
+  },
+  "backToPath": {
+   "fa": "فهرست مسیر",
+   "en": "Path outline"
+  },
+  "ofWord": {
+   "fa": "از",
+   "en": "of"
+  },
+  "lessonWord": {
+   "fa": "درس",
+   "en": "lessons"
+  },
+  "qAnswered": {
+   "fa": "پرسش پاسخ‌داده",
+   "en": "questions answered"
+  },
+  "gamePlay": {
+   "fa": "شروع بازی",
+   "en": "Play"
+  },
+  "gameFullscreen": {
+   "fa": "تمام‌صفحه",
+   "en": "Fullscreen"
+  },
+  "gameLoading": {
+   "fa": "بازی لود می‌شود…",
+   "en": "Loading the game…"
+  },
+  "gameNote": {
+   "fa": "بازی روی دستگاه تو اجرا می‌شود؛ فقط نتیجه‌ی کلی (امتیاز و سطح) ثبت می‌شود.",
+   "en": "The game runs on your device; only the overall outcome (score and band) is recorded."
+  },
+  "pkgSoon": {
+   "fa": "پکیج به‌زودی",
+   "en": "packages coming soon"
+  },
+  "lessonsSoon": {
+   "fa": "درس به‌زودی",
+   "en": "lessons coming soon"
+  },
+  "partsTitle": {
+   "fa": "در این درس",
+   "en": "In this lesson"
+  },
+  "nextPackage": {
+   "fa": "پکیج بعد",
+   "en": "Next package"
+  }
+ },
+ "legal": {
+  "dataNotice": {
+   "fa": "برای بهتر شدن آموزش، رویدادهای ناشناس استفاده (مثل پایان خواندن درس یا باز کردن کاربرگ) ذخیره می‌شود. متن پاسخ‌ها و عددهای مالی کاربرگ‌ها فقط روی دستگاه خودت می‌ماند.",
+   "en": "To improve the lessons we store anonymous usage events (such as finishing a lesson or opening a worksheet). Your written answers and the numbers in worksheets stay on your device."
+  },
+  "noticeOk": {
+   "fa": "متوجه شدم",
+   "en": "Got it"
+  },
+  "privacy": {
+   "fa": "حریم خصوصی",
+   "en": "Privacy"
+  },
+  "terms": {
+   "fa": "شرایط استفاده",
+   "en": "Terms"
+  },
+  "disclaimer": {
+   "fa": "سلب مسئولیت",
+   "en": "Disclaimer"
+  },
+  "consentText": {
+   "fa": "برای بهبود درس‌ها می‌خواهیم با ابزار تحلیلی گوگل (GA4) آمار ناشناس استفاده را هم بسنجیم. بدون موافقت تو، چیزی به گوگل فرستاده نمی‌شود.",
+   "en": "To improve the lessons we would like to measure anonymous usage with Google Analytics (GA4). Nothing is sent to Google unless you agree."
+  },
+  "consentAccept": {
+   "fa": "موافقم",
+   "en": "I agree"
+  },
+  "consentDecline": {
+   "fa": "فقط ضروری",
+   "en": "Necessary only"
+  },
+  "consentManage": {
+   "fa": "تنظیمات آمار",
+   "en": "Analytics settings"
+  }
+ },
+ "community": {
+  "cmTitle": {
+   "fa": "گفت‌وگو و پرسش‌ها",
+   "en": "Discussion and questions"
+  },
+  "cmNotice": {
+   "fa": "اطلاعات مالی شخصی (شماره کارت، شبا، موبایل، حقوق دقیق) ننویس. لینک و تبلیغ مجاز نیست. نظرها بعد از بررسی نمایش داده می‌شوند.",
+   "en": "Do not share personal financial details (card or IBAN numbers, phone, exact salary). No links or ads. Comments appear after review."
+  },
+  "cmPlaceholder": {
+   "fa": "سؤال، تجربه یا ایده‌ات را بنویس…",
+   "en": "Write your question, experience or idea…"
+  },
+  "cmSend": {
+   "fa": "ارسال",
+   "en": "Send"
+  },
+  "cmCancel": {
+   "fa": "لغو",
+   "en": "Cancel"
+  },
+  "tQuestion": {
+   "fa": "سؤال",
+   "en": "Question"
+  },
+  "tExperience": {
+   "fa": "تجربه",
+   "en": "Experience"
+  },
+  "tIdea": {
+   "fa": "ایده",
+   "en": "Idea"
+  },
+  "cmLogin": {
+   "fa": "برای نظر دادن وارد شو",
+   "en": "Sign in to comment"
+  },
+  "cmPending": {
+   "fa": "در انتظار تأیید",
+   "en": "Awaiting review"
+  },
+  "cmReply": {
+   "fa": "پاسخ",
+   "en": "Reply"
+  },
+  "cmReplyingTo": {
+   "fa": "پاسخ به",
+   "en": "Replying to"
+  },
+  "cmDelete": {
+   "fa": "حذف",
+   "en": "Delete"
+  },
+  "cmDeleteConfirm": {
+   "fa": "این نظر حذف شود؟",
+   "en": "Delete this comment?"
+  },
+  "cmReport": {
+   "fa": "گزارش",
+   "en": "Report"
+  },
+  "cmReported": {
+   "fa": "گزارش شد",
+   "en": "Reported"
+  },
+  "cmLike": {
+   "fa": "مفید بود",
+   "en": "Helpful"
+  },
+  "cmEmpty": {
+   "fa": "هنوز نظری نیست. اولین نفر باش.",
+   "en": "No comments yet. Be the first."
+  },
+  "cmAnon": {
+   "fa": "کاربر",
+   "en": "User"
+  },
+  "cmSentPending": {
+   "fa": "ثبت شد؛ بعد از بررسی نمایش داده می‌شود.",
+   "en": "Saved; it will appear after review."
+  },
+  "cmSentLive": {
+   "fa": "منتشر شد.",
+   "en": "Published."
+  },
+  "cmErrshort": {
+   "fa": "متن خیلی کوتاه است.",
+   "en": "Too short."
+  },
+  "cmErrlinks": {
+   "fa": "لینک، ایمیل و آیدی مجاز نیست.",
+   "en": "Links, emails and handles are not allowed."
+  },
+  "cmErrpersonal": {
+   "fa": "اطلاعات شخصی (شماره کارت، موبایل و …) ننویس.",
+   "en": "Please remove personal details (card, phone, ...)."
+  },
+  "cmErrprofanity": {
+   "fa": "لطفاً محترمانه بنویس.",
+   "en": "Please keep it respectful."
+  },
+  "cmErrrate": {
+   "fa": "زیاد نظر دادی؛ کمی بعد دوباره امتحان کن.",
+   "en": "Too many comments; try again a little later."
+  },
+  "cmErrduplicate": {
+   "fa": "این نظر را قبلاً فرستاده‌ای.",
+   "en": "You already sent this."
+  },
+  "cmErrnet": {
+   "fa": "اتصال برقرار نشد.",
+   "en": "Could not connect."
+  },
+  "feedTitle": {
+   "fa": "تازه‌ترین گفت‌وگوها",
+   "en": "Latest discussions"
+  },
+  "feedQuestion": {
+   "fa": "{name} درباره‌ی «{lesson}» سؤال پرسید",
+   "en": "{name} asked about \"{lesson}\""
+  },
+  "feedExperience": {
+   "fa": "{name} تجربه‌اش را درباره‌ی «{lesson}» نوشت",
+   "en": "{name} shared an experience on \"{lesson}\""
+  },
+  "feedIdea": {
+   "fa": "{name} درباره‌ی «{lesson}» ایده‌ای داد",
+   "en": "{name} suggested an idea on \"{lesson}\""
+  },
+  "cmAdmin": {
+   "fa": "مدیر",
+   "en": "Admin"
+  }
+ },
+ "l1": {
+  "l1Plans": {
+   "fa": "پلن‌ها",
+   "en": "Plans"
+  },
+  "l1PlansTitle": {
+   "fa": "پلن‌ها و سطح دسترسی",
+   "en": "Plans and access levels"
+  },
+  "l1Code": {
+   "fa": "کد تخفیف",
+   "en": "Discount code"
+  },
+  "l1Apply": {
+   "fa": "اعمال",
+   "en": "Apply"
+  },
+  "l1CodeBad": {
+   "fa": "کد معتبر نیست",
+   "en": "Invalid code"
+  },
+  "l1CodeOk": {
+   "fa": "تخفیف اعمال شد",
+   "en": "Discount applied"
+  },
+  "l1Choose": {
+   "fa": "انتخاب",
+   "en": "Choose"
+  },
+  "l1Active": {
+   "fa": "فعال شد",
+   "en": "Activated"
+  },
+  "l1Soon": {
+   "fa": "پرداخت آنلاین به‌زودی؛ فعلاً با کد تخفیف",
+   "en": "Online payment soon; for now use a code"
+  },
+  "l1Free": {
+   "fa": "رایگان",
+   "en": "Free"
+  },
+  "l1Minutes": {
+   "fa": "دقیقه",
+   "en": "min"
+  },
+  "l1Inside": {
+   "fa": "در این بسته",
+   "en": "In this package"
+  },
+  "l1Copy": {
+   "fa": "کپی برای هوش مصنوعی",
+   "en": "Copy for AI"
+  },
+  "l1Copied": {
+   "fa": "کپی شد",
+   "en": "Copied"
+  },
+  "l1CopyFail": {
+   "fa": "کپی نشد؛ متن را دستی انتخاب کن",
+   "en": "Copy failed; select the text by hand"
+  },
+  "l1CopyMember": {
+   "fa": "برای کپی، عضو شو (رایگان)",
+   "en": "Sign up (free) to copy"
+  },
+  "l1Prompt": {
+   "fa": "متن زیر یک درس آموزشی مالی است. آن را ساده توضیح بده، مفاهیم کلیدی را فهرست کن، و چند پرسش برای تمرین بپرس. به شرایط من (ایران) توجه کن و توصیه‌ی سرمایه‌گذاری نکن.",
+   "en": "The text below is a personal-finance lesson. Explain it simply, list the key ideas and ask a few practice questions. Do not give investment advice."
+  },
+  "l1Row": {
+   "fa": "درس‌ها",
+   "en": "Lessons"
+  },
+  "l1RowSub": {
+   "fa": "بکش و ببین",
+   "en": "Swipe to browse"
+  }
+ },
+ "b1": {
+  "premium": {
+   "fa": "ویژه",
+   "en": "Premium"
+  },
+  "premiumGateTitle": {
+   "fa": "این درس ویژه است",
+   "en": "This lesson is Premium"
+  },
+  "premiumGateText": {
+   "fa": "برای خواندن ادامه‌ی درس، پلن ویژه را فعال کن.",
+   "en": "Activate the Premium plan to read the rest."
+  },
+  "premiumSee": {
+   "fa": "دیدن پلن‌ها",
+   "en": "See plans"
+  },
+  "premiumBlockTitle": {
+   "fa": "بخش ویژه",
+   "en": "Premium section"
+  },
+  "premiumBlockText": {
+   "fa": "این بخش فقط برای پلن ویژه است.",
+   "en": "This section is for the Premium plan."
+  },
+  "premiumSoon": {
+   "fa": "نمایش آنلاین این بخش به‌زودی فعال می‌شود.",
+   "en": "Online display of this section is coming soon."
+  },
+  "planOk": {
+   "fa": "پلن ویژه فعال شد",
+   "en": "Premium activated"
+  },
+  "planBadCode": {
+   "fa": "کد معتبر نیست",
+   "en": "Invalid code"
+  },
+  "planPay": {
+   "fa": "این کد تخفیف جزئی است و پرداخت آنلاین هنوز فعال نیست",
+   "en": "This is a partial discount and online payment is not open yet"
+  },
+  "planExhausted": {
+   "fa": "ظرفیت این کد تمام شده",
+   "en": "This code has no uses left"
+  },
+  "planNeedCode": {
+   "fa": "برای فعال‌سازی، کد را وارد کن",
+   "en": "Enter a code to activate"
+  },
+  "planNet": {
+   "fa": "ارتباط با سرور برقرار نشد",
+   "en": "Could not reach the server"
+  },
+  "premiumShown": {
+   "fa": "بخش ویژه",
+   "en": "Premium section"
+  }
+ },
+ "p1": {
+  "tabMap": {
+   "fa": "نقشه",
+   "en": "Map"
+  },
+  "tabTimeline": {
+   "fa": "مسیر من",
+   "en": "My path"
+  },
+  "tabMe": {
+   "fa": "نقطه‌ی شروع",
+   "en": "Starting point"
+  },
+  "gamesTitle": {
+   "fa": "بازی‌ها",
+   "en": "Games"
+  },
+  "gamePlays": {
+   "fa": "بار بازی شده",
+   "en": "plays"
+  },
+  "gameLast": {
+   "fa": "آخرین",
+   "en": "Last"
+  },
+  "gameBest": {
+   "fa": "بهترین",
+   "en": "Best"
+  },
+  "gameNone": {
+   "fa": "هنوز بازی نکرده‌ای",
+   "en": "Not played yet"
+  },
+  "bandlow": {
+   "fa": "شروع",
+   "en": "Starting"
+  },
+  "bandmid": {
+   "fa": "در راه",
+   "en": "On the way"
+  },
+  "bandhigh": {
+   "fa": "استوار",
+   "en": "Solid"
+  },
+  "tlTitle": {
+   "fa": "مسیر من",
+   "en": "My path"
+  },
+  "tlEmpty": {
+   "fa": "هنوز چیزی ثبت نشده؛ یک درس یا بازی را شروع کن.",
+   "en": "Nothing yet; start a lesson or a game."
+  },
+  "tlGame": {
+   "fa": "بازی",
+   "en": "Game"
+  },
+  "tlWorksheet": {
+   "fa": "کاربرگ",
+   "en": "Worksheet"
+  },
+  "tlCheckin": {
+   "fa": "یادآوری‌های پاسخ‌داده‌شده",
+   "en": "Check-ins answered"
+  },
+  "tlMap": {
+   "fa": "عکس نقشه",
+   "en": "Map snapshot"
+  },
+  "tlBaseline": {
+   "fa": "ارزیابی نقطه‌ی شروع",
+   "en": "Starting-point assessment"
+  },
+  "tlImproved": {
+   "fa": "شاخص بهتر شد",
+   "en": "indicator(s) improved"
+  },
+  "tlFirst": {
+   "fa": "اولین عکس از نقشه",
+   "en": "First map snapshot"
+  },
+  "tlMore": {
+   "fa": "نمایش بیشتر",
+   "en": "Show more"
+  },
+  "tlDevice": {
+   "fa": "فقط از داده‌ی همین دستگاه ساخته می‌شود.",
+   "en": "Built only from this device's data."
+  },
+  "gamePerfPlay": {
+   "fa": "بازی کن",
+   "en": "Play"
+  },
+  "gamePerfNote": {
+   "fa": "نتیجه‌ی بازی تصویر یادگیری است، نه نمره.",
+   "en": "A game result is a learning picture, not a score."
+  }
+ }
+}

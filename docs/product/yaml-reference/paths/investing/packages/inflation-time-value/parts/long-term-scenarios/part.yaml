@@ -1,0 +1,23 @@
+schema_version: 1
+id: investing.inflation-time-value.long-term-scenarios
+version: 1
+order: 40
+status: planned
+title:
+  fa: سناریوهای بلندمدت
+  en: Long-term scenarios
+description:
+  fa: مقایسه سناریوهای فرضی در طول زمان.
+  en: Compare hypothetical long-term scenarios.
+learning_objectives:
+- id: investing.inflation-time-value.long-term-scenarios.objective.1
+  text:
+    fa: فرد بتواند مقایسه سناریوهای فرضی در طول زمان.
+    en: Learners can Compare hypothetical long-term scenarios.
+  status: draft_for_review
+lesson_ids:
+- long-term-return-scenarios
+activity_ids: []
+indicator_ids:
+- inflation_real_return_knowledge
+- time_horizon_understanding

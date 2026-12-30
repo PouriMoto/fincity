@@ -1,0 +1,44 @@
+{
+ "order": 50,
+ "title": {
+  "fa": "بدهی و مدیریت تعهدات",
+  "en": "Debt and obligations"
+ },
+ "icon": "receipt",
+ "desc": {
+  "fa": "نقشه‌ی اقساط و چک‌ها، نسبت اقساط به درآمد و روش بازپرداخت.",
+  "en": "A map of instalments and cheques, the debt ratio and repayment methods."
+ },
+ "minutes": 30,
+ "level": "intermediate",
+ "tags": {
+  "fa": [
+   "بدهی",
+   "اقساط"
+  ],
+  "en": [
+   "Debt",
+   "Instalments"
+  ]
+ },
+ "hasExercise": true,
+ "engineLink": "debt",
+ "concepts": [
+  "debt",
+  "debt-to-income",
+  "snowball-avalanche",
+  "obligations-map"
+ ],
+ "cta": {
+  "fa": "بازپرداخت سه بدهی را روی برگه‌ی تمرین حساب کن",
+  "en": "Work out repaying three debts on the worksheet"
+ },
+ "cover": {
+  "alt": {
+   "fa": "پله‌های تسویه‌ی بدهی تا دری باز",
+   "en": "Debt repayment steps leading to an open door"
+  },
+  "desc": "یک نقشه‌ی گنج‌مانند از پله‌ها: ردیف قسط‌ها و چک‌ها به شکل پله‌های کوچک‌شونده که به یک در باز و روشن می‌رسد. پهن و کشیده.",
+  "prompt": "wide flat vector illustration, a staircase made of small instalment blocks and cheque shapes leading up to a bright open door, navy and teal with amber light, no text, 16:7 banner"
+ }
+}

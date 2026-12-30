@@ -1,0 +1,44 @@
+{
+ "order": 30,
+ "title": {
+  "fa": "بودجه‌بندی و کنترل هزینه",
+  "en": "Budgeting and spending control"
+ },
+ "icon": "chart-pie",
+ "desc": {
+  "fa": "سه سطل، پرداخت اول به خودت، بودجه برای درآمد متغیر و مرور ماهانه.",
+  "en": "Three buckets, paying yourself first, irregular income and a monthly review."
+ },
+ "access": "member",
+ "minutes": 25,
+ "tags": {
+  "fa": [
+   "بودجه",
+   "عادت"
+  ],
+  "en": [
+   "Budget",
+   "Habits"
+  ]
+ },
+ "hasExercise": true,
+ "engineLink": "budgeting",
+ "concepts": [
+  "budget",
+  "three-buckets",
+  "pay-yourself-first",
+  "monthly-review"
+ ],
+ "cta": {
+  "fa": "بودجه‌ی یک ماه را روی برگه‌ی تمرین بچین",
+  "en": "Lay out a month of budget on the worksheet"
+ },
+ "cover": {
+  "alt": {
+   "fa": "سه سطل برای تقسیم درآمد ماهانه",
+   "en": "Three buckets for splitting monthly income"
+  },
+  "desc": "سه سطل/جعبه‌ی رنگی (فیروزه‌ای، کهربایی، مرجانی) روی میز، با سکه‌هایی که از بالا به آن‌ها می‌افتند؛ کنارش یک تقویم کوچک و یک مداد. پهن و کشیده.",
+  "prompt": "wide flat vector illustration, three colored buckets (teal, amber, coral) catching falling coins, small calendar and pencil, soft light background, no text, 16:7 banner"
+ }
+}

@@ -1,0 +1,22 @@
+schema_version: 1
+id: investing.foundations.liquidity
+version: 1
+order: 30
+status: planned
+title:
+  fa: نقدشوندگی و محدودیت‌ها
+  en: Liquidity and constraints
+description:
+  fa: فهم دسترسی‌پذیری منابع و محدودیت ابزارها.
+  en: Understand access to funds and instrument constraints.
+learning_objectives:
+- id: investing.foundations.liquidity.objective.1
+  text:
+    fa: فرد بتواند فهم دسترسی‌پذیری منابع و محدودیت ابزارها.
+    en: Learners can Understand access to funds and instrument constraints.
+  status: draft_for_review
+lesson_ids:
+- liquidity-basics
+activity_ids: []
+indicator_ids:
+- liquidity_understanding

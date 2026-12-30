@@ -1,0 +1,25 @@
+schema_version: 1
+id: resilience.behavior.attitudes
+version: 1
+order: 10
+status: active
+title:
+  fa: شناخت نگرش و روایت‌های مالی
+  en: Money attitudes and narratives
+description:
+  fa: بررسی برداشت‌ها و تجربه‌های فرد درباره پول.
+  en: Explore personal beliefs and experiences about money.
+learning_objectives:
+- id: resilience.behavior.attitudes.objective.1
+  text:
+    fa: فرد بتواند بررسی برداشت‌ها و تجربه‌های فرد درباره پول.
+    en: Learners can Explore personal beliefs and experiences about money.
+  status: draft_for_review
+lesson_ids:
+- behavior
+- money-narratives
+activity_ids:
+- resilience.behavior.review
+indicator_ids:
+- financial_behavior_awareness
+- reflection_quality

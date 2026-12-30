@@ -1,0 +1,22 @@
+schema_version: 1
+id: investing.diversification-allocation.correlation
+version: 1
+order: 10
+status: planned
+title:
+  fa: همبستگی و تمرکز
+  en: Correlation and concentration
+description:
+  fa: شناخت مفهوم همبستگی و ریسک تمرکز.
+  en: Understand correlation and concentration risk.
+learning_objectives:
+- id: investing.diversification-allocation.correlation.objective.1
+  text:
+    fa: فرد بتواند شناخت مفهوم همبستگی و ریسک تمرکز.
+    en: Learners can Understand correlation and concentration risk.
+  status: draft_for_review
+lesson_ids:
+- diversification
+activity_ids: []
+indicator_ids:
+- diversification_understanding

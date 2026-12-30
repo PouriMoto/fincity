@@ -1,0 +1,23 @@
+schema_version: 1
+id: resilience.budgeting.budget-review
+version: 1
+order: 40
+status: planned
+title:
+  fa: بازبینی و اصلاح بودجه
+  en: Budget review and adjustment
+description:
+  fa: تمرین بازبینی و اصلاح برنامه بودجه.
+  en: Practise reviewing and adjusting a budget.
+learning_objectives:
+- id: resilience.budgeting.budget-review.objective.1
+  text:
+    fa: فرد بتواند تمرین بازبینی و اصلاح برنامه بودجه.
+    en: Learners can Practise reviewing and adjusting a budget.
+  status: draft_for_review
+lesson_ids:
+- budget-review
+activity_ids:
+- resilience.budgeting.worksheet
+indicator_ids:
+- budget_review_done

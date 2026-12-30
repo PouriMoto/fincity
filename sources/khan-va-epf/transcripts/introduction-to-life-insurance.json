@@ -1,0 +1,774 @@
+{
+  "url": "https://www.khanacademy.org/math/financial-mathematics-tx-teks/x647545bbd61df4a7:insurance/x647545bbd61df4a7:life-insurance-options-and-costs/v/introduction-to-life-insurance",
+  "slug": "introduction-to-life-insurance",
+  "title": "Introduction to life insurance",
+  "description": "Life insurance is a special kind of insurance that provides money to your family or loved ones if you pass away. This money can help them pay for things like funeral costs, living expenses, and other financial needs.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- So let's talk a little bit"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "about what's probably not\nyour favorite subject."
+    },
+    {
+      "timestamp": "0:04",
+      "text": "It's definitely not\nmine, and that is death."
+    },
+    {
+      "timestamp": "0:07",
+      "text": "And it's not something\na lot of us think about."
+    },
+    {
+      "timestamp": "0:09",
+      "text": "And I remember when I was a kid"
+    },
+    {
+      "timestamp": "0:11",
+      "text": "and I used to see these ads\non TV for life insurance,"
+    },
+    {
+      "timestamp": "0:14",
+      "text": "and it used to boggle my mind."
+    },
+    {
+      "timestamp": "0:16",
+      "text": "I used to say, \"Why would,"
+    },
+    {
+      "timestamp": "0:18",
+      "text": "\"I don't even wanna think\nabout life insurance,"
+    },
+    {
+      "timestamp": "0:19",
+      "text": "\"and if I'm dead, well,\nyou know, who cares?"
+    },
+    {
+      "timestamp": "0:22",
+      "text": "\"You know, I won't need the money anymore."
+    },
+    {
+      "timestamp": "0:24",
+      "text": "\"Who are they gonna pay, et cetera?\""
+    },
+    {
+      "timestamp": "0:26",
+      "text": "And then I got married, I had kids,"
+    },
+    {
+      "timestamp": "0:30",
+      "text": "and I completely got why\nlife insurance matters."
+    },
+    {
+      "timestamp": "0:34",
+      "text": "Because once you have\nother people in your life"
+    },
+    {
+      "timestamp": "0:37",
+      "text": "that you might be helping support,"
+    },
+    {
+      "timestamp": "0:40",
+      "text": "then you do start to wonder,"
+    },
+    {
+      "timestamp": "0:41",
+      "text": "if you care about them, you wonder,"
+    },
+    {
+      "timestamp": "0:43",
+      "text": "\"Well, what if something\nwere to happen to me?"
+    },
+    {
+      "timestamp": "0:45",
+      "text": "\"What if I were to die?\""
+    },
+    {
+      "timestamp": "0:46",
+      "text": "We would have our loss of income."
+    },
+    {
+      "timestamp": "0:48",
+      "text": "They might have other things"
+    },
+    {
+      "timestamp": "0:48",
+      "text": "that they might have to\ndo above and beyond that,"
+    },
+    {
+      "timestamp": "0:51",
+      "text": "because maybe I'm helping out at home"
+    },
+    {
+      "timestamp": "0:52",
+      "text": "and you're gonna need\nmore support at home,"
+    },
+    {
+      "timestamp": "0:54",
+      "text": "so you're gonna have even\nmore costs at the same time"
+    },
+    {
+      "timestamp": "0:56",
+      "text": "that you have loss of income."
+    },
+    {
+      "timestamp": "0:58",
+      "text": "You might have a mortgage to pay,"
+    },
+    {
+      "timestamp": "1:00",
+      "text": "and the last thing you want your family"
+    },
+    {
+      "timestamp": "1:02",
+      "text": "to have to deal with if you die"
+    },
+    {
+      "timestamp": "1:03",
+      "text": "is not only they're hopefully\ngrieving for you a little bit,"
+    },
+    {
+      "timestamp": "1:07",
+      "text": "but they're also having to move"
+    },
+    {
+      "timestamp": "1:08",
+      "text": "or they can't pay their house"
+    },
+    {
+      "timestamp": "1:10",
+      "text": "or they're gonna have to\nchange their standard of living"
+    },
+    {
+      "timestamp": "1:12",
+      "text": "in a significant way."
+    },
+    {
+      "timestamp": "1:14",
+      "text": "So, as soon as I had kids, I\ngot a life insurance policy."
+    },
+    {
+      "timestamp": "1:19",
+      "text": "Now, the basic idea of life\ninsurance is you pay a premium,"
+    },
+    {
+      "timestamp": "1:22",
+      "text": "you pay a certain amount every year,"
+    },
+    {
+      "timestamp": "1:24",
+      "text": "and if you were to die, then\nthe life insurance company"
+    },
+    {
+      "timestamp": "1:29",
+      "text": "will pay whoever you\nsay is the beneficiary."
+    },
+    {
+      "timestamp": "1:32",
+      "text": "It's oftentimes someone's\npartner or your children"
+    },
+    {
+      "timestamp": "1:35",
+      "text": "or some other family\nmember, usually people"
+    },
+    {
+      "timestamp": "1:37",
+      "text": "that you're already helping\nsupport in some way."
+    },
+    {
+      "timestamp": "1:40",
+      "text": "And when I thought about how\nmuch life insurance I needed,"
+    },
+    {
+      "timestamp": "1:43",
+      "text": "I remember I first got it\nwhen my first child was born,"
+    },
+    {
+      "timestamp": "1:46",
+      "text": "I think I was 32 years old at the time."
+    },
+    {
+      "timestamp": "1:49",
+      "text": "I said, \"Well, we have a mortgage.\""
+    },
+    {
+      "timestamp": "1:52",
+      "text": "At the time we only had one kid."
+    },
+    {
+      "timestamp": "1:53",
+      "text": "I want him to be able to go to college"
+    },
+    {
+      "timestamp": "1:54",
+      "text": "if something were to happen to me."
+    },
+    {
+      "timestamp": "1:56",
+      "text": "So I got a policy that was large enough"
+    },
+    {
+      "timestamp": "1:59",
+      "text": "that would be able to pay\noff the rest of our mortgage,"
+    },
+    {
+      "timestamp": "2:03",
+      "text": "pay for his college\neducation, and then maybe"
+    },
+    {
+      "timestamp": "2:06",
+      "text": "have a little bit extra to\nhelp my wife support her"
+    },
+    {
+      "timestamp": "2:09",
+      "text": "if she needed extra help\nwith whatever it might be,"
+    },
+    {
+      "timestamp": "2:12",
+      "text": "and so that's how I thought about it."
+    },
+    {
+      "timestamp": "2:14",
+      "text": "More recently, I got\nanother health insurance,"
+    },
+    {
+      "timestamp": "2:17",
+      "text": "sorry, I got another life insurance policy"
+    },
+    {
+      "timestamp": "2:19",
+      "text": "with that same idea."
+    },
+    {
+      "timestamp": "2:20",
+      "text": "I now have three kids."
+    },
+    {
+      "timestamp": "2:21",
+      "text": "I want all of them, I wanna be able"
+    },
+    {
+      "timestamp": "2:23",
+      "text": "to afford for all of\nthem to go to college."
+    },
+    {
+      "timestamp": "2:25",
+      "text": "I want all of, you know, I\nwant my wife and other folks"
+    },
+    {
+      "timestamp": "2:29",
+      "text": "in my family that I take care\nof to still be taken care of"
+    },
+    {
+      "timestamp": "2:32",
+      "text": "if I were to lose my income,"
+    },
+    {
+      "timestamp": "2:35",
+      "text": "so, or by dying."
+    },
+    {
+      "timestamp": "2:37",
+      "text": "There's other ways for\ninsuring loss of income"
+    },
+    {
+      "timestamp": "2:39",
+      "text": "for other reasons, but this is by dying."
+    },
+    {
+      "timestamp": "2:41",
+      "text": "Now, there's a couple of\ndifferent life insurance flavors"
+    },
+    {
+      "timestamp": "2:45",
+      "text": "that you can get."
+    },
+    {
+      "timestamp": "2:46",
+      "text": "The biggest distinction is term life"
+    },
+    {
+      "timestamp": "2:48",
+      "text": "versus whole life policy."
+    },
+    {
+      "timestamp": "2:50",
+      "text": "Now, term life insurance"
+    },
+    {
+      "timestamp": "2:52",
+      "text": "only covers a certain number of years."
+    },
+    {
+      "timestamp": "2:53",
+      "text": "You can get a term life policy\nfor say 10 years or 20 years,"
+    },
+    {
+      "timestamp": "2:57",
+      "text": "while a whole life policy will\ncover the rest of your life."
+    },
+    {
+      "timestamp": "3:01",
+      "text": "You might be saying,"
+    },
+    {
+      "timestamp": "3:01",
+      "text": "\"Well, why would I ever want a term life"
+    },
+    {
+      "timestamp": "3:03",
+      "text": "\"when I could get one that's whole life.\""
+    },
+    {
+      "timestamp": "3:05",
+      "text": "Well, it turns out that a term life policy"
+    },
+    {
+      "timestamp": "3:07",
+      "text": "is usually cheaper, and why is that?"
+    },
+    {
+      "timestamp": "3:09",
+      "text": "Well, if you're say 32\nyears old like I was"
+    },
+    {
+      "timestamp": "3:12",
+      "text": "and you got a 10-year term policy"
+    },
+    {
+      "timestamp": "3:15",
+      "text": "'cause you're just like,\n\"Okay, over the next 10 years,"
+    },
+    {
+      "timestamp": "3:17",
+      "text": "\"my family's gonna need\nhelp paying the mortgage,\""
+    },
+    {
+      "timestamp": "3:19",
+      "text": "or whatever it might be."
+    },
+    {
+      "timestamp": "3:20",
+      "text": "Or let's say over the next 20 years,"
+    },
+    {
+      "timestamp": "3:21",
+      "text": "if you get a 20-year term,"
+    },
+    {
+      "timestamp": "3:22",
+      "text": "\"That could help cover my\nfamily through college,"
+    },
+    {
+      "timestamp": "3:26",
+      "text": "\"through the mortgage, et cetera,"
+    },
+    {
+      "timestamp": "3:27",
+      "text": "\"and then after that, my kids\nare going to be on their own."
+    },
+    {
+      "timestamp": "3:30",
+      "text": "\"They might not need it as much.\""
+    },
+    {
+      "timestamp": "3:32",
+      "text": "And from an insurance\ncompany's point of view,"
+    },
+    {
+      "timestamp": "3:33",
+      "text": "if you look at a 32-year-old\nwho's in good health,"
+    },
+    {
+      "timestamp": "3:36",
+      "text": "and they say the probability of them dying"
+    },
+    {
+      "timestamp": "3:39",
+      "text": "in the next 20 years, by the\ntime they're 52, is fairly low."
+    },
+    {
+      "timestamp": "3:43",
+      "text": "So we can give them a pretty low premium."
+    },
+    {
+      "timestamp": "3:46",
+      "text": "So I didn't have to\npay that much per year."
+    },
+    {
+      "timestamp": "3:52",
+      "text": "Now, if you've got a whole life\npolicy back when you're 32,"
+    },
+    {
+      "timestamp": "3:54",
+      "text": "the insurance company's gonna say,"
+    },
+    {
+      "timestamp": "3:55",
+      "text": "\"Well, Sal's gonna die eventually,"
+    },
+    {
+      "timestamp": "3:58",
+      "text": "\"and it's just a matter\nof is he gonna die sooner"
+    },
+    {
+      "timestamp": "4:00",
+      "text": "\"or is he gonna die later?\""
+    },
+    {
+      "timestamp": "4:02",
+      "text": "And so they price it accordingly"
+    },
+    {
+      "timestamp": "4:04",
+      "text": "so that even if when they\npay it out, you know,"
+    },
+    {
+      "timestamp": "4:08",
+      "text": "maybe you're 80 or 90\nyears old when you die,"
+    },
+    {
+      "timestamp": "4:11",
+      "text": "but that payout is still\nprobably going to be less"
+    },
+    {
+      "timestamp": "4:13",
+      "text": "than the amount that you\nput in over the years,"
+    },
+    {
+      "timestamp": "4:16",
+      "text": "especially if you last 'til\n70 or 80 or or 90 years old,"
+    },
+    {
+      "timestamp": "4:20",
+      "text": "because not only are they taking"
+    },
+    {
+      "timestamp": "4:21",
+      "text": "those premiums you're giving them,"
+    },
+    {
+      "timestamp": "4:23",
+      "text": "but the insurance company is investing it"
+    },
+    {
+      "timestamp": "4:24",
+      "text": "so they're also getting, they're getting"
+    },
+    {
+      "timestamp": "4:27",
+      "text": "the returns on that premium."
+    },
+    {
+      "timestamp": "4:28",
+      "text": "So they do the numbers,"
+    },
+    {
+      "timestamp": "4:29",
+      "text": "they do the statistics\nto see, okay, if someone,"
+    },
+    {
+      "timestamp": "4:32",
+      "text": "let's say the average life\nexpectancy is 75 or 80 years old."
+    },
+    {
+      "timestamp": "4:35",
+      "text": "If they paid this premium\nall the way to that"
+    },
+    {
+      "timestamp": "4:38",
+      "text": "and were able to invest that premium,"
+    },
+    {
+      "timestamp": "4:40",
+      "text": "are we going to get more\nmoney than we have to pay out?"
+    },
+    {
+      "timestamp": "4:42",
+      "text": "But they're still probably going to ask"
+    },
+    {
+      "timestamp": "4:44",
+      "text": "for more money for a whole life policy"
+    },
+    {
+      "timestamp": "4:46",
+      "text": "'cause they have to do that."
+    },
+    {
+      "timestamp": "4:47",
+      "text": "In fact, almost always\nthey'll ask more money"
+    },
+    {
+      "timestamp": "4:49",
+      "text": "for a whole life policy\nthan for a term policy."
+    },
+    {
+      "timestamp": "4:52",
+      "text": "So you have to decide, what\nare you trying to de-risk?"
+    },
+    {
+      "timestamp": "4:57",
+      "text": "What are you trying to cover?"
+    },
+    {
+      "timestamp": "4:59",
+      "text": "And then act accordingly."
+    },
+    {
+      "timestamp": "5:01",
+      "text": "And one of the things that's\na little bit depressing"
+    },
+    {
+      "timestamp": "5:04",
+      "text": "as you get older is I\nhad gotten at the time"
+    },
+    {
+      "timestamp": "5:08",
+      "text": "a 10-year term policy 'cause I was like,"
+    },
+    {
+      "timestamp": "5:10",
+      "text": "\"Oh, that'll cover my family.\""
+    },
+    {
+      "timestamp": "5:11",
+      "text": "And then once I turned 42"
+    },
+    {
+      "timestamp": "5:13",
+      "text": "and I wanted to get\nanother 10-year policy,"
+    },
+    {
+      "timestamp": "5:16",
+      "text": "well, then it was a lot more expensive."
+    },
+    {
+      "timestamp": "5:18",
+      "text": "And the reason why it was\na lot more expensive is,"
+    },
+    {
+      "timestamp": "5:21",
+      "text": "well, the probability of a 42-year-old"
+    },
+    {
+      "timestamp": "5:23",
+      "text": "dying in the next 10\nyears is a good bit higher"
+    },
+    {
+      "timestamp": "5:25",
+      "text": "than the probability of a 32-year-old"
+    },
+    {
+      "timestamp": "5:27",
+      "text": "dying in the next 10 years."
+    },
+    {
+      "timestamp": "5:29",
+      "text": "Now, there's also this\nnotion about insurability,"
+    },
+    {
+      "timestamp": "5:31",
+      "text": "because they're not just\ngonna look at your age."
+    },
+    {
+      "timestamp": "5:33",
+      "text": "They're gonna look at your health,"
+    },
+    {
+      "timestamp": "5:34",
+      "text": "they're gonna look at your lifestyle."
+    },
+    {
+      "timestamp": "5:35",
+      "text": "If you like doing dangerous things,"
+    },
+    {
+      "timestamp": "5:40",
+      "text": "if you have things that\nincrease your risk of death,"
+    },
+    {
+      "timestamp": "5:41",
+      "text": "well, they're gonna charge you more,"
+    },
+    {
+      "timestamp": "5:42",
+      "text": "and if you lead a very,\nvery risky lifestyle,"
+    },
+    {
+      "timestamp": "5:46",
+      "text": "then they might not insure you at all,"
+    },
+    {
+      "timestamp": "5:47",
+      "text": "so that's this notion of insurability."
+    },
+    {
+      "timestamp": "5:49",
+      "text": "When I got my last health insurance,"
+    },
+    {
+      "timestamp": "5:51",
+      "text": "someone came and literally\ntook a blood test,"
+    },
+    {
+      "timestamp": "5:53",
+      "text": "they checked my blood pressure,"
+    },
+    {
+      "timestamp": "5:55",
+      "text": "they checked my BMI, my body mass index"
+    },
+    {
+      "timestamp": "5:58",
+      "text": "to just kind of figure\nout what the risk was."
+    },
+    {
+      "timestamp": "6:02",
+      "text": "And there's all this questionnaire"
+    },
+    {
+      "timestamp": "6:03",
+      "text": "about my lifestyle, et cetera, et cetera."
+    },
+    {
+      "timestamp": "6:06",
+      "text": "Now, the last thing I'll talk about is,"
+    },
+    {
+      "timestamp": "6:08",
+      "text": "and this isn't just\napplies to life insurance"
+    },
+    {
+      "timestamp": "6:10",
+      "text": "but it definitely does\napply to life insurance,"
+    },
+    {
+      "timestamp": "6:11",
+      "text": "which is the notion of an individual plan"
+    },
+    {
+      "timestamp": "6:14",
+      "text": "versus a group plan."
+    },
+    {
+      "timestamp": "6:16",
+      "text": "A group plan usually comes\nthrough, say your employer,"
+    },
+    {
+      "timestamp": "6:18",
+      "text": "where your employer says,"
+    },
+    {
+      "timestamp": "6:19",
+      "text": "\"Hey, we're gonna give\nevery employee we have"
+    },
+    {
+      "timestamp": "6:22",
+      "text": "\"a life insurance policy.\""
+    },
+    {
+      "timestamp": "6:23",
+      "text": "They might do other types\nof policies as well."
+    },
+    {
+      "timestamp": "6:25",
+      "text": "And that's, they're just paying"
+    },
+    {
+      "timestamp": "6:26",
+      "text": "usually a fixed amount for every employee,"
+    },
+    {
+      "timestamp": "6:29",
+      "text": "and the insurance company\nisn't trying to differentiate"
+    },
+    {
+      "timestamp": "6:33",
+      "text": "because they're just\naveraging everyone out."
+    },
+    {
+      "timestamp": "6:35",
+      "text": "Sometimes they might do\na little bit of that,"
+    },
+    {
+      "timestamp": "6:37",
+      "text": "and that's nice."
+    },
+    {
+      "timestamp": "6:39",
+      "text": "It's a benefit you might\nget from your employer,"
+    },
+    {
+      "timestamp": "6:41",
+      "text": "but if you leave your employer,"
+    },
+    {
+      "timestamp": "6:44",
+      "text": "that policy might not\nbe effective anymore."
+    },
+    {
+      "timestamp": "6:46",
+      "text": "So if it was a life insurance policy,"
+    },
+    {
+      "timestamp": "6:47",
+      "text": "if you die after leaving your employer,"
+    },
+    {
+      "timestamp": "6:50",
+      "text": "well, then it's not\ngonna be so beneficial."
+    },
+    {
+      "timestamp": "6:52",
+      "text": "While on the other hand if\nyou have an individual plan,"
+    },
+    {
+      "timestamp": "6:54",
+      "text": "one that you pay directly,"
+    },
+    {
+      "timestamp": "6:56",
+      "text": "well, that's just going to be tied to you."
+    },
+    {
+      "timestamp": "6:57",
+      "text": "It's not gonna be tied to\nwhere you happen to work."
+    },
+    {
+      "timestamp": "7:00",
+      "text": "So, if you're young, you're\nprobably not thinking a lot"
+    },
+    {
+      "timestamp": "7:02",
+      "text": "about life insurance."
+    },
+    {
+      "timestamp": "7:03",
+      "text": "Maybe you wanna talk to your parents"
+    },
+    {
+      "timestamp": "7:05",
+      "text": "and make sure they have life insurance."
+    },
+    {
+      "timestamp": "7:06",
+      "text": "They may or may not\nappreciate the conversation,"
+    },
+    {
+      "timestamp": "7:09",
+      "text": "but it is an important\nthing to think about"
+    },
+    {
+      "timestamp": "7:12",
+      "text": "if we wanna make sure\nthose that we care about"
+    },
+    {
+      "timestamp": "7:15",
+      "text": "are taken care of if\nanything really bad happens."
+    }
+  ],
+  "full_text": "- So let's talk a little bit about what's probably not\nyour favorite subject. It's definitely not\nmine, and that is death. And it's not something\na lot of us think about. And I remember when I was a kid and I used to see these ads\non TV for life insurance, and it used to boggle my mind. I used to say, \"Why would, \"I don't even wanna think\nabout life insurance, \"and if I'm dead, well,\nyou know, who cares? \"You know, I won't need the money anymore. \"Who are they gonna pay, et cetera?\" And then I got married, I had kids, and I completely got why\nlife insurance matters. Because once you have\nother people in your life that you might be helping support, then you do start to wonder, if you care about them, you wonder, \"Well, what if something\nwere to happen to me? \"What if I were to die?\" We would have our loss of income. They might have other things that they might have to\ndo above and beyond that, because maybe I'm helping out at home and you're gonna need\nmore support at home, so you're gonna have even\nmore costs at the same time that you have loss of income. You might have a mortgage to pay, and the last thing you want your family to have to deal with if you die is not only they're hopefully\ngrieving for you a little bit, but they're also having to move or they can't pay their house or they're gonna have to\nchange their standard of living in a significant way. So, as soon as I had kids, I\ngot a life insurance policy. Now, the basic idea of life\ninsurance is you pay a premium, you pay a certain amount every year, and if you were to die, then\nthe life insurance company will pay whoever you\nsay is the beneficiary. It's oftentimes someone's\npartner or your children or some other family\nmember, usually people that you're already helping\nsupport in some way. And when I thought about how\nmuch life insurance I needed, I remember I first got it\nwhen my first child was born, I think I was 32 years old at the time. I said, \"Well, we have a mortgage.\" At the time we only had one kid. I want him to be able to go to college if something were to happen to me. So I got a policy that was large enough that would be able to pay\noff the rest of our mortgage, pay for his college\neducation, and then maybe have a little bit extra to\nhelp my wife support her if she needed extra help\nwith whatever it might be, and so that's how I thought about it. More recently, I got\nanother health insurance, sorry, I got another life insurance policy with that same idea. I now have three kids. I want all of them, I wanna be able to afford for all of\nthem to go to college. I want all of, you know, I\nwant my wife and other folks in my family that I take care\nof to still be taken care of if I were to lose my income, so, or by dying. There's other ways for\ninsuring loss of income for other reasons, but this is by dying. Now, there's a couple of\ndifferent life insurance flavors that you can get. The biggest distinction is term life versus whole life policy. Now, term life insurance only covers a certain number of years. You can get a term life policy\nfor say 10 years or 20 years, while a whole life policy will\ncover the rest of your life. You might be saying, \"Well, why would I ever want a term life \"when I could get one that's whole life.\" Well, it turns out that a term life policy is usually cheaper, and why is that? Well, if you're say 32\nyears old like I was and you got a 10-year term policy 'cause you're just like,\n\"Okay, over the next 10 years, \"my family's gonna need\nhelp paying the mortgage,\" or whatever it might be. Or let's say over the next 20 years, if you get a 20-year term, \"That could help cover my\nfamily through college, \"through the mortgage, et cetera, \"and then after that, my kids\nare going to be on their own. \"They might not need it as much.\" And from an insurance\ncompany's point of view, if you look at a 32-year-old\nwho's in good health, and they say the probability of them dying in the next 20 years, by the\ntime they're 52, is fairly low. So we can give them a pretty low premium. So I didn't have to\npay that much per year. Now, if you've got a whole life\npolicy back when you're 32, the insurance company's gonna say, \"Well, Sal's gonna die eventually, \"and it's just a matter\nof is he gonna die sooner \"or is he gonna die later?\" And so they price it accordingly so that even if when they\npay it out, you know, maybe you're 80 or 90\nyears old when you die, but that payout is still\nprobably going to be less than the amount that you\nput in over the years, especially if you last 'til\n70 or 80 or or 90 years old, because not only are they taking those premiums you're giving them, but the insurance company is investing it so they're also getting, they're getting the returns on that premium. So they do the numbers, they do the statistics\nto see, okay, if someone, let's say the average life\nexpectancy is 75 or 80 years old. If they paid this premium\nall the way to that and were able to invest that premium, are we going to get more\nmoney than we have to pay out? But they're still probably going to ask for more money for a whole life policy 'cause they have to do that. In fact, almost always\nthey'll ask more money for a whole life policy\nthan for a term policy. So you have to decide, what\nare you trying to de-risk? What are you trying to cover? And then act accordingly. And one of the things that's\na little bit depressing as you get older is I\nhad gotten at the time a 10-year term policy 'cause I was like, \"Oh, that'll cover my family.\" And then once I turned 42 and I wanted to get\nanother 10-year policy, well, then it was a lot more expensive. And the reason why it was\na lot more expensive is, well, the probability of a 42-year-old dying in the next 10\nyears is a good bit higher than the probability of a 32-year-old dying in the next 10 years. Now, there's also this\nnotion about insurability, because they're not just\ngonna look at your age. They're gonna look at your health, they're gonna look at your lifestyle. If you like doing dangerous things, if you have things that\nincrease your risk of death, well, they're gonna charge you more, and if you lead a very,\nvery risky lifestyle, then they might not insure you at all, so that's this notion of insurability. When I got my last health insurance, someone came and literally\ntook a blood test, they checked my blood pressure, they checked my BMI, my body mass index to just kind of figure\nout what the risk was. And there's all this questionnaire about my lifestyle, et cetera, et cetera. Now, the last thing I'll talk about is, and this isn't just\napplies to life insurance but it definitely does\napply to life insurance, which is the notion of an individual plan versus a group plan. A group plan usually comes\nthrough, say your employer, where your employer says, \"Hey, we're gonna give\nevery employee we have \"a life insurance policy.\" They might do other types\nof policies as well. And that's, they're just paying usually a fixed amount for every employee, and the insurance company\nisn't trying to differentiate because they're just\naveraging everyone out. Sometimes they might do\na little bit of that, and that's nice. It's a benefit you might\nget from your employer, but if you leave your employer, that policy might not\nbe effective anymore. So if it was a life insurance policy, if you die after leaving your employer, well, then it's not\ngonna be so beneficial. While on the other hand if\nyou have an individual plan, one that you pay directly, well, that's just going to be tied to you. It's not gonna be tied to\nwhere you happen to work. So, if you're young, you're\nprobably not thinking a lot about life insurance. Maybe you wanna talk to your parents and make sure they have life insurance. They may or may not\nappreciate the conversation, but it is an important\nthing to think about if we wanna make sure\nthose that we care about are taken care of if\nanything really bad happens.",
+  "segment_count": 191
+}

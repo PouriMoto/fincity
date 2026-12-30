@@ -1,0 +1,20 @@
+{
+ "version": 1,
+ "type": "worksheet",
+ "status": "live",
+ "title": {
+  "fa": "کاربرگ کم‌کردن خرج بدون قفس",
+  "en": "Worksheet: Cutting spending without a cage"
+ },
+ "entry": {
+  "fa": "/worksheets/resilience/reduce-expenses-fa.html",
+  "en": "/worksheets/resilience/reduce-expenses-en.html"
+ },
+ "measures": [
+  "expense_categorization"
+ ],
+ "completion": "user_submitted",
+ "mode": "api",
+ "bands": [],
+ "storage": "bands_only"
+}

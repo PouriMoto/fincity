@@ -1,0 +1,52 @@
+schema_version: 1
+taxonomy_version: 1.0.0
+note: این ابعاد taxonomy محصولی هستند، نه مقیاس روان‌سنجی معتبر.
+dimensions:
+- id: financial_behavior
+  label:
+    fa: رفتار و خودآگاهی مالی
+    en: Financial behaviour and awareness
+  description:
+    fa: شناخت الگوهای رفتاری و بازتاب درباره تصمیم‌های مالی.
+    en: Recognising behavioural patterns and reflecting on financial decisions.
+  status: core
+- id: cashflow_management
+  label:
+    fa: مدیریت جریان نقدی
+    en: Cash-flow management
+  description:
+    fa: فهم و ثبت جریان ورود و خروج پول و مرور آن.
+    en: Understanding and reviewing money inflows and outflows.
+  status: core
+- id: debt_management
+  label:
+    fa: بدهی و تعهدات
+    en: Debt and obligations
+  description:
+    fa: شناخت تعهدات و طراحی روش بررسی یا بازپرداخت.
+    en: Understanding obligations and planning how to review or repay them.
+  status: core
+- id: financial_resilience
+  label:
+    fa: تاب‌آوری مالی
+    en: Financial resilience
+  description:
+    fa: آمادگی برای شوک‌ها، ذخیره اضطراری و مرور ریسک.
+    en: Preparedness for shocks, emergency reserves, and risk review.
+  status: core
+- id: investment_literacy
+  label:
+    fa: سواد سرمایه‌گذاری
+    en: Investment literacy
+  description:
+    fa: فهم مفاهیم سرمایه‌گذاری و ارزیابی گزینه‌ها بدون توصیه خریدوفروش.
+    en: Understanding investment concepts and evaluating options without buy/sell advice.
+  status: planned
+- id: financial_life_design
+  label:
+    fa: طراحی زندگی مالی
+    en: Financial life design
+  description:
+    fa: شفاف‌سازی اهداف و بازبینی برنامه‌های مالی زندگی.
+    en: Clarifying goals and reviewing life-finance plans.
+  status: planned

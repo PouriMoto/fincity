@@ -1,0 +1,80 @@
+[
+ {
+  "id": "cashflow_mapping",
+  "version": 1,
+  "label": {
+   "fa": "آگاهی از مسیر پول ماهانه",
+   "en": "Awareness of monthly money flow"
+  },
+  "dimension": "cashflow",
+  "construct_type": "self_report",
+  "method": "self_report",
+  "definition": {
+   "fa": "خودگزارشی: تا چه حد می‌گویی می‌دانی پولت هر ماه کجا می‌رود.",
+   "en": "Self-report: how well you say you know where your money goes each month."
+  },
+  "scale": {
+   "min": 1,
+   "max": 4
+  },
+  "direction": "higher_is_more_awareness",
+  "sensitivity": "personal",
+  "retention": "sync_optional",
+  "limitations": {
+   "fa": "فقط برداشت خودت است؛ دقت واقعی ثبت هزینه‌ها یا وضعیت مالی را نشان نمی‌دهد.",
+   "en": "Only your own impression; it says nothing about how accurately you track spending or about your finances."
+  }
+ },
+ {
+  "id": "emergency_target_defined",
+  "version": 1,
+  "label": {
+   "fa": "تصور از اندازه‌ی صندوق اضطراری",
+   "en": "Idea of emergency buffer size"
+  },
+  "dimension": "resilience",
+  "construct_type": "self_report",
+  "method": "self_report",
+  "definition": {
+   "fa": "خودگزارشی: تا چه حد برای خودت مشخص است چند ماه هزینه باید کنار باشد.",
+   "en": "Self-report: how clear it is to you how many months of expenses to keep aside."
+  },
+  "scale": {
+   "min": 1,
+   "max": 4
+  },
+  "direction": "higher_is_clearer_target",
+  "sensitivity": "personal",
+  "retention": "sync_optional",
+  "limitations": {
+   "fa": "نشان نمی‌دهد صندوق داری یا مبلغ آن چقدر است.",
+   "en": "It does not show whether you have a fund or how large it is."
+  }
+ },
+ {
+  "id": "financial_habit_followthrough",
+  "version": 1,
+  "label": {
+   "fa": "پیگیری برنامه‌های مالی",
+   "en": "Follow-through on money plans"
+  },
+  "dimension": "behavior",
+  "construct_type": "self_report",
+  "method": "self_report",
+  "definition": {
+   "fa": "خودگزارشی: تا چه حد می‌گویی برنامه‌های مالی‌ای که می‌چینی را دنبال می‌کنی.",
+   "en": "Self-report: how much you say you follow through on the money plans you make."
+  },
+  "scale": {
+   "min": 1,
+   "max": 4
+  },
+  "direction": "higher_is_more_followthrough",
+  "sensitivity": "personal",
+  "retention": "sync_optional",
+  "limitations": {
+   "fa": "خودارزیابی است و در حال و هوای روز تغییر می‌کند؛ مقیاس روان‌سنجی معتبر نیست.",
+   "en": "A self-assessment that shifts with mood; not a validated psychometric scale."
+  }
+ }
+]

@@ -1,0 +1,22 @@
+schema_version: 1
+id: resilience.budgeting.irregular-income
+version: 1
+order: 30
+status: planned
+title:
+  fa: بودجه برای درآمد متغیر
+  en: Budgeting with variable income
+description:
+  fa: طراحی بودجه‌ای که با درآمد نامنظم سازگار باشد.
+  en: Design a budget that can adapt to irregular income.
+learning_objectives:
+- id: resilience.budgeting.irregular-income.objective.1
+  text:
+    fa: فرد بتواند طراحی بودجه‌ای که با درآمد نامنظم سازگار باشد.
+    en: Learners can Design a budget that can adapt to irregular income.
+  status: draft_for_review
+lesson_ids:
+- variable-income-budget
+activity_ids: []
+indicator_ids:
+- budget_plan_created

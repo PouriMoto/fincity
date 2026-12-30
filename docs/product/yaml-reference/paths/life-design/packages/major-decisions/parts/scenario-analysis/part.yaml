@@ -1,0 +1,22 @@
+schema_version: 1
+id: life-design.major-decisions.scenario-analysis
+version: 1
+order: 20
+status: planned
+title:
+  fa: تحلیل سناریو
+  en: Scenario analysis
+description:
+  fa: مقایسه سناریوها و عدم قطعیت.
+  en: Compare scenarios and uncertainty.
+learning_objectives:
+- id: life-design.major-decisions.scenario-analysis.objective.1
+  text:
+    fa: فرد بتواند مقایسه سناریوها و عدم قطعیت.
+    en: Learners can Compare scenarios and uncertainty.
+  status: draft_for_review
+lesson_ids:
+- major-decision-scenarios
+activity_ids: []
+indicator_ids:
+- major_decision_scenario

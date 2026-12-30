@@ -1,0 +1,47 @@
+schema_version: 1
+id: resilience.emergency-fund.simulation
+version: 1
+activity_schema_version: 1
+status: manifest_draft
+type: simulation
+locale: fa
+locales: []
+title:
+  fa: شبیه‌ساز صندوق اضطراری
+  en: Emergency Fund Simulation
+entry:
+  default: /games/resilience/emergency-fund/index.html
+standalone: true
+printable: false
+measures:
+- shock_scenario_decision
+- emergency_fund_concept
+inputs:
+- id: game_choices
+  kind: scenario_choices
+  sensitivity: personal
+  storage: local_only
+outputs:
+- id: scenario_outcome_band
+  kind: enum
+  sensitivity: personal
+  storage: sync_optional
+- id: key_decision_flags
+  kind: enum_list
+  sensitivity: personal
+  storage: sync_optional
+completion:
+  rule: game_completed
+  required: true
+creates_actions: false
+privacy:
+  default_storage: local_first
+  server_sync: allowlisted_fields_only
+  free_text: local_only
+  exact_financial_values: local_only
+integration:
+  legacy_asset_exists: true
+  manifest_verified_against_html: false
+  requires_adapter_migration: true
+  note: Asset path was found in the uploaded ZIP. Inspect actual HTML fields and existing SDK behaviour before implementing
+    this manifest.

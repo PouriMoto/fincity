@@ -1,0 +1,49 @@
+schema_version: 1
+id: resilience.cashflow.worksheet
+version: 1
+activity_schema_version: 1
+status: manifest_draft
+type: worksheet
+locale: fa
+locales:
+- fa
+- en
+title:
+  fa: کاربرگ جریان نقدی
+  en: Cash-flow Worksheet
+entry:
+  fa: /worksheets/resilience/cashflow-fa.html
+  en: /worksheets/resilience/cashflow-en.html
+standalone: true
+printable: true
+measures:
+- cashflow_mapping
+inputs:
+- id: cashflow_entries
+  kind: structured_financial_data
+  sensitivity: sensitive
+  storage: local_only
+outputs:
+- id: mapping_completed
+  kind: boolean
+  sensitivity: personal
+  storage: sync_optional
+- id: cashflow_summary_band
+  kind: enum
+  sensitivity: personal
+  storage: sync_optional
+completion:
+  rule: user_submitted
+  required: true
+creates_actions: true
+privacy:
+  default_storage: local_first
+  server_sync: allowlisted_fields_only
+  free_text: local_only
+  exact_financial_values: local_only
+integration:
+  legacy_asset_exists: true
+  manifest_verified_against_html: false
+  requires_adapter_migration: true
+  note: Asset path was found in the uploaded ZIP. Inspect actual HTML fields and existing SDK behaviour before implementing
+    this manifest.

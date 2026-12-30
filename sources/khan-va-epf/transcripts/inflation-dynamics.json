@@ -1,0 +1,750 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/economics-personal-finance-va/x3ed8f3aede624754:macroeconomic-challenges/x3ed8f3aede624754:business-cycles/v/inflation-dynamics",
+  "slug": "inflation-dynamics",
+  "title": "Inflation dynamics",
+  "description": "Inflation occurs when production costs rise, allowing businesses to increase prices, or when demand for products grows, leading to demand-pull inflation. It can also be triggered by external shocks or more money circulating in the economy. The effects include higher prices, which can make living expenses harder to manage and might reduce consumer spending and employment in markets sensitive to price changes.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Narrator] So let's\ndiscuss inflation a bit."
+    },
+    {
+      "timestamp": "0:02",
+      "text": "You might already be\nfamiliar with the idea."
+    },
+    {
+      "timestamp": "0:05",
+      "text": "It's essentially the idea"
+    },
+    {
+      "timestamp": "0:07",
+      "text": "of prices generally going\nup, they're inflating."
+    },
+    {
+      "timestamp": "0:11",
+      "text": "You can imagine an expanding balloon"
+    },
+    {
+      "timestamp": "0:14",
+      "text": "that represents prices."
+    },
+    {
+      "timestamp": "0:15",
+      "text": "That's why they use the\nword inflate or inflation."
+    },
+    {
+      "timestamp": "0:19",
+      "text": "Now, what's the implication?"
+    },
+    {
+      "timestamp": "0:22",
+      "text": "Well, if prices are going up,"
+    },
+    {
+      "timestamp": "0:24",
+      "text": "that makes things more expensive."
+    },
+    {
+      "timestamp": "0:26",
+      "text": "More expensive."
+    },
+    {
+      "timestamp": "0:30",
+      "text": "Or another way to think about it."
+    },
+    {
+      "timestamp": "0:31",
+      "text": "If your wages or the\namount of money you have"
+    },
+    {
+      "timestamp": "0:34",
+      "text": "isn't keeping up with that,"
+    },
+    {
+      "timestamp": "0:35",
+      "text": "you might not be able to buy as much,"
+    },
+    {
+      "timestamp": "0:37",
+      "text": "so you buy less."
+    },
+    {
+      "timestamp": "0:40",
+      "text": "And that actually already touches"
+    },
+    {
+      "timestamp": "0:42",
+      "text": "on one of the dynamics of inflation."
+    },
+    {
+      "timestamp": "0:45",
+      "text": "One theory is that you have"
+    },
+    {
+      "timestamp": "0:47",
+      "text": "a wage price spiral in certain cases."
+    },
+    {
+      "timestamp": "0:51",
+      "text": "And it's not just a theory."
+    },
+    {
+      "timestamp": "0:52",
+      "text": "People have actually observed this."
+    },
+    {
+      "timestamp": "0:55",
+      "text": "That prices go up."
+    },
+    {
+      "timestamp": "0:57",
+      "text": "Prices go up."
+    },
+    {
+      "timestamp": "0:59",
+      "text": "And then workers in order to be able"
+    },
+    {
+      "timestamp": "1:02",
+      "text": "to afford those higher\nprices expect higher wages."
+    },
+    {
+      "timestamp": "1:06",
+      "text": "Higher wages."
+    },
+    {
+      "timestamp": "1:09",
+      "text": "And then those higher wages\ndrive prices even higher"
+    },
+    {
+      "timestamp": "1:13",
+      "text": "because that is one of\nthe inputs of production."
+    },
+    {
+      "timestamp": "1:17",
+      "text": "Now, there's many other\npotential causes of inflation,"
+    },
+    {
+      "timestamp": "1:20",
+      "text": "and it's usually a mixture of\nmany, many different things."
+    },
+    {
+      "timestamp": "1:23",
+      "text": "But to understand that more,"
+    },
+    {
+      "timestamp": "1:24",
+      "text": "we could, very straightforward,"
+    },
+    {
+      "timestamp": "1:30",
+      "text": "but to understand that more we could look"
+    },
+    {
+      "timestamp": "1:33",
+      "text": "at aggregate supply and aggregate demand."
+    },
+    {
+      "timestamp": "1:34",
+      "text": "So let's say on these\nhorizontal axis right over here"
+    },
+    {
+      "timestamp": "1:38",
+      "text": "we have aggregate output,"
+    },
+    {
+      "timestamp": "1:40",
+      "text": "which could be something like real GDP"
+    },
+    {
+      "timestamp": "1:43",
+      "text": "or something like that, if you can see it."
+    },
+    {
+      "timestamp": "1:46",
+      "text": "So aggregate output."
+    },
+    {
+      "timestamp": "1:52",
+      "text": "And then on this axis,"
+    },
+    {
+      "timestamp": "1:53",
+      "text": "we're talking about\naggregate price levels."
+    },
+    {
+      "timestamp": "1:56",
+      "text": "So it's everything in the economy,"
+    },
+    {
+      "timestamp": "1:59",
+      "text": "or a basket of goods, price level."
+    },
+    {
+      "timestamp": "2:03",
+      "text": "And we could think about aggregate supply."
+    },
+    {
+      "timestamp": "2:06",
+      "text": "So at a high price,"
+    },
+    {
+      "timestamp": "2:09",
+      "text": "people are going to want to supply a lot."
+    },
+    {
+      "timestamp": "2:13",
+      "text": "At a low price,"
+    },
+    {
+      "timestamp": "2:14",
+      "text": "people are not going to\nwant to supply as much."
+    },
+    {
+      "timestamp": "2:17",
+      "text": "So this is aggregate supply."
+    },
+    {
+      "timestamp": "2:19",
+      "text": "And some people would call this\nshort-run aggregate supply."
+    },
+    {
+      "timestamp": "2:23",
+      "text": "We don't have to go into that right now."
+    },
+    {
+      "timestamp": "2:24",
+      "text": "So let's call that aggregate supply."
+    },
+    {
+      "timestamp": "2:26",
+      "text": "And aggregate demand goes the other way."
+    },
+    {
+      "timestamp": "2:29",
+      "text": "At a high price, people aren't\ngoing to want much output."
+    },
+    {
+      "timestamp": "2:33",
+      "text": "And then as prices come down,"
+    },
+    {
+      "timestamp": "2:34",
+      "text": "people are going to want\nmore and more output."
+    },
+    {
+      "timestamp": "2:37",
+      "text": "Aggregate demand."
+    },
+    {
+      "timestamp": "2:39",
+      "text": "So if we see a situation\nwhere prices go up for things,"
+    },
+    {
+      "timestamp": "2:46",
+      "text": "so one way to interpret that is,"
+    },
+    {
+      "timestamp": "2:49",
+      "text": "well, that includes the\ninputs into production."
+    },
+    {
+      "timestamp": "2:52",
+      "text": "So we could call that cost push inflation."
+    },
+    {
+      "timestamp": "2:56",
+      "text": "So for a given level of output,"
+    },
+    {
+      "timestamp": "2:58",
+      "text": "it's to cost more in order to produce it."
+    },
+    {
+      "timestamp": "3:01",
+      "text": "So you could view that as a shifting up"
+    },
+    {
+      "timestamp": "3:03",
+      "text": "of the aggregate supply curve."
+    },
+    {
+      "timestamp": "3:05",
+      "text": "And if you have a shifting up\nof the aggregate supply curve,"
+    },
+    {
+      "timestamp": "3:08",
+      "text": "then what are you going to see?"
+    },
+    {
+      "timestamp": "3:09",
+      "text": "You're gonna see a new\nequilibrium, higher level of price."
+    },
+    {
+      "timestamp": "3:13",
+      "text": "This was the old level of price."
+    },
+    {
+      "timestamp": "3:14",
+      "text": "This is the new one."
+    },
+    {
+      "timestamp": "3:15",
+      "text": "Prices went up."
+    },
+    {
+      "timestamp": "3:16",
+      "text": "That is inflation."
+    },
+    {
+      "timestamp": "3:18",
+      "text": "It's interesting that you also see,"
+    },
+    {
+      "timestamp": "3:20",
+      "text": "at least in this very simple\nmodel right over here,"
+    },
+    {
+      "timestamp": "3:22",
+      "text": "the aggregate output going down."
+    },
+    {
+      "timestamp": "3:25",
+      "text": "And that's because maybe\npeople can't buy as much."
+    },
+    {
+      "timestamp": "3:29",
+      "text": "That's what we just discussed."
+    },
+    {
+      "timestamp": "3:30",
+      "text": "When things become more\nexpensive, they buy less."
+    },
+    {
+      "timestamp": "3:34",
+      "text": "Because all else equal,"
+    },
+    {
+      "timestamp": "3:36",
+      "text": "if you have a certain amount of money,"
+    },
+    {
+      "timestamp": "3:37",
+      "text": "prices just went up,"
+    },
+    {
+      "timestamp": "3:38",
+      "text": "you're not going to be\nable to get as much."
+    },
+    {
+      "timestamp": "3:40",
+      "text": "Now, I thought of this as a shift up"
+    },
+    {
+      "timestamp": "3:42",
+      "text": "of the aggregate supply curve."
+    },
+    {
+      "timestamp": "3:45",
+      "text": "You could also think about this"
+    },
+    {
+      "timestamp": "3:46",
+      "text": "as a shift to the left of\nthe aggregate supply curve."
+    },
+    {
+      "timestamp": "3:49",
+      "text": "Say there's some raw material"
+    },
+    {
+      "timestamp": "3:52",
+      "text": "that there's just not as much of."
+    },
+    {
+      "timestamp": "3:54",
+      "text": "For example, in the 1970s,\nyou had an oil crisis."
+    },
+    {
+      "timestamp": "3:58",
+      "text": "During the pandemic,\nduring the Covid pandemic,"
+    },
+    {
+      "timestamp": "4:01",
+      "text": "there was a shortage of\ncertain raw materials"
+    },
+    {
+      "timestamp": "4:04",
+      "text": "because there weren't people"
+    },
+    {
+      "timestamp": "4:05",
+      "text": "to work to help transport\nthem or to produce them."
+    },
+    {
+      "timestamp": "4:10",
+      "text": "And so you had aggregate\nsupply shift to the left."
+    },
+    {
+      "timestamp": "4:13",
+      "text": "Some people would call\nthat an external shock"
+    },
+    {
+      "timestamp": "4:15",
+      "text": "or a supply shock."
+    },
+    {
+      "timestamp": "4:17",
+      "text": "But that could have a similar effect."
+    },
+    {
+      "timestamp": "4:19",
+      "text": "Price levels would go up"
+    },
+    {
+      "timestamp": "4:21",
+      "text": "assuming that aggregate\ndemand stays the same"
+    },
+    {
+      "timestamp": "4:23",
+      "text": "and aggregate output would go down."
+    },
+    {
+      "timestamp": "4:26",
+      "text": "Once again, a cause of inflation."
+    },
+    {
+      "timestamp": "4:29",
+      "text": "Now, another cause of inflation is"
+    },
+    {
+      "timestamp": "4:32",
+      "text": "if all of a sudden demand goes up a bunch,"
+    },
+    {
+      "timestamp": "4:35",
+      "text": "and actually let me clean\nup this graph a little bit."
+    },
+    {
+      "timestamp": "4:38",
+      "text": "I don't know how much I can clean this up."
+    },
+    {
+      "timestamp": "4:40",
+      "text": "This is letting me clean it up a good bit."
+    },
+    {
+      "timestamp": "4:42",
+      "text": "So another situation we can imagine is"
+    },
+    {
+      "timestamp": "4:44",
+      "text": "if for whatever reason demand goes up,"
+    },
+    {
+      "timestamp": "4:48",
+      "text": "and actually let's think about that."
+    },
+    {
+      "timestamp": "4:49",
+      "text": "Let's think about everyone all of a sudden"
+    },
+    {
+      "timestamp": "4:51",
+      "text": "just having a lot more\nmoney in their pockets."
+    },
+    {
+      "timestamp": "4:55",
+      "text": "And this literally could be"
+    },
+    {
+      "timestamp": "4:57",
+      "text": "some type of the federal government,"
+    },
+    {
+      "timestamp": "5:00",
+      "text": "or actually I should say the central banks"
+    },
+    {
+      "timestamp": "5:02",
+      "text": "maybe print money, put\nit in people's pockets."
+    },
+    {
+      "timestamp": "5:04",
+      "text": "So imagine before people had $50"
+    },
+    {
+      "timestamp": "5:06",
+      "text": "in their pocket or their savings account."
+    },
+    {
+      "timestamp": "5:07",
+      "text": "Now, all of a sudden, magically,"
+    },
+    {
+      "timestamp": "5:08",
+      "text": "we won't go into all the\nmechanics, they have $100."
+    },
+    {
+      "timestamp": "5:11",
+      "text": "And so in that situation, for\nany given level of output,"
+    },
+    {
+      "timestamp": "5:16",
+      "text": "more people are demanding it."
+    },
+    {
+      "timestamp": "5:18",
+      "text": "Or another way to think about\nit, any given price level,"
+    },
+    {
+      "timestamp": "5:20",
+      "text": "more and more people are\ngoing to want more output."
+    },
+    {
+      "timestamp": "5:24",
+      "text": "And that is a situation"
+    },
+    {
+      "timestamp": "5:26",
+      "text": "where the price levels\nwould go up, inflation."
+    },
+    {
+      "timestamp": "5:28",
+      "text": "And we have a situation"
+    },
+    {
+      "timestamp": "5:30",
+      "text": "where aggregate output would also go up."
+    },
+    {
+      "timestamp": "5:32",
+      "text": "And this goes into a general idea,"
+    },
+    {
+      "timestamp": "5:34",
+      "text": "is that when inflation goes too high,"
+    },
+    {
+      "timestamp": "5:35",
+      "text": "it can be very, very destructive."
+    },
+    {
+      "timestamp": "5:38",
+      "text": "It can get out of control,"
+    },
+    {
+      "timestamp": "5:40",
+      "text": "it could make people really\ndiscouraged about the economy,"
+    },
+    {
+      "timestamp": "5:43",
+      "text": "but a small amount of inflation\nis actually considered good."
+    },
+    {
+      "timestamp": "5:47",
+      "text": "In fact, the Federal Reserve\ntargets about 2% inflation."
+    },
+    {
+      "timestamp": "5:51",
+      "text": "They consider that a\nhealthy level of inflation"
+    },
+    {
+      "timestamp": "5:53",
+      "text": "that's not getting out of control."
+    },
+    {
+      "timestamp": "5:55",
+      "text": "It's a sign of a healthy job\nmarket, a healthy economy"
+    },
+    {
+      "timestamp": "5:59",
+      "text": "where maybe output is\ngoing up by a little bit,"
+    },
+    {
+      "timestamp": "6:01",
+      "text": "hopefully more than the rate of inflation."
+    },
+    {
+      "timestamp": "6:03",
+      "text": "But you also have a little\nbit of inflation going up."
+    },
+    {
+      "timestamp": "6:06",
+      "text": "You could also have something,"
+    },
+    {
+      "timestamp": "6:08",
+      "text": "like I just described\nreally monetary policy"
+    },
+    {
+      "timestamp": "6:11",
+      "text": "where I'm not getting into the details,"
+    },
+    {
+      "timestamp": "6:13",
+      "text": "the quantity theory of inflation,"
+    },
+    {
+      "timestamp": "6:15",
+      "text": "where if money just\nbecomes easier to borrow,"
+    },
+    {
+      "timestamp": "6:18",
+      "text": "if somehow it gets into\npeople's pockets more,"
+    },
+    {
+      "timestamp": "6:21",
+      "text": "wages could go up."
+    },
+    {
+      "timestamp": "6:22",
+      "text": "And also you could have fiscal policy"
+    },
+    {
+      "timestamp": "6:24",
+      "text": "where the government adds\nto the aggregate demand."
+    },
+    {
+      "timestamp": "6:27",
+      "text": "And so you could view that\nas a shift to the right."
+    },
+    {
+      "timestamp": "6:30",
+      "text": "And you have the same thing happening."
+    },
+    {
+      "timestamp": "6:32",
+      "text": "The price levels go up and\naggregate output goes up."
+    },
+    {
+      "timestamp": "6:35",
+      "text": "And you could see that\nsometimes if the government"
+    },
+    {
+      "timestamp": "6:38",
+      "text": "feels like it needs to\nstimulate the economy."
+    },
+    {
+      "timestamp": "6:40",
+      "text": "This also happened during the pandemic."
+    },
+    {
+      "timestamp": "6:42",
+      "text": "The government said, \"Oh, no,\"\nbecause of a supply shock,"
+    },
+    {
+      "timestamp": "6:47",
+      "text": "let's think about it this way,\nbecause of a supply shock,"
+    },
+    {
+      "timestamp": "6:50",
+      "text": "you had aggregate supply\nshift to the left."
+    },
+    {
+      "timestamp": "6:54",
+      "text": "I don't have to put that arrow there."
+    },
+    {
+      "timestamp": "6:56",
+      "text": "Aggregate supply had shifted to the left."
+    },
+    {
+      "timestamp": "7:00",
+      "text": "And so you were right over there."
+    },
+    {
+      "timestamp": "7:03",
+      "text": "And so your aggregate output went down."
+    },
+    {
+      "timestamp": "7:06",
+      "text": "Actually, let me do it from\nthis level right over here."
+    },
+    {
+      "timestamp": "7:12",
+      "text": "So your aggregate output went down."
+    },
+    {
+      "timestamp": "7:15",
+      "text": "And so the government did not\nwant the economy to contract."
+    },
+    {
+      "timestamp": "7:18",
+      "text": "So they add to aggregate demand."
+    },
+    {
+      "timestamp": "7:21",
+      "text": "So they make the aggregate\ndemand curve shift to the right."
+    },
+    {
+      "timestamp": "7:25",
+      "text": "So shift to the right\nby just maybe borrowing"
+    },
+    {
+      "timestamp": "7:29",
+      "text": "and spending more money than it has."
+    },
+    {
+      "timestamp": "7:31",
+      "text": "And then you could get\nback to aggregate output"
+    },
+    {
+      "timestamp": "7:34",
+      "text": "to a reasonable level."
+    },
+    {
+      "timestamp": "7:35",
+      "text": "And that indeed happened."
+    },
+    {
+      "timestamp": "7:36",
+      "text": "But both of those moves drove inflation."
+    },
+    {
+      "timestamp": "7:38",
+      "text": "And you actually saw that coming\nout of the Covid pandemic."
+    },
+    {
+      "timestamp": "7:41",
+      "text": "You saw some of the highest inflation"
+    },
+    {
+      "timestamp": "7:43",
+      "text": "that we've seen in decades."
+    },
+    {
+      "timestamp": "7:46",
+      "text": "But I'll leave you there."
+    },
+    {
+      "timestamp": "7:47",
+      "text": "This will give you a generally good idea."
+    },
+    {
+      "timestamp": "7:50",
+      "text": "Rule of thumb, a little bit"
+    },
+    {
+      "timestamp": "7:52",
+      "text": "of inflation is actually a healthy sign."
+    },
+    {
+      "timestamp": "7:54",
+      "text": "Too much inflation can\nbe very destructive."
+    },
+    {
+      "timestamp": "7:56",
+      "text": "And if you actually go\ninto negative inflation,"
+    },
+    {
+      "timestamp": "7:59",
+      "text": "into deflation, that also\ncan get very destructive."
+    },
+    {
+      "timestamp": "8:02",
+      "text": "But I won't go into the\ndetails in this video."
+    }
+  ],
+  "full_text": "- [Narrator] So let's\ndiscuss inflation a bit. You might already be\nfamiliar with the idea. It's essentially the idea of prices generally going\nup, they're inflating. You can imagine an expanding balloon that represents prices. That's why they use the\nword inflate or inflation. Now, what's the implication? Well, if prices are going up, that makes things more expensive. More expensive. Or another way to think about it. If your wages or the\namount of money you have isn't keeping up with that, you might not be able to buy as much, so you buy less. And that actually already touches on one of the dynamics of inflation. One theory is that you have a wage price spiral in certain cases. And it's not just a theory. People have actually observed this. That prices go up. Prices go up. And then workers in order to be able to afford those higher\nprices expect higher wages. Higher wages. And then those higher wages\ndrive prices even higher because that is one of\nthe inputs of production. Now, there's many other\npotential causes of inflation, and it's usually a mixture of\nmany, many different things. But to understand that more, we could, very straightforward, but to understand that more we could look at aggregate supply and aggregate demand. So let's say on these\nhorizontal axis right over here we have aggregate output, which could be something like real GDP or something like that, if you can see it. So aggregate output. And then on this axis, we're talking about\naggregate price levels. So it's everything in the economy, or a basket of goods, price level. And we could think about aggregate supply. So at a high price, people are going to want to supply a lot. At a low price, people are not going to\nwant to supply as much. So this is aggregate supply. And some people would call this\nshort-run aggregate supply. We don't have to go into that right now. So let's call that aggregate supply. And aggregate demand goes the other way. At a high price, people aren't\ngoing to want much output. And then as prices come down, people are going to want\nmore and more output. Aggregate demand. So if we see a situation\nwhere prices go up for things, so one way to interpret that is, well, that includes the\ninputs into production. So we could call that cost push inflation. So for a given level of output, it's to cost more in order to produce it. So you could view that as a shifting up of the aggregate supply curve. And if you have a shifting up\nof the aggregate supply curve, then what are you going to see? You're gonna see a new\nequilibrium, higher level of price. This was the old level of price. This is the new one. Prices went up. That is inflation. It's interesting that you also see, at least in this very simple\nmodel right over here, the aggregate output going down. And that's because maybe\npeople can't buy as much. That's what we just discussed. When things become more\nexpensive, they buy less. Because all else equal, if you have a certain amount of money, prices just went up, you're not going to be\nable to get as much. Now, I thought of this as a shift up of the aggregate supply curve. You could also think about this as a shift to the left of\nthe aggregate supply curve. Say there's some raw material that there's just not as much of. For example, in the 1970s,\nyou had an oil crisis. During the pandemic,\nduring the Covid pandemic, there was a shortage of\ncertain raw materials because there weren't people to work to help transport\nthem or to produce them. And so you had aggregate\nsupply shift to the left. Some people would call\nthat an external shock or a supply shock. But that could have a similar effect. Price levels would go up assuming that aggregate\ndemand stays the same and aggregate output would go down. Once again, a cause of inflation. Now, another cause of inflation is if all of a sudden demand goes up a bunch, and actually let me clean\nup this graph a little bit. I don't know how much I can clean this up. This is letting me clean it up a good bit. So another situation we can imagine is if for whatever reason demand goes up, and actually let's think about that. Let's think about everyone all of a sudden just having a lot more\nmoney in their pockets. And this literally could be some type of the federal government, or actually I should say the central banks maybe print money, put\nit in people's pockets. So imagine before people had $50 in their pocket or their savings account. Now, all of a sudden, magically, we won't go into all the\nmechanics, they have $100. And so in that situation, for\nany given level of output, more people are demanding it. Or another way to think about\nit, any given price level, more and more people are\ngoing to want more output. And that is a situation where the price levels\nwould go up, inflation. And we have a situation where aggregate output would also go up. And this goes into a general idea, is that when inflation goes too high, it can be very, very destructive. It can get out of control, it could make people really\ndiscouraged about the economy, but a small amount of inflation\nis actually considered good. In fact, the Federal Reserve\ntargets about 2% inflation. They consider that a\nhealthy level of inflation that's not getting out of control. It's a sign of a healthy job\nmarket, a healthy economy where maybe output is\ngoing up by a little bit, hopefully more than the rate of inflation. But you also have a little\nbit of inflation going up. You could also have something, like I just described\nreally monetary policy where I'm not getting into the details, the quantity theory of inflation, where if money just\nbecomes easier to borrow, if somehow it gets into\npeople's pockets more, wages could go up. And also you could have fiscal policy where the government adds\nto the aggregate demand. And so you could view that\nas a shift to the right. And you have the same thing happening. The price levels go up and\naggregate output goes up. And you could see that\nsometimes if the government feels like it needs to\nstimulate the economy. This also happened during the pandemic. The government said, \"Oh, no,\"\nbecause of a supply shock, let's think about it this way,\nbecause of a supply shock, you had aggregate supply\nshift to the left. I don't have to put that arrow there. Aggregate supply had shifted to the left. And so you were right over there. And so your aggregate output went down. Actually, let me do it from\nthis level right over here. So your aggregate output went down. And so the government did not\nwant the economy to contract. So they add to aggregate demand. So they make the aggregate\ndemand curve shift to the right. So shift to the right\nby just maybe borrowing and spending more money than it has. And then you could get\nback to aggregate output to a reasonable level. And that indeed happened. But both of those moves drove inflation. And you actually saw that coming\nout of the Covid pandemic. You saw some of the highest inflation that we've seen in decades. But I'll leave you there. This will give you a generally good idea. Rule of thumb, a little bit of inflation is actually a healthy sign. Too much inflation can\nbe very destructive. And if you actually go\ninto negative inflation, into deflation, that also\ncan get very destructive. But I won't go into the\ndetails in this video.",
+  "segment_count": 185
+}

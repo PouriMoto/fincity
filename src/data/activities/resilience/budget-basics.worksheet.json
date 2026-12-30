@@ -1,0 +1,20 @@
+{
+ "version": 1,
+ "type": "worksheet",
+ "status": "live",
+ "title": {
+  "fa": "کاربرگ بودجه‌ی یک‌صفحه‌ای از عددهای واقعی",
+  "en": "Worksheet: A one-page budget from real numbers"
+ },
+ "entry": {
+  "fa": "/worksheets/resilience/budget-basics-fa.html",
+  "en": "/worksheets/resilience/budget-basics-en.html"
+ },
+ "measures": [
+  "budget_plan_created"
+ ],
+ "completion": "user_submitted",
+ "mode": "api",
+ "bands": [],
+ "storage": "bands_only"
+}

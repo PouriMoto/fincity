@@ -1,0 +1,390 @@
+{
+ "id": "money-type",
+ "version": 2,
+ "minutes": 2,
+ "types": [
+  {
+   "id": "saver",
+   "label": {
+    "fa": "پس‌اندازکننده",
+    "en": "Saver"
+   },
+   "blurb": {
+    "fa": "امنیت برایت اول است. گام بعدی: ذخیره را اندازه کن.",
+    "en": "Safety comes first. Next: size your reserve."
+   },
+   "color": "teal",
+   "path": "resilience",
+   "lesson": "emergency-fund",
+   "value": 1
+  },
+  {
+   "id": "spender",
+   "label": {
+    "fa": "خرج‌کننده",
+    "en": "Spender"
+   },
+   "blurb": {
+    "fa": "از زندگی امروز لذت می‌بری. گام بعدی: بودجه‌ی ساده.",
+    "en": "You enjoy today. Next: a simple budget."
+   },
+   "color": "coral",
+   "path": "resilience",
+   "lesson": "budgeting",
+   "value": 2
+  },
+  {
+   "id": "investor",
+   "label": {
+    "fa": "سرمایه‌گذار",
+    "en": "Investor"
+   },
+   "blurb": {
+    "fa": "به رشد فکر می‌کنی. گام بعدی: ریسک و بازده.",
+    "en": "You think about growth. Next: risk and return."
+   },
+   "color": "amber",
+   "path": "investing",
+   "lesson": null,
+   "value": 3
+  },
+  {
+   "id": "giver",
+   "label": {
+    "fa": "بخشنده",
+    "en": "Giver"
+   },
+   "blurb": {
+    "fa": "به دیگران اهمیت می‌دهی. گام بعدی: رفتار و نگرش مالی.",
+    "en": "You care about others. Next: money behavior."
+   },
+   "color": "teal",
+   "path": "resilience",
+   "lesson": "behavior",
+   "value": 4
+  }
+ ],
+ "questions": [
+  {
+   "id": "q_bonus",
+   "text": {
+    "fa": "یک پاداش غیرمنتظره گرفتی. اول چه می‌کنی؟",
+    "en": "You get an unexpected bonus. What do you do first?"
+   },
+   "options": [
+    {
+     "type": "saver",
+     "text": {
+      "fa": "بیشترش را کنار می‌گذارم",
+      "en": "Put most of it aside"
+     }
+    },
+    {
+     "type": "spender",
+     "text": {
+      "fa": "یک چیز دلخواه می‌خرم",
+      "en": "Buy something I like"
+     }
+    },
+    {
+     "type": "investor",
+     "text": {
+      "fa": "دنبال جایی می‌گردم که رشد کند",
+      "en": "Look for a place it can grow"
+     }
+    },
+    {
+     "type": "giver",
+     "text": {
+      "fa": "بخشی را به کسی کمک می‌کنم",
+      "en": "Help someone with part of it"
+     }
+    }
+   ]
+  },
+  {
+   "id": "q_month",
+   "text": {
+    "fa": "آخر ماه معمولاً حال حساب‌ات چگونه است؟",
+    "en": "How does your account usually look at month end?"
+   },
+   "options": [
+    {
+     "type": "saver",
+     "text": {
+      "fa": "هنوز مقداری مانده",
+      "en": "There is still some left"
+     }
+    },
+    {
+     "type": "spender",
+     "text": {
+      "fa": "تقریباً صفر",
+      "en": "Close to zero"
+     }
+    },
+    {
+     "type": "investor",
+     "text": {
+      "fa": "مانده را سرمایه‌گذاری کرده‌ام",
+      "en": "I already invested the rest"
+     }
+    },
+    {
+     "type": "giver",
+     "text": {
+      "fa": "به دیگران کمک کرده‌ام و کم مانده",
+      "en": "I helped others, little is left"
+     }
+    }
+   ]
+  },
+  {
+   "id": "q_goal",
+   "text": {
+    "fa": "مهم‌ترین هدف پولی‌ات چیست؟",
+    "en": "What is your main money goal?"
+   },
+   "options": [
+    {
+     "type": "saver",
+     "text": {
+      "fa": "امنیت و ذخیره",
+      "en": "Safety and a reserve"
+     }
+    },
+    {
+     "type": "spender",
+     "text": {
+      "fa": "زندگی خوب در امروز",
+      "en": "A good life today"
+     }
+    },
+    {
+     "type": "investor",
+     "text": {
+      "fa": "رشد دارایی در بلندمدت",
+      "en": "Long-term growth"
+     }
+    },
+    {
+     "type": "giver",
+     "text": {
+      "fa": "کمک به خانواده و اطرافیان",
+      "en": "Supporting family and others"
+     }
+    }
+   ]
+  },
+  {
+   "id": "q_risk",
+   "text": {
+    "fa": "یک فرصت پرسود ولی پرریسک می‌بینی. واکنشت؟",
+    "en": "You see a high-return but risky chance. You…"
+   },
+   "options": [
+    {
+     "type": "saver",
+     "text": {
+      "fa": "رد می‌کنم؛ سرمایه‌ام مهم‌تر است",
+      "en": "Pass; my capital matters more"
+     }
+    },
+    {
+     "type": "spender",
+     "text": {
+      "fa": "فکر می‌کنم، ولی پول خرج‌شده را ندارم",
+      "en": "Think about it, but my cash is spent"
+     }
+    },
+    {
+     "type": "investor",
+     "text": {
+      "fa": "بررسی می‌کنم و بخش کوچکی می‌گذارم",
+      "en": "Research it and put in a small part"
+     }
+    },
+    {
+     "type": "giver",
+     "text": {
+      "fa": "با خانواده مشورت می‌کنم",
+      "en": "Talk it over with family"
+     }
+    }
+   ]
+  },
+  {
+   "id": "q_buy",
+   "text": {
+    "fa": "قبل از خرید بزرگ چه می‌کنی؟",
+    "en": "Before a big purchase you…"
+   },
+   "options": [
+    {
+     "type": "saver",
+     "text": {
+      "fa": "مدتی صبر و پس‌انداز می‌کنم",
+      "en": "Wait and save up first"
+     }
+    },
+    {
+     "type": "spender",
+     "text": {
+      "fa": "اگر دوستش دارم همین حالا می‌خرم",
+      "en": "Buy now if I love it"
+     }
+    },
+    {
+     "type": "investor",
+     "text": {
+      "fa": "هزینه و ارزش بلندمدتش را می‌سنجم",
+      "en": "Weigh cost and long-term value"
+     }
+    },
+    {
+     "type": "giver",
+     "text": {
+      "fa": "می‌بینم برای همه‌ی ما مفید است یا نه",
+      "en": "Check if it helps all of us"
+     }
+    }
+   ]
+  },
+  {
+   "id": "q_feel",
+   "text": {
+    "fa": "پول بیشتر یعنی…",
+    "en": "More money means…"
+   },
+   "options": [
+    {
+     "type": "saver",
+     "text": {
+      "fa": "آرامش",
+      "en": "Peace of mind"
+     }
+    },
+    {
+     "type": "spender",
+     "text": {
+      "fa": "تجربه و لذت",
+      "en": "Experiences and fun"
+     }
+    },
+    {
+     "type": "investor",
+     "text": {
+      "fa": "فرصت و آزادی",
+      "en": "Opportunity and freedom"
+     }
+    },
+    {
+     "type": "giver",
+     "text": {
+      "fa": "توانایی کمک",
+      "en": "Ability to help"
+     }
+    }
+   ]
+  }
+ ],
+ "copy": {
+  "title": {
+   "fa": "تست شخصیت مالی",
+   "en": "Money personality quiz"
+  },
+  "sub": {
+   "fa": "۶ سؤال، حدود ۲ دقیقه. جواب درست و غلط ندارد.",
+   "en": "6 questions, about 2 minutes. No right or wrong."
+  },
+  "start": {
+   "fa": "شروع",
+   "en": "Start"
+  },
+  "back": {
+   "fa": "قبلی",
+   "en": "Back"
+  },
+  "of": {
+   "fa": "از",
+   "en": "of"
+  },
+  "result": {
+   "fa": "نتیجه‌ی تو",
+   "en": "Your result"
+  },
+  "go": {
+   "fa": "شروع از این درس",
+   "en": "Start with this lesson"
+  },
+  "goPath": {
+   "fa": "دیدن مسیر پیشنهادی",
+   "en": "See the suggested path"
+  },
+  "retake": {
+   "fa": "تغییر پاسخ‌ها",
+   "en": "Change answers"
+  },
+  "note": {
+   "fa": "این یک نگرش است، نه نمره یا قضاوت.",
+   "en": "This is an attitude, not a score or a judgment."
+  },
+  "popT": {
+   "fa": "تست شخصیت مالی را امتحان کن؟",
+   "en": "Try the money personality quiz?"
+  },
+  "popS": {
+   "fa": "۲ دقیقه، رایگان.",
+   "en": "2 minutes, free."
+  },
+  "popGo": {
+   "fa": "شروع تست",
+   "en": "Start the quiz"
+  },
+  "popClose": {
+   "fa": "بعداً",
+   "en": "Later"
+  },
+  "popMore": {
+   "fa": "شماره‌ات را بگذار تا برایت حساب کاربری بسازیم (اختیاری)",
+   "en": "Leave your number and we will set up your account (optional)"
+  },
+  "phone": {
+   "fa": "شماره‌ی موبایل",
+   "en": "Mobile number"
+  },
+  "consent": {
+   "fa": "موافقم شماره‌ام برای ساخت حساب و تماس نگه‌داری شود. هر زمان می‌توانم حذفش کنم.",
+   "en": "I agree my number is kept to set up my account and to contact me. I can delete it any time."
+  },
+  "save": {
+   "fa": "ذخیره",
+   "en": "Save"
+  },
+  "saved": {
+   "fa": "ذخیره شد",
+   "en": "Saved"
+  },
+  "del": {
+   "fa": "حذف اطلاعات من",
+   "en": "Delete my info"
+  },
+  "deleted": {
+   "fa": "حذف شد",
+   "en": "Deleted"
+  },
+  "badPhone": {
+   "fa": "شماره‌ی موبایل معتبر نیست",
+   "en": "Invalid mobile number"
+  },
+  "needConsent": {
+   "fa": "برای ذخیره، تیک موافقت لازم است",
+   "en": "Please tick the consent box"
+  },
+  "mine": {
+   "fa": "اطلاعات تماس من",
+   "en": "My contact info"
+  }
+ },
+ "indicator": "money_orientation"
+}

@@ -1,0 +1,23 @@
+schema_version: 1
+id: resilience.emergency-shocks.reserve-review
+version: 1
+order: 40
+status: planned
+title:
+  fa: ساخت تدریجی و بازبینی ذخیره
+  en: Building and reviewing a reserve
+description:
+  fa: طراحی برنامه تدریجی و بازبینی دوره‌ای.
+  en: Design a gradual plan and periodic review.
+learning_objectives:
+- id: resilience.emergency-shocks.reserve-review.objective.1
+  text:
+    fa: فرد بتواند طراحی برنامه تدریجی و بازبینی دوره‌ای.
+    en: Learners can Design a gradual plan and periodic review.
+  status: draft_for_review
+lesson_ids:
+- reserve-review
+activity_ids:
+- resilience.emergency-fund.worksheet
+indicator_ids:
+- financial_habit_followthrough

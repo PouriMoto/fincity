@@ -1,0 +1,130 @@
+---
+title: {{TITLE}}
+description: "TODO: one full sentence about this lesson (at least 50 characters), shown on the path page, in SEO and llms.txt."
+---
+
+import Callout from '@fc/Callout.astro';
+import Say from '@fc/Say.astro';
+import Figure from '@fc/Figure.astro';
+import Spoiler from '@fc/Spoiler.astro';
+import Ask from '@fc/Ask.astro';
+import Think from '@fc/Think.astro';
+import Mission from '@fc/Mission.astro';
+import StudioCTA from '@fc/StudioCTA.astro';
+import Calc from '@fc/Calc.astro';
+import Cards from '@fc/Cards.astro';
+import Worksheet from '@fc/Worksheet.astro';
+import LessonCover from '@fc/LessonCover.astro';
+
+<LessonCover />
+
+The decision for this lesson: **TODO one concrete decision the learner can make this week.**
+
+<Say who="teacher">TODO teacher hook line.</Say>
+<Say who="student">TODO student reply.</Say>
+
+<Ask id="{{P}}-poll" type="poll" question="TODO poll question?" options={[
+	{ text: 'Option 1', why: 'TODO explanation.' },
+	{ text: 'Option 2', why: 'TODO explanation.' },
+	{ text: 'Option 3', why: 'TODO explanation.' },
+]} />
+
+## Section 1: why it matters
+
+TODO text.
+
+<Callout type="myth" title="Common belief">
+"TODO wrong belief."
+
+TODO correction.
+</Callout>
+
+## Section 2: the core idea
+
+<Figure caption="TODO figure caption">
+<svg class="fc-svg" viewBox="0 0 340 120" role="img" aria-label="TODO"><rect class="a" x="10" y="20" width="320" height="80" rx="12"/><text class="t" x="170" y="68">TODO</text></svg>
+</Figure>
+
+<Callout type="formula" title="Formula">
+TODO formula
+</Callout>
+
+<Callout type="example">
+TODO first numeric example: 10 and 20 million. (Numbers are illustrative.)
+</Callout>
+
+<Callout type="example">
+TODO second numeric example: 30 million. (Numbers are illustrative.)
+</Callout>
+
+<Calc kind="fund" />
+
+## Section 3: the practical method
+
+TODO steps.
+
+<Ask id="{{P}}-quiz1" question="TODO multiple-choice question?" options={[
+	{ text: 'Wrong option 1', why: 'TODO why it is wrong.' },
+	{ text: 'Correct option', correct: true, why: 'TODO why it is right.' },
+	{ text: 'Wrong option 2', why: 'TODO why it is wrong.' },
+]} />
+
+<Think id="{{P}}-think">
+TODO reflective prompt.
+<Fragment slot="answer">TODO guiding answer.</Fragment>
+</Think>
+
+<Ask id="{{P}}-quiz3" question="TODO third question?" options={[
+	{ text: 'Wrong option 1', why: 'TODO why it is wrong.' },
+	{ text: 'Wrong option 2', why: 'TODO why it is wrong.' },
+	{ text: 'Correct option', correct: true, why: 'TODO why it is right.' },
+]} />
+
+## Section 4: special cases
+
+TODO text and <Spoiler id="{{P}}-spoiler">TODO hidden tip.</Spoiler>
+
+<Callout type="warning">
+TODO important warning.
+</Callout>
+
+<Ask id="{{P}}-quiz2" question="TODO second question?" options={[
+	{ text: 'Correct option', correct: true, why: 'TODO why it is right.' },
+	{ text: 'Wrong option 1', why: 'TODO why it is wrong.' },
+	{ text: 'Wrong option 2', why: 'TODO why it is wrong.' },
+]} />
+
+## Common mistakes
+
+- TODO mistake 1
+- TODO mistake 2
+- TODO mistake 3
+
+<Worksheet />
+
+<Mission id="{{P}}-week1" items={[
+	'TODO action 1',
+	'TODO action 2',
+	'TODO action 3',
+	'TODO action 4',
+	'TODO action 5',
+]} />
+
+## Quick review
+
+<Cards id="{{P}}-cards" items={[
+	{ front: 'TODO concept 1', back: 'TODO explanation.' },
+	{ front: 'TODO concept 2', back: 'TODO explanation.' },
+	{ front: 'TODO concept 3', back: 'TODO explanation.' },
+]} />
+
+<StudioCTA />
+
+## Sources
+
+- TODO source 1 (verifiable)
+- TODO source 2
+- TODO source 3
+- TODO source 4
+
+Example numbers are illustrative and this lesson is not personal financial advice.

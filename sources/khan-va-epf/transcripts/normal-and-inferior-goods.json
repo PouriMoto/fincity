@@ -1,0 +1,658 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/ap-macroeconomics/basic-economics-concepts-macro/demand/v/normal-and-inferior-goods",
+  "slug": "normal-and-inferior-goods",
+  "title": "Normal and inferior goods",
+  "description": "We examine the concept of demand curves for two different products: a laptop and a cheap car. We see how changes in income can affect demand, with the laptop being a \"normal good\" (demand increases as income increases) and the cheap car being an \"inferior good\" (demand decreases as income increases).",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "What I want to do in this video"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "is think about the demand curve"
+    },
+    {
+      "timestamp": "0:02",
+      "text": "for two different products."
+    },
+    {
+      "timestamp": "0:04",
+      "text": "So this is some laptop"
+    },
+    {
+      "timestamp": "0:05",
+      "text": "that's on the market."
+    },
+    {
+      "timestamp": "0:06",
+      "text": "And this, let's just say,"
+    },
+    {
+      "timestamp": "0:08",
+      "text": "is the cheapest car"
+    },
+    {
+      "timestamp": "0:09",
+      "text": "that happens to be on the market"
+    },
+    {
+      "timestamp": "0:10",
+      "text": "this is actually a picture of a 1985"
+    },
+    {
+      "timestamp": "0:12",
+      "text": "assuming this is the cheapest car on the market."
+    },
+    {
+      "timestamp": "0:15",
+      "text": "So let's just think about"
+    },
+    {
+      "timestamp": "0:17",
+      "text": "their hypothetical demand curves right now"
+    },
+    {
+      "timestamp": "0:20",
+      "text": "So once again, on the vertical axis,"
+    },
+    {
+      "timestamp": "0:23",
+      "text": "we're going to put price,"
+    },
+    {
+      "timestamp": "0:24",
+      "text": "and on the horizontal axis,"
+    },
+    {
+      "timestamp": "0:25",
+      "text": "we put quantity,"
+    },
+    {
+      "timestamp": "0:29",
+      "text": "and then over here"
+    },
+    {
+      "timestamp": "0:30",
+      "text": "let me do it for the same thing"
+    },
+    {
+      "timestamp": "0:32",
+      "text": "So this is price,"
+    },
+    {
+      "timestamp": "0:36",
+      "text": "and this right over here is quantity."
+    },
+    {
+      "timestamp": "0:37",
+      "text": "And both of them satisfy the law of demand"
+    },
+    {
+      "timestamp": "0:42",
+      "text": "if the price is really high"
+    },
+    {
+      "timestamp": "0:44",
+      "text": "the quantity demanded is going to be really low for the laptop"
+    },
+    {
+      "timestamp": "0:48",
+      "text": "and so it might be right over there"
+    },
+    {
+      "timestamp": "0:50",
+      "text": "and if the price is low"
+    },
+    {
+      "timestamp": "0:51",
+      "text": "the quantity demanded is going to increase."
+    },
+    {
+      "timestamp": "0:53",
+      "text": "So, the demand curve might look something like that."
+    },
+    {
+      "timestamp": "0:57",
+      "text": "And it doesn't have to be a curve,"
+    },
+    {
+      "timestamp": "0:59",
+      "text": "or doesn't have to be a line,"
+    },
+    {
+      "timestamp": "1:00",
+      "text": "it could be a curve or anything like that."
+    },
+    {
+      "timestamp": "1:02",
+      "text": "So that is the current demand for the laptop"
+    },
+    {
+      "timestamp": "1:09",
+      "text": "All else equal,"
+    },
+    {
+      "timestamp": "1:10",
+      "text": "so we're not talking about shifting any of those other factors"
+    },
+    {
+      "timestamp": "1:13",
+      "text": "that we've been talking about in the last few videos."
+    },
+    {
+      "timestamp": "1:15",
+      "text": "Now we can draw a similar demand curve"
+    },
+    {
+      "timestamp": "1:18",
+      "text": "for this very cheap automobile."
+    },
+    {
+      "timestamp": "1:20",
+      "text": "If the price is high,"
+    },
+    {
+      "timestamp": "1:22",
+      "text": "very few people are going to want to buy it,"
+    },
+    {
+      "timestamp": "1:24",
+      "text": "and I'm not going to specify what the price is,"
+    },
+    {
+      "timestamp": "1:26",
+      "text": "but this is a general idea"
+    },
+    {
+      "timestamp": "1:27",
+      "text": "if the price is higher,"
+    },
+    {
+      "timestamp": "1:28",
+      "text": "fewer people are going to want to buy it"
+    },
+    {
+      "timestamp": "1:30",
+      "text": "If the price is lower,"
+    },
+    {
+      "timestamp": "1:31",
+      "text": "more people are going to want to buy it"
+    },
+    {
+      "timestamp": "1:33",
+      "text": "So this demand curve will also have the same shape"
+    },
+    {
+      "timestamp": "1:36",
+      "text": "from the top left to the bottom right"
+    },
+    {
+      "timestamp": "1:38",
+      "text": "it satisfies the law of demand."
+    },
+    {
+      "timestamp": "1:40",
+      "text": "So once again, that is the current demand."
+    },
+    {
+      "timestamp": "1:46",
+      "text": "Now let's think about"
+    },
+    {
+      "timestamp": "1:47",
+      "text": "how the demand for each of these goods might change"
+    },
+    {
+      "timestamp": "1:50",
+      "text": "depending on changes in income."
+    },
+    {
+      "timestamp": "1:54",
+      "text": "So we're going to focus on the income factor"
+    },
+    {
+      "timestamp": "1:57",
+      "text": "the income effect, for this video"
+    },
+    {
+      "timestamp": "2:00",
+      "text": "and see how these 2 products might change."
+    },
+    {
+      "timestamp": "2:02",
+      "text": "So let's just assume that"
+    },
+    {
+      "timestamp": "2:05",
+      "text": "income in the general population goes up."
+    },
+    {
+      "timestamp": "2:10",
+      "text": "So for something like a laptop, wow,"
+    },
+    {
+      "timestamp": "2:12",
+      "text": "if more people are making more money"
+    },
+    {
+      "timestamp": "2:14",
+      "text": "especially in real terms"
+    },
+    {
+      "timestamp": "2:16",
+      "text": "they have more money to spend well"
+    },
+    {
+      "timestamp": "2:17",
+      "text": "for any given price point,"
+    },
+    {
+      "timestamp": "2:18",
+      "text": "at any given price point,"
+    },
+    {
+      "timestamp": "2:20",
+      "text": "there's going to be a higher quantity"
+    },
+    {
+      "timestamp": "2:25",
+      "text": "that's demanded."
+    },
+    {
+      "timestamp": "2:26",
+      "text": "At any given price point,"
+    },
+    {
+      "timestamp": "2:26",
+      "text": "higher quantity demanded."
+    },
+    {
+      "timestamp": "2:30",
+      "text": "And so if income goes up for this laptop,"
+    },
+    {
+      "timestamp": "2:33",
+      "text": "the demand will increase."
+    },
+    {
+      "timestamp": "2:35",
+      "text": "And the way we show demand increasing"
+    },
+    {
+      "timestamp": "2:37",
+      "text": "is the whole curve shifts to the right"
+    },
+    {
+      "timestamp": "2:39",
+      "text": "so this right over here demand increased"
+    },
+    {
+      "timestamp": "2:43",
+      "text": "demand went up when income went up."
+    },
+    {
+      "timestamp": "2:46",
+      "text": "And this makes complete sense"
+    },
+    {
+      "timestamp": "2:48",
+      "text": "and if income were to go down,"
+    },
+    {
+      "timestamp": "2:49",
+      "text": "demand would go down"
+    },
+    {
+      "timestamp": "2:51",
+      "text": "because people would have less money"
+    },
+    {
+      "timestamp": "2:52",
+      "text": "to buy something like a laptop."
+    },
+    {
+      "timestamp": "2:54",
+      "text": "And this is the case for most goods"
+    },
+    {
+      "timestamp": "2:56",
+      "text": "we call things like this,"
+    },
+    {
+      "timestamp": "2:57",
+      "text": "when income goes up, demand goes up,"
+    },
+    {
+      "timestamp": "2:59",
+      "text": "whole curve shifts to the right"
+    },
+    {
+      "timestamp": "3:01",
+      "text": "income goes down, demand goes down,"
+    },
+    {
+      "timestamp": "3:02",
+      "text": "whole curve shifts to the left"
+    },
+    {
+      "timestamp": "3:04",
+      "text": "We call this a normal good."
+    },
+    {
+      "timestamp": "3:06",
+      "text": "So this right over here is a normal good."
+    },
+    {
+      "timestamp": "3:11",
+      "text": "Now let's think about"
+    },
+    {
+      "timestamp": "3:12",
+      "text": "what happens with the cheapest car on the market."
+    },
+    {
+      "timestamp": "3:16",
+      "text": "And let's assume we're in a developed country"
+    },
+    {
+      "timestamp": "3:18",
+      "text": "where almost everyone has some form of a car."
+    },
+    {
+      "timestamp": "3:21",
+      "text": "Now, what happens when income goes up?"
+    },
+    {
+      "timestamp": "3:25",
+      "text": "So people have more money"
+    },
+    {
+      "timestamp": "3:27",
+      "text": "but are they going to spend that money"
+    },
+    {
+      "timestamp": "3:29",
+      "text": "buying the cheapest car on the market?"
+    },
+    {
+      "timestamp": "3:31",
+      "text": "Well, in most cases, if income goes up generally,"
+    },
+    {
+      "timestamp": "3:35",
+      "text": "people say, well I have a little bit more money,"
+    },
+    {
+      "timestamp": "3:36",
+      "text": "maybe I'll buy a slightly nicer car."
+    },
+    {
+      "timestamp": "3:39",
+      "text": "So, and maybe in particular"
+    },
+    {
+      "timestamp": "3:40",
+      "text": "the people who were going to buy this car"
+    },
+    {
+      "timestamp": "3:42",
+      "text": "at any given price point"
+    },
+    {
+      "timestamp": "3:44",
+      "text": "So this price point,"
+    },
+    {
+      "timestamp": "3:45",
+      "text": "the people who were going to buy the car will say"
+    },
+    {
+      "timestamp": "3:47",
+      "text": "Wait! I can now afford a better car!"
+    },
+    {
+      "timestamp": "3:49",
+      "text": "Why should I you know,"
+    },
+    {
+      "timestamp": "3:51",
+      "text": "this is not safe"
+    },
+    {
+      "timestamp": "3:52",
+      "text": "maybe or not as safe as the other cars,"
+    },
+    {
+      "timestamp": "3:53",
+      "text": "and I want to impress my friends"
+    },
+    {
+      "timestamp": "3:56",
+      "text": "from high school and all that,"
+    },
+    {
+      "timestamp": "3:57",
+      "text": "so something very strange might happen for this car,"
+    },
+    {
+      "timestamp": "4:00",
+      "text": "the demand for this car."
+    },
+    {
+      "timestamp": "4:02",
+      "text": "It actually will decrease"
+    },
+    {
+      "timestamp": "4:04",
+      "text": "so the whole curve could shift to the left."
+    },
+    {
+      "timestamp": "4:11",
+      "text": "So income is a very strange thing for this good"
+    },
+    {
+      "timestamp": "4:14",
+      "text": "because income increasing maybe people say,"
+    },
+    {
+      "timestamp": "4:16",
+      "text": "hey you know what,"
+    },
+    {
+      "timestamp": "4:17",
+      "text": "I could trade out of this good"
+    },
+    {
+      "timestamp": "4:18",
+      "text": "I could get a good that"
+    },
+    {
+      "timestamp": "4:19",
+      "text": "I'd rather have than just getting more of this thing right over here"
+    },
+    {
+      "timestamp": "4:23",
+      "text": "Demand went down."
+    },
+    {
+      "timestamp": "4:24",
+      "text": "And goods like this, we call them inferior goods."
+    },
+    {
+      "timestamp": "4:30",
+      "text": "And the general way to think about"
+    },
+    {
+      "timestamp": "4:32",
+      "text": "inferior goods are the goods"
+    },
+    {
+      "timestamp": "4:33",
+      "text": "that people will want to not own if they had more money"
+    },
+    {
+      "timestamp": "4:36",
+      "text": "they would want to buy, I guess, less inferior goods."
+    },
+    {
+      "timestamp": "4:39",
+      "text": "Or another way to think about it is,"
+    },
+    {
+      "timestamp": "4:41",
+      "text": "if income were to go down,"
+    },
+    {
+      "timestamp": "4:45",
+      "text": "and more people are budget strapped"
+    },
+    {
+      "timestamp": "4:46",
+      "text": "and they can't afford"
+    },
+    {
+      "timestamp": "4:47",
+      "text": "the Mercedes-Benz or the BMW"
+    },
+    {
+      "timestamp": "4:49",
+      "text": "or even the mid-sized sedan anymore,"
+    },
+    {
+      "timestamp": "4:51",
+      "text": "so if income were to go down"
+    },
+    {
+      "timestamp": "4:52",
+      "text": "and things were getting tighter,"
+    },
+    {
+      "timestamp": "4:54",
+      "text": "more people would want this car"
+    },
+    {
+      "timestamp": "4:56",
+      "text": "more people would have to trade down to this"
+    },
+    {
+      "timestamp": "4:57",
+      "text": "because they're strapped,"
+    },
+    {
+      "timestamp": "4:59",
+      "text": "they're tightening their belts"
+    },
+    {
+      "timestamp": "5:00",
+      "text": "and so you'll have this strange situation"
+    },
+    {
+      "timestamp": "5:04",
+      "text": "where if income goes down,"
+    },
+    {
+      "timestamp": "5:06",
+      "text": "demand would go up for this thing"
+    },
+    {
+      "timestamp": "5:09",
+      "text": "So income goes down,"
+    },
+    {
+      "timestamp": "5:12",
+      "text": "demand goes up."
+    },
+    {
+      "timestamp": "5:13",
+      "text": "Remember, we're talking about demand,"
+    },
+    {
+      "timestamp": "5:15",
+      "text": "we're talking about the entire shifting of the curve."
+    },
+    {
+      "timestamp": "5:17",
+      "text": "At any given price point,"
+    },
+    {
+      "timestamp": "5:18",
+      "text": "the quantity demanded will go up."
+    },
+    {
+      "timestamp": "5:21",
+      "text": "Because, this is, or we're assuming,"
+    },
+    {
+      "timestamp": "5:23",
+      "text": "is the cheapest car on the market."
+    },
+    {
+      "timestamp": "5:27",
+      "text": "So, and likewise,"
+    },
+    {
+      "timestamp": "5:28",
+      "text": "if income were to go down for a normal good,"
+    },
+    {
+      "timestamp": "5:30",
+      "text": "it'll do what you'll expect,"
+    },
+    {
+      "timestamp": "5:31",
+      "text": "demand would go down."
+    },
+    {
+      "timestamp": "5:32",
+      "text": "So this, an inferior good,"
+    },
+    {
+      "timestamp": "5:33",
+      "text": "does the opposite of a normal good"
+    },
+    {
+      "timestamp": "5:35",
+      "text": "when we're talking about the income effect,"
+    },
+    {
+      "timestamp": "5:40",
+      "text": "the inferior good will do the opposite of a normal good"
+    },
+    {
+      "timestamp": "5:44",
+      "text": "and that's because people want to trade out of it"
+    },
+    {
+      "timestamp": "5:46",
+      "text": "when their income goes up"
+    },
+    {
+      "timestamp": "5:47",
+      "text": "or they don't want to buy it"
+    },
+    {
+      "timestamp": "5:48",
+      "text": "or they want to buy something nicer."
+    },
+    {
+      "timestamp": "5:49",
+      "text": "And when their income goes down,"
+    },
+    {
+      "timestamp": "5:50",
+      "text": "they'll say"
+    },
+    {
+      "timestamp": "5:51",
+      "text": "I have to buy this thing,"
+    },
+    {
+      "timestamp": "5:52",
+      "text": "so you know, let me just do it."
+    }
+  ],
+  "full_text": "What I want to do in this video is think about the demand curve for two different products. So this is some laptop that's on the market. And this, let's just say, is the cheapest car that happens to be on the market this is actually a picture of a 1985 assuming this is the cheapest car on the market. So let's just think about their hypothetical demand curves right now So once again, on the vertical axis, we're going to put price, and on the horizontal axis, we put quantity, and then over here let me do it for the same thing So this is price, and this right over here is quantity. And both of them satisfy the law of demand if the price is really high the quantity demanded is going to be really low for the laptop and so it might be right over there and if the price is low the quantity demanded is going to increase. So, the demand curve might look something like that. And it doesn't have to be a curve, or doesn't have to be a line, it could be a curve or anything like that. So that is the current demand for the laptop All else equal, so we're not talking about shifting any of those other factors that we've been talking about in the last few videos. Now we can draw a similar demand curve for this very cheap automobile. If the price is high, very few people are going to want to buy it, and I'm not going to specify what the price is, but this is a general idea if the price is higher, fewer people are going to want to buy it If the price is lower, more people are going to want to buy it So this demand curve will also have the same shape from the top left to the bottom right it satisfies the law of demand. So once again, that is the current demand. Now let's think about how the demand for each of these goods might change depending on changes in income. So we're going to focus on the income factor the income effect, for this video and see how these 2 products might change. So let's just assume that income in the general population goes up. So for something like a laptop, wow, if more people are making more money especially in real terms they have more money to spend well for any given price point, at any given price point, there's going to be a higher quantity that's demanded. At any given price point, higher quantity demanded. And so if income goes up for this laptop, the demand will increase. And the way we show demand increasing is the whole curve shifts to the right so this right over here demand increased demand went up when income went up. And this makes complete sense and if income were to go down, demand would go down because people would have less money to buy something like a laptop. And this is the case for most goods we call things like this, when income goes up, demand goes up, whole curve shifts to the right income goes down, demand goes down, whole curve shifts to the left We call this a normal good. So this right over here is a normal good. Now let's think about what happens with the cheapest car on the market. And let's assume we're in a developed country where almost everyone has some form of a car. Now, what happens when income goes up? So people have more money but are they going to spend that money buying the cheapest car on the market? Well, in most cases, if income goes up generally, people say, well I have a little bit more money, maybe I'll buy a slightly nicer car. So, and maybe in particular the people who were going to buy this car at any given price point So this price point, the people who were going to buy the car will say Wait! I can now afford a better car! Why should I you know, this is not safe maybe or not as safe as the other cars, and I want to impress my friends from high school and all that, so something very strange might happen for this car, the demand for this car. It actually will decrease so the whole curve could shift to the left. So income is a very strange thing for this good because income increasing maybe people say, hey you know what, I could trade out of this good I could get a good that I'd rather have than just getting more of this thing right over here Demand went down. And goods like this, we call them inferior goods. And the general way to think about inferior goods are the goods that people will want to not own if they had more money they would want to buy, I guess, less inferior goods. Or another way to think about it is, if income were to go down, and more people are budget strapped and they can't afford the Mercedes-Benz or the BMW or even the mid-sized sedan anymore, so if income were to go down and things were getting tighter, more people would want this car more people would have to trade down to this because they're strapped, they're tightening their belts and so you'll have this strange situation where if income goes down, demand would go up for this thing So income goes down, demand goes up. Remember, we're talking about demand, we're talking about the entire shifting of the curve. At any given price point, the quantity demanded will go up. Because, this is, or we're assuming, is the cheapest car on the market. So, and likewise, if income were to go down for a normal good, it'll do what you'll expect, demand would go down. So this, an inferior good, does the opposite of a normal good when we're talking about the income effect, the inferior good will do the opposite of a normal good and that's because people want to trade out of it when their income goes up or they don't want to buy it or they want to buy something nicer. And when their income goes down, they'll say I have to buy this thing, so you know, let me just do it.",
+  "segment_count": 162
+}

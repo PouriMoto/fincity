@@ -1,0 +1,372 @@
+{
+ "firstLesson": "resilience/cashflow",
+ "heroImage": {
+  "name": "home/hero",
+  "w": 1200,
+  "h": 900
+ },
+ "stepIcons": [
+  "book",
+  "user-search",
+  "rocket",
+  "chart-bar",
+  "circle-check"
+ ],
+ "toolIcons": [
+  "palette",
+  "messages",
+  "checklist",
+  "eye",
+  "bulb",
+  "calculator",
+  "cards",
+  "target-arrow",
+  "highlight"
+ ],
+ "copy": {
+  "chip": {
+   "fa": "آموزش مالی عملی",
+   "en": "Practical money education"
+  },
+  "h1a": {
+   "fa": "از دیدن یک ویدیو",
+   "en": "From watching a video"
+  },
+  "h1b": {
+   "fa": "تا تغییر واقعی در زندگی مالی",
+   "en": "to changing your real financial life"
+  },
+  "sub": {
+   "fa": "درس کوتاه، سؤال و بازخورد، تمرین در استودیو و پیگیری پیشرفت؛ همه در یک مسیر مشخص.",
+   "en": "Short lessons, questions with feedback, practice in the Studio and progress tracking: one clear path."
+  },
+  "start": {
+   "fa": "شروع از درس اول",
+   "en": "Start with lesson one"
+  },
+  "map": {
+   "fa": "نقشه شهر",
+   "en": "City map"
+  },
+  "chips": {
+   "fa": [
+    "درس‌های کامل و کاربردی",
+    "ابزار و ماشین‌حساب",
+    "رایگان شروع کن"
+   ],
+   "en": [
+    "Complete, practical lessons",
+    "Tools and calculators",
+    "Free to start"
+   ]
+  },
+  "loopT": {
+   "fa": "یک چرخه که تمام نمی‌شود",
+   "en": "A loop that never ends"
+  },
+  "loopS": {
+   "fa": "هر درس تو را از دانستن به انجام دادن می‌برد، و نتیجه دوباره به یادگیری برمی‌گردد.",
+   "en": "Each lesson moves you from knowing to doing, and the result feeds back into learning."
+  },
+  "steps": {
+   "fa": [
+    [
+     "یاد بگیر",
+     "ویدیو، مقاله و مدل ذهنی"
+    ],
+    [
+     "خودت را بشناس",
+     "رفتار و وضعیت مالی‌ات"
+    ],
+    [
+     "تجربه کن",
+     "بازی و شبیه‌سازی بدون ریسک"
+    ],
+    [
+     "بازخورد بگیر",
+     "پیامد تصمیم‌هایت را ببین"
+    ],
+    [
+     "اقدام و پیگیری",
+     "کاربرگ، مأموریت، پیشرفت"
+    ]
+   ],
+   "en": [
+    [
+     "Learn",
+     "Videos, articles, mental models"
+    ],
+    [
+     "Know yourself",
+     "Your behaviour and situation"
+    ],
+    [
+     "Experience",
+     "Games and risk-free simulations"
+    ],
+    [
+     "Get feedback",
+     "See what your decisions cause"
+    ],
+    [
+     "Apply and track",
+     "Worksheets, missions, progress"
+    ]
+   ]
+  },
+  "mapT": {
+   "fa": "سه محله، یک مسیر",
+   "en": "Three districts, one path"
+  },
+  "mapS": {
+   "fa": "از تاب‌آوری شروع کن؛ سرمایه‌گذاری روی پایه‌ی محکم معنا پیدا می‌کند.",
+   "en": "Start with resilience; investing makes sense on a solid base."
+  },
+  "lessons": {
+   "fa": "درس",
+   "en": "lessons"
+  },
+  "of": {
+   "fa": "از",
+   "en": "of"
+  },
+  "open": {
+   "fa": "ورود به محله",
+   "en": "Enter district"
+  },
+  "tryT": {
+   "fa": "همین‌جا امتحانش کن",
+   "en": "Try it right here"
+  },
+  "tryS": {
+   "fa": "هر درس پر از این تعامل‌هاست. جواب بده و ببین بقیه چه کرده‌اند.",
+   "en": "Every lesson is full of this. Answer and see what others chose."
+  },
+  "toolsT": {
+   "fa": "داخل هر درس چه خبر است؟",
+   "en": "What is inside a lesson?"
+  },
+  "tools": {
+   "fa": [
+    [
+     "کالوت‌های بصری",
+     "افسانه، مثال، فرمول و هشدار با رنگ و شکل جدا"
+    ],
+    [
+     "گفت‌وگوی معلم و دانش‌آموز",
+     "مفهوم‌های سخت در قالب مکالمه"
+    ],
+    [
+     "سؤال با بازخورد",
+     "درصد انتخاب دیگران را هم ببین"
+    ],
+    [
+     "متن محو",
+     "لمس کن تا پاسخ آشکار شود"
+    ],
+    [
+     "اول فکر کن",
+     "جواب خودت، بعد جواب معلم"
+    ],
+    [
+     "ماشین‌حساب تمرینی",
+     "با عددهای خودت بازی کن"
+    ],
+    [
+     "کارت مرور",
+     "مفهوم‌ها را بچرخان و مرور کن"
+    ],
+    [
+     "مأموریت و کاربرگ",
+     "یک اقدام واقعی برای همین هفته"
+    ],
+    [
+     "هایلایت و یادداشت",
+     "جمله‌های مهم را نگه دار"
+    ]
+   ],
+   "en": [
+    [
+     "Visual callouts",
+     "Myth, example, formula and warning, each with its own look"
+    ],
+    [
+     "Teacher and student dialogue",
+     "Hard ideas as a conversation"
+    ],
+    [
+     "Questions with feedback",
+     "See what others chose"
+    ],
+    [
+     "Blurred spoilers",
+     "Tap to reveal the answer"
+    ],
+    [
+     "Think first",
+     "Your answer, then the teacher’s"
+    ],
+    [
+     "Practice calculators",
+     "Play with your own numbers"
+    ],
+    [
+     "Review cards",
+     "Flip and revise the concepts"
+    ],
+    [
+     "Missions and worksheets",
+     "One real action for this week"
+    ],
+    [
+     "Highlights and notes",
+     "Keep the lines that matter"
+    ]
+   ]
+  },
+  "endT": {
+   "fa": "اولین تصمیمت را همین امروز تمرین کن",
+   "en": "Practice your first decision today"
+  },
+  "endS": {
+   "fa": "ثبت‌نام رایگان است و نتایجت روی همه دستگاه‌ها می‌ماند.",
+   "en": "Sign-up is free and your results follow you across devices."
+  },
+  "signup": {
+   "fa": "ثبت‌نام رایگان",
+   "en": "Sign up free"
+  },
+  "askQ": {
+   "fa": "یک هزینه‌ی ناگهانی به اندازه‌ی یک ماه درآمدت پیش آمده. اول چه می‌کنی؟",
+   "en": "A surprise bill equal to one month of income lands. What do you do first?"
+  },
+  "askO": {
+   "fa": [
+    {
+     "text": "از پس‌انداز نقدم برمی‌دارم"
+    },
+    {
+     "text": "قرض می‌گیرم"
+    },
+    {
+     "text": "دارایی‌ام را می‌فروشم",
+     "why": "فروش دارایی در زمان اجبار معمولاً با قیمت بد انجام می‌شود."
+    },
+    {
+     "text": "فعلاً راهی ندارم",
+     "why": "همین‌جا صندوق اضطراری به کارت می‌آید."
+    }
+   ],
+   "en": [
+    {
+     "text": "Use my cash savings"
+    },
+    {
+     "text": "Borrow"
+    },
+    {
+     "text": "Sell an asset",
+     "why": "Forced sales usually happen at a bad price."
+    },
+    {
+     "text": "I have no way to cover it",
+     "why": "This is exactly where an emergency fund helps."
+    }
+   ]
+  }
+ },
+ "askQ": {
+  "fa": "سرمایه‌گذاری الف هر سال ۲۰٪ سود می‌دهد، ولی در یکی از ده سال ۴۰٪ افت می‌کند. سرمایه‌گذاری ب هر سال ثابت ۱۵٪ می‌دهد. بعد از ده سال کدام بیشتر شده؟ (عددها فرضی‌اند)",
+  "en": "Investment A returns 20% every year except one year out of ten when it falls 40%. Investment B returns a steady 15% a year. After ten years, which is worth more? (illustrative numbers)"
+ },
+ "askO": {
+  "fa": [
+   {
+    "text": "الف، چون میانگین سودش بالاتر است",
+    "why": "جواب اکثر مردم همین است، ولی غلط است. افت ۴۰٪ نیاز به رشد ۶۷٪ برای جبران دارد؛ سودهای هر سال روی هم ضرب می‌شوند، نه جمع."
+   },
+   {
+    "text": "ب، با وجود سود کمتر",
+    "correct": true,
+    "why": "درست: الف حدود ۱٫۲ به توان ۹ ضرب‌در ۰٫۶ یعنی ≈ ۳٫۱ برابر می‌شود، ولی ب ۱٫۱۵ به توان ۱۰ یعنی ≈ ۴٫۰۵ برابر. نوسان بالا رشد واقعی را می‌خورد."
+   },
+   {
+    "text": "تقریباً برابرند",
+    "why": "اختلاف بزرگ است: حدود ۳٫۱ برابر در برابر ۴٫۰۵ برابر."
+   }
+  ],
+  "en": [
+   {
+    "text": "A, because its average return is higher",
+    "why": "Most people say this, but it is wrong. A 40% fall needs a 67% rise to recover; yearly returns multiply, they do not add."
+   },
+   {
+    "text": "B, despite the lower return",
+    "correct": true,
+    "why": "Right: A grows about 1.2^9 × 0.6 ≈ 3.1×, while B grows 1.15^10 ≈ 4.05×. High volatility eats real growth."
+   },
+   {
+    "text": "About the same",
+    "why": "The gap is large: roughly 3.1× against 4.05×."
+   }
+  ]
+ },
+ "teasersT": {
+  "fa": "یک نکته، یک درس؛ کنجکاو شدی؟",
+  "en": "One idea, one lesson. Curious?"
+ },
+ "teasers": {
+  "fa": [
+   {
+    "slug": "resilience/behavior",
+    "tag": "رفتار و نگرش مالی",
+    "text": "«۱۰۰ همین امروز یا ۱۱۰ یک ماه بعد؟» خیلی‌ها فوری را انتخاب می‌کنند، ولی اگر هر دو شش ماه دیگر باشند صبر می‌کنند. مشکل صبر نیست؛ «همین حالا» است.",
+    "cta": "ببین چرا"
+   },
+   {
+    "slug": "resilience/income-shock",
+    "tag": "شوک درآمدی",
+    "text": "اگر درآمدت از فردا نصف شود، صندوقت چند ماه دوام می‌آورد؟ یک فرمول ساده جواب را می‌دهد و بیشتر آدم‌ها هرگز حسابش نکرده‌اند.",
+    "cta": "حسابش کن"
+   },
+   {
+    "slug": "resilience/resilience-system",
+    "tag": "سیستم تاب‌آوری",
+    "text": "میانگین امتیازهایت ۵٫۲ از ۱۰ است و «خوب» به نظر می‌رسد؛ ولی تاب‌آوری را ضعیف‌ترین ستون تعیین می‌کند، نه میانگین.",
+    "cta": "ستون ضعیفت را پیدا کن"
+   },
+   {
+    "slug": "resilience/insurance",
+    "tag": "بیمه و ریسک",
+    "text": "بیمه برای پس گرفتن پول خریده نمی‌شود. فرانشیز بالاتر یعنی حق بیمه‌ی کمتر، ولی تو کجا از جیب می‌دهی؟",
+    "cta": "بخوان"
+   }
+  ],
+  "en": [
+   {
+    "slug": "resilience/behavior",
+    "tag": "Money behaviour",
+    "text": "“100 today or 110 in a month?” Many pick today, yet wait when both are six months away. The problem is not patience; it is “right now”.",
+    "cta": "See why"
+   },
+   {
+    "slug": "resilience/income-shock",
+    "tag": "Income shocks",
+    "text": "If your income halved tomorrow, how many months would your fund last? One simple formula answers it, and most people have never calculated it.",
+    "cta": "Work it out"
+   },
+   {
+    "slug": "resilience/resilience-system",
+    "tag": "Resilience system",
+    "text": "Your pillar scores average 5.2 out of 10 and look “fine”; but resilience is set by the weakest pillar, not the average.",
+    "cta": "Find your weak pillar"
+   },
+   {
+    "slug": "resilience/insurance",
+    "tag": "Insurance and risk",
+    "text": "Insurance is not bought to get money back. A higher deductible means a lower premium, but where does the gap come from?",
+    "cta": "Read on"
+   }
+  ]
+ }
+}

@@ -1,0 +1,44 @@
+schema_version: 1
+id: investing.markets-tools
+version: 1
+order: 40
+status: planned
+title:
+  fa: بازارها و ابزارها
+  en: Markets and Instruments
+description:
+  fa: شناخت ویژگی‌های کلی بازارها و ابزارها بدون توصیه خرید.
+  en: A structured learning package covering markets and instruments.
+problem_statement:
+  fa: شناخت ویژگی‌های کلی بازارها و ابزارها بدون توصیه خرید.
+  en: A learner needs a structured way to understand and apply markets and instruments.
+prerequisites: []
+learning_objectives:
+- id: investing.markets-tools.objective.1
+  text:
+    fa: فرد بتواند مفاهیم اصلی «بازارها و ابزارها» را در یک موقعیت آموزشی توضیح دهد و به کار گیرد.
+    en: Learners can explain and apply the core ideas of markets and instruments in a learning scenario.
+parts:
+- asset-types
+- market-mechanics
+- costs
+- compare-tools
+lesson_ids:
+- assets-markets
+- market-mechanics
+- investment-costs
+- instrument-comparison
+measurement_dimensions:
+- investment_literacy
+indicator_ids:
+- liquidity_understanding
+- risk_return_understanding
+activity_ids: []
+completion:
+  required_parts: all
+  final_review: null
+  completion_does_not_imply_real_world_financial_improvement: true
+estimated_minutes: null
+content_quality:
+  evidence_review_required: true
+  expert_review_required_for_high_stakes_topics: true

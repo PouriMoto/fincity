@@ -1,0 +1,271 @@
+{
+ "version": 1,
+ "reviewDays": 30,
+ "copy": {
+  "title": {
+   "fa": "مقایسه با خودِ قبلی",
+   "en": "Compare with my past self"
+  },
+  "intro": {
+   "fa": "فقط خودت را با خودت مقایسه می‌کنی؛ بدون نمره و رتبه. داده‌ها اول روی همین دستگاه‌اند.",
+   "en": "You only compare yourself with yourself: no score, no rank. Data stays on this device first."
+  },
+  "nextTitle": {
+   "fa": "قدم بعدی پیشنهادی",
+   "en": "Suggested next step"
+  },
+  "thenNowTitle": {
+   "fa": "قبل و حالا",
+   "en": "Then and now"
+  },
+  "thenNowEmpty": {
+   "fa": "برای مقایسه حداقل دو نقطه‌ی شروع لازم است.",
+   "en": "Comparison needs at least two starting points."
+  },
+  "up": {
+   "fa": "بالاتر از قبل",
+   "en": "Higher than before"
+  },
+  "down": {
+   "fa": "پایین‌تر از قبل",
+   "en": "Lower than before"
+  },
+  "same": {
+   "fa": "بدون تغییر",
+   "en": "No change"
+  },
+  "limited": {
+   "fa": "قابل مقایسه‌ی مستقیم نیست (نسخه یا منبع فرق دارد)",
+   "en": "Not directly comparable (version or source differs)"
+  },
+  "newInd": {
+   "fa": "شاخص تازه",
+   "en": "New indicator"
+  },
+  "selfReport": {
+   "fa": "خودگزارشی است؛ نشان‌دهنده‌ی وضع مالی واقعی نیست.",
+   "en": "Self-report only; it does not show your real finances."
+  },
+  "timelineTitle": {
+   "fa": "خط زمان",
+   "en": "Timeline"
+  },
+  "timelineEmpty": {
+   "fa": "هنوز چیزی ثبت نشده است.",
+   "en": "Nothing recorded yet."
+  },
+  "evtBaseline": {
+   "fa": "نقطه‌ی شروع ثبت شد",
+   "en": "Starting point saved"
+  },
+  "evtSession": {
+   "fa": "تمرین کامل شد",
+   "en": "Activity completed"
+  },
+  "sessionTitle": {
+   "fa": "تمرین‌های تکراری",
+   "en": "Repeated activities"
+  },
+  "sessionSame": {
+   "fa": "بدون تغییر",
+   "en": "unchanged"
+  },
+  "sessionChanged": {
+   "fa": "تغییر کرده",
+   "en": "changed"
+  },
+  "sessionLimited": {
+   "fa": "نسخه‌ی تمرین فرق دارد",
+   "en": "activity version differs"
+  },
+  "reviewTitle": {
+   "fa": "بازبینی دوره‌ای",
+   "en": "Periodic review"
+  },
+  "reviewDue": {
+   "fa": "وقت یک بازبینی کوتاه است (کمتر از ۲ دقیقه).",
+   "en": "A short review is due (under 2 minutes)."
+  },
+  "reviewOk": {
+   "fa": "بازبینی بعدی: ",
+   "en": "Next review: "
+  },
+  "reviewNone": {
+   "fa": "بعد از ثبت نقطه‌ی شروع، اینجا زمان بازبینی را می‌بینی.",
+   "en": "After you save a starting point, the review date appears here."
+  },
+  "reviewBtn": {
+   "fa": "شروع بازبینی",
+   "en": "Start review"
+  },
+  "checkinsTitle": {
+   "fa": "پیگیری‌ها در ۸ هفته‌ی اخیر",
+   "en": "Check-ins in the last 8 weeks"
+  },
+  "checkinsLine": {
+   "fa": "انجام‌شده: {done} · نیمه: {partial} · هنوز نه: {not_yet} · ردشده: {skipped}",
+   "en": "Done: {done} · partial: {partial} · not yet: {not_yet} · skipped: {skipped}"
+  },
+  "checkinsNone": {
+   "fa": "هنوز پیگیری ثبت نشده.",
+   "en": "No check-ins yet."
+  },
+  "noScore": {
+   "fa": "پایین‌تر یا بالاتر بودن یک عدد به معنی بهتر یا بدتر شدن وضع مالی تو نیست.",
+   "en": "A higher or lower number does not mean your finances got better or worse."
+  }
+ },
+ "rules": [
+  {
+   "id": "action-due",
+   "when": {
+    "type": "action_due"
+   },
+   "text": {
+    "fa": "یک پیگیری آماده‌ی پاسخ داری؛ حدود ۳۰ ثانیه.",
+    "en": "One check-in is ready; about 30 seconds."
+   },
+   "cta": {
+    "fa": "باز کردن کارهای من",
+    "en": "Open My actions"
+   },
+   "href": {
+    "fa": "/fa/actions/",
+    "en": "/en/actions/"
+   }
+  },
+  {
+   "id": "start-baseline",
+   "when": {
+    "type": "no_baseline"
+   },
+   "text": {
+    "fa": "برای مقایسه با خودِ قبلی، اول یک نقطه‌ی شروع کوتاه ثبت کن.",
+    "en": "To compare with your past self, first save a short starting point."
+   },
+   "cta": {
+    "fa": "ثبت نقطه‌ی شروع",
+    "en": "Save my starting point"
+   },
+   "href": {
+    "fa": "/fa/profile/",
+    "en": "/en/profile/"
+   }
+  },
+  {
+   "id": "low-cashflow",
+   "when": {
+    "type": "indicator_low",
+    "indicator": "cashflow_mapping",
+    "max": 2
+   },
+   "text": {
+    "fa": "می‌گویی مسیر پولت هنوز روشن نیست؛ درس جریان نقدی جای خوبی برای شروع است.",
+    "en": "You said your money flow is not clear yet; the cash flow lesson is a good place to start."
+   },
+   "cta": {
+    "fa": "درس جریان نقدی",
+    "en": "Cash flow lesson"
+   },
+   "href": {
+    "fa": "/fa/learn/resilience/cashflow/",
+    "en": "/en/learn/resilience/cashflow/"
+   }
+  },
+  {
+   "id": "low-emergency",
+   "when": {
+    "type": "indicator_low",
+    "indicator": "emergency_target_defined",
+    "max": 2
+   },
+   "text": {
+    "fa": "اندازه‌ی صندوق اضطراری هنوز برایت مشخص نیست؛ این درس کمک می‌کند.",
+    "en": "The size of your emergency buffer is not clear yet; this lesson helps."
+   },
+   "cta": {
+    "fa": "درس صندوق اضطراری",
+    "en": "Emergency fund lesson"
+   },
+   "href": {
+    "fa": "/fa/learn/resilience/emergency-fund/",
+    "en": "/en/learn/resilience/emergency-fund/"
+   }
+  },
+  {
+   "id": "low-followthrough",
+   "when": {
+    "type": "indicator_low",
+    "indicator": "financial_habit_followthrough",
+    "max": 2
+   },
+   "text": {
+    "fa": "پیگیری برنامه‌ها سخت بوده؛ درس رفتار مالی را ببین و یک کار کوچک انتخاب کن.",
+    "en": "Following through has been hard; read the behavior lesson and pick one small action."
+   },
+   "cta": {
+    "fa": "درس رفتار مالی",
+    "en": "Behavior lesson"
+   },
+   "href": {
+    "fa": "/fa/learn/resilience/behavior/",
+    "en": "/en/learn/resilience/behavior/"
+   }
+  },
+  {
+   "id": "try-emergency-worksheet",
+   "when": {
+    "type": "activity_not_done",
+    "activity": "resilience.emergency-fund.worksheet"
+   },
+   "text": {
+    "fa": "هنوز کاربرگ صندوق اضطراری را کامل نکرده‌ای.",
+    "en": "You have not finished the emergency fund worksheet yet."
+   },
+   "cta": {
+    "fa": "باز کردن کاربرگ",
+    "en": "Open the worksheet"
+   },
+   "href": {
+    "fa": "/worksheets/resilience/emergency-fund-fa.html",
+    "en": "/worksheets/resilience/emergency-fund-en.html"
+   }
+  },
+  {
+   "id": "review-due",
+   "when": {
+    "type": "review_due"
+   },
+   "text": {
+    "fa": "چند هفته از نقطه‌ی شروع قبلی گذشته؛ بازبینی کوتاه می‌گذارد خودِ قبلی را ببینی.",
+    "en": "It has been a few weeks since your last starting point; a short review lets you see your past self."
+   },
+   "cta": {
+    "fa": "بازبینی کوتاه",
+    "en": "Short review"
+   },
+   "href": {
+    "fa": "/fa/profile/",
+    "en": "/en/profile/"
+   }
+  },
+  {
+   "id": "fallback",
+   "when": {
+    "type": "fallback"
+   },
+   "text": {
+    "fa": "درس بعدی مسیر تاب‌آوری را ادامه بده.",
+    "en": "Continue with the next lesson in the resilience path."
+   },
+   "cta": {
+    "fa": "مسیر تاب‌آوری",
+    "en": "Resilience path"
+   },
+   "href": {
+    "fa": "/fa/paths/resilience/",
+    "en": "/en/paths/resilience/"
+   }
+  }
+ ]
+}

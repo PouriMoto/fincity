@@ -1,0 +1,32 @@
+{
+ "version": 1,
+ "currency": { "fa": "تومان", "en": "Toman" },
+ "plans": [
+  {
+   "id": "free",
+   "price": 0,
+   "name": { "fa": "رایگان", "en": "Free" },
+   "tagline": { "fa": "با ثبت‌نام رایگان", "en": "With a free sign-up" },
+   "features": {
+    "fa": ["متن درس‌های عمومی", "کاربرگ، ردگیری و بازی", "پروفایل و کارهای من"],
+    "en": ["Public lesson text", "Worksheets, tracking and games", "Profile and My actions"]
+   }
+  },
+  {
+   "id": "premium",
+   "price": 490000,
+   "name": { "fa": "ویژه", "en": "Premium" },
+   "tagline": { "fa": "ماهانه", "en": "Per month" },
+   "features": {
+    "fa": ["همه‌ی امکانات رایگان", "بخش‌های عمیق‌تر و درس‌های ویژه", "پشتیبانی اولویت‌دار"],
+    "en": ["Everything in Free", "Deeper sections and premium lessons", "Priority support"]
+   }
+  }
+ ],
+ "codes": [{ "code": "FC100", "percent": 100 }],
+ "levels": [
+  { "id": "public", "label": { "fa": "عمومی", "en": "Public" }, "hint": { "fa": "برای همه باز است", "en": "Open to everyone" } },
+  { "id": "member", "label": { "fa": "عضو", "en": "Member" }, "hint": { "fa": "با ثبت‌نام رایگان", "en": "Free sign-up" } },
+  { "id": "premium", "label": { "fa": "ویژه", "en": "Premium" }, "hint": { "fa": "پولی، به‌زودی", "en": "Paid, coming soon" } }
+ ]
+}

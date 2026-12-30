@@ -1,0 +1,23 @@
+schema_version: 1
+id: resilience.resilience-system.personal-plan
+version: 1
+order: 30
+status: planned
+title:
+  fa: طراحی برنامه شخصی
+  en: Designing a personal plan
+description:
+  fa: تبدیل آموخته‌ها به برنامه شخصی و محدود.
+  en: Turn learning into a focused personal plan.
+learning_objectives:
+- id: resilience.resilience-system.personal-plan.objective.1
+  text:
+    fa: فرد بتواند تبدیل آموخته‌ها به برنامه شخصی و محدود.
+    en: Learners can Turn learning into a focused personal plan.
+  status: draft_for_review
+lesson_ids:
+- resilience-plan
+activity_ids:
+- resilience.resilience-system.worksheet
+indicator_ids:
+- financial_habit_followthrough

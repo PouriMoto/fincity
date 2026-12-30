@@ -1,0 +1,531 @@
+schema_version: 1
+indicator_version: 1.0.0
+scoring_policy:
+  no_global_score: true
+  separate_constructs: true
+  missing_is_not_zero: true
+  self_report_label: خودارزیابی / گزارش کاربر
+  scenario_label: عملکرد در سناریوی آموزشی
+  knowledge_label: عملکرد در این آزمون
+  action_label: اقدام گزارش‌شده توسط کاربر
+indicators:
+- id: financial_behavior_awareness
+  label:
+    fa: آگاهی از رفتار مالی
+    en: Financial Behavior Awareness
+  dimension: financial_behavior
+  construct_type: self_report
+  definition: توانایی تشخیص و نام‌گذاری یک الگوی رفتاری مالی در خود
+  method: self_report
+  scale:
+    type: awareness
+    description: Use only the scale defined by the activity version; do not aggregate across construct types.
+  direction: higher_is_better_within_same_measure
+  sensitivity: personal
+  retention: local_only
+  comparability:
+    policy: same_indicator_and_compatible_version_only
+    compatible_versions:
+    - '1'
+  limitations: خودگزارش است و تشخیص روان‌شناختی یا سنجش قطعی رفتار نیست.
+  status: active
+- id: decision_bias_knowledge
+  label:
+    fa: شناخت سوگیری‌های تصمیم
+    en: Decision Bias Knowledge
+  dimension: financial_behavior
+  construct_type: knowledge
+  definition: شناخت مفاهیم سوگیری‌های تصمیم‌گیری مالی
+  method: quiz
+  scale:
+    type: percent_correct
+    description: Use only the scale defined by the activity version; do not aggregate across construct types.
+  direction: higher_is_better_within_same_measure
+  sensitivity: public
+  retention: aggregate
+  comparability:
+    policy: same_indicator_and_compatible_version_only
+    compatible_versions:
+    - '1'
+  limitations: عملکرد در آزمون مشخص را نشان می‌دهد، نه دانش جامع فرد.
+  status: active
+- id: financial_habit_followthrough
+  label:
+    fa: پیگیری عادت مالی
+    en: Financial Habit Followthrough
+  dimension: financial_behavior
+  construct_type: action
+  definition: پیگیری عادتی که خود کاربر انتخاب کرده است
+  method: checkin
+  scale:
+    type: count_or_status
+    description: Use only the scale defined by the activity version; do not aggregate across construct types.
+  direction: higher_is_better_within_same_measure
+  sensitivity: personal
+  retention: sync_optional
+  comparability:
+    policy: same_indicator_and_compatible_version_only
+    compatible_versions:
+    - '1'
+  limitations: بر اساس گزارش کاربر است و اجرای مستقل را اثبات نمی‌کند.
+  status: active
+- id: reflection_quality
+  label:
+    fa: کیفیت بازتاب
+    en: Reflection Quality
+  dimension: financial_behavior
+  construct_type: reflection
+  definition: وجود بازتاب معنادار درباره یک تصمیم یا الگوی مالی
+  method: rubric
+  scale:
+    type: qualitative_only
+    description: Use only the scale defined by the activity version; do not aggregate across construct types.
+  direction: not_defined
+  sensitivity: sensitive
+  retention: local_only
+  comparability:
+    policy: same_indicator_and_compatible_version_only
+    compatible_versions:
+    - '1'
+  limitations: در MVP امتیاز خودکار یا رتبه‌بندی نشود.
+  status: active
+- id: cashflow_mapping
+  label:
+    fa: ترسیم جریان نقدی
+    en: Cashflow Mapping
+  dimension: cashflow_management
+  construct_type: action
+  definition: تکمیل تصویر دسته‌بندی‌شده جریان ورود و خروج پول
+  method: worksheet
+  scale:
+    type: completion_status
+    description: Use only the scale defined by the activity version; do not aggregate across construct types.
+  direction: higher_is_better_within_same_measure
+  sensitivity: sensitive
+  retention: local_only
+  comparability:
+    policy: same_indicator_and_compatible_version_only
+    compatible_versions:
+    - '1'
+  limitations: به معنی صحت حسابداری یا وضعیت مالی تأییدشده نیست.
+  status: active
+- id: expense_categorization
+  label:
+    fa: دسته‌بندی هزینه‌ها
+    en: Expense Categorization
+  dimension: cashflow_management
+  construct_type: scenario
+  definition: توانایی دسته‌بندی هزینه‌ها در تمرین آموزشی
+  method: quiz
+  scale:
+    type: rubric_or_percent
+    description: Use only the scale defined by the activity version; do not aggregate across construct types.
+  direction: higher_is_better_within_same_measure
+  sensitivity: public
+  retention: aggregate
+  comparability:
+    policy: same_indicator_and_compatible_version_only
+    compatible_versions:
+    - '1'
+  limitations: نتیجه تمرین، رفتار واقعی هزینه‌کرد را اثبات نمی‌کند.
+  status: active
+- id: budget_plan_created
+  label:
+    fa: ساخت برنامه بودجه
+    en: Budget Plan Created
+  dimension: cashflow_management
+  construct_type: action
+  definition: ساخت یک برنامه بودجه قابل بازبینی
+  method: event
+  scale:
+    type: completion_status
+    description: Use only the scale defined by the activity version; do not aggregate across construct types.
+  direction: higher_is_better_within_same_measure
+  sensitivity: sensitive
+  retention: local_only
+  comparability:
+    policy: same_indicator_and_compatible_version_only
+    compatible_versions:
+    - '1'
+  limitations: وجود برنامه به معنی اجرای آن نیست.
+  status: active
+- id: budget_review_done
+  label:
+    fa: بازبینی بودجه
+    en: Budget Review Done
+  dimension: cashflow_management
+  construct_type: action
+  definition: ثبت بازبینی بودجه در بازه انتخابی کاربر
+  method: checkin
+  scale:
+    type: count_or_status
+    description: Use only the scale defined by the activity version; do not aggregate across construct types.
+  direction: higher_is_better_within_same_measure
+  sensitivity: personal
+  retention: sync_optional
+  comparability:
+    policy: same_indicator_and_compatible_version_only
+    compatible_versions:
+    - '1'
+  limitations: بر اساس گزارش کاربر است.
+  status: active
+- id: debt_concepts_knowledge
+  label:
+    fa: دانش مفاهیم بدهی
+    en: Debt Concepts Knowledge
+  dimension: debt_management
+  construct_type: knowledge
+  definition: فهم مفاهیم پایه بدهی، هزینه و روش‌های بازپرداخت
+  method: quiz
+  scale:
+    type: percent_correct
+    description: Use only the scale defined by the activity version; do not aggregate across construct types.
+  direction: higher_is_better_within_same_measure
+  sensitivity: public
+  retention: aggregate
+  comparability:
+    policy: same_indicator_and_compatible_version_only
+    compatible_versions:
+    - '1'
+  limitations: عملکرد در آزمون مشخص است؛ توصیه حقوقی یا اعتباری نیست.
+  status: active
+- id: obligations_mapped
+  label:
+    fa: ثبت نقشه تعهدات
+    en: Obligations Mapped
+  dimension: debt_management
+  construct_type: action
+  definition: ثبت نقشه تعهدات مالی در کاربرگ
+  method: worksheet
+  scale:
+    type: completion_status
+    description: Use only the scale defined by the activity version; do not aggregate across construct types.
+  direction: higher_is_better_within_same_measure
+  sensitivity: sensitive
+  retention: local_only
+  comparability:
+    policy: same_indicator_and_compatible_version_only
+    compatible_versions:
+    - '1'
+  limitations: جزئیات بدهی و مبالغ دقیق نباید به‌صورت پیش‌فرض sync شوند.
+  status: active
+- id: repayment_plan_created
+  label:
+    fa: ساخت برنامه بازپرداخت
+    en: Repayment Plan Created
+  dimension: debt_management
+  construct_type: action
+  definition: ساخت برنامه بررسی یا بازپرداخت تعهدات
+  method: event
+  scale:
+    type: completion_status
+    description: Use only the scale defined by the activity version; do not aggregate across construct types.
+  direction: higher_is_better_within_same_measure
+  sensitivity: sensitive
+  retention: local_only
+  comparability:
+    policy: same_indicator_and_compatible_version_only
+    compatible_versions:
+    - '1'
+  limitations: برنامه آموزشی است و توصیه حقوقی/اعتباری قطعی نیست.
+  status: active
+- id: debt_review_followthrough
+  label:
+    fa: پیگیری بازبینی بدهی
+    en: Debt Review Followthrough
+  dimension: debt_management
+  construct_type: action
+  definition: ثبت پیگیری برنامه بدهی
+  method: checkin
+  scale:
+    type: count_or_status
+    description: Use only the scale defined by the activity version; do not aggregate across construct types.
+  direction: higher_is_better_within_same_measure
+  sensitivity: sensitive
+  retention: local_only
+  comparability:
+    policy: same_indicator_and_compatible_version_only
+    compatible_versions:
+    - '1'
+  limitations: بر اساس گزارش کاربر است.
+  status: active
+- id: emergency_fund_concept
+  label:
+    fa: درک صندوق اضطراری
+    en: Emergency Fund Concept
+  dimension: financial_resilience
+  construct_type: knowledge
+  definition: فهم نقش ذخیره اضطراری و نقدشوندگی
+  method: quiz
+  scale:
+    type: percent_correct
+    description: Use only the scale defined by the activity version; do not aggregate across construct types.
+  direction: higher_is_better_within_same_measure
+  sensitivity: public
+  retention: aggregate
+  comparability:
+    policy: same_indicator_and_compatible_version_only
+    compatible_versions:
+    - '1'
+  limitations: عملکرد در تمرین است، نه ارزیابی کفایت مالی.
+  status: active
+- id: emergency_target_defined
+  label:
+    fa: تعریف هدف ذخیره اضطراری
+    en: Emergency Target Defined
+  dimension: financial_resilience
+  construct_type: action
+  definition: تعریف هدف ذخیره متناسب با شرایط اعلام‌شده فرد
+  method: worksheet
+  scale:
+    type: completion_status
+    description: Use only the scale defined by the activity version; do not aggregate across construct types.
+  direction: higher_is_better_within_same_measure
+  sensitivity: sensitive
+  retention: local_only
+  comparability:
+    policy: same_indicator_and_compatible_version_only
+    compatible_versions:
+    - '1'
+  limitations: مبلغ یا جزئیات دقیق محلی بماند؛ هیچ مقدار ثابت برای همه تجویز نشود.
+  status: active
+- id: shock_scenario_decision
+  label:
+    fa: تصمیم در سناریوی شوک
+    en: Shock Scenario Decision
+  dimension: financial_resilience
+  construct_type: scenario
+  definition: انتخاب و استدلال در یک سناریوی فرضی شوک مالی
+  method: scenario
+  scale:
+    type: rubric_or_choice
+    description: Use only the scale defined by the activity version; do not aggregate across construct types.
+  direction: higher_is_better_within_same_measure
+  sensitivity: personal
+  retention: aggregate
+  comparability:
+    policy: same_indicator_and_compatible_version_only
+    compatible_versions:
+    - '1'
+  limitations: انتخاب فرضی رفتار واقعی یا آمادگی قطعی را اثبات نمی‌کند.
+  status: active
+- id: risk_review_completed
+  label:
+    fa: تکمیل بازبینی ریسک
+    en: Risk Review Completed
+  dimension: financial_resilience
+  construct_type: action
+  definition: تکمیل بازبینی آموزشی ریسک‌های مهم
+  method: checklist
+  scale:
+    type: completion_status
+    description: Use only the scale defined by the activity version; do not aggregate across construct types.
+  direction: higher_is_better_within_same_measure
+  sensitivity: personal
+  retention: sync_optional
+  comparability:
+    policy: same_indicator_and_compatible_version_only
+    compatible_versions:
+    - '1'
+  limitations: به معنی پوشش بیمه‌ای کافی یا حذف ریسک نیست.
+  status: active
+- id: inflation_real_return_knowledge
+  label:
+    fa: درک تورم و بازده واقعی
+    en: Inflation Real Return Knowledge
+  dimension: investment_literacy
+  construct_type: knowledge
+  definition: فهم تورم و تفاوت بازده اسمی و واقعی
+  method: quiz
+  scale:
+    type: percent_correct
+    description: Use only the scale defined by the activity version; do not aggregate across construct types.
+  direction: higher_is_better_within_same_measure
+  sensitivity: public
+  retention: aggregate
+  comparability:
+    policy: same_indicator_and_compatible_version_only
+    compatible_versions:
+    - '1'
+  limitations: فقط پس از انتشار محتوای مربوط فعال شود.
+  status: planned
+- id: risk_return_understanding
+  label:
+    fa: درک ریسک و بازده
+    en: Risk Return Understanding
+  dimension: investment_literacy
+  construct_type: knowledge
+  definition: فهم رابطه ریسک و بازده و محدودیت آن
+  method: quiz
+  scale:
+    type: percent_correct
+    description: Use only the scale defined by the activity version; do not aggregate across construct types.
+  direction: higher_is_better_within_same_measure
+  sensitivity: public
+  retention: aggregate
+  comparability:
+    policy: same_indicator_and_compatible_version_only
+    compatible_versions:
+    - '1'
+  limitations: نباید به نمره تحمل ریسک یا توصیه دارایی تبدیل شود.
+  status: planned
+- id: time_horizon_understanding
+  label:
+    fa: درک افق زمانی
+    en: Time Horizon Understanding
+  dimension: investment_literacy
+  construct_type: knowledge
+  definition: فهم نقش افق زمانی در تصمیم سرمایه‌گذاری
+  method: quiz
+  scale:
+    type: percent_correct
+    description: Use only the scale defined by the activity version; do not aggregate across construct types.
+  direction: higher_is_better_within_same_measure
+  sensitivity: public
+  retention: aggregate
+  comparability:
+    policy: same_indicator_and_compatible_version_only
+    compatible_versions:
+    - '1'
+  limitations: فقط پس از انتشار محتوای مربوط فعال شود.
+  status: planned
+- id: liquidity_understanding
+  label:
+    fa: درک نقدشوندگی
+    en: Liquidity Understanding
+  dimension: investment_literacy
+  construct_type: knowledge
+  definition: فهم مفهوم نقدشوندگی و محدودیت‌های آن
+  method: quiz
+  scale:
+    type: percent_correct
+    description: Use only the scale defined by the activity version; do not aggregate across construct types.
+  direction: higher_is_better_within_same_measure
+  sensitivity: public
+  retention: aggregate
+  comparability:
+    policy: same_indicator_and_compatible_version_only
+    compatible_versions:
+    - '1'
+  limitations: فقط پس از انتشار محتوای مربوط فعال شود.
+  status: planned
+- id: diversification_understanding
+  label:
+    fa: درک تنوع‌بخشی
+    en: Diversification Understanding
+  dimension: investment_literacy
+  construct_type: knowledge
+  definition: فهم منطق تنوع‌بخشی و تمرکز
+  method: quiz
+  scale:
+    type: percent_correct
+    description: Use only the scale defined by the activity version; do not aggregate across construct types.
+  direction: higher_is_better_within_same_measure
+  sensitivity: public
+  retention: aggregate
+  comparability:
+    policy: same_indicator_and_compatible_version_only
+    compatible_versions:
+    - '1'
+  limitations: عملکرد آموزشی است، نه توصیه تخصیص دارایی.
+  status: planned
+- id: investment_claim_evaluation
+  label:
+    fa: ارزیابی ادعاهای سرمایه‌گذاری
+    en: Investment Claim Evaluation
+  dimension: investment_literacy
+  construct_type: decision_skill
+  definition: ارزیابی انتقادی ادعاهای سرمایه‌گذاری و نشانه‌های اغراق/کلاهبرداری
+  method: scenario
+  scale:
+    type: rubric_or_choice
+    description: Use only the scale defined by the activity version; do not aggregate across construct types.
+  direction: higher_is_better_within_same_measure
+  sensitivity: personal
+  retention: aggregate
+  comparability:
+    policy: same_indicator_and_compatible_version_only
+    compatible_versions:
+    - '1'
+  limitations: توانایی در سناریو، مصونیت واقعی از کلاهبرداری را تضمین نمی‌کند.
+  status: planned
+- id: goal_clarity
+  label:
+    fa: شفافیت هدف
+    en: Goal Clarity
+  dimension: financial_life_design
+  construct_type: self_report
+  definition: شفافیت هدف مالی و دلیل اهمیت آن از دید کاربر
+  method: self_report
+  scale:
+    type: qualitative_only
+    description: Use only the scale defined by the activity version; do not aggregate across construct types.
+  direction: not_defined
+  sensitivity: personal
+  retention: local_only
+  comparability:
+    policy: same_indicator_and_compatible_version_only
+    compatible_versions:
+    - '1'
+  limitations: هدف شخصی و قابل تغییر است؛ رتبه‌بندی نشود.
+  status: planned
+- id: goal_plan_created
+  label:
+    fa: ساخت برنامه هدف
+    en: Goal Plan Created
+  dimension: financial_life_design
+  construct_type: action
+  definition: ساخت برنامه‌ای برای پیگیری یک هدف مالی
+  method: event
+  scale:
+    type: completion_status
+    description: Use only the scale defined by the activity version; do not aggregate across construct types.
+  direction: higher_is_better_within_same_measure
+  sensitivity: personal
+  retention: sync_optional
+  comparability:
+    policy: same_indicator_and_compatible_version_only
+    compatible_versions:
+    - '1'
+  limitations: وجود برنامه به معنی دستیابی به هدف نیست.
+  status: planned
+- id: major_decision_scenario
+  label:
+    fa: تصمیم در سناریوی بزرگ
+    en: Major Decision Scenario
+  dimension: financial_life_design
+  construct_type: scenario
+  definition: بررسی پیامدها و trade-off در یک تصمیم بزرگ فرضی
+  method: scenario
+  scale:
+    type: rubric_or_choice
+    description: Use only the scale defined by the activity version; do not aggregate across construct types.
+  direction: higher_is_better_within_same_measure
+  sensitivity: personal
+  retention: aggregate
+  comparability:
+    policy: same_indicator_and_compatible_version_only
+    compatible_versions:
+    - '1'
+  limitations: نتیجه سناریو تصمیم واقعی را پیش‌بینی نمی‌کند.
+  status: planned
+- id: financial_plan_reviewed
+  label:
+    fa: بازبینی برنامه مالی
+    en: Financial Plan Reviewed
+  dimension: financial_life_design
+  construct_type: action
+  definition: ثبت بازبینی برنامه مالی زندگی
+  method: checkin
+  scale:
+    type: count_or_status
+    description: Use only the scale defined by the activity version; do not aggregate across construct types.
+  direction: higher_is_better_within_same_measure
+  sensitivity: personal
+  retention: sync_optional
+  comparability:
+    policy: same_indicator_and_compatible_version_only
+    compatible_versions:
+    - '1'
+  limitations: بر اساس گزارش کاربر است.
+  status: planned

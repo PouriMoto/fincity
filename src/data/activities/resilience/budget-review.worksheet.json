@@ -1,0 +1,20 @@
+{
+ "version": 1,
+ "type": "worksheet",
+ "status": "live",
+ "title": {
+  "fa": "کاربرگ مرور ماهانه: بودجه‌ی زنده",
+  "en": "Worksheet: The monthly review: a living budget"
+ },
+ "entry": {
+  "fa": "/worksheets/resilience/budget-review-fa.html",
+  "en": "/worksheets/resilience/budget-review-en.html"
+ },
+ "measures": [
+  "budget_review_done"
+ ],
+ "completion": "user_submitted",
+ "mode": "api",
+ "bands": [],
+ "storage": "bands_only"
+}

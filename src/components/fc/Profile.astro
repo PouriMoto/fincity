@@ -1,0 +1,125 @@
+---
+// U5: "My starting point": optional baseline (self-report), indicators shown one by one with source + version, no overall score,
+// snapshots are append-only (re-assessing adds a new one). Device-first (localStorage fc:assessments); saving to the account is an explicit action.
+import { baseline, indicators, activities, packagesOf } from '../../data';
+import { locOf } from '../../lib/i18n';
+const l = locOf(Astro.url, Astro.currentLocale); const lang = l === 'en' ? 'en' : 'fa';
+const pick = (r: { fa: string; en: string }) => r[lang];
+const cfg = {
+	lang,
+	version: baseline.version, minutes: baseline.minutes,
+	goals: baseline.goals.map((g) => ({ id: g.id, label: pick(g.label) })),
+	income: baseline.incomePatterns.map((g) => ({ id: g.id, label: pick(g.label) })),
+	scale: baseline.scale.map((s) => ({ v: s.v, label: pick(s.label) })),
+	items: baseline.items.map((i) => ({ id: i.id, indicator: i.indicator, text: pick(i.text) })),
+	focus: packagesOf('resilience').filter((p) => p.status === 'active').map((p) => ({ id: p.id, label: pick(p.title) })),
+	indicators: Object.fromEntries(indicators.map((i) => [i.id, { label: pick(i.label), def: pick(i.definition), limit: pick(i.limitations), version: i.version }])),
+	activities: activities.filter((a) => a.status === 'live' && a.entry).map((a) => ({ id: a.id, title: pick(a.title), href: a.entry![lang], version: a.version })),
+	copy: Object.fromEntries(Object.entries(baseline.copy).map(([k, v]) => [k, pick(v)])),
+	accountHref: `/${lang}/account/`,
+};
+---
+<section id="fc-baseline" class="fc-profile not-content" data-cfg={JSON.stringify(cfg)} dir={lang === 'fa' ? 'rtl' : 'ltr'}><noscript>JavaScript is required.</noscript></section>
+<script>
+	import { buildSnapshot, appendSnapshot, compare, sanitizeList, toPayload } from '../../lib/baseline.mjs';
+	import { load, save, track, API } from '../../lib/fc';
+	import { getAuth } from '../../lib/auth';
+
+	const root = document.querySelector<HTMLElement>('.fc-profile')!;
+	const cfg = JSON.parse(root.dataset.cfg!); const C = cfg.copy as Record<string, string>;
+	const KEY = 'assessments';
+	const def = { id: 'baseline', version: cfg.version, goals: cfg.goals, incomePatterns: cfg.income, scale: cfg.scale, items: cfg.items };
+	const regList = Object.entries(cfg.indicators).map(([id, v]: [string, any]) => ({ id, version: v.version, construct_type: 'self_report' }));
+	const el = (tag: string, props: Record<string, any> = {}, ...kids: (Node | string)[]) => {
+		const n = document.createElement(tag); Object.assign(n, props); n.append(...kids); return n;
+	};
+	const fmt = (t: number) => new Date(t).toLocaleDateString(cfg.lang === 'fa' ? 'fa-IR' : 'en-GB');
+	const label = (list: { id: string; label: string }[], id?: string) => list.find((x) => x.id === id)?.label ?? '';
+	const scaleLabel = (v: number) => cfg.scale.find((s: any) => s.v === v)?.label ?? String(v);
+	let list = sanitizeList(load<unknown>(KEY, []));
+	const sync = (s: any) => fetch(`${API}/fc/assessment`, { method: 'POST', headers: { 'content-type': 'application/json', Authorization: getAuth()!.token }, body: JSON.stringify(toPayload(s)) });
+
+	function intro() {
+		return [el('h2', {}, C.title), el('p', {}, C.intro)];
+	}
+	function renderForm() {
+		root.replaceChildren(...intro());
+		const form = el('form', { className: 'fc-pf-form', noValidate: true }) as HTMLFormElement;
+		const radios = (name: string, opts: { id?: string; v?: number; label: string }[]) => el('div', { className: 'fc-pf-opts', role: 'radiogroup' },
+			...opts.map((o) => { const id = `${name}-${o.id ?? o.v}`; const inp = el('input', { type: 'radio', name, id, value: String(o.id ?? o.v) }) as HTMLInputElement; return el('label', { htmlFor: id, className: 'fc-pf-opt' }, inp, el('span', {}, o.label)); }));
+		form.append(el('h3', {}, C.goalQ), radios('goal', cfg.goals));
+		form.append(el('h3', {}, C.agreeQ));
+		cfg.items.forEach((it: any) => form.append(el('p', { className: 'fc-pf-q' }, it.text), radios(it.id, cfg.scale)));
+		form.append(el('h3', {}, C.incomeQ), radios('income', [...cfg.income, { id: '', label: C.skip }]));
+		const sel = el('select', { name: 'focus' }, el('option', { value: '' }, C.skip), ...cfg.focus.map((f: any) => el('option', { value: f.id }, f.label))) as HTMLSelectElement;
+		form.append(el('h3', {}, C.focusQ), sel);
+		const msg = el('p', { className: 'fc-pf-msg', role: 'alert' });
+		form.append(msg, el('button', { type: 'submit', className: 'fc-btn' }, C.save));
+		form.addEventListener('submit', (e) => {
+			e.preventDefault();
+			const val = (n: string) => (form.querySelector<HTMLInputElement>(`input[name="${n}"]:checked`)?.value);
+			const items: Record<string, number> = {}; cfg.items.forEach((it: any) => { const v = val(it.id); if (v) items[it.id] = Number(v); });
+			const r = buildSnapshot(def, regList, { goal: val('goal'), income: val('income') || undefined, focus: sel.value || undefined, items });
+			if (r.error) { msg.textContent = C.needAll; return; }
+			list = appendSnapshot(list, r.snapshot); save(KEY, list); // append-only: older snapshots are never touched
+			track('baseline_completed', { v: cfg.version }); render();
+		});
+		root.append(form);
+		track('baseline_started', { v: cfg.version });
+	}
+	function renderSnapshot() {
+		const cur = list[list.length - 1], prev = list.length > 1 ? list[list.length - 2] : null;
+		const cmp = prev ? new Map(compare(prev, cur).map((c: any) => [c.id, c])) : new Map();
+		const box = el('div', { className: 'fc-pf-snap' }, el('h2', {}, C.title),
+			el('p', { className: 'fc-pf-meta' }, `${C.assessment} · ${C.version} ${cur.version} · ${fmt(cur.at)}`),
+			el('p', { className: 'fc-pf-meta' }, [`${C.goal}: ${label(cfg.goals, cur.goal)}`, cur.income ? `${C.income}: ${label(cfg.income, cur.income)}` : '', cur.focus ? `${C.focus}: ${label(cfg.focus, cur.focus)}` : ''].filter(Boolean).join(' · ')),
+			el('h3', {}, C.indicators));
+		const ul = el('ul', { className: 'fc-pf-ind' });
+		cur.indicators.forEach((i: any) => {
+			const info = cfg.indicators[i.id]; if (!info) return;
+			const c: any = cmp.get(i.id);
+			const chg = c && c.status !== 'new' ? (c.status === 'limited' ? C.versionWarn : `${C.changed}: ${C[c.status]} (${scaleLabel(c.from)} → ${scaleLabel(c.to)})`) : '';
+			ul.append(el('li', {}, el('b', {}, info.label), el('span', { className: 'fc-pf-val' }, ` ${scaleLabel(i.value)} (${i.value}/${cfg.scale.length})`),
+				el('small', {}, `${C.source} · ${C.assessment} ${C.version} ${i.version} · ${fmt(cur.at)}`), el('small', {}, info.def), el('small', {}, `${C.limits}: ${info.limit}`), chg ? el('small', { className: 'fc-pf-chg' }, chg) : ''));
+		});
+		box.append(ul, el('p', { className: 'fc-pf-note' }, C.noScore));
+		// persistence: device always; account only on explicit action
+		const where = el('p', { className: 'fc-pf-where' }, C.device); box.append(where);
+		const auth = getAuth();
+		if (auth && API) {
+			const b = el('button', { type: 'button', className: 'fc-btn ghost' }, C.saveAccount) as HTMLButtonElement;
+			b.onclick = async () => { b.disabled = true; try { const r = await sync(cur); where.textContent = r.ok ? C.saved : C.device; } catch { where.textContent = C.device; } };
+			box.append(el('small', {}, C.consent), el('div', {}, b));
+		} else if (API) box.append(el('p', {}, C.signup, ' ', el('a', { href: cfg.accountHref }, C.account)));
+		box.append(el('div', {}, el('button', { type: 'button', className: 'fc-btn ghost', onclick: renderForm }, C.again)));
+		if (list.length > 1) {
+			const h = el('ul', { className: 'fc-pf-hist' });
+			[...list].reverse().slice(1).forEach((s: any) => h.append(el('li', {}, `${fmt(s.at)} · ${C.version} ${s.version} · ${label(cfg.goals, s.goal)}`)));
+			box.append(el('h3', {}, C.history), h);
+		}
+		return box;
+	}
+	function renderActivities() {
+		const wrap = el('div', { className: 'fc-pf-acts' }, el('h3', {}, C.activities));
+		const ul = el('ul', {}); let n = 0;
+		cfg.activities.forEach((a: any) => {
+			const h = load<any[]>('sessions:' + a.id, []); if (!h.length) return; n++;
+			const last = h[h.length - 1];
+			ul.append(el('li', {}, el('a', { href: a.href }, a.title), el('small', {}, ` ${C.version} ${last.v} · ${fmt(last.t)} · ×${h.length}`)));
+		});
+		wrap.append(n ? ul : el('p', {}, C.noActivities)); return wrap;
+	}
+	function render() {
+		if (!list.length) { renderForm(); root.append(renderActivities()); return; }
+		root.replaceChildren(renderSnapshot(), renderActivities());
+	}
+	// signed-in on a fresh device: merge account snapshots (append-only, by id)
+	(async () => { const a = getAuth(); if (!a || !API) return; try {
+		const r = await fetch(`${API}/fc/me/assessments`, { headers: { Authorization: a.token } }); if (!r.ok) return;
+		const rows = (await r.json()).assessments as any[]; let changed = false;
+		rows.forEach((x) => { const s = { id: x.client_id, assessment: x.assessment_id, version: x.assessment_version, scope: x.scope, at: x.completed_at, goal: x.context?.goal, income: x.context?.income || undefined, focus: x.context?.focus || undefined, indicators: (x.indicators || []).map((i: any) => ({ id: i.id, value: i.v, type: i.t, source: i.s, version: i.ver })) };
+			if (!list.some((y: any) => y.id === s.id)) { list = appendSnapshot(list, s); changed = true; } });
+		if (changed) { list = sanitizeList(list.sort((p: any, q: any) => p.at - q.at)); save(KEY, list); render(); }
+	} catch { /* offline */ } })();
+	render();
+</script>

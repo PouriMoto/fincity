@@ -1,0 +1,13 @@
+---
+// Tabler icon, inlined at build time from @tabler/icons (MIT). Only the icons you use are shipped.
+// <Icon name="shield-check" /> · <Icon name="circle-check" filled size={20} class="x" />
+import fs from 'node:fs';
+import path from 'node:path';
+interface Props { name: string; size?: number; filled?: boolean; class?: string; label?: string }
+const { name, size = 20, filled = false, label } = Astro.props;
+const dir = path.join(process.cwd(), 'node_modules', '@tabler', 'icons', 'icons', filled ? 'filled' : 'outline');
+const file = path.join(dir, `${name}.svg`);
+if (!fs.existsSync(file)) throw new Error(`Icon: "${name}" not found in @tabler/icons (${filled ? 'filled' : 'outline'}). Browse names at tabler.io/icons`);
+const inner = fs.readFileSync(file, 'utf8').replace(/^[\s\S]*?<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '');
+---
+<svg class:list={['ti', Astro.props.class]} width={size} height={size} viewBox="0 0 24 24" fill={filled ? 'currentColor' : 'none'} stroke={filled ? 'none' : 'currentColor'} stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden={label ? undefined : 'true'} role={label ? 'img' : undefined} aria-label={label} set:html={inner} />

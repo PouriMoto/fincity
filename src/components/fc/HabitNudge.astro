@@ -1,0 +1,27 @@
+---
+// H1: return + unlock messages, in-app only (no push). Once per day at most; never on the My actions page itself.
+import { actionCatalog } from '../../data';
+const lang = Astro.props.lang === 'en' ? 'en' : 'fa';
+const c = actionCatalog.copy;
+const cfg = { lang, nudge: c.nudge[lang], unlock2: c.unlock2[lang], unlock3: c.unlock3[lang], href: `/${lang}/actions/` };
+---
+<div hidden data-fc-nudge data-cfg={JSON.stringify(cfg)}></div>
+<script>
+	import { sanitizeActions, sanitizeCheckins, dueNow } from '../../lib/actions.mjs';
+	import { todayISO } from '../../lib/cal.mjs';
+	import { readCount, level } from '../../lib/habit.mjs';
+	import { load, save } from '../../lib/fc';
+	import { toast } from '../../lib/uipolish';
+	if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('/sw.js').catch(() => { /* optional */ });
+	const root = document.querySelector<HTMLElement>('[data-fc-nudge]');
+	if (root) {
+		const cfg = JSON.parse(root.dataset.cfg!), lv = level(readCount(localStorage)), prev = load<number | null>('lvl', null);
+		if (prev !== lv) save('lvl', lv);
+		const onActions = location.pathname.includes('/actions');
+		if (prev !== null && lv > prev) toast(lv >= 3 ? cfg.unlock3 : cfg.unlock2, 'sticky', '×', cfg.href);
+		else if (!onActions) {
+			const t = todayISO(), actions = sanitizeActions(load<unknown>('actions', [])), cks = sanitizeCheckins(load<unknown>('checkins', []));
+			if (load<string>('nudge', '') !== t && actions.some((a: any) => dueNow(a, cks, t))) { save('nudge', t); toast(cfg.nudge, 'auto', '×', cfg.href); }
+		}
+	}
+</script>

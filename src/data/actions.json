@@ -1,0 +1,978 @@
+{
+ "version": 1,
+ "consentVersion": 1,
+ "copy": {
+  "title": {
+   "fa": "کارهای من",
+   "en": "My actions"
+  },
+  "intro": {
+   "fa": "اقدام‌های کوچک و تکرارشونده‌ات اینجاست. هر نوبت فقط یک پاسخ سه‌گزینه‌ای می‌دهی؛ امتیاز و رکوردی در کار نیست.",
+   "en": "Your small repeating actions live here. Each time you give one quick answer; there are no scores or streaks."
+  },
+  "add": {
+   "fa": "افزودن اقدام",
+   "en": "Add an action"
+  },
+  "pickTpl": {
+   "fa": "یکی از پیشنهادها را انتخاب کن",
+   "en": "Pick one of the suggestions"
+  },
+  "cadence": {
+   "fa": "هر چند وقت؟",
+   "en": "How often?"
+  },
+  "weekly": {
+   "fa": "هفتگی",
+   "en": "Weekly"
+  },
+  "biweekly": {
+   "fa": "دو هفته یک‌بار",
+   "en": "Every 2 weeks"
+  },
+  "monthly": {
+   "fa": "ماهانه",
+   "en": "Monthly"
+  },
+  "startOn": {
+   "fa": "شروع از",
+   "en": "Start on"
+  },
+  "myLabel": {
+   "fa": "اسم دلخواه من (فقط روی همین دستگاه می‌ماند)",
+   "en": "My own name for it (stays on this device only)"
+  },
+  "create": {
+   "fa": "ذخیره‌ی اقدام",
+   "en": "Save action"
+  },
+  "due": {
+   "fa": "نوبت بررسی",
+   "en": "Check-in due"
+  },
+  "nothingDue": {
+   "fa": "الان نوبتی نیست.",
+   "en": "Nothing is due right now."
+  },
+  "empty": {
+   "fa": "هنوز اقدامی نداری. از پایان هر کاربرگ هم می‌توانی یکی اضافه کنی.",
+   "en": "No actions yet. You can also add one at the end of a worksheet."
+  },
+  "done": {
+   "fa": "انجام شد",
+   "en": "Done"
+  },
+  "partial": {
+   "fa": "کمی انجام شد",
+   "en": "Partly"
+  },
+  "not_yet": {
+   "fa": "هنوز نه",
+   "en": "Not yet"
+  },
+  "skipped": {
+   "fa": "این بار رد",
+   "en": "Skip this time"
+  },
+  "pause": {
+   "fa": "مکث",
+   "en": "Pause"
+  },
+  "resume": {
+   "fa": "ادامه",
+   "en": "Resume"
+  },
+  "stop": {
+   "fa": "حذف از فهرست",
+   "en": "Stop"
+  },
+  "trend": {
+   "fa": "۸ هفته‌ی اخیر",
+   "en": "Last 8 weeks"
+  },
+  "calendar": {
+   "fa": "تقویم",
+   "en": "Calendar"
+  },
+  "today": {
+   "fa": "امروز",
+   "en": "Today"
+  },
+  "saveAcct": {
+   "fa": "ذخیره در حساب",
+   "en": "Save to my account"
+  },
+  "saveAcctNote": {
+   "fa": "فقط نوع اقدام، دوره و پاسخ‌ها ذخیره می‌شود؛ نه اسم دلخواهت و نه مبلغ.",
+   "en": "Only the action type, cadence and answers are saved; not your own name for it and no amounts."
+  },
+  "needAccount": {
+   "fa": "برای ذخیره در حساب وارد شو.",
+   "en": "Log in to save to your account."
+  },
+  "saved": {
+   "fa": "ذخیره شد.",
+   "en": "Saved."
+  },
+  "local": {
+   "fa": "این اقدام‌ها فقط روی همین دستگاه هستند.",
+   "en": "These actions are only on this device."
+  },
+  "added": {
+   "fa": "اقدام اضافه شد.",
+   "en": "Action added."
+  },
+  "tomorrow": {
+   "fa": "فردا",
+   "en": "Tomorrow"
+  },
+  "inAWeek": {
+   "fa": "یک هفته‌ی دیگر",
+   "en": "In a week"
+  },
+  "nextDueLbl": {
+   "fa": "نوبت بعدی",
+   "en": "Next"
+  },
+  "paused": {
+   "fa": "متوقف",
+   "en": "Paused"
+  },
+  "stopped": {
+   "fa": "حذف‌شده",
+   "en": "Stopped"
+  },
+  "prev": {
+   "fa": "ماه قبل",
+   "en": "Previous month"
+  },
+  "next": {
+   "fa": "ماه بعد",
+   "en": "Next month"
+  },
+  "dayEmpty": {
+   "fa": "در این روز نوبتی نیست.",
+   "en": "Nothing on this day."
+  },
+  "checkinSaved": {
+   "fa": "ثبت شد.",
+   "en": "Recorded."
+  },
+  "open": {
+   "fa": "بدون پاسخ",
+   "en": "Unanswered"
+  },
+  "upcoming": {
+   "fa": "در پیش",
+   "en": "Upcoming"
+  },
+  "noTrend": {
+   "fa": "هنوز پاسخی نیست.",
+   "en": "No answers yet."
+  },
+  "login": {
+   "fa": "ورود / ثبت‌نام",
+   "en": "Log in / Sign up"
+  },
+  "count": {
+   "fa": "اقدام فعال",
+   "en": "active actions"
+  },
+  "votes": {
+   "fa": "رأی برای هویت تازه‌ات",
+   "en": "votes for your new identity"
+  },
+  "becoming": {
+   "fa": "می‌خواهم بشوم",
+   "en": "I want to become"
+  },
+  "tinyLbl": {
+   "fa": "نسخه‌ی ۲ دقیقه‌ای",
+   "en": "2-minute version"
+  },
+  "cueLbl": {
+   "fa": "کِی؟ (نشانه)",
+   "en": "When? (cue)"
+  },
+  "cueNone": {
+   "fa": "بدون نشانه",
+   "en": "No cue"
+  },
+  "slotFull": {
+   "fa": "جای عادت‌های فعالت پر است. یکی را مکث کن، یا درس بیشتری بخوان تا جای بیشتر باز شود.",
+   "en": "Your active-habit slots are full. Pause one, or read more lessons to open more."
+  },
+  "unlock2": {
+   "fa": "فعال شد: جای ۳ عادت و «نشانه» برای هر عادت.",
+   "en": "Unlocked: 3 habit slots and a cue for each habit."
+  },
+  "unlock3": {
+   "fa": "فعال شد: تقویم کامل و گزارش رفتار.",
+   "en": "Unlocked: full calendar and behaviour report."
+  },
+  "nudge": {
+   "fa": "یک عادت کوچک منتظر توست.",
+   "en": "A small habit is waiting for you."
+  },
+  "whyQ": {
+   "fa": "چه چیزی سد شد؟ (یک لمس)",
+   "en": "What got in the way? (one tap)"
+  },
+  "why_time": {
+   "fa": "وقت نشد",
+   "en": "No time"
+  },
+  "why_forgot": {
+   "fa": "یادم رفت",
+   "en": "I forgot"
+  },
+  "why_hard": {
+   "fa": "سخت بود",
+   "en": "It was hard"
+  },
+  "why_other": {
+   "fa": "چیز دیگر",
+   "en": "Something else"
+  },
+  "reportTitle": {
+   "fa": "گزارش رفتار من",
+   "en": "My behaviour report"
+  },
+  "reportFew": {
+   "fa": "بعد از ۳ پاسخ، گزارش رفتارت اینجا ساخته می‌شود. تا الان: {n} از ۳",
+   "en": "After 3 answers your behaviour report appears here. So far: {n} of 3"
+  },
+  "rb_start": {
+   "fa": "تازه شروع کرده‌ای؛ هر رأی یعنی یک قدم به هویت تازه.",
+   "en": "You are just starting; every vote is a step toward the new identity."
+  },
+  "rb_onway": {
+   "fa": "در راهی. تکرار کوچک از تلاش بزرگ و گهگاهی مهم‌تر است.",
+   "en": "You are on your way. Small repeats beat big occasional efforts."
+  },
+  "rb_steady": {
+   "fa": "تقریباً ثابت پیش می‌روی؛ عادت دارد جا می‌افتد.",
+   "en": "You are fairly steady; the habit is taking root."
+  },
+  "rb_strong": {
+   "fa": "خیلی ثابت هستی. وقتش است سطح را کمی بالاتر ببری.",
+   "en": "You are very steady. Time to raise the level a little."
+  },
+  "rt_up": {
+   "fa": "نسبت به ماه قبل بهتر شده‌ای.",
+   "en": "You are doing better than the month before."
+  },
+  "rt_dip": {
+   "fa": "این اواخر کمی افت داشتی؛ طبیعی است. نسخه‌ی ۲ دقیقه‌ای را امتحان کن.",
+   "en": "A small dip lately; that is normal. Try the 2-minute version."
+  },
+  "r_day": {
+   "fa": "بیشتر در روز «{x}» انجامش می‌دهی.",
+   "en": "You most often do it on {x}."
+  },
+  "r_cue": {
+   "fa": "وقتی عادت را به «{x}» وصل می‌کنی بهتر پیش می‌روی.",
+   "en": "You do better when the habit is tied to “{x}”."
+  },
+  "r_id": {
+   "fa": "بیشترین رأی‌هایت برای این هویت است: {x}.",
+   "en": "Most of your votes go to this identity: {x}."
+  },
+  "r_obs_time": {
+   "fa": "رایج‌ترین مانع: وقت. نسخه‌ی ۲ دقیقه‌ای و یک نشانه‌ی ثابت کمک می‌کند.",
+   "en": "Most common obstacle: time. The 2-minute version and a fixed cue help."
+  },
+  "r_obs_forgot": {
+   "fa": "رایج‌ترین مانع: فراموشی. عادت را به یک نشانه‌ی ثابت وصل کن.",
+   "en": "Most common obstacle: forgetting. Tie the habit to a fixed cue."
+  },
+  "r_obs_hard": {
+   "fa": "رایج‌ترین مانع: سختی. عادت را کوچک‌تر کن تا شروعش آسان شود.",
+   "en": "Most common obstacle: difficulty. Make the habit smaller so starting is easy."
+  },
+  "r_obs_other": {
+   "fa": "گاهی چیز دیگری مانع می‌شود؛ هر بار که ثبت کنی، گزارش دقیق‌تر می‌شود.",
+   "en": "Something else sometimes gets in the way; each note makes the report sharper."
+  },
+  "r_comeback": {
+   "fa": "چند روزی نبودی؛ اشکالی ندارد. امروز فقط یک رأی کوچک کافی است.",
+   "en": "You have been away a few days; that is fine. One small vote today is enough."
+  },
+  "offerEyebrow": {
+   "fa": "عادت کوچک بعد از این درس",
+   "en": "A small habit after this lesson"
+  },
+  "offerAdd": {
+   "fa": "از فردا شروع کن",
+   "en": "Start tomorrow"
+  },
+  "offerAdded": {
+   "fa": "اضافه شد. فردا در «کارهای من» منتظرت است.",
+   "en": "Added. It waits for you tomorrow in My actions."
+  },
+  "offerOpen": {
+   "fa": "کارهای من",
+   "en": "My actions"
+  },
+  "offerHave": {
+   "fa": "این عادت را از قبل داری.",
+   "en": "You already have this habit."
+  },
+  "chartLbl": {
+   "fa": "نمودار ۸ هفته‌ی اخیر",
+   "en": "Last 8 weeks chart"
+  },
+  "lessonLbl": {
+   "fa": "درس مرتبط",
+   "en": "Related lesson"
+  },
+  "votesShort": {
+   "fa": "رأی",
+   "en": "votes"
+  },
+  "softWarn": {
+   "fa": "بیش از ۳ عادت همزمان ذهن را باز نگه می‌دارد؛ معمولاً همه‌چیز به هم می‌ریزد و بقیه هم دنبال نمی‌شود. پیشنهاد: یکی را مکث یا تمام کن، بعد این را شروع کن. اجباری نیست.",
+   "en": "More than 3 habits at once keeps your mind open; things usually pile up and the rest stop too. Suggestion: pause or finish one, then start this. Not required."
+  }
+ },
+ "templates": [
+  {
+   "id": "track-spending",
+   "activity": "resilience.behavior.worksheet",
+   "indicator": "financial_habit_followthrough",
+   "cadence": "weekly",
+   "title": {
+    "fa": "ثبت خرج‌های هفته",
+    "en": "Log this week’s spending"
+   },
+   "hint": {
+    "fa": "۵ دقیقه، فقط عددها؛ نیازی به دقت کامل نیست.",
+    "en": "5 minutes, just the numbers; it does not need to be perfect."
+   },
+   "question": {
+    "fa": "این هفته خرج‌هایت را ثبت کردی؟",
+    "en": "Did you log your spending this week?"
+   },
+   "identity": "aware",
+   "tiny": {
+    "fa": "فقط بزرگ‌ترین خرج هفته را بنویس.",
+    "en": "Just write down the biggest spend of the week."
+   }
+  },
+  {
+   "id": "review-one-habit",
+   "activity": "resilience.behavior.worksheet",
+   "indicator": "financial_habit_followthrough",
+   "cadence": "biweekly",
+   "title": {
+    "fa": "مرور یک عادت مالی",
+    "en": "Review one money habit"
+   },
+   "hint": {
+    "fa": "یک عادت را انتخاب کن و ببین هنوز به کارت می‌آید یا نه.",
+    "en": "Pick one habit and see whether it still serves you."
+   },
+   "question": {
+    "fa": "یک عادت مالی‌ات را مرور کردی؟",
+    "en": "Did you review one money habit?"
+   },
+   "identity": "aware",
+   "tiny": {
+    "fa": "فقط یک عادت را نام ببر.",
+    "en": "Just name one habit."
+   }
+  },
+  {
+   "id": "fund-deposit",
+   "activity": "resilience.emergency-fund.worksheet",
+   "indicator": "financial_habit_followthrough",
+   "cadence": "weekly",
+   "title": {
+    "fa": "واریز مبلغ کوچک به صندوق اضطراری",
+    "en": "Put a small amount into the emergency fund"
+   },
+   "hint": {
+    "fa": "مبلغ کوچک ولی ثابت؛ مقدارش را فقط خودت می‌دانی.",
+    "en": "Small but steady; only you know the amount."
+   },
+   "question": {
+    "fa": "این هفته به صندوق اضطراری واریز کردی؟",
+    "en": "Did you put something into the emergency fund this week?"
+   },
+   "identity": "saver",
+   "tiny": {
+    "fa": "حتی مبلغ خیلی کوچک هم یک رأی است.",
+    "en": "Even a very small amount counts as a vote."
+   }
+  },
+  {
+   "id": "fund-target-review",
+   "activity": "resilience.emergency-fund.worksheet",
+   "indicator": "financial_habit_followthrough",
+   "cadence": "monthly",
+   "title": {
+    "fa": "بازبینی هدف صندوق اضطراری",
+    "en": "Review the emergency fund target"
+   },
+   "hint": {
+    "fa": "هدفت را با هزینه‌های این ماه مقایسه کن.",
+    "en": "Compare your target with this month’s costs."
+   },
+   "question": {
+    "fa": "هدف صندوق اضطراری را بازبینی کردی؟",
+    "en": "Did you review the emergency fund target?"
+   },
+   "identity": "saver",
+   "tiny": {
+    "fa": "فقط به عدد هدفت نگاه کن.",
+    "en": "Just look at your target number."
+   }
+  },
+  {
+   "id": "shock-plan-review",
+   "activity": "resilience.income-shock.worksheet",
+   "indicator": "financial_habit_followthrough",
+   "cadence": "monthly",
+   "title": {
+    "fa": "مرور برنامه‌ی روز بدون درآمد",
+    "en": "Review the “income stops” plan"
+   },
+   "hint": {
+    "fa": "ببین برنامه‌ات هنوز با وضعیت فعلی جور است.",
+    "en": "Check that the plan still fits your situation."
+   },
+   "question": {
+    "fa": "برنامه‌ی شوک درآمدی را مرور کردی؟",
+    "en": "Did you review your income-shock plan?"
+   },
+   "identity": "protector",
+   "tiny": {
+    "fa": "فقط یک خط از برنامه را بخوان.",
+    "en": "Just read one line of your plan."
+   }
+  },
+  {
+   "id": "trim-one-cost",
+   "activity": "resilience.income-shock.worksheet",
+   "indicator": "financial_habit_followthrough",
+   "cadence": "biweekly",
+   "title": {
+    "fa": "آزمایش حذف یک خرج غیرضروری",
+    "en": "Try dropping one non-essential cost"
+   },
+   "hint": {
+    "fa": "فقط آزمایش است؛ هر وقت خواستی برش می‌گردانی.",
+    "en": "It is only a test; you can bring it back any time."
+   },
+   "question": {
+    "fa": "یک خرج غیرضروری را آزمایش کردی؟",
+    "en": "Did you try dropping one non-essential cost?"
+   },
+   "identity": "aware",
+   "tiny": {
+    "fa": "فقط یک خرج را انتخاب کن.",
+    "en": "Just pick one cost."
+   }
+  },
+  {
+   "id": "policy-review",
+   "activity": "resilience.insurance.worksheet",
+   "indicator": "financial_habit_followthrough",
+   "cadence": "monthly",
+   "title": {
+    "fa": "مرور بیمه‌ها و تاریخ تمدید",
+    "en": "Check insurance policies and renewal dates"
+   },
+   "hint": {
+    "fa": "فهرست بیمه‌ها و تاریخ‌ها را نگاه کن.",
+    "en": "Look over your policies and their dates."
+   },
+   "question": {
+    "fa": "بیمه‌ها و تاریخ تمدیدشان را مرور کردی؟",
+    "en": "Did you check your policies and renewal dates?"
+   },
+   "identity": "protector",
+   "tiny": {
+    "fa": "فقط تاریخ تمدید یک بیمه را ببین.",
+    "en": "Just check one renewal date."
+   }
+  },
+  {
+   "id": "risk-list-update",
+   "activity": "resilience.insurance.worksheet",
+   "indicator": "financial_habit_followthrough",
+   "cadence": "monthly",
+   "title": {
+    "fa": "به‌روزرسانی فهرست ریسک‌ها",
+    "en": "Update your risk list"
+   },
+   "hint": {
+    "fa": "اگر چیزی در زندگی‌ات عوض شده، فهرست را عوض کن.",
+    "en": "If something changed in your life, update the list."
+   },
+   "question": {
+    "fa": "فهرست ریسک‌ها را به‌روز کردی؟",
+    "en": "Did you update your risk list?"
+   },
+   "identity": "protector",
+   "tiny": {
+    "fa": "فقط یک ریسک را اضافه یا حذف کن.",
+    "en": "Just add or remove one risk."
+   }
+  },
+  {
+   "id": "money-meeting",
+   "activity": "resilience.resilience-system.worksheet",
+   "indicator": "financial_habit_followthrough",
+   "cadence": "weekly",
+   "title": {
+    "fa": "جلسه‌ی ۱۰ دقیقه‌ای پول با خودم",
+    "en": "10-minute money check-in with myself"
+   },
+   "hint": {
+    "fa": "هر هفته یک زمان ثابت و کوتاه.",
+    "en": "A short, fixed slot each week."
+   },
+   "question": {
+    "fa": "این هفته جلسه‌ی پول را گذاشتی؟",
+    "en": "Did you hold your money check-in this week?"
+   },
+   "identity": "planner",
+   "tiny": {
+    "fa": "۲ دقیقه به حساب‌هایت نگاه کن.",
+    "en": "Spend 2 minutes looking at your accounts."
+   }
+  },
+  {
+   "id": "system-check",
+   "activity": "resilience.resilience-system.worksheet",
+   "indicator": "financial_habit_followthrough",
+   "cadence": "monthly",
+   "title": {
+    "fa": "بازبینی ماهانه‌ی سیستم تاب‌آوری",
+    "en": "Monthly resilience-system check"
+   },
+   "hint": {
+    "fa": "نقشه‌ی جریان پول و صندوق را یک‌بار مرور کن.",
+    "en": "Look over your cash-flow map and fund once."
+   },
+   "question": {
+    "fa": "سیستم تاب‌آوری را بازبینی کردی؟",
+    "en": "Did you do the monthly system check?"
+   },
+   "identity": "planner",
+   "tiny": {
+    "fa": "فقط یک مورد فهرست را تیک بزن.",
+    "en": "Just tick one item on the list."
+   }
+  },
+  {
+   "id": "cf-payday-split",
+   "activity": "resilience.cashflow.worksheet",
+   "indicator": "financial_habit_followthrough",
+   "cadence": "monthly",
+   "title": {
+    "fa": "روز دریافت درآمد: سهم دوره‌ای را جدا کن",
+    "en": "On income day, set aside your periodic share"
+   },
+   "hint": {
+    "fa": "۵ دقیقه؛ فقط یک‌دوازدهمِ هزینه‌های دوره‌ای را به حساب یا قلک جدا بفرست.",
+    "en": "5 minutes; just move one twelfth of your periodic costs to a separate account or jar."
+   },
+   "question": {
+    "fa": "این ماه سهم هزینه‌های دوره‌ای را جدا کردی؟",
+    "en": "Did you set aside this month’s periodic share?"
+   },
+   "identity": "saver",
+   "tiny": {
+    "fa": "فقط همین یک مبلغ را جدا کن.",
+    "en": "Just move that one amount."
+   }
+  },
+  {
+   "id": "cf-week-glance",
+   "activity": "resilience.cashflow.worksheet",
+   "indicator": "financial_habit_followthrough",
+   "cadence": "weekly",
+   "title": {
+    "fa": "نگاه ۲ دقیقه‌ای به خرج‌های هفته",
+    "en": "A 2-minute look at the week’s spending"
+   },
+   "hint": {
+    "fa": "فقط ببین سه خرج بزرگ هفته چه بود؛ نیازی به ثبت کامل نیست.",
+    "en": "Just look at the week’s three biggest spends; no full log needed."
+   },
+   "question": {
+    "fa": "این هفته سه خرج بزرگ را مرور کردی؟",
+    "en": "Did you review the week’s three biggest spends?"
+   },
+   "identity": "aware",
+   "tiny": {
+    "fa": "فقط بزرگ‌ترین خرج هفته را نگاه کن.",
+    "en": "Just look at the biggest spend of the week."
+   }
+  },
+  {
+   "id": "cf-sinking-move",
+   "activity": "resilience.periodic-costs.worksheet",
+   "indicator": "financial_habit_followthrough",
+   "cadence": "monthly",
+   "title": {
+    "fa": "هر ماه سهم دوره‌ای را به حساب جدا بفرست",
+    "en": "Each month, move the periodic share to its own account"
+   },
+   "hint": {
+    "fa": "فقط یک انتقال؛ مبلغ همان یک‌دوازدهم است.",
+    "en": "One transfer; the amount is the one-twelfth share."
+   },
+   "question": {
+    "fa": "این ماه سهم دوره‌ای را منتقل کردی؟",
+    "en": "Did you move this month’s periodic share?"
+   },
+   "identity": "saver",
+   "tiny": {
+    "fa": "فقط یک انتقال.",
+    "en": "Just one transfer."
+   }
+  },
+  {
+   "id": "cf-list-glance",
+   "activity": "resilience.periodic-costs.worksheet",
+   "indicator": "financial_habit_followthrough",
+   "cadence": "monthly",
+   "title": {
+    "fa": "نگاه ۳ دقیقه‌ای به فهرست هزینه‌های دوره‌ای",
+    "en": "A 3-minute look at the periodic-costs list"
+   },
+   "hint": {
+    "fa": "ببین چیزی اضافه یا گران‌تر نشده باشد.",
+    "en": "Check nothing was added or got pricier."
+   },
+   "question": {
+    "fa": "فهرست دوره‌ای را مرور کردی؟",
+    "en": "Did you look over the periodic list?"
+   },
+   "identity": "aware",
+   "tiny": {
+    "fa": "فقط یک نگاه.",
+    "en": "Just one look."
+   }
+  },
+  {
+   "id": "cf-floor-update",
+   "activity": "resilience.irregular-income.worksheet",
+   "indicator": "financial_habit_followthrough",
+   "cadence": "monthly",
+   "title": {
+    "fa": "کف درآمد را با ماه تازه به‌روز کن",
+    "en": "Update your income floor with the new month"
+   },
+   "hint": {
+    "fa": "یک عدد جدید اضافه کن و کف را دوباره بگیر.",
+    "en": "Add one new number and recompute the floor."
+   },
+   "question": {
+    "fa": "کف درآمد را به‌روز کردی؟",
+    "en": "Did you update your income floor?"
+   },
+   "identity": "aware",
+   "tiny": {
+    "fa": "فقط یک عدد جدید.",
+    "en": "Just one new number."
+   }
+  },
+  {
+   "id": "cf-good-month-split",
+   "activity": "resilience.irregular-income.worksheet",
+   "indicator": "financial_habit_followthrough",
+   "cadence": "monthly",
+   "title": {
+    "fa": "مازاد ماه خوب را قبل از خرج، تقسیم کن",
+    "en": "Split good-month surplus before spending it"
+   },
+   "hint": {
+    "fa": "سه سهم: بافر، هدف، خرج آزاد.",
+    "en": "Three shares: buffer, goals, free spending."
+   },
+   "question": {
+    "fa": "مازاد را قبل از خرج تقسیم کردی؟",
+    "en": "Did you split the surplus before spending?"
+   },
+   "identity": "saver",
+   "tiny": {
+    "fa": "فقط سه سهم.",
+    "en": "Just three shares."
+   }
+  },
+  {
+   "id": "cf-weekly-log",
+   "activity": "resilience.tracking-30-days.worksheet",
+   "indicator": "financial_habit_followthrough",
+   "cadence": "weekly",
+   "title": {
+    "fa": "مرور ده‌دقیقه‌ای ثبت هفته",
+    "en": "A ten-minute review of the week’s log"
+   },
+   "hint": {
+    "fa": "سه سؤال: بزرگ‌ترین، پرتکرارترین، فراموش‌شده.",
+    "en": "Three questions: biggest, most repeated, forgotten."
+   },
+   "question": {
+    "fa": "این هفته مرور ده‌دقیقه‌ای ثبت را انجام دادی؟",
+    "en": "Did you do the ten-minute log review this week?"
+   },
+   "identity": "aware",
+   "tiny": {
+    "fa": "فقط سه سؤال.",
+    "en": "Just three questions."
+   }
+  },
+  {
+   "id": "cf-month-first-week",
+   "activity": "resilience.tracking-30-days.worksheet",
+   "indicator": "financial_habit_followthrough",
+   "cadence": "monthly",
+   "title": {
+    "fa": "هفته‌ی اول ماه: ثبت کامل و مقایسه",
+    "en": "First week of the month: full log and compare"
+   },
+   "hint": {
+    "fa": "فقط یک هفته‌ی کامل؛ بقیه‌ی ماه سه خرج بزرگ.",
+    "en": "One full week; the rest of the month, only the three biggest."
+   },
+   "question": {
+    "fa": "هفته‌ی اول ماه ثبت کامل داشتی؟",
+    "en": "Did you log fully in the first week of the month?"
+   },
+   "identity": "aware",
+   "tiny": {
+    "fa": "فقط یک هفته.",
+    "en": "Just one week."
+   }
+  },
+  {
+   "id": "bu-plan-month",
+   "activity": "resilience.budget-basics.worksheet",
+   "indicator": "financial_habit_followthrough",
+   "cadence": "monthly",
+   "title": {
+    "fa": "اول ماه بودجه‌ی یک‌صفحه‌ای را بنویس",
+    "en": "Write the one-page budget at the start of the month"
+   },
+   "hint": {
+    "fa": "عددها را از ماه گذشته بردار؛ ده دقیقه کافی است.",
+    "en": "Take numbers from last month; ten minutes is enough."
+   },
+   "question": {
+    "fa": "این ماه بودجه‌ی یک‌صفحه‌ای نوشتی؟",
+    "en": "Did you write this month’s one-page budget?"
+   },
+   "identity": "planner",
+   "tiny": {
+    "fa": "فقط سه عدد.",
+    "en": "Just three numbers."
+   }
+  },
+  {
+   "id": "bu-envelope-week",
+   "activity": "resilience.budget-basics.worksheet",
+   "indicator": "financial_habit_followthrough",
+   "cadence": "weekly",
+   "title": {
+    "fa": "سقف پاکت منعطف این هفته را ببین",
+    "en": "Check this week’s flexible envelope"
+   },
+   "hint": {
+    "fa": "فقط یک نگاه؛ باقی‌مانده‌ی پاکت چقدر است؟",
+    "en": "One glance: how much is left in the envelope?"
+   },
+   "question": {
+    "fa": "این هفته سقف پاکت منعطف را دیدی؟",
+    "en": "Did you check the flexible envelope this week?"
+   },
+   "identity": "aware",
+   "tiny": {
+    "fa": "فقط یک نگاه.",
+    "en": "Just a glance."
+   }
+  },
+  {
+   "id": "bu-trim-one",
+   "activity": "resilience.reduce-expenses.worksheet",
+   "indicator": "financial_habit_followthrough",
+   "cadence": "biweekly",
+   "title": {
+    "fa": "یک تغییر ده‌درصدی را اجرا کن",
+    "en": "Carry out one 10% change"
+   },
+   "hint": {
+    "fa": "یکی از سه خرج بزرگ؛ فقط یک تغییر کوچک.",
+    "en": "One of the three big costs; just one small change."
+   },
+   "question": {
+    "fa": "این دو هفته یک تغییر ده‌درصدی را اجرا کردی؟",
+    "en": "Did you carry out a 10% change in the last two weeks?"
+   },
+   "identity": "protector",
+   "tiny": {
+    "fa": "فقط یک تغییر.",
+    "en": "Just one change."
+   }
+  },
+  {
+   "id": "bu-sub-review",
+   "activity": "resilience.reduce-expenses.worksheet",
+   "indicator": "financial_habit_followthrough",
+   "cadence": "monthly",
+   "title": {
+    "fa": "اشتراک‌ها را مرور کن (هر فصل یک‌بار)",
+    "en": "Review subscriptions (once a quarter)"
+   },
+   "hint": {
+    "fa": "فهرست را باز کن و برچسب‌ها را ببین؛ یک مورد فراموش‌شده را لغو کن.",
+    "en": "Open the list and check the labels; cancel one forgotten item."
+   },
+   "question": {
+    "fa": "اگر نوبت این فصل است، اشتراک‌ها را مرور کردی؟",
+    "en": "If this quarter is due, did you review your subscriptions?"
+   },
+   "identity": "aware",
+   "tiny": {
+    "fa": "فقط یک فهرست.",
+    "en": "Just one list."
+   }
+  },
+  {
+   "id": "bu-pay-first",
+   "activity": "resilience.save-wisely.worksheet",
+   "indicator": "financial_habit_followthrough",
+   "cadence": "monthly",
+   "title": {
+    "fa": "روز حقوق سهم آینده را جدا کن",
+    "en": "Set the future share aside on payday"
+   },
+   "hint": {
+    "fa": "فقط یک انتقال؛ مبلغ همان درصد انتخابی است.",
+    "en": "One transfer; the amount is your chosen percentage."
+   },
+   "question": {
+    "fa": "این ماه روز حقوق سهم آینده را جدا کردی؟",
+    "en": "Did you set the future share aside on payday this month?"
+   },
+   "identity": "saver",
+   "tiny": {
+    "fa": "فقط یک انتقال.",
+    "en": "Just one transfer."
+   }
+  },
+  {
+   "id": "bu-goal-glance",
+   "activity": "resilience.save-wisely.worksheet",
+   "indicator": "financial_habit_followthrough",
+   "cadence": "monthly",
+   "title": {
+    "fa": "نگاهی به هدف اسم‌دار بینداز",
+    "en": "Glance at your named goal"
+   },
+   "hint": {
+    "fa": "چند ماه مانده؟ لازم نیست چیزی عوض شود.",
+    "en": "How many months are left? Nothing has to change."
+   },
+   "question": {
+    "fa": "این ماه به هدف اسم‌دارت نگاه کردی؟",
+    "en": "Did you look at your named goal this month?"
+   },
+   "identity": "planner",
+   "tiny": {
+    "fa": "فقط یک نگاه.",
+    "en": "Just a glance."
+   }
+  },
+  {
+   "id": "bu-review-month",
+   "activity": "resilience.budget-review.worksheet",
+   "indicator": "financial_habit_followthrough",
+   "cadence": "monthly",
+   "title": {
+    "fa": "مرور بیست‌دقیقه‌ای آخر ماه",
+    "en": "The twenty-minute month-end review"
+   },
+   "hint": {
+    "fa": "برنامه در برابر واقعی؛ علت انحراف بزرگ را یک خط بنویس.",
+    "en": "Plan against real; write one line of cause for the big deviation."
+   },
+   "question": {
+    "fa": "این ماه مرور بیست‌دقیقه‌ای را انجام دادی؟",
+    "en": "Did you do the twenty-minute review this month?"
+   },
+   "identity": "planner",
+   "tiny": {
+    "fa": "فقط ده دقیقه شروع کن.",
+    "en": "Start with just ten minutes."
+   }
+  },
+  {
+   "id": "bu-one-change",
+   "activity": "resilience.budget-review.worksheet",
+   "indicator": "financial_habit_followthrough",
+   "cadence": "monthly",
+   "title": {
+    "fa": "یک تغییر کوچک برای ماه بعد انتخاب کن",
+    "en": "Pick one small change for next month"
+   },
+   "hint": {
+    "fa": "فقط یکی؛ تغییر زیاد دوام نمی‌آورد.",
+    "en": "Just one; many changes do not last."
+   },
+   "question": {
+    "fa": "این ماه یک تغییر کوچک برای ماه بعد انتخاب کردی؟",
+    "en": "Did you pick one small change for next month?"
+   },
+   "identity": "protector",
+   "tiny": {
+    "fa": "فقط یک تغییر.",
+    "en": "Just one change."
+   }
+  }
+ ],
+ "identities": {
+  "saver": {
+   "fa": "کسی که برای فردایش پس‌انداز می‌کند",
+   "en": "someone who saves for tomorrow"
+  },
+  "planner": {
+   "fa": "کسی که پولش را برنامه‌ریزی می‌کند",
+   "en": "someone who plans their money"
+  },
+  "protector": {
+   "fa": "کسی که از خودش و خانواده‌اش محافظت می‌کند",
+   "en": "someone who protects themselves and family"
+  },
+  "aware": {
+   "fa": "کسی که آگاهانه خرج می‌کند",
+   "en": "someone who spends with awareness"
+  }
+ },
+ "cues": {
+  "morning": {
+   "fa": "صبح، بعد از بیدار شدن",
+   "en": "in the morning, after waking up"
+  },
+  "payday": {
+   "fa": "بعد از دریافت درآمد",
+   "en": "right after income arrives"
+  },
+  "shopping": {
+   "fa": "بعد از هر خرید",
+   "en": "after shopping"
+  },
+  "evening": {
+   "fa": "شب، قبل از خواب",
+   "en": "in the evening, before bed"
+  },
+  "weekend": {
+   "fa": "آخر هفته",
+   "en": "on the weekend"
+  }
+ }
+}

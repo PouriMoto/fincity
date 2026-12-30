@@ -1,0 +1,22 @@
+schema_version: 1
+id: life-design.values-priorities.values
+version: 1
+order: 10
+status: planned
+title:
+  fa: ارزش‌ها و انتخاب‌ها
+  en: Values and choices
+description:
+  fa: شناخت ارزش‌ها و ارتباط آن‌ها با انتخاب مالی.
+  en: Identify values and how they relate to financial choices.
+learning_objectives:
+- id: life-design.values-priorities.values.objective.1
+  text:
+    fa: فرد بتواند شناخت ارزش‌ها و ارتباط آن‌ها با انتخاب مالی.
+    en: Learners can Identify values and how they relate to financial choices.
+  status: draft_for_review
+lesson_ids:
+- life-values
+activity_ids: []
+indicator_ids:
+- goal_clarity

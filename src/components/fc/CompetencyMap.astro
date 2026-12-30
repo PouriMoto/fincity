@@ -1,0 +1,106 @@
+---
+// D1: competency map on the profile page. 3 axes (knowledge / attitude / behavior) + 9 areas. Measured on this device from existing data:
+// lesson Asks (knowledge), baseline snapshot (attitude), My-actions check-ins (behavior), money quiz. No overall score; planned areas say "coming soon".
+import { competency as C, quiz } from '../../data';
+import { knowledgeAsks } from '../../lib/askkey.mjs';
+import { locOf } from '../../lib/i18n';
+import { nextSteps } from '../../data';
+import Icon from '../Icon.astro';
+const l = locOf(Astro.url, Astro.currentLocale); const lang = l === 'en' ? 'en' : 'fa';
+const P = (r: { fa: string; en: string }) => r[lang];
+const base = `/${lang}`;
+const cfg = {
+	lang, rules: C.rules, reviewDays: nextSteps.reviewDays, quizInd: quiz.indicator,
+	quizTypes: Object.fromEntries(quiz.types.map((t) => [t.id, { label: P(t.label), value: t.value }])),
+	quizQ: quiz.questions.map((q) => q.options.map((o) => o.type)),
+	axes: C.axes.map((a) => ({ id: a.id, label: P(a.label) })), levels: C.levels.map((x) => ({ v: x.v, label: P(x.label) })),
+	copy: Object.fromEntries(Object.entries(C.copy).map(([k, v]) => [k, P(v)])),
+	hrefs: { baseline: '#fc-baseline', checkin: `${base}/actions/`, quiz: `${base}/quiz/` },
+	domains: C.domains.map((d) => ({ id: d.id, label: P(d.label), color: d.color, href: d.href ? `${base}/${d.href}/` : null })),
+	indicators: C.indicators.map((i) => ({ id: i.id, domain: i.domain, axis: i.axis, label: P(i.label), def: P(i.definition), status: i.status, kind: i.measure.kind,
+		asks: i.measure.kind === 'ask' ? knowledgeAsks(i.measure.lessons ?? []) : undefined,
+		href: i.measure.kind === 'ask' ? `${base}/learn/${i.measure.lessons![0]}/` : undefined })),
+};
+---
+<section class="fc-cmap not-content" data-cfg={JSON.stringify(cfg)} dir={lang === 'fa' ? 'rtl' : 'ltr'}>
+	<noscript>JavaScript is required.</noscript>
+	<div hidden data-icons>{C.domains.map((d) => <span data-icon={d.id}><Icon name={d.icon} size={22} /></span>)}</div>
+</section>
+<script>
+	import { load, save, track } from '../../lib/fc';
+	import { trend } from '../../lib/actions.mjs';
+	import { todayISO } from '../../lib/cal.mjs';
+	import { scoreQuiz } from '../../lib/quiz.mjs';
+	import { knowledgeLevel, behaviorLevel, attitudeLevel, axisMeans, improved, pushSnap, nextStep } from '../../lib/competency.mjs';
+	const root = document.querySelector<HTMLElement>('.fc-cmap')!;
+	const cfg = JSON.parse(root.dataset.cfg!), C = cfg.copy as Record<string, string>;
+	const el = (tag: string, cls = '', text = '') => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
+	const icons: Record<string, string> = {}; root.querySelectorAll<HTMLElement>('[data-icon]').forEach((n) => (icons[n.dataset.icon!] = n.innerHTML));
+	const lvLabel = (v: number | null) => (v == null ? C.none : cfg.levels.find((x: any) => x.v === v)?.label);
+	function measure() {
+		const out: Record<string, { level: number | null; note?: string }> = {};
+		const snaps = load<any[]>('assessments', []); const snap = snaps[snaps.length - 1];
+		const checkins = load<any[]>('checkins', []);
+		const counts = trend(checkins, todayISO(), cfg.rules.behavior.weeks);
+		const quizSaved = load<{ a: (number | null)[] } | null>('quiz', null);
+		const qres = quizSaved ? scoreQuiz(cfg.quizQ.map((o: string[]) => ({ options: o.map((t) => ({ type: t })) })), quizSaved.a) : null;
+		for (const i of cfg.indicators) {
+			if (i.kind === 'ask') { const r = knowledgeLevel(i.asks.map((a: any) => ({ chosen: load<number | null>('ask:' + a.id, null), correct: a.correct })), cfg.rules.knowledge); out[i.id] = { level: r.level, note: r.level == null ? `${r.n}/${cfg.rules.knowledge.minAnswers}` : `${r.pct}%` }; }
+			else if (i.kind === 'baseline') out[i.id] = { level: attitudeLevel(snap, i.id) };
+			else if (i.kind === 'checkin') { const r = behaviorLevel(counts, cfg.rules.behavior); out[i.id] = { level: r.level, note: r.level == null ? `${r.n}/${cfg.rules.behavior.minAnswers}` : `${r.pct}%` }; }
+			else if (i.kind === 'quiz') out[i.id] = { level: null, note: qres ? cfg.quizTypes[qres.type].label : undefined };
+			else out[i.id] = { level: null };
+		}
+		return out;
+	}
+	function radar(means: Record<string, number | null>) {
+		const NS = 'http://www.w3.org/2000/svg', R = 70, cx = 110, cy = 100, ang = [-90, 30, 150].map((d) => (d * Math.PI) / 180);
+		const pt = (k: number, r: number) => `${(cx + r * Math.cos(ang[k])).toFixed(1)},${(cy + r * Math.sin(ang[k])).toFixed(1)}`;
+		const s = document.createElementNS(NS, 'svg'); s.setAttribute('viewBox', '0 0 220 200'); s.setAttribute('class', 'radar'); s.setAttribute('role', 'img');
+		s.setAttribute('aria-label', cfg.axes.map((a: any) => `${a.label}: ${lvLabel(means[a.id] == null ? null : Math.round(means[a.id]!))}`).join(', '));
+		const add = (tag: string, attrs: Record<string, string>, text?: string) => { const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); if (text) n.textContent = text; s.append(n); };
+		[1, 2, 3, 4].forEach((g) => add('polygon', { points: [0, 1, 2].map((k) => pt(k, (R * g) / 4)).join(' '), class: 'grid' }));
+		[0, 1, 2].forEach((k) => add('line', { x1: String(cx), y1: String(cy), x2: pt(k, R).split(',')[0], y2: pt(k, R).split(',')[1], class: 'grid' }));
+		add('polygon', { points: [0, 1, 2].map((k) => pt(k, (R * (means[cfg.axes[k].id] ?? 0.3)) / 4)).join(' '), class: 'area' });
+		cfg.axes.forEach((a: any, k: number) => { const [x, y] = pt(k, R + 16).split(','); add('text', { x, y: String(Number(y) + 4), class: 'ax' }, a.label); });
+		return s;
+	}
+	function paint() {
+		const m = measure(), levels: Record<string, number | null> = {}; Object.entries(m).forEach(([k, v]) => (levels[k] = v.level));
+		const means = axisMeans(cfg.indicators.map((i: any) => ({ axis: i.axis, level: m[i.id].level, kind: i.kind })));
+		const log = load<any[]>('cmap', []); const prev = log[log.length - 1]; const before = prev ? improved(prev.l, levels) : 0;
+		root.replaceChildren(el('h2', '', C.title), el('p', '', C.sub));
+		const top = el('div', 'top'); top.append(radar(means));
+		const info = el('div', 'info');
+		info.append(el('p', 'since', prev ? `${C.since}: ${before ? before + ' ' + C.up : C.same}` : C.first));
+		const when = new Date((prev ? prev.t : Date.now()) + cfg.reviewDays * 864e5).toLocaleDateString(cfg.lang === 'fa' ? 'fa-IR' : 'en-GB');
+		info.append(el('small', '', `${C.review}: ${when}`));
+		const ns = nextStep(cfg.indicators, levels);
+		if (ns) { const a = el('a', 'fc-btn amber', `${C.next}: ${ns.label}`) as HTMLAnchorElement; a.href = ns.href || cfg.hrefs[ns.kind] || '#'; a.onclick = () => track('cmap_next', { ind: ns.id }); info.append(a); }
+		top.append(info); root.append(top);
+		const grid = el('div', 'doms');
+		cfg.domains.forEach((d: any) => {
+			const inds = cfg.indicators.filter((i: any) => i.domain === d.id), live = inds.filter((i: any) => i.status === 'live');
+			const done = live.filter((i: any) => levels[i.id] != null || i.kind === 'quiz' && m[i.id].note).length;
+			const card = el('article', `dom ${d.color}`);
+			const h = el('h3'); const ic = el('span', 'ic'); ic.innerHTML = icons[d.id] || ''; h.append(ic, ' ' + d.label); card.append(h);
+			const pips = el('div', 'pips');
+			['knowledge', 'attitude', 'behavior'].forEach((ax) => {
+				const i = inds.find((x: any) => x.axis === ax); if (!i) return;
+				const lv = levels[i.id], p = el('span', `pip l${lv ?? 0}${i.status === 'planned' ? ' soon' : ''}`);
+				p.append(el('b', '', cfg.axes.find((a: any) => a.id === ax).label), el('small', '', i.status === 'planned' ? C.soon : i.kind === 'quiz' ? (m[i.id].note || C.none) : `${lvLabel(lv)}${m[i.id].note && lv != null ? ' · ' + m[i.id].note : ''}`));
+				pips.append(p);
+			});
+			card.append(pips, el('small', '', live.length ? `${done} ${C.of} ${live.length} ${C.measured}` : C.soon));
+			const det = el('details'); det.append(el('summary', '', '＋'));
+			inds.forEach((i: any) => { const row = el('p', 'ind'); row.append(el('b', '', i.label), el('small', '', i.def)); if (i.status === 'live' && levels[i.id] == null && m[i.id].note && i.kind !== 'quiz') row.append(el('small', 'hint', `${i.kind === 'ask' ? C.moreData : i.kind === 'checkin' ? C.moreData2 : ''} (${m[i.id].note})`)); det.append(row); });
+			card.append(det);
+			if (d.href) { const a = el('a', 'fc-link', C.open) as HTMLAnchorElement; a.href = d.href; card.append(a); }
+			grid.append(card);
+		});
+		root.append(grid, el('small', 'lim', C.limits));
+		save('cmap', pushSnap(log, levels, Date.now()));
+	}
+	paint(); track('cmap_view');
+	window.addEventListener('fc:save', (e) => { const k = (e as CustomEvent).detail; if (k !== 'cmap') paint(); });
+</script>

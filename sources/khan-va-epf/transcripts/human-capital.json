@@ -1,0 +1,598 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/core-finance/investment-vehicles-tutorial/investment-consumption/v/human-capital",
+  "slug": "human-capital",
+  "title": "Human capital",
+  "description": "Basic overview of capital and human capital",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "If you wanted to build\nor produce most anything,"
+    },
+    {
+      "timestamp": "0:03",
+      "text": "I want to think a little bit about\nwhat you would need to do it."
+    },
+    {
+      "timestamp": "0:05",
+      "text": "I have some pictures here,"
+    },
+    {
+      "timestamp": "0:07",
+      "text": "just to get our imagination going."
+    },
+    {
+      "timestamp": "0:09",
+      "text": "These guys are up to\nmaking something with iron"
+    },
+    {
+      "timestamp": "0:10",
+      "text": "or maybe making iron bars,"
+    },
+    {
+      "timestamp": "0:12",
+      "text": "or making some type of thing out of iron."
+    },
+    {
+      "timestamp": "0:15",
+      "text": "Right here is an old picture"
+    },
+    {
+      "timestamp": "0:17",
+      "text": "of some planes being made in a factory."
+    },
+    {
+      "timestamp": "0:20",
+      "text": "Let's just think, in very general terms,"
+    },
+    {
+      "timestamp": "0:21",
+      "text": "of things you need to produce anything."
+    },
+    {
+      "timestamp": "0:25",
+      "text": "First of all, you're\ngoing to need some land."
+    },
+    {
+      "timestamp": "0:28",
+      "text": "That's definitely true\nif you're running a farm,"
+    },
+    {
+      "timestamp": "0:30",
+      "text": "or if you're trying to produce timber."
+    },
+    {
+      "timestamp": "0:32",
+      "text": "You definitely need land\neven if you have a factory."
+    },
+    {
+      "timestamp": "0:34",
+      "text": "Obviously, both of these factories"
+    },
+    {
+      "timestamp": "0:36",
+      "text": "are sitting on top of some land."
+    },
+    {
+      "timestamp": "0:38",
+      "text": "Then, you're going to\nneed a building, maybe."
+    },
+    {
+      "timestamp": "0:42",
+      "text": "Most probably a building."
+    },
+    {
+      "timestamp": "0:44",
+      "text": "You're going to need\nsome tools and equipment."
+    },
+    {
+      "timestamp": "0:47",
+      "text": "Tools and equipment."
+    },
+    {
+      "timestamp": "0:50",
+      "text": "Then, you might need some raw material."
+    },
+    {
+      "timestamp": "0:53",
+      "text": "In this case it might be iron."
+    },
+    {
+      "timestamp": "0:54",
+      "text": "Over here too, you would need some metal."
+    },
+    {
+      "timestamp": "0:56",
+      "text": "You might need some\nelectricity or some oil"
+    },
+    {
+      "timestamp": "0:58",
+      "text": "to keep the production lines going."
+    },
+    {
+      "timestamp": "1:01",
+      "text": "You're going to need some raw materials."
+    },
+    {
+      "timestamp": "1:04",
+      "text": "Raw materials."
+    },
+    {
+      "timestamp": "1:06",
+      "text": "Then, you're going to\nneed people to actually"
+    },
+    {
+      "timestamp": "1:08",
+      "text": "work in your factory."
+    },
+    {
+      "timestamp": "1:09",
+      "text": "These guys putting these hot bars of iron"
+    },
+    {
+      "timestamp": "1:12",
+      "text": "inside of whatever this\nthing right over here is,"
+    },
+    {
+      "timestamp": "1:14",
+      "text": "or the people working on the factory line."
+    },
+    {
+      "timestamp": "1:16",
+      "text": "You don't see any here."
+    },
+    {
+      "timestamp": "1:17",
+      "text": "This must be off time."
+    },
+    {
+      "timestamp": "1:19",
+      "text": "You need people to actually\nwork on the factory line,"
+    },
+    {
+      "timestamp": "1:21",
+      "text": "to tighten bolts and\nall the rest of things."
+    },
+    {
+      "timestamp": "1:24",
+      "text": "You're going to need labor."
+    },
+    {
+      "timestamp": "1:27",
+      "text": "If you put all of these\nthings together ..."
+    },
+    {
+      "timestamp": "1:32",
+      "text": "Let me put them all together."
+    },
+    {
+      "timestamp": "1:34",
+      "text": "If you put all of these things together"
+    },
+    {
+      "timestamp": "1:37",
+      "text": "then you should be able\nto produce your product."
+    },
+    {
+      "timestamp": "1:41",
+      "text": "You'll be able to output\nwhatever you set yourself to do."
+    },
+    {
+      "timestamp": "1:46",
+      "text": "In the classical sense,"
+    },
+    {
+      "timestamp": "1:47",
+      "text": "when you think about all\nof these different things"
+    },
+    {
+      "timestamp": "1:49",
+      "text": "that you might put into production,"
+    },
+    {
+      "timestamp": "1:51",
+      "text": "sometimes they're referred to\nas the factors of production,"
+    },
+    {
+      "timestamp": "1:55",
+      "text": "they separate out ..."
+    },
+    {
+      "timestamp": "1:56",
+      "text": "This is in the classical sense."
+    },
+    {
+      "timestamp": "1:58",
+      "text": "They separate out building\nand the tools and equipment"
+    },
+    {
+      "timestamp": "2:01",
+      "text": "as one of the classes."
+    },
+    {
+      "timestamp": "2:02",
+      "text": "You have land."
+    },
+    {
+      "timestamp": "2:04",
+      "text": "You have labor and you have buildings."
+    },
+    {
+      "timestamp": "2:06",
+      "text": "Sometimes, just to throw it in there,"
+    },
+    {
+      "timestamp": "2:08",
+      "text": "sometimes you'll throw in management"
+    },
+    {
+      "timestamp": "2:09",
+      "text": "or organization in here."
+    },
+    {
+      "timestamp": "2:11",
+      "text": "Someone needs to figure out"
+    },
+    {
+      "timestamp": "2:12",
+      "text": "how to layout all of this type of thing."
+    },
+    {
+      "timestamp": "2:14",
+      "text": "This could also be a factor of production."
+    },
+    {
+      "timestamp": "2:16",
+      "text": "Buildings and tools and equipment,"
+    },
+    {
+      "timestamp": "2:18",
+      "text": "they're kind of separated\nout from everything else."
+    },
+    {
+      "timestamp": "2:21",
+      "text": "In the classical sense,"
+    },
+    {
+      "timestamp": "2:22",
+      "text": "they're referred to as capital."
+    },
+    {
+      "timestamp": "2:25",
+      "text": "They are referred to as capital."
+    },
+    {
+      "timestamp": "2:28",
+      "text": "They kind of have this\nseparate distinction,"
+    },
+    {
+      "timestamp": "2:30",
+      "text": "because these are things\nthat are made by human beings"
+    },
+    {
+      "timestamp": "2:33",
+      "text": "for the specific purpose\nof producing other things."
+    },
+    {
+      "timestamp": "2:37",
+      "text": "Obviously, there are other things"
+    },
+    {
+      "timestamp": "2:39",
+      "text": "that are made by human beings."
+    },
+    {
+      "timestamp": "2:41",
+      "text": "For example, you could have a ..."
+    },
+    {
+      "timestamp": "2:45",
+      "text": "Let me think of something\nthat's nicely ..."
+    },
+    {
+      "timestamp": "2:48",
+      "text": "A hat."
+    },
+    {
+      "timestamp": "2:49",
+      "text": "A hat is clearly made by a human being,"
+    },
+    {
+      "timestamp": "2:52",
+      "text": "but it's not produced\nto produce other things."
+    },
+    {
+      "timestamp": "2:56",
+      "text": "It's meant for fashion."
+    },
+    {
+      "timestamp": "2:57",
+      "text": "It's meant to kind of improve\nsomeone's quality of life."
+    },
+    {
+      "timestamp": "3:01",
+      "text": "It's not made to make other things."
+    },
+    {
+      "timestamp": "3:04",
+      "text": "In this case, the building and the tools,"
+    },
+    {
+      "timestamp": "3:06",
+      "text": "the whole reason why they were made"
+    },
+    {
+      "timestamp": "3:08",
+      "text": "is to make other things."
+    },
+    {
+      "timestamp": "3:10",
+      "text": "In the classical sense,"
+    },
+    {
+      "timestamp": "3:12",
+      "text": "they are referred to as capital."
+    },
+    {
+      "timestamp": "3:15",
+      "text": "If we go to kind of more modern times,"
+    },
+    {
+      "timestamp": "3:18",
+      "text": "you'll hear words like \"human capital\""
+    },
+    {
+      "timestamp": "3:27",
+      "text": "or \"financial capital.\""
+    },
+    {
+      "timestamp": "3:29",
+      "text": "You'll see a lot of\ndifferent types of capital"
+    },
+    {
+      "timestamp": "3:31",
+      "text": "that people try to talk about."
+    },
+    {
+      "timestamp": "3:33",
+      "text": "Human capital or financial capital,"
+    },
+    {
+      "timestamp": "3:35",
+      "text": "so what are they talking about?"
+    },
+    {
+      "timestamp": "3:37",
+      "text": "In the classical sense,"
+    },
+    {
+      "timestamp": "3:38",
+      "text": "capital were things that people made"
+    },
+    {
+      "timestamp": "3:41",
+      "text": "so that those things can\nhelp us make other things."
+    },
+    {
+      "timestamp": "3:44",
+      "text": "The analogy is, is human capital"
+    },
+    {
+      "timestamp": "3:46",
+      "text": "isn't just straight up labor."
+    },
+    {
+      "timestamp": "3:49",
+      "text": "It plays a role in it."
+    },
+    {
+      "timestamp": "3:50",
+      "text": "In modern times, when people\ntalk about human capital,"
+    },
+    {
+      "timestamp": "3:52",
+      "text": "they're trying to make the same analogy."
+    },
+    {
+      "timestamp": "3:55",
+      "text": "They're kind of\ninvestments made in humans,"
+    },
+    {
+      "timestamp": "3:57",
+      "text": "so that those humans are better\nat producing other things."
+    },
+    {
+      "timestamp": "4:01",
+      "text": "Human capital, when people refer to it,"
+    },
+    {
+      "timestamp": "4:04",
+      "text": "they are things like education, skills,"
+    },
+    {
+      "timestamp": "4:11",
+      "text": "talents that someone might have,"
+    },
+    {
+      "timestamp": "4:14",
+      "text": "talents, experience that someone\nmight have inside of them"
+    },
+    {
+      "timestamp": "4:19",
+      "text": "or that were invested in them,"
+    },
+    {
+      "timestamp": "4:21",
+      "text": "(if you think about the\nsituation of education)"
+    },
+    {
+      "timestamp": "4:24",
+      "text": "that make them more productive."
+    },
+    {
+      "timestamp": "4:26",
+      "text": "They're things that are\nthrown into a human being"
+    },
+    {
+      "timestamp": "4:28",
+      "text": "that make them able to\nproduce more output."
+    },
+    {
+      "timestamp": "4:31",
+      "text": "This is what people refer\nto as \"human capital\""
+    },
+    {
+      "timestamp": "4:34",
+      "text": "and how it's different than\njust straight up labor."
+    },
+    {
+      "timestamp": "4:37",
+      "text": "Labor is just ..."
+    },
+    {
+      "timestamp": "4:38",
+      "text": "Look, any human being can go there"
+    },
+    {
+      "timestamp": "4:40",
+      "text": "and move something from\none place to another"
+    },
+    {
+      "timestamp": "4:42",
+      "text": "or pick something up\nand put it on a shelf,"
+    },
+    {
+      "timestamp": "4:43",
+      "text": "or take it off of a shelf\nand put it on another shelf."
+    },
+    {
+      "timestamp": "4:46",
+      "text": "What human capital is, are\nthe investments in that person"
+    },
+    {
+      "timestamp": "4:49",
+      "text": "that make them more\nproductive, more skilled,"
+    },
+    {
+      "timestamp": "4:51",
+      "text": "more able to do more interesting things."
+    },
+    {
+      "timestamp": "4:54",
+      "text": "The same thing is true"
+    },
+    {
+      "timestamp": "4:56",
+      "text": "(just to throw it in there,"
+    },
+    {
+      "timestamp": "4:57",
+      "text": "just so you can kind of see this analogy)"
+    },
+    {
+      "timestamp": "4:59",
+      "text": "is financial capital."
+    },
+    {
+      "timestamp": "5:00",
+      "text": "You could just say, \"Look,\nthere's something …\""
+    },
+    {
+      "timestamp": "5:03",
+      "text": "There's money for money's sake"
+    },
+    {
+      "timestamp": "5:06",
+      "text": "that you could use to buy a hat,"
+    },
+    {
+      "timestamp": "5:07",
+      "text": "or that you could use to buy"
+    },
+    {
+      "timestamp": "5:09",
+      "text": "really almost any of these other things."
+    },
+    {
+      "timestamp": "5:11",
+      "text": "When people talk about financial capital"
+    },
+    {
+      "timestamp": "5:13",
+      "text": "they're talking about money"
+    },
+    {
+      "timestamp": "5:15",
+      "text": "that's being used for the purpose"
+    },
+    {
+      "timestamp": "5:17",
+      "text": "of producing more output."
+    },
+    {
+      "timestamp": "5:20",
+      "text": "You could view it as the money"
+    },
+    {
+      "timestamp": "5:22",
+      "text": "that you actually need to run a factory."
+    },
+    {
+      "timestamp": "5:26",
+      "text": "For example, they'll\ncall it working capital."
+    },
+    {
+      "timestamp": "5:28",
+      "text": "It's the money in the cash register,"
+    },
+    {
+      "timestamp": "5:30",
+      "text": "so that you can actually run your store"
+    },
+    {
+      "timestamp": "5:31",
+      "text": "or run your restaurant."
+    },
+    {
+      "timestamp": "5:32",
+      "text": "Or, it could be money that's\nput to work by buying ..."
+    },
+    {
+      "timestamp": "5:37",
+      "text": "Kind of traditional capital,"
+    },
+    {
+      "timestamp": "5:38",
+      "text": "for buying these capital goods,"
+    },
+    {
+      "timestamp": "5:40",
+      "text": "so that you can produce more output."
+    },
+    {
+      "timestamp": "5:41",
+      "text": "The whole idea here,"
+    },
+    {
+      "timestamp": "5:42",
+      "text": "I just want to introduce\nyou to the idea of capital."
+    },
+    {
+      "timestamp": "5:46",
+      "text": "It's central to the word\ncapitalism in it's classical sense"
+    },
+    {
+      "timestamp": "5:50",
+      "text": "and then maybe in the more modern sense."
+    },
+    {
+      "timestamp": "5:52",
+      "text": "Especially when people talk about"
+    },
+    {
+      "timestamp": "5:53",
+      "text": "something like human capital."
+    }
+  ],
+  "full_text": "If you wanted to build\nor produce most anything, I want to think a little bit about\nwhat you would need to do it. I have some pictures here, just to get our imagination going. These guys are up to\nmaking something with iron or maybe making iron bars, or making some type of thing out of iron. Right here is an old picture of some planes being made in a factory. Let's just think, in very general terms, of things you need to produce anything. First of all, you're\ngoing to need some land. That's definitely true\nif you're running a farm, or if you're trying to produce timber. You definitely need land\neven if you have a factory. Obviously, both of these factories are sitting on top of some land. Then, you're going to\nneed a building, maybe. Most probably a building. You're going to need\nsome tools and equipment. Tools and equipment. Then, you might need some raw material. In this case it might be iron. Over here too, you would need some metal. You might need some\nelectricity or some oil to keep the production lines going. You're going to need some raw materials. Raw materials. Then, you're going to\nneed people to actually work in your factory. These guys putting these hot bars of iron inside of whatever this\nthing right over here is, or the people working on the factory line. You don't see any here. This must be off time. You need people to actually\nwork on the factory line, to tighten bolts and\nall the rest of things. You're going to need labor. If you put all of these\nthings together ... Let me put them all together. If you put all of these things together then you should be able\nto produce your product. You'll be able to output\nwhatever you set yourself to do. In the classical sense, when you think about all\nof these different things that you might put into production, sometimes they're referred to\nas the factors of production, they separate out ... This is in the classical sense. They separate out building\nand the tools and equipment as one of the classes. You have land. You have labor and you have buildings. Sometimes, just to throw it in there, sometimes you'll throw in management or organization in here. Someone needs to figure out how to layout all of this type of thing. This could also be a factor of production. Buildings and tools and equipment, they're kind of separated\nout from everything else. In the classical sense, they're referred to as capital. They are referred to as capital. They kind of have this\nseparate distinction, because these are things\nthat are made by human beings for the specific purpose\nof producing other things. Obviously, there are other things that are made by human beings. For example, you could have a ... Let me think of something\nthat's nicely ... A hat. A hat is clearly made by a human being, but it's not produced\nto produce other things. It's meant for fashion. It's meant to kind of improve\nsomeone's quality of life. It's not made to make other things. In this case, the building and the tools, the whole reason why they were made is to make other things. In the classical sense, they are referred to as capital. If we go to kind of more modern times, you'll hear words like \"human capital\" or \"financial capital.\" You'll see a lot of\ndifferent types of capital that people try to talk about. Human capital or financial capital, so what are they talking about? In the classical sense, capital were things that people made so that those things can\nhelp us make other things. The analogy is, is human capital isn't just straight up labor. It plays a role in it. In modern times, when people\ntalk about human capital, they're trying to make the same analogy. They're kind of\ninvestments made in humans, so that those humans are better\nat producing other things. Human capital, when people refer to it, they are things like education, skills, talents that someone might have, talents, experience that someone\nmight have inside of them or that were invested in them, (if you think about the\nsituation of education) that make them more productive. They're things that are\nthrown into a human being that make them able to\nproduce more output. This is what people refer\nto as \"human capital\" and how it's different than\njust straight up labor. Labor is just ... Look, any human being can go there and move something from\none place to another or pick something up\nand put it on a shelf, or take it off of a shelf\nand put it on another shelf. What human capital is, are\nthe investments in that person that make them more\nproductive, more skilled, more able to do more interesting things. The same thing is true (just to throw it in there, just so you can kind of see this analogy) is financial capital. You could just say, \"Look,\nthere's something …\" There's money for money's sake that you could use to buy a hat, or that you could use to buy really almost any of these other things. When people talk about financial capital they're talking about money that's being used for the purpose of producing more output. You could view it as the money that you actually need to run a factory. For example, they'll\ncall it working capital. It's the money in the cash register, so that you can actually run your store or run your restaurant. Or, it could be money that's\nput to work by buying ... Kind of traditional capital, for buying these capital goods, so that you can produce more output. The whole idea here, I just want to introduce\nyou to the idea of capital. It's central to the word\ncapitalism in it's classical sense and then maybe in the more modern sense. Especially when people talk about something like human capital.",
+  "segment_count": 147
+}

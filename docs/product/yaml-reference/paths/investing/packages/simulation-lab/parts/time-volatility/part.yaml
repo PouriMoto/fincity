@@ -1,0 +1,22 @@
+schema_version: 1
+id: investing.simulation-lab.time-volatility
+version: 1
+order: 20
+status: planned
+title:
+  fa: اثر زمان و نوسان
+  en: Time and volatility
+description:
+  fa: مقایسه اثر زمان و نوسان در سناریوهای فرضی.
+  en: Compare time and volatility in hypothetical scenarios.
+learning_objectives:
+- id: investing.simulation-lab.time-volatility.objective.1
+  text:
+    fa: فرد بتواند مقایسه اثر زمان و نوسان در سناریوهای فرضی.
+    en: Learners can Compare time and volatility in hypothetical scenarios.
+  status: draft_for_review
+lesson_ids:
+- time-volatility-lab
+activity_ids: []
+indicator_ids:
+- time_horizon_understanding

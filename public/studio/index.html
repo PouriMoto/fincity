@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Finance City · Content Studio</title>
+<style>
+:root{--bg:#f6f8fa;--card:#fff;--ink:#10233b;--mut:#5b6b7b;--line:#d5dde4;--pri:#0e7c86;--ok:#2e9e5b;--bad:#e4572e;--warn:#c98a00;--add:#e6f6ec;--del:#fdeceb}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1620;--card:#15222f;--ink:#e6edf3;--mut:#9fb0c0;--line:#27384a;--pri:#38b6c1;--add:#12301f;--del:#3a1b18}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.8 Vazirmatn,Tahoma,system-ui,sans-serif}
+header{display:flex;gap:.75rem;align-items:center;flex-wrap:wrap;padding:.6rem 1rem;border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5}
+header h1{font-size:1.05rem;margin:0;color:var(--pri)}
+nav{display:flex;gap:.25rem;flex-wrap:wrap}
+nav button{background:transparent;color:var(--ink);border:1px solid transparent;border-radius:8px;padding:.25rem .7rem;cursor:pointer;font:inherit}
+nav button.on{background:var(--pri);color:#fff}
+nav .n{background:var(--bad);color:#fff;border-radius:99px;padding:0 .4rem;font-size:.75rem;margin-inline-start:.3rem}
+main{max-width:62rem;margin:0 auto;padding:1rem}
+h2{font-size:1.15rem;margin:.2rem 0 .6rem}h3{font-size:1rem;margin:.8rem 0 .3rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;margin:.7rem 0}
+.row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin:.35rem 0}
+.row>label{min-width:8rem;color:var(--mut);font-size:.85rem}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}@media(max-width:640px){.grid2{grid-template-columns:1fr}}
+input,select,textarea,button{font:inherit;color:inherit}
+input,select,textarea{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:.3rem .6rem;min-width:0}
+input[type=text],input[type=password],input[type=number],input:not([type]),textarea,select{width:100%}
+.row input,.row select{width:auto;flex:1 1 12rem}
+textarea{min-height:6rem;resize:vertical;font-family:ui-monospace,Consolas,monospace;font-size:.85rem;line-height:1.6}
+button.b{background:var(--pri);color:#fff;border:0;border-radius:8px;padding:.3rem .9rem;cursor:pointer}
+button.b.sec{background:transparent;color:var(--ink);border:1px solid var(--line)}
+button.b.red{background:var(--bad)}button.b:disabled{opacity:.45;cursor:not-allowed}
+.mut{color:var(--mut);font-size:.85rem}.ok{color:var(--ok)}.bad{color:var(--bad)}.warn{color:var(--warn)}
+.tag{display:inline-block;border-radius:6px;padding:0 .45rem;font-size:.75rem;border:1px solid var(--line)}
+.tag.new{background:var(--add)}.tag.mod{background:var(--del)}
+.errs{border:1px solid var(--bad);border-radius:10px;padding:.4rem .8rem;margin:.5rem 0;background:var(--del)}
+.errs li{margin:.1rem 0}.errs code{direction:ltr;unicode-bidi:embed}
+details{border:1px solid var(--line);border-radius:10px;padding:.2rem .6rem;margin:.35rem 0;background:var(--card)}
+summary{cursor:pointer;color:var(--ink)}
+fieldset{border:1px solid var(--line);border-radius:10px;margin:.4rem 0;padding:.3rem .7rem}legend{color:var(--mut);font-size:.8rem}
+table.sc{border-collapse:collapse;width:100%;font-size:.85rem}.sc td,.sc th{border-bottom:1px solid var(--line);padding:.15rem .4rem;text-align:start}
+.diff{direction:ltr;text-align:left;font:12px/1.5 ui-monospace,Consolas,monospace;border:1px solid var(--line);border-radius:8px;overflow:auto;max-height:28rem;margin:.3rem 0}
+.diff div{white-space:pre-wrap;padding:0 .5rem;overflow-wrap:anywhere}.diff .a{background:var(--add)}.diff .d{background:var(--del)}.diff .g{color:var(--mut)}
+.slot{display:flex;gap:.8rem;align-items:flex-start;flex-wrap:wrap}.slot img{max-width:14rem;max-height:8rem;border-radius:8px;border:1px solid var(--line)}
+#toast{position:fixed;bottom:1rem;inset-inline-start:1rem;max-width:26rem;background:var(--ink);color:var(--bg);border-radius:10px;padding:.5rem .9rem;display:none;z-index:9}
+.ltr{direction:ltr;text-align:left}
+/* S1: same look as the site (tokens from src/styles: teal brand, amber action, 14px cards, Vazirmatn) */
+:root{--pri:#0f766e;--acc:#f2a900;--acc-ink:#1a1405;--r:14px}
+@media (prefers-color-scheme:dark){:root{--pri:#38b6c1}}
+header{box-shadow:0 1px 0 var(--line),0 6px 18px rgba(16,35,59,.05)}
+header h1{display:flex;align-items:center;gap:.5rem;font-size:1.05rem}header h1 svg{width:28px;height:28px;flex:none}header h1 small{color:var(--mut);font-weight:400;font-size:.8rem}
+nav button{border-radius:999px;min-height:36px;padding:.2rem .9rem}nav button:hover{background:color-mix(in srgb,var(--pri) 12%,transparent)}
+.card{border-radius:var(--r);box-shadow:0 1px 2px rgba(16,35,59,.04)}
+button.b{border-radius:10px;min-height:38px;padding:.35rem 1.1rem;font-weight:700}
+button.b:not(.sec):not(.red){background:var(--acc);color:var(--acc-ink)}button.b:not(.sec):not(.red):hover{filter:brightness(.95)}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+input,select,textarea{border-radius:10px;min-height:38px}
+@media (max-width:640px){header{padding:.5rem .7rem}main{padding:.7rem}.row>label{min-width:100%}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><h1><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0f766e"/><path d="M6 25V15l5-3v13M13 25V9l6-3v19M21 25V13l5 3v9" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="23" cy="8" r="3" fill="#f5b942"/></svg>Finance City <small>Content Studio</small></h1><nav id="nav"></nav></header>
+<main id="main"><p class="mut">در حال بارگذاری…</p></main>
+<div id="toast"></div>
+<script src="rules.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

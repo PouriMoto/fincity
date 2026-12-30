@@ -1,0 +1,22 @@
+schema_version: 1
+id: investing.markets-tools.market-mechanics
+version: 1
+order: 20
+status: planned
+title:
+  fa: سازوکار کلی بازارها
+  en: How markets work
+description:
+  fa: شناخت نقش بازار و سازوکار مبادله در سطح مفهومی.
+  en: Understand market roles and trading mechanisms conceptually.
+learning_objectives:
+- id: investing.markets-tools.market-mechanics.objective.1
+  text:
+    fa: فرد بتواند شناخت نقش بازار و سازوکار مبادله در سطح مفهومی.
+    en: Learners can Understand market roles and trading mechanisms conceptually.
+  status: draft_for_review
+lesson_ids:
+- market-mechanics
+activity_ids: []
+indicator_ids:
+- risk_return_understanding

@@ -1,0 +1,23 @@
+schema_version: 1
+id: resilience.debt.debt-prevention
+version: 1
+order: 40
+status: planned
+title:
+  fa: پیشگیری از چرخه بدهی
+  en: Avoiding debt cycles
+description:
+  fa: شناخت عوامل خطر و طراحی بازبینی تعهدات.
+  en: Recognise risk factors and design an obligations review.
+learning_objectives:
+- id: resilience.debt.debt-prevention.objective.1
+  text:
+    fa: فرد بتواند شناخت عوامل خطر و طراحی بازبینی تعهدات.
+    en: Learners can Recognise risk factors and design an obligations review.
+  status: draft_for_review
+lesson_ids:
+- debt-review
+activity_ids:
+- resilience.debt.worksheet
+indicator_ids:
+- debt_review_followthrough

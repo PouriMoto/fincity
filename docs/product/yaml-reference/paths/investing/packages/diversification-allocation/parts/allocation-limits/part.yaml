@@ -1,0 +1,22 @@
+schema_version: 1
+id: investing.diversification-allocation.allocation-limits
+version: 1
+order: 40
+status: planned
+title:
+  fa: محدودیت‌های تخصیص ساده
+  en: Limits of simple allocation
+description:
+  fa: شناخت اینکه الگوهای ساده نسخه شخصی نیستند.
+  en: Recognise that simple templates are not personal prescriptions.
+learning_objectives:
+- id: investing.diversification-allocation.allocation-limits.objective.1
+  text:
+    fa: فرد بتواند شناخت اینکه الگوهای ساده نسخه شخصی نیستند.
+    en: Learners can Recognise that simple templates are not personal prescriptions.
+  status: draft_for_review
+lesson_ids:
+- allocation-limitations
+activity_ids: []
+indicator_ids:
+- diversification_understanding

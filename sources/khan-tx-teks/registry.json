@@ -1,0 +1,2486 @@
+{
+  "course_slug": "financial-literacy-tx-teks",
+  "course_title": "Financial literacy (TX TEKS)",
+  "course_description": "",
+  "scraped_at": "2026-12-16",
+  "stats": {
+    "units": 12,
+    "lessons": 96,
+    "articles": 107,
+    "videos": 105,
+    "transcripts_extracted": 105
+  },
+  "units": [
+    {
+      "id": "xf4afc3cd85faa1e6",
+      "title": "Budgeting and saving",
+      "description": "Manage your money with confidence by learning to budget, cut costs, and save for what matters.",
+      "lessons": [
+        {
+          "id": "xf2a7ab3f289bb491",
+          "title": "Budgeting",
+          "articles": [
+            {
+              "slug": "what-is-a-budget",
+              "title": "What is a budget?",
+              "file": "articles/what-is-a-budget.json",
+              "text_length": 1699
+            },
+            {
+              "slug": "planning-a-budget-start",
+              "title": "Planning a budget: How do you start?",
+              "file": "articles/planning-a-budget-start.json",
+              "text_length": 1702
+            },
+            {
+              "slug": "building-a-budget",
+              "title": "How do you build a budget?",
+              "file": "articles/building-a-budget.json",
+              "text_length": 3450
+            }
+          ],
+          "videos": [
+            {
+              "slug": "budgeting-and-the-503020-rule",
+              "title": "Budgeting and the 50:30:20 rule",
+              "file": "transcripts/budgeting-and-the-503020-rule.json",
+              "segment_count": 75,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 3,
+          "video_count": 1,
+          "transcript_count": 1
+        },
+        {
+          "id": "xc5748927a27f1288",
+          "title": "Reducing expenses",
+          "articles": [
+            {
+              "slug": "unit-pricing-how-to-spend-less-by-paying-more",
+              "title": "Unit pricing: how to spend less by paying more",
+              "file": "articles/unit-pricing-how-to-spend-less-by-paying-more.json",
+              "text_length": 1648
+            }
+          ],
+          "videos": [
+            {
+              "slug": "unit-pricing-to-figure-out-the-better-deal",
+              "title": "What is the better deal?",
+              "file": "transcripts/unit-pricing-to-figure-out-the-better-deal.json",
+              "segment_count": 76,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 1,
+          "video_count": 1,
+          "transcript_count": 1
+        },
+        {
+          "id": "x935b1bf05b73db97",
+          "title": "Budgeting and saving: Quiz 1",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "x7a0017f5669a7d15",
+          "title": "Saving money",
+          "articles": [
+            {
+              "slug": "why-and-how-should-i-save-money",
+              "title": "Why and how should I save money?",
+              "file": "articles/why-and-how-should-i-save-money.json",
+              "text_length": 1525
+            },
+            {
+              "slug": "smart-saving-strategies",
+              "title": "Planned and unplanned expenses",
+              "file": "articles/smart-saving-strategies.json",
+              "text_length": 1520
+            },
+            {
+              "slug": "how-do-i-save-wisely",
+              "title": "I am ready to save. What is the next step?",
+              "file": "articles/how-do-i-save-wisely.json",
+              "text_length": 2009
+            },
+            {
+              "slug": "saving-wisely",
+              "title": "Saving wisely",
+              "file": "articles/saving-wisely.json",
+              "text_length": 2704
+            },
+            {
+              "slug": "pay-yourself-first",
+              "title": "Pay yourself first",
+              "file": "articles/pay-yourself-first.json",
+              "text_length": 1777
+            }
+          ],
+          "videos": [
+            {
+              "slug": "why-and-how-to-save",
+              "title": "Why and how to save",
+              "file": "transcripts/why-and-how-to-save.json",
+              "segment_count": 60,
+              "has_transcript": true
+            },
+            {
+              "slug": "emergency-funds",
+              "title": "Saving wisely: emergency fund",
+              "file": "transcripts/emergency-funds.json",
+              "segment_count": 52,
+              "has_transcript": true
+            },
+            {
+              "slug": "paying-yourself-first",
+              "title": "Paying yourself first",
+              "file": "transcripts/paying-yourself-first.json",
+              "segment_count": 79,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 5,
+          "video_count": 3,
+          "transcript_count": 3
+        },
+        {
+          "id": "x323fd113a6767134",
+          "title": "Budgeting and saving: Quiz 2",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "x4341a09b4dad69cb",
+          "title": "Budgeting and saving: Unit test",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        }
+      ],
+      "article_count": 9,
+      "video_count": 5,
+      "transcript_count": 5
+    },
+    {
+      "id": "xd0113a6dc2a84a7f",
+      "title": "Consumer credit",
+      "description": "Learn how credit scores, credit cards, and payment methods shape your financial life.",
+      "lessons": [
+        {
+          "id": "xae715f784eff5147",
+          "title": "Credit score",
+          "articles": [
+            {
+              "slug": "what-is-a-credit-score",
+              "title": "What is a credit score?",
+              "file": "articles/what-is-a-credit-score.json",
+              "text_length": 4243
+            },
+            {
+              "slug": "how-do-i-raise-my-credit-score",
+              "title": "How do I raise my credit score?",
+              "file": "articles/how-do-i-raise-my-credit-score.json",
+              "text_length": 2893
+            },
+            {
+              "slug": "what-does-and-doesn-t-change-your-credit-score",
+              "title": "What does and doesn't change your credit score",
+              "file": "articles/what-does-and-doesn-t-change-your-credit-score.json",
+              "text_length": 4013
+            },
+            {
+              "slug": "what-is-a-credit-report",
+              "title": "What is a credit report?",
+              "file": "articles/what-is-a-credit-report.json",
+              "text_length": 3671
+            },
+            {
+              "slug": "what-to-look-for-credit-report",
+              "title": "What to look for on a credit report",
+              "file": "articles/what-to-look-for-credit-report.json",
+              "text_length": 6073
+            }
+          ],
+          "videos": [
+            {
+              "slug": "what-is-a-credit-score",
+              "title": "What is a credit score?",
+              "file": "transcripts/what-is-a-credit-score.json",
+              "segment_count": 51,
+              "has_transcript": true
+            },
+            {
+              "slug": "what-can-change-your-credit-score",
+              "title": "What can change your credit score?",
+              "file": "transcripts/what-can-change-your-credit-score.json",
+              "segment_count": 116,
+              "has_transcript": true
+            },
+            {
+              "slug": "reading-a-credit-report",
+              "title": "Reading a credit report",
+              "file": "transcripts/reading-a-credit-report.json",
+              "segment_count": 122,
+              "has_transcript": true
+            },
+            {
+              "slug": "reading-a-credit-report-part-2",
+              "title": "Reading a credit report: part 2",
+              "file": "transcripts/reading-a-credit-report-part-2.json",
+              "segment_count": 32,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 5,
+          "video_count": 4,
+          "transcript_count": 4
+        },
+        {
+          "id": "xd452ee56188ed823",
+          "title": "Consumer credit: Quiz 1",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "x03adc07b29c41160",
+          "title": "Credit cards",
+          "articles": [
+            {
+              "slug": "what-is-a-credit-card",
+              "title": "What is a credit card?",
+              "file": "articles/what-is-a-credit-card.json",
+              "text_length": 1801
+            },
+            {
+              "slug": "choosing-a-credit-card-credit-card-types",
+              "title": "Choosing a credit card: credit card types",
+              "file": "articles/choosing-a-credit-card-credit-card-types.json",
+              "text_length": 2879
+            },
+            {
+              "slug": "choosing-a-credit-card-what-to-look-for",
+              "title": "Choosing a credit card: what to look for",
+              "file": "articles/choosing-a-credit-card-what-to-look-for.json",
+              "text_length": 4122
+            },
+            {
+              "slug": "understanding-credit-card-terms",
+              "title": "Understanding credit card terms",
+              "file": "articles/understanding-credit-card-terms.json",
+              "text_length": 3217
+            },
+            {
+              "slug": "when-and-how-should-you-transfer-your-credit-car-balance",
+              "title": "When and how should you transfer your credit card balance?",
+              "file": "articles/when-and-how-should-you-transfer-your-credit-car-balance.json",
+              "text_length": 4605
+            }
+          ],
+          "videos": [
+            {
+              "slug": "schumer-boxes-and-the-things-you-should-know-about-your-credit-cards",
+              "title": "Schumer boxes and the things you should know about your credit cards",
+              "file": "transcripts/schumer-boxes-and-the-things-you-should-know-about-your-credit-cards.json",
+              "segment_count": 129,
+              "has_transcript": true
+            },
+            {
+              "slug": "which-credit-card-is-better-for-you",
+              "title": "Which credit card is better for you?",
+              "file": "transcripts/which-credit-card-is-better-for-you.json",
+              "segment_count": 100,
+              "has_transcript": true
+            },
+            {
+              "slug": "introductory-rates-and-balance-transfers",
+              "title": "Introductory rates and balance transfers",
+              "file": "transcripts/introductory-rates-and-balance-transfers.json",
+              "segment_count": 116,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 5,
+          "video_count": 3,
+          "transcript_count": 3
+        },
+        {
+          "id": "x65469acafc53e179",
+          "title": "Consumer credit: Quiz 2",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "xb2228eef9b79a2ab",
+          "title": "Payment methods",
+          "articles": [
+            {
+              "slug": "using-cash-vs-credit-card",
+              "title": "Using cash vs. credit card, and other payment methods",
+              "file": "articles/using-cash-vs-credit-card.json",
+              "text_length": 4173
+            },
+            {
+              "slug": "comparing-payment-methods",
+              "title": "Comparing payment methods",
+              "file": "articles/comparing-payment-methods.json",
+              "text_length": 3824
+            },
+            {
+              "slug": "digital-wallets-and-payment-apps",
+              "title": "Digital wallets and payment apps",
+              "file": "articles/digital-wallets-and-payment-apps.json",
+              "text_length": 3652
+            }
+          ],
+          "videos": [
+            {
+              "slug": "payment-methods-intro",
+              "title": "Payment methods intro",
+              "file": "transcripts/payment-methods-intro.json",
+              "segment_count": 162,
+              "has_transcript": true
+            },
+            {
+              "slug": "scenario-comparing-payment-methods",
+              "title": "Scenario: comparing payment methods",
+              "file": "transcripts/scenario-comparing-payment-methods.json",
+              "segment_count": 112,
+              "has_transcript": true
+            },
+            {
+              "slug": "digital-payment-methods",
+              "title": "Digital payment methods",
+              "file": "transcripts/digital-payment-methods.json",
+              "segment_count": 105,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 3,
+          "video_count": 3,
+          "transcript_count": 3
+        },
+        {
+          "id": "xb7c5f6cafb4ebb76",
+          "title": "Consumer credit: Quiz 3",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "xb8df1e0cf453dbc4",
+          "title": "Consumer credit: Unit test",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        }
+      ],
+      "article_count": 13,
+      "video_count": 10,
+      "transcript_count": 10
+    },
+    {
+      "id": "xb5510a17c1c9a147",
+      "title": "Financial goals",
+      "description": "Build the skills to make informed money decisions and set financial goals for your future.",
+      "lessons": [
+        {
+          "id": "xb59b557ec0d328ea",
+          "title": "Money personality",
+          "articles": [
+            {
+              "slug": "money-personality",
+              "title": "Money personality",
+              "file": "articles/money-personality.json",
+              "text_length": 3758
+            },
+            {
+              "slug": "money-personality-strategies",
+              "title": "Money personality strategies",
+              "file": "articles/money-personality-strategies.json",
+              "text_length": 3322
+            },
+            {
+              "slug": "what-influences-your-money-decisions",
+              "title": "What influences your money decisions?",
+              "file": "articles/what-influences-your-money-decisions.json",
+              "text_length": 5034
+            }
+          ],
+          "videos": [
+            {
+              "slug": "money-personalities",
+              "title": "Money personalities",
+              "file": "transcripts/money-personalities.json",
+              "segment_count": 85,
+              "has_transcript": true
+            },
+            {
+              "slug": "psychology-of-money-part-1",
+              "title": "Psychology of money part 1",
+              "file": "transcripts/psychology-of-money-part-1.json",
+              "segment_count": 120,
+              "has_transcript": true
+            },
+            {
+              "slug": "psychology-of-money-part-2",
+              "title": "Psychology of money part 2",
+              "file": "transcripts/psychology-of-money-part-2.json",
+              "segment_count": 66,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 3,
+          "video_count": 3,
+          "transcript_count": 3
+        },
+        {
+          "id": "x4fb682538b21f702",
+          "title": "Charitable giving",
+          "articles": [
+            {
+              "slug": "charitable-giving-what-why-and-how",
+              "title": "Charitable Giving: What, Why, and How",
+              "file": "articles/charitable-giving-what-why-and-how.json",
+              "text_length": 4415
+            },
+            {
+              "slug": "how-to-give-to-a-charity",
+              "title": "How to give to a charity",
+              "file": "articles/how-to-give-to-a-charity.json",
+              "text_length": 3129
+            }
+          ],
+          "videos": [
+            {
+              "slug": "charitable-giving",
+              "title": "Charitable giving",
+              "file": "transcripts/charitable-giving.json",
+              "segment_count": 45,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 2,
+          "video_count": 1,
+          "transcript_count": 1
+        },
+        {
+          "id": "x568587f0b5fae040",
+          "title": "Financial goals: Quiz 1",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "xa59653d4e826a4af",
+          "title": "SMART goals",
+          "articles": [
+            {
+              "slug": "smart-goals",
+              "title": "SMART goals",
+              "file": "articles/smart-goals.json",
+              "text_length": 3698
+            },
+            {
+              "slug": "writing-your-own-smart-goals",
+              "title": "Writing your own SMART goals",
+              "file": "articles/writing-your-own-smart-goals.json",
+              "text_length": 3935
+            }
+          ],
+          "videos": [
+            {
+              "slug": "smart-goals",
+              "title": "What are SMART goals and why do they matter?",
+              "file": "transcripts/smart-goals.json",
+              "segment_count": 108,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 2,
+          "video_count": 1,
+          "transcript_count": 1
+        },
+        {
+          "id": "x6156301392b46843",
+          "title": "Short, medium, and long term goals",
+          "articles": [
+            {
+              "slug": "short-medium-and-long-term-goals",
+              "title": "Short, medium, and long term goals",
+              "file": "articles/short-medium-and-long-term-goals.json",
+              "text_length": 2482
+            },
+            {
+              "slug": "how-to-create-a-financial-plan-with-short-medium-and-long-term-goals",
+              "title": "How to create a financial plan with short, medium, and long term goals",
+              "file": "articles/how-to-create-a-financial-plan-with-short-medium-and-long-term-goals.json",
+              "text_length": 4180
+            }
+          ],
+          "videos": [
+            {
+              "slug": "short-medium-and-long-term-financial-goals",
+              "title": "Short, medium and long term financial goals",
+              "file": "transcripts/short-medium-and-long-term-financial-goals.json",
+              "segment_count": 79,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 2,
+          "video_count": 1,
+          "transcript_count": 1
+        },
+        {
+          "id": "x15e9e4d44f1e8eed",
+          "title": "Net worth",
+          "articles": [
+            {
+              "slug": "assets-liabilities-and-net-worth",
+              "title": "Assets, liabilities, and net worth",
+              "file": "articles/assets-liabilities-and-net-worth.json",
+              "text_length": 3020
+            }
+          ],
+          "videos": [
+            {
+              "slug": "net-worth",
+              "title": "What is net worth?",
+              "file": "transcripts/net-worth.json",
+              "segment_count": 122,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 1,
+          "video_count": 1,
+          "transcript_count": 1
+        },
+        {
+          "id": "x31ad413e03727f4a",
+          "title": "Financial goals: Quiz 2",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "x2d74c07395b4e04e",
+          "title": "Financial goals: Unit test",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        }
+      ],
+      "article_count": 10,
+      "video_count": 7,
+      "transcript_count": 7
+    },
+    {
+      "id": "x73b31766965da28a",
+      "title": "Loans and debt",
+      "description": "Learn how loans and debt work so you can borrow wisely and manage debt with confidence.",
+      "lessons": [
+        {
+          "id": "x22b3d3a712d57a40",
+          "title": "Borrowing money",
+          "articles": [
+            {
+              "slug": "loans-and-credit",
+              "title": "Loans and credit",
+              "file": "articles/loans-and-credit.json",
+              "text_length": 10652
+            },
+            {
+              "slug": "qualifications-needed-to-get-a-loan",
+              "title": "Qualifications needed to get a loan",
+              "file": "articles/qualifications-needed-to-get-a-loan.json",
+              "text_length": 3391
+            },
+            {
+              "slug": "fin-lit-predatory-lending",
+              "title": "Predatory lending",
+              "file": "articles/fin-lit-predatory-lending.json",
+              "text_length": 4224
+            },
+            {
+              "slug": "understanding-your-rights-credit-and-loan-laws",
+              "title": "Understanding your rights: Credit and loan laws",
+              "file": "articles/understanding-your-rights-credit-and-loan-laws.json",
+              "text_length": 4589
+            }
+          ],
+          "videos": [
+            {
+              "slug": "sources-of-loans-credit",
+              "title": "Sources of loans/credit",
+              "file": "transcripts/sources-of-loans-credit.json",
+              "segment_count": 107,
+              "has_transcript": true
+            },
+            {
+              "slug": "how-do-i-get-a-loan",
+              "title": "How do I get a loan?",
+              "file": "transcripts/how-do-i-get-a-loan.json",
+              "segment_count": 134,
+              "has_transcript": true
+            },
+            {
+              "slug": "consumer-loan-laws",
+              "title": "Consumer loan laws",
+              "file": "transcripts/consumer-loan-laws.json",
+              "segment_count": 90,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 4,
+          "video_count": 3,
+          "transcript_count": 3
+        },
+        {
+          "id": "x4a8ed161d21683cb",
+          "title": "Loans and debt: Quiz 1",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "x8e5520491ccb2b1f",
+          "title": "Types of loans",
+          "articles": [
+            {
+              "slug": "revolving-credit-and-installment-credit",
+              "title": "Revolving credit and installment credit",
+              "file": "articles/revolving-credit-and-installment-credit.json",
+              "text_length": 7342
+            },
+            {
+              "slug": "secured-vs-unsecured-credit-what-is-the-difference",
+              "title": "Secured vs unsecured credit: What is the difference?",
+              "file": "articles/secured-vs-unsecured-credit-what-is-the-difference.json",
+              "text_length": 4615
+            }
+          ],
+          "videos": [
+            {
+              "slug": "revolving-vs-installment-credit",
+              "title": "Revolving credit vs. installment credit: what's the difference?",
+              "file": "transcripts/revolving-vs-installment-credit.json",
+              "segment_count": 59,
+              "has_transcript": true
+            },
+            {
+              "slug": "secured-and-unsecured-credit",
+              "title": "Secured and unsecured credit",
+              "file": "transcripts/secured-and-unsecured-credit.json",
+              "segment_count": 101,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 2,
+          "video_count": 2,
+          "transcript_count": 2
+        },
+        {
+          "id": "xab26eec3d303172c",
+          "title": "Loans and debt: Quiz 2",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "xda6b68f40f02d49f",
+          "title": "Terms of borrowing",
+          "articles": [
+            {
+              "slug": "what-is-apr-and-why-does-it-matter",
+              "title": "What is APR and why does it matter?",
+              "file": "articles/what-is-apr-and-why-does-it-matter.json",
+              "text_length": 4964
+            },
+            {
+              "slug": "types-of-interest-rates",
+              "title": "Types of interest rates",
+              "file": "articles/types-of-interest-rates.json",
+              "text_length": 2858
+            }
+          ],
+          "videos": [
+            {
+              "slug": "apr",
+              "title": "Credit 101: What is APR and why does it matter?",
+              "file": "transcripts/apr.json",
+              "segment_count": 85,
+              "has_transcript": true
+            },
+            {
+              "slug": "fixed-variable-and-introductory-interest-rates",
+              "title": "Fixed, variable and introductory interest rates",
+              "file": "transcripts/fixed-variable-and-introductory-interest-rates.json",
+              "segment_count": 135,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 2,
+          "video_count": 2,
+          "transcript_count": 2
+        },
+        {
+          "id": "x151e21fa19f83828",
+          "title": "Loans and debt: Quiz 3",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "xe8bbd5060f87fd26",
+          "title": "Debt",
+          "articles": [
+            {
+              "slug": "debt-and-its-causes",
+              "title": "Debt and its causes",
+              "file": "articles/debt-and-its-causes.json",
+              "text_length": 5148
+            },
+            {
+              "slug": "debt-repayment",
+              "title": "Debt and debt repayment",
+              "file": "articles/debt-repayment.json",
+              "text_length": 4149
+            },
+            {
+              "slug": "mastering-debt-key-terms-explained",
+              "title": "Mastering debt: Key terms explained",
+              "file": "articles/mastering-debt-key-terms-explained.json",
+              "text_length": 3894
+            },
+            {
+              "slug": "understanding-debt-payoff-and-amortization",
+              "title": "Understanding debt payoff and amortization",
+              "file": "articles/understanding-debt-payoff-and-amortization.json",
+              "text_length": 3138
+            }
+          ],
+          "videos": [
+            {
+              "slug": "debt",
+              "title": "Debt",
+              "file": "transcripts/debt.json",
+              "segment_count": 124,
+              "has_transcript": true
+            },
+            {
+              "slug": "high-rate-vs-snowball-method",
+              "title": "High rate vs snowball method",
+              "file": "transcripts/high-rate-vs-snowball-method.json",
+              "segment_count": 164,
+              "has_transcript": true
+            },
+            {
+              "slug": "debt-management",
+              "title": "Debt management",
+              "file": "transcripts/debt-management.json",
+              "segment_count": 168,
+              "has_transcript": true
+            },
+            {
+              "slug": "amortization-schedules-and-time-to-pay-off",
+              "title": "Amortization schedules and time to pay off",
+              "file": "transcripts/amortization-schedules-and-time-to-pay-off.json",
+              "segment_count": 101,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 4,
+          "video_count": 4,
+          "transcript_count": 4
+        },
+        {
+          "id": "x49a4d1b1686a39ab",
+          "title": "Loans and debt: Quiz 4",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "xf80abaa3adc002fe",
+          "title": "Bankruptcy",
+          "articles": [
+            {
+              "slug": "bankruptcy",
+              "title": "Bankruptcy",
+              "file": "articles/bankruptcy.json",
+              "text_length": 5473
+            }
+          ],
+          "videos": [
+            {
+              "slug": "bankruptcy-impact",
+              "title": "Bankruptcy impact",
+              "file": "transcripts/bankruptcy-impact.json",
+              "segment_count": 62,
+              "has_transcript": true
+            },
+            {
+              "slug": "personal-bankruptcy-chapters-7-and-13",
+              "title": "Personal bankruptcy:  Chapters 7 and 13",
+              "file": "transcripts/personal-bankruptcy-chapters-7-and-13.json",
+              "segment_count": 302,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 1,
+          "video_count": 2,
+          "transcript_count": 2
+        },
+        {
+          "id": "x9853bd5fd11e9104",
+          "title": "Loans and debt: Unit test",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        }
+      ],
+      "article_count": 13,
+      "video_count": 13,
+      "transcript_count": 13
+    },
+    {
+      "id": "x2f9051e80eea80c0",
+      "title": "Insurance",
+      "description": "Explore how insurance helps manage risk and protect your health, property, income, and financial future.",
+      "lessons": [
+        {
+          "id": "x5e454d1d47aabdbe",
+          "title": "What is risk and how to manage it?",
+          "articles": [
+            {
+              "slug": "introduction-to-risk-and-risk-management",
+              "title": "Introduction to risk and risk management",
+              "file": "articles/introduction-to-risk-and-risk-management.json",
+              "text_length": 5489
+            },
+            {
+              "slug": "risk-management",
+              "title": "Risk management",
+              "file": "articles/risk-management.json",
+              "text_length": 4607
+            }
+          ],
+          "videos": [
+            {
+              "slug": "types-of-financial-risk",
+              "title": "Types of financial risks",
+              "file": "transcripts/types-of-financial-risk.json",
+              "segment_count": 151,
+              "has_transcript": true
+            },
+            {
+              "slug": "ways-to-manage-financial-risk",
+              "title": "Ways to manage financial risk",
+              "file": "transcripts/ways-to-manage-financial-risk.json",
+              "segment_count": 106,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 2,
+          "video_count": 2,
+          "transcript_count": 2
+        },
+        {
+          "id": "x043f23d55dcbf9ad",
+          "title": "Insurance basics and terminology",
+          "articles": [
+            {
+              "slug": "introduction-to-insurance",
+              "title": "Introduction to insurance",
+              "file": "articles/introduction-to-insurance.json",
+              "text_length": 3768
+            },
+            {
+              "slug": "how-to-read-an-insurance-contract",
+              "title": "How to read an insurance contract",
+              "file": "articles/how-to-read-an-insurance-contract.json",
+              "text_length": 5304
+            }
+          ],
+          "videos": [
+            {
+              "slug": "how-insurance-works",
+              "title": "How insurance works",
+              "file": "transcripts/how-insurance-works.json",
+              "segment_count": 110,
+              "has_transcript": true
+            },
+            {
+              "slug": "insurance-terminology",
+              "title": "Insurance terminology",
+              "file": "transcripts/insurance-terminology.json",
+              "segment_count": 133,
+              "has_transcript": true
+            },
+            {
+              "slug": "insurance-contracts",
+              "title": "Insurance contracts",
+              "file": "transcripts/insurance-contracts.json",
+              "segment_count": 152,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 2,
+          "video_count": 3,
+          "transcript_count": 3
+        },
+        {
+          "id": "x717c64b508948ee9",
+          "title": "Insurance: Quiz 1",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "x8bfcf558b05c89a7",
+          "title": "Health insurance options and costs",
+          "articles": [
+            {
+              "slug": "introduction-to-health-insurance",
+              "title": "Introduction to health insurance",
+              "file": "articles/introduction-to-health-insurance.json",
+              "text_length": 6317
+            }
+          ],
+          "videos": [
+            {
+              "slug": "types-of-health-insurance-plans",
+              "title": "Types of health insurance plans",
+              "file": "transcripts/types-of-health-insurance-plans.json",
+              "segment_count": 76,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 1,
+          "video_count": 1,
+          "transcript_count": 1
+        },
+        {
+          "id": "xaf834fc91cac741d",
+          "title": "Disability and long-term care insurance",
+          "articles": [
+            {
+              "slug": "introduction-to-disability-and-long-term-care-insurance",
+              "title": "Introduction to disability and long-term care insurance",
+              "file": "articles/introduction-to-disability-and-long-term-care-insurance.json",
+              "text_length": 5000
+            }
+          ],
+          "videos": [
+            {
+              "slug": "disability-and-long-term-care-insurance",
+              "title": "Disability and long term care insurance",
+              "file": "transcripts/disability-and-long-term-care-insurance.json",
+              "segment_count": 57,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 1,
+          "video_count": 1,
+          "transcript_count": 1
+        },
+        {
+          "id": "xb9e09002f9357072",
+          "title": "Life insurance options and costs",
+          "articles": [
+            {
+              "slug": "cost-and-benefits-of-life-insurance",
+              "title": "Cost and benefits of life insurance",
+              "file": "articles/cost-and-benefits-of-life-insurance.json",
+              "text_length": 6730
+            },
+            {
+              "slug": "how-much-life-insurance-do-i-need-and-which-kind",
+              "title": "How much life insurance do I need and which kind?",
+              "file": "articles/how-much-life-insurance-do-i-need-and-which-kind.json",
+              "text_length": 4080
+            }
+          ],
+          "videos": [
+            {
+              "slug": "introduction-to-life-insurance",
+              "title": "Introduction to life insurance",
+              "file": "transcripts/introduction-to-life-insurance.json",
+              "segment_count": 191,
+              "has_transcript": true
+            },
+            {
+              "slug": "group-term-and-whole-life-insurance",
+              "title": "Group, term and whole life insurance",
+              "file": "transcripts/group-term-and-whole-life-insurance.json",
+              "segment_count": 112,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 2,
+          "video_count": 2,
+          "transcript_count": 2
+        },
+        {
+          "id": "x317746ce8c263e49",
+          "title": "Insurance: Quiz 2",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "xf348c18b34b91940",
+          "title": "Property insurance options and costs",
+          "articles": [
+            {
+              "slug": "property-insurance-policies",
+              "title": "Property insurance policies",
+              "file": "articles/property-insurance-policies.json",
+              "text_length": 3932
+            },
+            {
+              "slug": "property-insurance-cost",
+              "title": "How much does property insurance cost?",
+              "file": "articles/property-insurance-cost.json",
+              "text_length": 4114
+            }
+          ],
+          "videos": [
+            {
+              "slug": "introduction-to-property-insurance",
+              "title": "Introduction to property insurance",
+              "file": "transcripts/introduction-to-property-insurance.json",
+              "segment_count": 89,
+              "has_transcript": true
+            },
+            {
+              "slug": "features-of-property-insurance",
+              "title": "Features of property insurance",
+              "file": "transcripts/features-of-property-insurance.json",
+              "segment_count": 80,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 2,
+          "video_count": 2,
+          "transcript_count": 2
+        },
+        {
+          "id": "xe12908fe5c17cba6",
+          "title": "Car insurance options and costs",
+          "articles": [
+            {
+              "slug": "car-insurance",
+              "title": "What is car insurance and why do you need it?",
+              "file": "articles/car-insurance.json",
+              "text_length": 8311
+            }
+          ],
+          "videos": [
+            {
+              "slug": "car-insurance-basics",
+              "title": "Car insurance basics",
+              "file": "transcripts/car-insurance-basics.json",
+              "segment_count": 116,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 1,
+          "video_count": 1,
+          "transcript_count": 1
+        },
+        {
+          "id": "xb0f9e91bf5adf772",
+          "title": "Insurance: Quiz 3",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "xd830005d1b0ed33c",
+          "title": "Supplemental insurance options and costs",
+          "articles": [
+            {
+              "slug": "supplemental-insurance",
+              "title": "What is supplemental insurance and when do you need it?",
+              "file": "articles/supplemental-insurance.json",
+              "text_length": 5440
+            }
+          ],
+          "videos": [
+            {
+              "slug": "supplemental-insurance",
+              "title": "Supplemental insurance",
+              "file": "transcripts/supplemental-insurance.json",
+              "segment_count": 73,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 1,
+          "video_count": 1,
+          "transcript_count": 1
+        },
+        {
+          "id": "xf0fabae8249c56a5",
+          "title": "Estate planning and legal instruments ",
+          "articles": [
+            {
+              "slug": "estate-planning",
+              "title": "What is estate planning and why is it important?",
+              "file": "articles/estate-planning.json",
+              "text_length": 4871
+            },
+            {
+              "slug": "guardianship-of-minor-children-wills-and-beneficiary-designation",
+              "title": "What are guardianship of minor children, wills, and beneficiary designation and why are they important for estate planning?",
+              "file": "articles/guardianship-of-minor-children-wills-and-beneficiary-designation.json",
+              "text_length": 3456
+            },
+            {
+              "slug": "what-are-power-of-attorney-living-will-and-medical-directive",
+              "title": "What are power of attorney, living will, and medical directive?",
+              "file": "articles/what-are-power-of-attorney-living-will-and-medical-directive.json",
+              "text_length": 4627
+            }
+          ],
+          "videos": [
+            {
+              "slug": "estate-planning-introduction",
+              "title": "Estate planning introduction",
+              "file": "transcripts/estate-planning-introduction.json",
+              "segment_count": 136,
+              "has_transcript": true
+            },
+            {
+              "slug": "power-of-attorney-living-will-and-medical-directive",
+              "title": "Power of attorney, living will and medical directive",
+              "file": "transcripts/power-of-attorney-living-will-and-medical-directive.json",
+              "segment_count": 118,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 3,
+          "video_count": 2,
+          "transcript_count": 2
+        },
+        {
+          "id": "x3f251cb58c7769b0",
+          "title": "Insurance: Quiz 4",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "x225ec453879201de",
+          "title": "Insurance: Unit test",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        }
+      ],
+      "article_count": 15,
+      "video_count": 15,
+      "transcript_count": 15
+    },
+    {
+      "id": "x5c42226c9d7cf4b8",
+      "title": "Investments and retirement",
+      "description": "Learn how saving, investing, and retirement planning can help you build long-term financial security.",
+      "lessons": [
+        {
+          "id": "x2568637b51e84a0b",
+          "title": "Introduction to saving and investing",
+          "articles": [
+            {
+              "slug": "why-save-and-invest",
+              "title": "Why save and invest",
+              "file": "articles/why-save-and-invest.json",
+              "text_length": 4313
+            },
+            {
+              "slug": "financial-institutions-and-markets",
+              "title": "The types and functions of financial institutions and markets ",
+              "file": "articles/financial-institutions-and-markets.json",
+              "text_length": 7801
+            }
+          ],
+          "videos": [
+            {
+              "slug": "saving-and-investing",
+              "title": "Saving and investing",
+              "file": "transcripts/saving-and-investing.json",
+              "segment_count": 63,
+              "has_transcript": true
+            },
+            {
+              "slug": "financial-institutions",
+              "title": "How financial institutions and markets facilitate saving and investing",
+              "file": "transcripts/financial-institutions.json",
+              "segment_count": 105,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 2,
+          "video_count": 2,
+          "transcript_count": 2
+        },
+        {
+          "id": "x07f56504b2528fce",
+          "title": "Risk and return of investment options",
+          "articles": [
+            {
+              "slug": "risk-return",
+              "title": "Investing: Risk and return",
+              "file": "articles/risk-return.json",
+              "text_length": 6962
+            },
+            {
+              "slug": "stocks-bonds-mutual-funds-and-diversification",
+              "title": "Stocks, bonds, mutual funds, and diversification",
+              "file": "articles/stocks-bonds-mutual-funds-and-diversification.json",
+              "text_length": 5192
+            }
+          ],
+          "videos": [
+            {
+              "slug": "what-is-risk-and-return",
+              "title": "What is risk and return?",
+              "file": "transcripts/what-is-risk-and-return.json",
+              "segment_count": 128,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 2,
+          "video_count": 1,
+          "transcript_count": 1
+        },
+        {
+          "id": "x21ee1a42d42937c3",
+          "title": "Investments and retirement: Quiz 1",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "x7e3171c434cf9cdf",
+          "title": "Planning for retirement",
+          "articles": [
+            {
+              "slug": "the-cost-of-retirement-and-how-to-estimate-them",
+              "title": "The costs of retirement and how to estimate them",
+              "file": "articles/the-cost-of-retirement-and-how-to-estimate-them.json",
+              "text_length": 6072
+            },
+            {
+              "slug": "sources-of-retirement-income",
+              "title": "Sources of retirement income",
+              "file": "articles/sources-of-retirement-income.json",
+              "text_length": 4317
+            }
+          ],
+          "videos": [
+            {
+              "slug": "why-plan-for-retirement",
+              "title": "Why plan for retirement",
+              "file": "transcripts/why-plan-for-retirement.json",
+              "segment_count": 89,
+              "has_transcript": true
+            },
+            {
+              "slug": "sources-of-income-during-retirement",
+              "title": "Sources of income during retirement",
+              "file": "transcripts/sources-of-income-during-retirement.json",
+              "segment_count": 76,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 2,
+          "video_count": 2,
+          "transcript_count": 2
+        },
+        {
+          "id": "xa33e9a8fac38e681",
+          "title": "Saving for retirement",
+          "articles": [
+            {
+              "slug": "what-is-social-security",
+              "title": "What is Social Security?",
+              "file": "articles/what-is-social-security.json",
+              "text_length": 3199
+            },
+            {
+              "slug": "understanding-traditional-and-roth-iras",
+              "title": "Understanding Traditional and Roth IRAs",
+              "file": "articles/understanding-traditional-and-roth-iras.json",
+              "text_length": 5255
+            },
+            {
+              "slug": "what-is-a-pension-403-b-simple-ira-and-others",
+              "title": "What is a pension? 403(b)? Simple IRA? and others",
+              "file": "articles/what-is-a-pension-403-b-simple-ira-and-others.json",
+              "text_length": 3357
+            },
+            {
+              "slug": "how-much-should-i-save-for-retirement",
+              "title": "How much should I save for retirement?",
+              "file": "articles/how-much-should-i-save-for-retirement.json",
+              "text_length": 4179
+            }
+          ],
+          "videos": [
+            {
+              "slug": "social-security-intro",
+              "title": "Social security intro",
+              "file": "transcripts/social-security-intro.json",
+              "segment_count": 142,
+              "has_transcript": true
+            },
+            {
+              "slug": "traditional-iras",
+              "title": "Traditional IRAs",
+              "file": "transcripts/traditional-iras.json",
+              "segment_count": 272,
+              "has_transcript": true
+            },
+            {
+              "slug": "roth-iras",
+              "title": "Roth IRAs",
+              "file": "transcripts/roth-iras.json",
+              "segment_count": 175,
+              "has_transcript": true
+            },
+            {
+              "slug": "other-retirement-plans-403b-457-tsp-pension-etc",
+              "title": "Other retirement plans: 403(b), 457, TSP, pension, etc",
+              "file": "transcripts/other-retirement-plans-403b-457-tsp-pension-etc.json",
+              "segment_count": 96,
+              "has_transcript": true
+            },
+            {
+              "slug": "saving-enough-for-retirement",
+              "title": "Saving enough for retirement",
+              "file": "transcripts/saving-enough-for-retirement.json",
+              "segment_count": 135,
+              "has_transcript": true
+            },
+            {
+              "slug": "saving-enough-for-retirement-part-2",
+              "title": "Saving enough for retirement (Part 2)",
+              "file": "transcripts/saving-enough-for-retirement-part-2.json",
+              "segment_count": 140,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 4,
+          "video_count": 6,
+          "transcript_count": 6
+        },
+        {
+          "id": "x64e8cabdf77877a5",
+          "title": "Investments and retirement: Quiz 2",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "x0a06945327cca00f",
+          "title": "Investing",
+          "articles": [
+            {
+              "slug": "how-to-invest-in-your-retirement-account",
+              "title": "How to invest in your retirement account",
+              "file": "articles/how-to-invest-in-your-retirement-account.json",
+              "text_length": 4104
+            },
+            {
+              "slug": "investing-in-529-plans-hsa-and-life-insurance",
+              "title": "Investing in 529 plans, HSA, and life insurance",
+              "file": "articles/investing-in-529-plans-hsa-and-life-insurance.json",
+              "text_length": 3527
+            }
+          ],
+          "videos": [
+            {
+              "slug": "how-do-i-invest",
+              "title": "How do I invest?",
+              "file": "transcripts/how-do-i-invest.json",
+              "segment_count": 143,
+              "has_transcript": true
+            },
+            {
+              "slug": "non-typical-investment-accounts",
+              "title": "Non-typical investment accounts",
+              "file": "transcripts/non-typical-investment-accounts.json",
+              "segment_count": 133,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 2,
+          "video_count": 2,
+          "transcript_count": 2
+        },
+        {
+          "id": "xcfad37a1273547b2",
+          "title": "Investments and retirement: Quiz 3",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "xd92c66ba5c1e55af",
+          "title": "Investments and retirement: Unit test",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        }
+      ],
+      "article_count": 12,
+      "video_count": 13,
+      "transcript_count": 13
+    },
+    {
+      "id": "xfc75041b0fd141fa",
+      "title": "Scams and fraud",
+      "description": "Recognize common scams and learn how to protect your money, personal information, and consumer rights.",
+      "lessons": [
+        {
+          "id": "xa67a1686306ce08b",
+          "title": "Personal information and identity",
+          "articles": [
+            {
+              "slug": "identity-theft",
+              "title": "Identity theft",
+              "file": "articles/identity-theft.json",
+              "text_length": 3894
+            }
+          ],
+          "videos": [
+            {
+              "slug": "personally-identifiable-information",
+              "title": "(PII) Personally Identifiable Information ",
+              "file": "transcripts/personally-identifiable-information.json",
+              "segment_count": 46,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 1,
+          "video_count": 1,
+          "transcript_count": 1
+        },
+        {
+          "id": "x61f0ee0c9a2c0b1f",
+          "title": "Common scams",
+          "articles": [
+            {
+              "slug": "common-fraud-schemes",
+              "title": " Don't get scammed: how to spot and avoid common fraud schemes",
+              "file": "articles/common-fraud-schemes.json",
+              "text_length": 5615
+            },
+            {
+              "slug": "you-have-been-scammed",
+              "title": "You have been scammed: now what?",
+              "file": "articles/you-have-been-scammed.json",
+              "text_length": 2952
+            }
+          ],
+          "videos": [
+            {
+              "slug": "what-are-common-scams-i-should-be-aware-of",
+              "title": "What are common scams I should be aware of?",
+              "file": "transcripts/what-are-common-scams-i-should-be-aware-of.json",
+              "segment_count": 65,
+              "has_transcript": true
+            },
+            {
+              "slug": "victim-of-scamidentity-theft",
+              "title": "Victim of scam/identity theft?",
+              "file": "transcripts/victim-of-scamidentity-theft.json",
+              "segment_count": 151,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 2,
+          "video_count": 2,
+          "transcript_count": 2
+        },
+        {
+          "id": "xb284bed3c1d0c70d",
+          "title": "Scams and fraud: Quiz 1",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "x6ee3967482e24ac4",
+          "title": "Consumer protection agencies",
+          "articles": [
+            {
+              "slug": "how-to-file-a-consumer-complaint",
+              "title": "How to file a consumer complaint",
+              "file": "articles/how-to-file-a-consumer-complaint.json",
+              "text_length": 4006
+            }
+          ],
+          "videos": [
+            {
+              "slug": "consumer-protection-101",
+              "title": "Consumer protection 101",
+              "file": "transcripts/consumer-protection-101.json",
+              "segment_count": 101,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 1,
+          "video_count": 1,
+          "transcript_count": 1
+        },
+        {
+          "id": "xacf0f90f6173fb7e",
+          "title": "Scams and fraud: Unit test",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        }
+      ],
+      "article_count": 4,
+      "video_count": 4,
+      "transcript_count": 4
+    },
+    {
+      "id": "x4f5b82ecada5df6c",
+      "title": "Careers and education",
+      "description": "Explore education and training options to help you make informed decisions about your future.",
+      "lessons": [
+        {
+          "id": "x2138fe9b361d1854",
+          "title": "Education and earnings",
+          "articles": [
+            {
+              "slug": "educational-investment",
+              "title": "What is educational investment?",
+              "file": "articles/educational-investment.json",
+              "text_length": 3899
+            }
+          ],
+          "videos": [
+            {
+              "slug": "why-invest-in-yourself",
+              "title": "Why invest in yourself?",
+              "file": "transcripts/why-invest-in-yourself.json",
+              "segment_count": 93,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 1,
+          "video_count": 1,
+          "transcript_count": 1
+        },
+        {
+          "id": "x1b8a8da33680fc62",
+          "title": "College postsecondary education, and training",
+          "articles": [
+            {
+              "slug": "how-to-estimate-your-educational-costs",
+              "title": "How to estimate your educational costs",
+              "file": "articles/how-to-estimate-your-educational-costs.json",
+              "text_length": 4395
+            },
+            {
+              "slug": "true-cost-of-education",
+              "title": "True cost of education",
+              "file": "articles/true-cost-of-education.json",
+              "text_length": 3178
+            }
+          ],
+          "videos": [
+            {
+              "slug": "costs-of-education",
+              "title": "What are the different types of costs associated with college, postsecondary education, and training?",
+              "file": "transcripts/costs-of-education.json",
+              "segment_count": 149,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 2,
+          "video_count": 1,
+          "transcript_count": 1
+        },
+        {
+          "id": "x0bcd29ddb0944fd7",
+          "title": "Careers and education: Quiz 1",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "x9724be5522758b52",
+          "title": "Cost of post-secondary education and training",
+          "articles": [
+            {
+              "slug": "public-vs-private-vs-certification-vs-community-college-what-is-the-difference",
+              "title": "Public vs. private vs. certification vs. community college: What is the difference?",
+              "file": "articles/public-vs-private-vs-certification-vs-community-college-what-is-the-difference.json",
+              "text_length": 4292
+            }
+          ],
+          "videos": [
+            {
+              "slug": "comparing-postsecondary-costs",
+              "title": "How to compare costs among postsecondary options",
+              "file": "transcripts/comparing-postsecondary-costs.json",
+              "segment_count": 102,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 1,
+          "video_count": 1,
+          "transcript_count": 1
+        },
+        {
+          "id": "xafb67367b7c04440",
+          "title": "Choosing where to go ",
+          "articles": [
+            {
+              "slug": "quality-of-college-education",
+              "title": "How to evaluate quality of college education: What are the indicators and sources?",
+              "file": "articles/quality-of-college-education.json",
+              "text_length": 4194
+            },
+            {
+              "slug": "quality-of-education-investment-for-non-college-choices",
+              "title": "How to evaluate the quality of education investment for non-college choices",
+              "file": "articles/quality-of-education-investment-for-non-college-choices.json",
+              "text_length": 4477
+            }
+          ],
+          "videos": [
+            {
+              "slug": "choosing-the-right-school",
+              "title": "Choosing the right school",
+              "file": "transcripts/choosing-the-right-school.json",
+              "segment_count": 174,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 2,
+          "video_count": 1,
+          "transcript_count": 1
+        },
+        {
+          "id": "x65fd80f09f766360",
+          "title": "Careers and education: Quiz 2",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "x368483fe9af2b3c7",
+          "title": "Paying for post-secondary education",
+          "articles": [
+            {
+              "slug": "sample-financial-aid-package",
+              "title": "Sample financial aid package",
+              "file": "articles/sample-financial-aid-package.json",
+              "text_length": 2894
+            },
+            {
+              "slug": "understanding-financial-aid-eligibility-requirements",
+              "title": " Understanding financial aid eligibility requirements",
+              "file": "articles/understanding-financial-aid-eligibility-requirements.json",
+              "text_length": 2575
+            }
+          ],
+          "videos": [
+            {
+              "slug": "paying-for-college",
+              "title": "Paying for education",
+              "file": "transcripts/paying-for-college.json",
+              "segment_count": 129,
+              "has_transcript": true
+            },
+            {
+              "slug": "paying-for-education-grants",
+              "title": "Paying for education: Grants",
+              "file": "transcripts/paying-for-education-grants.json",
+              "segment_count": 92,
+              "has_transcript": true
+            },
+            {
+              "slug": "paying-for-education-scholarships",
+              "title": "Paying for education: Scholarships",
+              "file": "transcripts/paying-for-education-scholarships.json",
+              "segment_count": 56,
+              "has_transcript": true
+            },
+            {
+              "slug": "paying-for-education-student-loans",
+              "title": "Paying for education: Student loans",
+              "file": "transcripts/paying-for-education-student-loans.json",
+              "segment_count": 100,
+              "has_transcript": true
+            },
+            {
+              "slug": "paying-for-education-other-ways",
+              "title": "Paying for education: Other ways",
+              "file": "transcripts/paying-for-education-other-ways.json",
+              "segment_count": 63,
+              "has_transcript": true
+            },
+            {
+              "slug": "fafsa_intro",
+              "title": "Introduction to the FAFSA",
+              "file": "transcripts/fafsa_intro.json",
+              "segment_count": 251,
+              "has_transcript": true
+            },
+            {
+              "slug": "financial-aid-package-components-part-1",
+              "title": "Financial aid package components: Part 1",
+              "file": "transcripts/financial-aid-package-components-part-1.json",
+              "segment_count": 124,
+              "has_transcript": true
+            },
+            {
+              "slug": "financial-aid-package-example-part-2",
+              "title": "Financial aid package example: Part 2",
+              "file": "transcripts/financial-aid-package-example-part-2.json",
+              "segment_count": 167,
+              "has_transcript": true
+            },
+            {
+              "slug": "financial-aid-package-comparison-part-3",
+              "title": "Financial aid package comparison: Part 3",
+              "file": "transcripts/financial-aid-package-comparison-part-3.json",
+              "segment_count": 172,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 2,
+          "video_count": 9,
+          "transcript_count": 9
+        },
+        {
+          "id": "xf482885e7f62ba1d",
+          "title": "Careers and education: Quiz 3",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "x4b77d8ae495cb5b6",
+          "title": "Careers and education: Unit test",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        }
+      ],
+      "article_count": 8,
+      "video_count": 13,
+      "transcript_count": 13
+    },
+    {
+      "id": "x2d572109e5327df8",
+      "title": "Employment",
+      "description": "Prepare for the workplace by learning about pay, benefits, and employment basics.",
+      "lessons": [
+        {
+          "id": "xed4495be6fecbb64",
+          "title": "Understanding your pay",
+          "articles": [
+            {
+              "slug": "evaluating-jobs-hourly-vs-salary-pay",
+              "title": "Evaluating jobs: Hourly vs salary pay",
+              "file": "articles/evaluating-jobs-hourly-vs-salary-pay.json",
+              "text_length": 3466
+            }
+          ],
+          "videos": [
+            {
+              "slug": "understanding-hourly-vs-salary-pay-conversion",
+              "title": "Understanding hourly vs salary pay conversion",
+              "file": "transcripts/understanding-hourly-vs-salary-pay-conversion.json",
+              "segment_count": 90,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 1,
+          "video_count": 1,
+          "transcript_count": 1
+        },
+        {
+          "id": "x4279bb86d5f7722c",
+          "title": "Compensation: More than a salary",
+          "articles": [
+            {
+              "slug": "navigating-the-benefits-landscape",
+              "title": "Navigating the benefits landscape",
+              "file": "articles/navigating-the-benefits-landscape.json",
+              "text_length": 5551
+            },
+            {
+              "slug": "closer-look-at-benefits",
+              "title": "Closer look at benefits",
+              "file": "articles/closer-look-at-benefits.json",
+              "text_length": 7737
+            },
+            {
+              "slug": "total-compensation",
+              "title": "Total compensation",
+              "file": "articles/total-compensation.json",
+              "text_length": 4616
+            }
+          ],
+          "videos": [
+            {
+              "slug": "unpacking-employee-benefits",
+              "title": "Unpacking employee benefits",
+              "file": "transcripts/unpacking-employee-benefits.json",
+              "segment_count": 155,
+              "has_transcript": true
+            },
+            {
+              "slug": "benefits-explained",
+              "title": "Benefits explained",
+              "file": "transcripts/benefits-explained.json",
+              "segment_count": 187,
+              "has_transcript": true
+            },
+            {
+              "slug": "what-is-total-compensation",
+              "title": "What is total compensation?",
+              "file": "transcripts/what-is-total-compensation.json",
+              "segment_count": 71,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 3,
+          "video_count": 3,
+          "transcript_count": 3
+        },
+        {
+          "id": "x16a18dcc736d113e",
+          "title": "Employment: Quiz 1",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "xc14ef6df88705e19",
+          "title": "Non-typical pay structures ",
+          "articles": [
+            {
+              "slug": "contract-work-waitressing-babysitting-commission-pay",
+              "title": "Contract work, waitressing, babysitting, commission pay",
+              "file": "articles/contract-work-waitressing-babysitting-commission-pay.json",
+              "text_length": 4230
+            },
+            {
+              "slug": "tax-responsibilities-for-self-employed-individuals",
+              "title": "Tax responsibilities for self-employed individuals",
+              "file": "articles/tax-responsibilities-for-self-employed-individuals.json",
+              "text_length": 2895
+            }
+          ],
+          "videos": [
+            {
+              "slug": "non-typical-pay-structures",
+              "title": "Non-typical pay structures",
+              "file": "transcripts/non-typical-pay-structures.json",
+              "segment_count": 177,
+              "has_transcript": true
+            },
+            {
+              "slug": "tax-implications-of-non-typical-pay-structures",
+              "title": "Tax implications of non-typical pay structures",
+              "file": "transcripts/tax-implications-of-non-typical-pay-structures.json",
+              "segment_count": 100,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 2,
+          "video_count": 2,
+          "transcript_count": 2
+        },
+        {
+          "id": "x4173c78363261960",
+          "title": "Paycheck",
+          "articles": [
+            {
+              "slug": "understanding-your-paystb",
+              "title": "Understanding your paystub",
+              "file": "articles/understanding-your-paystb.json",
+              "text_length": 3302
+            }
+          ],
+          "videos": [
+            {
+              "slug": "anatomy-of-a-paycheck",
+              "title": "Anatomy of a paycheck",
+              "file": "transcripts/anatomy-of-a-paycheck.json",
+              "segment_count": 129,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 1,
+          "video_count": 1,
+          "transcript_count": 1
+        },
+        {
+          "id": "xd69e45785f7b840c",
+          "title": "Employment: Quiz 2",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "xc0ebb2840060a463",
+          "title": "Unemployment",
+          "articles": [
+            {
+              "slug": "losing-income-how-the-government-helps",
+              "title": "Losing income: How the government helps",
+              "file": "articles/losing-income-how-the-government-helps.json",
+              "text_length": 3325
+            }
+          ],
+          "videos": [
+            {
+              "slug": "what-happens-if-you-lose-your-income",
+              "title": "What happens if you lose your income?",
+              "file": "transcripts/what-happens-if-you-lose-your-income.json",
+              "segment_count": 143,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 1,
+          "video_count": 1,
+          "transcript_count": 1
+        },
+        {
+          "id": "x4fbb89a74941e62e",
+          "title": "Employment: Unit test",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        }
+      ],
+      "article_count": 8,
+      "video_count": 8,
+      "transcript_count": 8
+    },
+    {
+      "id": "x907ffa97187a17e9",
+      "title": "Banking",
+      "description": "Learn how banks work, manage your accounts, and understand how interest can help your money grow.",
+      "lessons": [
+        {
+          "id": "xc9bbc06103cc6707",
+          "title": "Banking and financial institutions",
+          "articles": [
+            {
+              "slug": "where-to-bank",
+              "title": "Where to bank?",
+              "file": "articles/where-to-bank.json",
+              "text_length": 3915
+            }
+          ],
+          "videos": [
+            {
+              "slug": "banking-institutions",
+              "title": "Banking institutions",
+              "file": "transcripts/banking-institutions.json",
+              "segment_count": 118,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 1,
+          "video_count": 1,
+          "transcript_count": 1
+        },
+        {
+          "id": "xe063e3f29bbd1e6a",
+          "title": "Understanding bank accounts ",
+          "articles": [
+            {
+              "slug": "account-types",
+              "title": "Account types",
+              "file": "articles/account-types.json",
+              "text_length": 3912
+            }
+          ],
+          "videos": [
+            {
+              "slug": "types-of-bank-accounts",
+              "title": "Types of bank accounts",
+              "file": "transcripts/types-of-bank-accounts.json",
+              "segment_count": 90,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 1,
+          "video_count": 1,
+          "transcript_count": 1
+        },
+        {
+          "id": "xe882bb25e1413d4e",
+          "title": "Tracking reconciling and more",
+          "articles": [
+            {
+              "slug": "keeping-your-bank-account-in-check",
+              "title": "Keeping your bank account in check",
+              "file": "articles/keeping-your-bank-account-in-check.json",
+              "text_length": 5430
+            }
+          ],
+          "videos": [
+            {
+              "slug": "the-importance-of-regular-tracking",
+              "title": "The importance of regular tracking",
+              "file": "transcripts/the-importance-of-regular-tracking.json",
+              "segment_count": 143,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 1,
+          "video_count": 1,
+          "transcript_count": 1
+        },
+        {
+          "id": "x0909157c3c58d847",
+          "title": "Banking: Quiz 1",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "x8ccdf44ca2df41c5",
+          "title": "Banking regulations and agencies ",
+          "articles": [
+            {
+              "slug": "government-role-in-banking",
+              "title": "Government role in banking",
+              "file": "articles/government-role-in-banking.json",
+              "text_length": 4931
+            }
+          ],
+          "videos": [
+            {
+              "slug": "government-supervision-and-regulation-of-banking-institutions",
+              "title": "Government supervision and regulation of banking institutions",
+              "file": "transcripts/government-supervision-and-regulation-of-banking-institutions.json",
+              "segment_count": 159,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 1,
+          "video_count": 1,
+          "transcript_count": 1
+        },
+        {
+          "id": "x2c9eb22030374cf9",
+          "title": "Interest: From savings to investing",
+          "articles": [
+            {
+              "slug": "compound-growth",
+              "title": "Compound growth",
+              "file": "articles/compound-growth.json",
+              "text_length": 4398
+            },
+            {
+              "slug": "how-rising-or-falling-interest-rates-might-affect-you",
+              "title": "How rising or falling interest rates might affect you",
+              "file": "articles/how-rising-or-falling-interest-rates-might-affect-you.json",
+              "text_length": 2589
+            }
+          ],
+          "videos": [
+            {
+              "slug": "how-to-make-your-money-grow",
+              "title": "How to make your money grow",
+              "file": "transcripts/how-to-make-your-money-grow.json",
+              "segment_count": 72,
+              "has_transcript": true
+            },
+            {
+              "slug": "why-interest-rates-go-up-and-down",
+              "title": "Why interest rates go up and down",
+              "file": "transcripts/why-interest-rates-go-up-and-down.json",
+              "segment_count": 52,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 2,
+          "video_count": 2,
+          "transcript_count": 2
+        },
+        {
+          "id": "x795337de68289dd6",
+          "title": "Banking: Quiz 2",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "xa5d31e14cb265c8c",
+          "title": "Banking: Unit test",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        }
+      ],
+      "article_count": 6,
+      "video_count": 6,
+      "transcript_count": 6
+    },
+    {
+      "id": "x0ba29c67aa9dfff1",
+      "title": "Car buying ",
+      "description": "Make informed car-buying decisions by comparing costs, financing options, and ownership choices.",
+      "lessons": [
+        {
+          "id": "x3f81c3c2933b9c0c",
+          "title": "The car buying experience ",
+          "articles": [
+            {
+              "slug": "car-buying-process",
+              "title": "Car buying process",
+              "file": "articles/car-buying-process.json",
+              "text_length": 3104
+            }
+          ],
+          "videos": [
+            {
+              "slug": "introduction-to-car-buying",
+              "title": "Introduction to car buying",
+              "file": "transcripts/introduction-to-car-buying.json",
+              "segment_count": 150,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 1,
+          "video_count": 1,
+          "transcript_count": 1
+        },
+        {
+          "id": "xcfd4419fe8f911cf",
+          "title": "Car loans",
+          "articles": [
+            {
+              "slug": "car-payment",
+              "title": "Car payment",
+              "file": "articles/car-payment.json",
+              "text_length": 4129
+            },
+            {
+              "slug": "monthly-payment-vs-total-price",
+              "title": "Monthly payment vs total price",
+              "file": "articles/monthly-payment-vs-total-price.json",
+              "text_length": 3743
+            }
+          ],
+          "videos": [
+            {
+              "slug": "car-payment-calculation",
+              "title": "Car payment calculation",
+              "file": "transcripts/car-payment-calculation.json",
+              "segment_count": 147,
+              "has_transcript": true
+            },
+            {
+              "slug": "monthly-payment-versus-total-cost",
+              "title": "Monthly payment versus total cost",
+              "file": "transcripts/monthly-payment-versus-total-cost.json",
+              "segment_count": 86,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 2,
+          "video_count": 2,
+          "transcript_count": 2
+        },
+        {
+          "id": "x4f63c5b246640fc4",
+          "title": "Owning vs leasing",
+          "articles": [
+            {
+              "slug": "making-the-decision-lease-or-buy",
+              "title": "Making the decision: lease or buy",
+              "file": "articles/making-the-decision-lease-or-buy.json",
+              "text_length": 3228
+            }
+          ],
+          "videos": [
+            {
+              "slug": "buying-vs-leasing-a-car",
+              "title": "Buying vs.  leasing a car",
+              "file": "transcripts/buying-vs-leasing-a-car.json",
+              "segment_count": 188,
+              "has_transcript": true
+            },
+            {
+              "slug": "when-leasing-might-come-out-better-than-buying",
+              "title": "When leasing might come out better than buying",
+              "file": "transcripts/when-leasing-might-come-out-better-than-buying.json",
+              "segment_count": 62,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 1,
+          "video_count": 2,
+          "transcript_count": 2
+        },
+        {
+          "id": "x212c05cb82f961fd",
+          "title": "Car buying : Quiz 1",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "x7fb8b5fd8b2867cc",
+          "title": "Additional costs of car ownership",
+          "articles": [
+            {
+              "slug": "beyond-the-car-payment",
+              "title": "Beyond the car payment",
+              "file": "articles/beyond-the-car-payment.json",
+              "text_length": 4891
+            }
+          ],
+          "videos": [
+            {
+              "slug": "the-real-cost-of-owning-a-car",
+              "title": "The real cost of owning a car",
+              "file": "transcripts/the-real-cost-of-owning-a-car.json",
+              "segment_count": 120,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 1,
+          "video_count": 1,
+          "transcript_count": 1
+        },
+        {
+          "id": "xbb058ecfeb7a8843",
+          "title": "Dealer sales strategies ",
+          "articles": [
+            {
+              "slug": "what-is-bait-switch-and-other-sales-strategies",
+              "title": "What is bait & switch and other sales strategies",
+              "file": "articles/what-is-bait-switch-and-other-sales-strategies.json",
+              "text_length": 5374
+            }
+          ],
+          "videos": [
+            {
+              "slug": "car-buying-pitfalls",
+              "title": "Car buying pitfalls",
+              "file": "transcripts/car-buying-pitfalls.json",
+              "segment_count": 87,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 1,
+          "video_count": 1,
+          "transcript_count": 1
+        },
+        {
+          "id": "xe39626a4738b708a",
+          "title": "Car buying : Quiz 2",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "x69a5596d2ec52dc3",
+          "title": "Car buying : Unit test",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        }
+      ],
+      "article_count": 6,
+      "video_count": 7,
+      "transcript_count": 7
+    },
+    {
+      "id": "xe0911ee5683cbbbf",
+      "title": "Housing",
+      "description": "Make informed housing decisions by comparing renting, buying, and financing a home.",
+      "lessons": [
+        {
+          "id": "xb6d22cc802a7afc6",
+          "title": "Renting vs homeownership",
+          "articles": [
+            {
+              "slug": "advantages-and-disadvantages-of-owning-vs-renting",
+              "title": "Advantages and disadvantages of owning vs renting",
+              "file": "articles/advantages-and-disadvantages-of-owning-vs-renting.json",
+              "text_length": 4214
+            },
+            {
+              "slug": "buying-requirements",
+              "title": "Buying requirements",
+              "file": "articles/buying-requirements.json",
+              "text_length": 4937
+            }
+          ],
+          "videos": [
+            {
+              "slug": "renting-versus-buying-a-home",
+              "title": "Renting versus buying a home",
+              "file": "transcripts/renting-versus-buying-a-home.json",
+              "segment_count": 252,
+              "has_transcript": true
+            },
+            {
+              "slug": "things-to-know-before-buying-a-home",
+              "title": "Things to know before buying a home",
+              "file": "transcripts/things-to-know-before-buying-a-home.json",
+              "segment_count": 170,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 2,
+          "video_count": 2,
+          "transcript_count": 2
+        },
+        {
+          "id": "x53fe858e1c38b9ea",
+          "title": "Housing: Quiz 1",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        },
+        {
+          "id": "x1176c7860eee10bf",
+          "title": "Mortgages",
+          "articles": [
+            {
+              "slug": "types-of-mortgages",
+              "title": "Types of mortgages",
+              "file": "articles/types-of-mortgages.json",
+              "text_length": 3671
+            }
+          ],
+          "videos": [
+            {
+              "slug": "introduction-to-mortgage-loans",
+              "title": "Introduction to mortgage loans",
+              "file": "transcripts/introduction-to-mortgage-loans.json",
+              "segment_count": 367,
+              "has_transcript": true
+            },
+            {
+              "slug": "mortgage-interest-rates",
+              "title": "Mortgage interest rates",
+              "file": "transcripts/mortgage-interest-rates.json",
+              "segment_count": 293,
+              "has_transcript": true
+            }
+          ],
+          "article_count": 1,
+          "video_count": 2,
+          "transcript_count": 2
+        },
+        {
+          "id": "x17fab930dc4efdc1",
+          "title": "Housing: Unit test",
+          "articles": [],
+          "videos": [],
+          "article_count": 0,
+          "video_count": 0,
+          "transcript_count": 0
+        }
+      ],
+      "article_count": 3,
+      "video_count": 4,
+      "transcript_count": 4
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+ "version": 1,
+ "type": "worksheet",
+ "status": "live",
+ "title": {
+  "fa": "کاربرگ اول به خودت بپرداز: پس‌انداز با قاعده",
+  "en": "Worksheet: Pay yourself first: saving by rule"
+ },
+ "entry": {
+  "fa": "/worksheets/resilience/save-wisely-fa.html",
+  "en": "/worksheets/resilience/save-wisely-en.html"
+ },
+ "measures": [
+  "budget_plan_created"
+ ],
+ "completion": "user_submitted",
+ "mode": "api",
+ "bands": [],
+ "storage": "bands_only"
+}

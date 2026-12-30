@@ -1,0 +1,24 @@
+id: life-design
+order: 30
+status: planned
+title:
+  fa: طراحی زندگی مالی
+  en: Financial Life Design
+tagline:
+  fa: تصمیم‌های بزرگ را به برنامه‌های قابل بازبینی تبدیل کن.
+  en: Turn major decisions into reviewable plans.
+description:
+  fa: تبدیل ارزش‌ها و اهداف زندگی به انتخاب‌ها و برنامه‌های مالی قابل بازبینی.
+  en: Translate life values and goals into choices and reviewable financial plans.
+entry_requirements: []
+path_outcome:
+  fa: نقشه مالی شخصی متصل به اهداف زندگی و چرخه بازبینی.
+  en: A personal financial map connected to life goals and a review cycle.
+schema_version: 1
+package_order:
+- values-priorities
+- long-term-goals
+- major-decisions
+- family-planning
+- future-scenarios
+- life-plan-review

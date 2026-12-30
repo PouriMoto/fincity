@@ -1,0 +1,43 @@
+schema_version: 1
+id: life-design.future-scenarios
+version: 1
+order: 50
+status: planned
+title:
+  fa: سناریوهای آینده و انعطاف‌پذیری
+  en: Future Scenarios and Flexibility
+description:
+  fa: آماده‌سازی برای چند مسیر محتمل زندگی، بدون ادعای پیش‌بینی قطعی.
+  en: A structured learning package covering future scenarios and flexibility.
+problem_statement:
+  fa: آماده‌سازی برای چند مسیر محتمل زندگی، بدون ادعای پیش‌بینی قطعی.
+  en: A learner needs a structured way to understand and apply future scenarios and flexibility.
+prerequisites: []
+learning_objectives:
+- id: life-design.future-scenarios.objective.1
+  text:
+    fa: فرد بتواند مفاهیم اصلی «سناریوهای آینده و انعطاف‌پذیری» را در یک موقعیت آموزشی توضیح دهد و به کار گیرد.
+    en: Learners can explain and apply the core ideas of future scenarios and flexibility in a learning scenario.
+parts:
+- future-paths
+- adaptation
+- contingencies
+lesson_ids:
+- future-paths
+- plan-flexibility
+- contingency-plan
+measurement_dimensions:
+- financial_life_design
+indicator_ids:
+- major_decision_scenario
+- financial_plan_reviewed
+- goal_plan_created
+activity_ids: []
+completion:
+  required_parts: all
+  final_review: null
+  completion_does_not_imply_real_world_financial_improvement: true
+estimated_minutes: null
+content_quality:
+  evidence_review_required: true
+  expert_review_required_for_high_stakes_topics: true

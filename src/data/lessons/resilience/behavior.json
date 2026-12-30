@@ -1,0 +1,46 @@
+{
+ "order": 10,
+ "title": {
+  "fa": "شناخت رفتار و نگرش مالی",
+  "en": "Money behaviour and attitudes"
+ },
+ "icon": "brain",
+ "desc": {
+  "fa": "چرا رفتارمان با پول از دانسته‌هایمان مهم‌تر است و چطور یک عادت را با قاعده‌ی اگر-آنگاه عوض کنیم.",
+  "en": "Why behaviour with money matters more than knowledge, and how to change one habit with an if-then rule."
+ },
+ "minutes": 30,
+ "level": "beginner",
+ "hasExercise": true,
+ "tags": {
+  "fa": [
+   "رفتار",
+   "عادت",
+   "سوگیری"
+  ],
+  "en": [
+   "Behaviour",
+   "Habits",
+   "Biases"
+  ]
+ },
+ "engineLink": "behavior",
+ "concepts": [
+  "loss-aversion",
+  "present-bias",
+  "habit-loop",
+  "implementation-intention"
+ ],
+ "cta": {
+  "fa": "عادت پولی‌ات را روی برگه‌ی تمرین بساز",
+  "en": "Build your money habit on the worksheet"
+ },
+ "cover": {
+  "alt": {
+   "fa": "فردی پشت میز با دو مسیر پیش رو",
+   "en": "A person at a desk facing two paths"
+  },
+  "desc": "یک آدم کارتونی بدون چهره پشت میز، پیش رویش دو مسیر: یکی سرازیری پرپیچ و خم با تابلوی خرید، دیگری جاده‌ی صاف با فلش خودکار. پهن و کشیده.",
+  "prompt": "wide flat vector illustration, faceless person at a desk facing two paths, one winding with shopping signs and one straight with an automatic arrow, navy teal amber palette, no text, 16:7 banner"
+ }
+}

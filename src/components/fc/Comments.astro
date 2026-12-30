@@ -1,0 +1,74 @@
+---
+// S11: comments under a lesson (question | experience | idea). Needs PUBLIC_FC_API; hidden otherwise. Bodies are rendered with textContent only.
+import { labelsFor, locOf } from '../../lib/i18n';
+interface Props { path: string; slug: string }
+const l = locOf(Astro.url, Astro.currentLocale);
+const API = import.meta.env.PUBLIC_FC_API as string | undefined;
+const labels = labelsFor(l, ['cmAdmin','cmTitle','cmNotice','cmPlaceholder','cmSend','cmCancel','tQuestion','tExperience','tIdea','cmLogin','cmPending','cmReply','cmReplyingTo','cmDelete','cmDeleteConfirm','cmReport','cmReported','cmLike','cmEmpty','cmAnon','cmSentPending','cmSentLive','cmErrshort','cmErrlinks','cmErrpersonal','cmErrprofanity','cmErrrate','cmErrduplicate','cmErrnet']);
+---
+{API && <section class="fc-comments not-content" id="comments" data-lesson={`${Astro.props.path}/${Astro.props.slug}`} data-lang={l} data-labels={labels}></section>}
+<script>
+	import { API, track } from '../../lib/fc';
+	import { getAuth } from '../../lib/auth';
+	import { openAuth } from '../../lib/authui';
+	type C = { id: string; parent: string; type: string; body: string; name: string; likes: number; created: string; mine: boolean; liked: boolean; status: string; admin?: boolean };
+	const root = document.querySelector<HTMLElement>('.fc-comments');
+	if (root && API) {
+		const L = JSON.parse(root.dataset.labels!) as Record<string, string>, lesson = root.dataset.lesson!, lang = root.dataset.lang === 'en' ? 'en' : 'fa';
+		const rtf = new Intl.RelativeTimeFormat(lang === 'en' ? 'en' : 'fa', { numeric: 'auto' });
+		const ago = (s: string) => { const d = (new Date(s.replace(' ', 'T')).getTime() - Date.now()) / 864e5; return Math.abs(d) < 1 ? rtf.format(Math.round(d * 24), 'hour') : rtf.format(Math.round(d), 'day'); };
+		const el = <K extends keyof HTMLElementTagNameMap>(tag: K, cls = '', text = '') => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
+		const hdr = () => { const a = getAuth(); return { 'content-type': 'application/json', ...(a ? { Authorization: a.token } : {}) } as Record<string, string>; };
+		let items: C[] = [], replyTo: C | null = null, type = 'question';
+
+		async function load() {
+			try { const r = await fetch(`${API}/fc/comments?lesson=${encodeURIComponent(lesson)}`, { headers: hdr() }); items = (await r.json()).items ?? []; } catch { items = []; }
+			render();
+		}
+		function card(c: C, reply: boolean) {
+			const li = el('li', 'cm' + (reply ? ' reply' : '') + (c.mine && c.status === 'pending' ? ' pending' : ''));
+			const head = el('div', 'meta'); head.append(el('b', c.admin ? 'adm' : '', c.admin ? L.cmAdmin : (c.name || L.cmAnon)), el('span', 'chip t-' + c.type, L['t' + c.type[0].toUpperCase() + c.type.slice(1)]), el('time', '', ago(c.created)));
+			if (c.mine && c.status === 'pending') head.append(el('span', 'chip wait', L.cmPending));
+			li.append(head, el('p', 'body', c.body));
+			const acts = el('div', 'acts');
+			const act = (txt: string, fn: () => void, cls = '') => { const b = el('button', 'lnk ' + cls, txt); b.type = 'button'; b.addEventListener('click', fn); acts.append(b); return b; };
+			if (c.status === 'approved') {
+				act(`👍 ${L.cmLike}${c.likes ? ' · ' + c.likes.toLocaleString(lang === 'en' ? 'en-US' : 'fa-IR') : ''}`, async () => { if (!need()) return; const r = await fetch(`${API}/fc/comments/${c.id}/like`, { method: 'POST', headers: hdr(), body: '{}' }); if (r.ok) { Object.assign(c, await r.json()); track('comment_like', { lesson }); render(); } }, c.liked ? 'on' : '');
+				if (!reply) act(L.cmReply, () => { if (!need()) return; replyTo = c; render(); root!.querySelector('textarea')?.focus(); });
+				if (!c.mine) { const b = act(L.cmReport, async () => { if (!need()) return; await fetch(`${API}/fc/comments/${c.id}/report`, { method: 'POST', headers: hdr(), body: '{}' }); track('comment_report', { lesson }); b.textContent = L.cmReported; b.disabled = true; }); }
+			}
+			if (c.mine) act(L.cmDelete, async () => { if (!confirm(L.cmDeleteConfirm)) return; const r = await fetch(`${API}/fc/comments/${c.id}`, { method: 'DELETE', headers: hdr() }); if (r.ok) load(); });
+			li.append(acts); return li;
+		}
+		const need = () => { if (getAuth()) return true; openAuth(L, 'login'); return false; };
+		function render() {
+			const scroll = root!.querySelector('textarea')?.value ?? '';
+			root!.replaceChildren(el('h2', '', L.cmTitle), el('p', 'note', L.cmNotice));
+			const list = el('ol', 'list');
+			const tops = items.filter((c) => !c.parent);
+			if (!tops.length) list.append(el('li', 'empty', L.cmEmpty));
+			for (const c of tops) { const li = card(c, false); const rs = items.filter((x) => x.parent === c.id); if (rs.length) { const ul = el('ul', 'replies'); rs.forEach((r) => ul.append(card(r, true))); li.append(ul); } list.append(li); }
+			root!.append(list);
+			if (!getAuth()) { const b = el('button', 'fc-btn', L.cmLogin); b.type = 'button'; b.addEventListener('click', () => openAuth(L, 'login')); root!.append(b); return; }
+			const f = el('div', 'form');
+			if (replyTo) { const r = el('div', 'replying', `${L.cmReplyingTo} ${replyTo.name || L.cmAnon}`); const x = el('button', 'lnk', L.cmCancel); x.type = 'button'; x.addEventListener('click', () => { replyTo = null; render(); }); r.append(x); f.append(r); }
+			const types = el('div', 'types'); for (const k of ['question', 'experience', 'idea']) { const b = el('button', 'chip pick' + (type === k ? ' on' : ''), L['t' + k[0].toUpperCase() + k.slice(1)]); b.type = 'button'; b.addEventListener('click', () => { type = k; types.querySelectorAll('.pick').forEach((n) => n.classList.toggle('on', n === b)); }); types.append(b); }
+			const ta = el('textarea'); ta.rows = 3; ta.maxLength = 1000; ta.placeholder = L.cmPlaceholder; ta.value = scroll;
+			const msg = el('p', 'msg'); msg.setAttribute('role', 'status');
+			const send = el('button', 'fc-btn', L.cmSend); send.type = 'button';
+			send.addEventListener('click', async () => {
+				send.disabled = true; msg.className = 'msg'; msg.textContent = '';
+				try {
+					const r = await fetch(`${API}/fc/comments`, { method: 'POST', headers: hdr(), body: JSON.stringify({ lesson, type, body: ta.value, parent: replyTo?.id ?? '', lang }) });
+					const j = await r.json().catch(() => ({}));
+					if (r.ok) { track('comment_post', { lesson, type, reply: !!replyTo }); replyTo = null; ta.value = ''; await load(); const m = root!.querySelector('.msg')!; m.className = 'msg ok'; m.textContent = j.status === 'approved' ? L.cmSentLive : L.cmSentPending; return; }
+					msg.className = 'msg err'; msg.textContent = L['cmErr' + (j.error ?? 'net')] ?? L.cmErrnet;
+				} catch { msg.className = 'msg err'; msg.textContent = L.cmErrnet; }
+				send.disabled = false;
+			});
+			f.append(types, ta, msg, send); root!.append(f);
+		}
+		new IntersectionObserver((es, io) => { if (es.some((e) => e.isIntersecting)) { io.disconnect(); load(); } }, { rootMargin: '300px' }).observe(root);
+		window.addEventListener('fc:auth', () => { if (items.length || root.childElementCount) load(); });
+	}
+</script>

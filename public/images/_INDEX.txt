@@ -1,0 +1,28 @@
+فهرست جای تصویرها (Finance City) | تولیدشده از src/data/*.json با npm run sync
+
+قانون: فایل واقعی را با «همین نام» و پسوند webp/png/jpg کنار فایل .txt بگذار؛ بعد از بیلد خودکار جایگزین می‌شود. فایل .txt را می‌توانی حذف کنی.
+
+- home/hero.webp  |  1200x900  |  صفحه اول، بخش اصلی (کنار عنوان بزرگ)
+- og/default.png  |  1200x630  |  پیش‌نمایش لینک در شبکه‌های اجتماعی (og:image) برای همه‌ی صفحه‌ها
+- lessons/resilience/budget-basics-scene.webp  |  1200x675  |  درس بودجه‌ی یک‌صفحه‌ای از عددهای واقعی، میان متن (اختیاری؛ تا وقتی فایل نباشد نمایش داده نمی‌شود)
+- lessons/resilience/reduce-expenses-scene.webp  |  1200x675  |  درس کم‌کردن خرج بدون قفس، میان متن (اختیاری؛ تا وقتی فایل نباشد نمایش داده نمی‌شود)
+- lessons/resilience/save-wisely-scene.webp  |  1200x675  |  درس اول به خودت بپرداز: پس‌انداز با قاعده، میان متن (اختیاری؛ تا وقتی فایل نباشد نمایش داده نمی‌شود)
+- lessons/resilience/budget-review-scene.webp  |  1200x675  |  درس مرور ماهانه: بودجه‌ی زنده، میان متن (اختیاری؛ تا وقتی فایل نباشد نمایش داده نمی‌شود)
+- paths/resilience-cover.webp  |  960x600  |  کارت محله‌ی «تاب‌آوری مالی» در صفحه اول و صفحه‌ی مسیر
+- lessons/resilience/behavior-cover.webp  |  1280x560  |  بالای درس «شناخت رفتار و نگرش مالی»
+- lessons/resilience/cashflow-cover.webp  |  1280x560  |  بالای درس «درآمد، هزینه و جریان نقدی»
+- lessons/resilience/periodic-costs-cover.webp  |  1280x560  |  بالای درس «هزینه‌های دوره‌ای: ماهی یک‌دوازدهم»
+- lessons/resilience/irregular-income-cover.webp  |  1280x560  |  بالای درس «درآمد ناپایدار: با «کف» برنامه بریز»
+- lessons/resilience/tracking-30-days-cover.webp  |  1280x560  |  بالای درس «ردیابی ۳۰ روزه: نشت را پیدا کن»
+- lessons/resilience/budgeting-cover.webp  |  1280x560  |  بالای درس «بودجه‌بندی و کنترل هزینه»
+- lessons/resilience/budget-basics-cover.webp  |  1280x560  |  بالای درس «بودجه‌ی یک‌صفحه‌ای از عددهای واقعی»
+- lessons/resilience/reduce-expenses-cover.webp  |  1280x560  |  بالای درس «کم‌کردن خرج بدون قفس»
+- lessons/resilience/save-wisely-cover.webp  |  1280x560  |  بالای درس «اول به خودت بپرداز: پس‌انداز با قاعده»
+- lessons/resilience/budget-review-cover.webp  |  1280x560  |  بالای درس «مرور ماهانه: بودجه‌ی زنده»
+- lessons/resilience/emergency-fund-cover.webp  |  1280x560  |  بالای درس «صندوق اضطراری (ریسک‌های کوچک)»
+- lessons/resilience/debt-cover.webp  |  1280x560  |  بالای درس «بدهی و مدیریت تعهدات»
+- lessons/resilience/insurance-cover.webp  |  1280x560  |  بالای درس «بیمه و مدیریت ریسک (ریسک‌های بزرگ)»
+- lessons/resilience/income-shock-cover.webp  |  1280x560  |  بالای درس «مقابله با شوک درآمدی»
+- lessons/resilience/resilience-system-cover.webp  |  1280x560  |  بالای درس «طراحی سیستم تاب‌آوری مالی شخصی»
+- paths/investing-cover.webp  |  960x600  |  کارت محله‌ی «سواد سرمایه‌گذاری» در صفحه اول و صفحه‌ی مسیر
+- paths/life-design-cover.webp  |  960x600  |  کارت محله‌ی «طراحی زندگی مالی» در صفحه اول و صفحه‌ی مسیر

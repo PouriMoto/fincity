@@ -1,0 +1,782 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/economics-personal-finance-va/x3ed8f3aede624754:economic-stabilization/x3ed8f3aede624754:monetary-policy/v/monetary-policy-actions",
+  "slug": "monetary-policy-actions",
+  "title": "Monetary policy actions",
+  "description": "Monetary policy affects the economy by changing the size of the money supply, which affects interest rates, thus affecting consumer borrowing and spending.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Instructor] In this video,"
+    },
+    {
+      "timestamp": "0:00",
+      "text": "we're gonna talk about\nmonetary policy actions."
+    },
+    {
+      "timestamp": "0:04",
+      "text": "So just as a little bit of review,"
+    },
+    {
+      "timestamp": "0:05",
+      "text": "there's two basic types of ways"
+    },
+    {
+      "timestamp": "0:08",
+      "text": "that government or\ngovernment-like entities"
+    },
+    {
+      "timestamp": "0:11",
+      "text": "might try to influence the economy."
+    },
+    {
+      "timestamp": "0:13",
+      "text": "You have fiscal policy\nor fiscal policy actions,"
+    },
+    {
+      "timestamp": "0:17",
+      "text": "and you also have monetary,"
+    },
+    {
+      "timestamp": "0:20",
+      "text": "and these don't have to be exclusive."
+    },
+    {
+      "timestamp": "0:21",
+      "text": "Both of them or one of them\nmight be acting at any point."
+    },
+    {
+      "timestamp": "0:24",
+      "text": "In fact, both of them are usually acting"
+    },
+    {
+      "timestamp": "0:26",
+      "text": "in some way, shape, or form at some point."
+    },
+    {
+      "timestamp": "0:28",
+      "text": "Now, fiscal policy, we're\ntalking about the government,"
+    },
+    {
+      "timestamp": "0:31",
+      "text": "the government, taxing,"
+    },
+    {
+      "timestamp": "0:35",
+      "text": "what their tax policy is or\nwhat their spending policy is,"
+    },
+    {
+      "timestamp": "0:38",
+      "text": "maybe to stimulate the economy"
+    },
+    {
+      "timestamp": "0:40",
+      "text": "or maybe to slow down the economy,"
+    },
+    {
+      "timestamp": "0:42",
+      "text": "although it's usually\nmore politically expedient"
+    },
+    {
+      "timestamp": "0:43",
+      "text": "to try to stimulate the economy,"
+    },
+    {
+      "timestamp": "0:46",
+      "text": "while monetary policy is\nmore around central banks,"
+    },
+    {
+      "timestamp": "0:50",
+      "text": "and this is focused around\nthings like interest rates"
+    },
+    {
+      "timestamp": "0:55",
+      "text": "and money supply."
+    },
+    {
+      "timestamp": "0:57",
+      "text": "There could be some\naround bank regulations"
+    },
+    {
+      "timestamp": "1:00",
+      "text": "or reserve requirements, things like that."
+    },
+    {
+      "timestamp": "1:03",
+      "text": "The focus of this video\nis monetary policy."
+    },
+    {
+      "timestamp": "1:05",
+      "text": "And what do we have a picture here?"
+    },
+    {
+      "timestamp": "1:07",
+      "text": "I got an AI to create a picture\nof the US Federal Reserve."
+    },
+    {
+      "timestamp": "1:11",
+      "text": "I'm still blown away that the AI"
+    },
+    {
+      "timestamp": "1:12",
+      "text": "can create such nice\nimages for me like this."
+    },
+    {
+      "timestamp": "1:15",
+      "text": "So the question is, what is a central bank"
+    },
+    {
+      "timestamp": "1:18",
+      "text": "like the US Federal Reserve trying to do"
+    },
+    {
+      "timestamp": "1:21",
+      "text": "with its monetary policy and\nhow would it actually do it?"
+    },
+    {
+      "timestamp": "1:25",
+      "text": "So, to think about what\nit's actually trying to do,"
+    },
+    {
+      "timestamp": "1:28",
+      "text": "I will put back, and I've\ntalked about in other videos,"
+    },
+    {
+      "timestamp": "1:31",
+      "text": "what many economists would consider"
+    },
+    {
+      "timestamp": "1:33",
+      "text": "the Goldilocks zone for the economy."
+    },
+    {
+      "timestamp": "1:36",
+      "text": "When I say Goldilocks,"
+    },
+    {
+      "timestamp": "1:37",
+      "text": "porridge that's not too\nhot and not too cold."
+    },
+    {
+      "timestamp": "1:40",
+      "text": "So, usually folks talk about 2% inflation."
+    },
+    {
+      "timestamp": "1:44",
+      "text": "Inflation that is higher than this,"
+    },
+    {
+      "timestamp": "1:46",
+      "text": "especially a lot higher than this,"
+    },
+    {
+      "timestamp": "1:47",
+      "text": "can become very destructive."
+    },
+    {
+      "timestamp": "1:49",
+      "text": "And a growing economy will require some"
+    },
+    {
+      "timestamp": "1:52",
+      "text": "or tends to have some type of inflation,"
+    },
+    {
+      "timestamp": "1:54",
+      "text": "and if it goes a lot lower than this"
+    },
+    {
+      "timestamp": "1:55",
+      "text": "and especially if it goes\nto zero or even negative,"
+    },
+    {
+      "timestamp": "1:57",
+      "text": "deflation has its own problem."
+    },
+    {
+      "timestamp": "1:59",
+      "text": "So this is what most folks target,"
+    },
+    {
+      "timestamp": "2:01",
+      "text": "including the US Federal Reserve."
+    },
+    {
+      "timestamp": "2:03",
+      "text": "And then most economists would say,"
+    },
+    {
+      "timestamp": "2:06",
+      "text": "\"Well, we want a healthy\nlevel of employment,\""
+    },
+    {
+      "timestamp": "2:10",
+      "text": "and a healthy level of employment"
+    },
+    {
+      "timestamp": "2:12",
+      "text": "is usually around 4% unemployment."
+    },
+    {
+      "timestamp": "2:16",
+      "text": "Now, I talk about in other\nvideos, why isn't it 0%?"
+    },
+    {
+      "timestamp": "2:19",
+      "text": "Well, most economists would say,"
+    },
+    {
+      "timestamp": "2:20",
+      "text": "\"There's always going to be some frictions"
+    },
+    {
+      "timestamp": "2:22",
+      "text": "\"in labor markets.\""
+    },
+    {
+      "timestamp": "2:23",
+      "text": "There's people who need to re-skill."
+    },
+    {
+      "timestamp": "2:25",
+      "text": "There are people who are need to be,"
+    },
+    {
+      "timestamp": "2:28",
+      "text": "may they quit a job"
+    },
+    {
+      "timestamp": "2:29",
+      "text": "or they're looking from\none job to another,"
+    },
+    {
+      "timestamp": "2:30",
+      "text": "so you wouldn't expect\nthings to actually be at 0%."
+    },
+    {
+      "timestamp": "2:34",
+      "text": "But there could be some debate, maybe 3%,"
+    },
+    {
+      "timestamp": "2:36",
+      "text": "maybe 5% unemployment could\nbe considered full employment."
+    },
+    {
+      "timestamp": "2:42",
+      "text": "But let's just view that as\nwhat the actual targets are."
+    },
+    {
+      "timestamp": "2:45",
+      "text": "And these are intention to some degree,"
+    },
+    {
+      "timestamp": "2:48",
+      "text": "because if unemployment is high,"
+    },
+    {
+      "timestamp": "2:51",
+      "text": "that tends to go with lower inflation."
+    },
+    {
+      "timestamp": "2:54",
+      "text": "And if unemployment is low,\nif you have a booming economy,"
+    },
+    {
+      "timestamp": "2:58",
+      "text": "that tends to go with high inflation,"
+    },
+    {
+      "timestamp": "3:00",
+      "text": "so there usually is a tension here,"
+    },
+    {
+      "timestamp": "3:02",
+      "text": "where if you're trying\nto keep inflation down,"
+    },
+    {
+      "timestamp": "3:04",
+      "text": "you might increase unemployment,"
+    },
+    {
+      "timestamp": "3:06",
+      "text": "and if you're trying to\ndecrease unemployment,"
+    },
+    {
+      "timestamp": "3:09",
+      "text": "then you might be boosting inflation."
+    },
+    {
+      "timestamp": "3:11",
+      "text": "But let's think about two scenarios."
+    },
+    {
+      "timestamp": "3:13",
+      "text": "Let's think about when the economy,"
+    },
+    {
+      "timestamp": "3:16",
+      "text": "economy"
+    },
+    {
+      "timestamp": "3:18",
+      "text": "is weak,"
+    },
+    {
+      "timestamp": "3:20",
+      "text": "and in this situation, maybe\nthe Central Bank decides"
+    },
+    {
+      "timestamp": "3:23",
+      "text": "that it wants to stimulate the economy"
+    },
+    {
+      "timestamp": "3:25",
+      "text": "using monetary policy."
+    },
+    {
+      "timestamp": "3:28",
+      "text": "Now, a lot of times people\nwill hear interest rates."
+    },
+    {
+      "timestamp": "3:31",
+      "text": "When you watch the news,"
+    },
+    {
+      "timestamp": "3:32",
+      "text": "especially if you read\nthe financial press,"
+    },
+    {
+      "timestamp": "3:34",
+      "text": "they'll talk about the Chairman\nof the Federal Reserve,"
+    },
+    {
+      "timestamp": "3:37",
+      "text": "and the Board of Governors\nis trying to decide"
+    },
+    {
+      "timestamp": "3:40",
+      "text": "what the target interest rate will be."
+    },
+    {
+      "timestamp": "3:42",
+      "text": "And interest rates matter,"
+    },
+    {
+      "timestamp": "3:44",
+      "text": "interest rates,"
+    },
+    {
+      "timestamp": "3:47",
+      "text": "because this is the rate"
+    },
+    {
+      "timestamp": "3:48",
+      "text": "that people are borrowing from each other,"
+    },
+    {
+      "timestamp": "3:50",
+      "text": "corporations are borrowing money,"
+    },
+    {
+      "timestamp": "3:51",
+      "text": "banks are borrowing from each other."
+    },
+    {
+      "timestamp": "3:53",
+      "text": "And in general, if interest rates,"
+    },
+    {
+      "timestamp": "3:56",
+      "text": "interest rates are lower,"
+    },
+    {
+      "timestamp": "3:59",
+      "text": "interest rates are the\ncost of borrowing money,"
+    },
+    {
+      "timestamp": "4:02",
+      "text": "then people are more\nlikely to borrow money,"
+    },
+    {
+      "timestamp": "4:04",
+      "text": "so there's more borrowing,"
+    },
+    {
+      "timestamp": "4:07",
+      "text": "and people are going\nto tend to borrow money"
+    },
+    {
+      "timestamp": "4:09",
+      "text": "because maybe they want to invest it,"
+    },
+    {
+      "timestamp": "4:11",
+      "text": "and maybe more factories,"
+    },
+    {
+      "timestamp": "4:13",
+      "text": "and maybe they're gonna build\nthings and hire more people"
+    },
+    {
+      "timestamp": "4:16",
+      "text": "or consumers might borrow in\norder to spend more money."
+    },
+    {
+      "timestamp": "4:20",
+      "text": "And actually the way our\nbanking system works,"
+    },
+    {
+      "timestamp": "4:23",
+      "text": "borrowing money actually\nincreases the money supply."
+    },
+    {
+      "timestamp": "4:27",
+      "text": "How does that happen?"
+    },
+    {
+      "timestamp": "4:28",
+      "text": "Well, let's say that you\nare the Federal Reserve,"
+    },
+    {
+      "timestamp": "4:32",
+      "text": "and it actually turns\nout that in most cases"
+    },
+    {
+      "timestamp": "4:34",
+      "text": "they aren't directly\nsetting the interest rate."
+    },
+    {
+      "timestamp": "4:36",
+      "text": "They're setting a target interest rate,"
+    },
+    {
+      "timestamp": "4:38",
+      "text": "and what they do is they go out there,"
+    },
+    {
+      "timestamp": "4:41",
+      "text": "or not go out there."
+    },
+    {
+      "timestamp": "4:42",
+      "text": "They can internally, that's hard to see,"
+    },
+    {
+      "timestamp": "4:44",
+      "text": "but they can essentially print money,"
+    },
+    {
+      "timestamp": "4:46",
+      "text": "and it's not always physical money."
+    },
+    {
+      "timestamp": "4:48",
+      "text": "It fact, it's usually digital\nmoney that they are printing."
+    },
+    {
+      "timestamp": "4:52",
+      "text": "And then they use that money"
+    },
+    {
+      "timestamp": "4:55",
+      "text": "and they go out into the open market"
+    },
+    {
+      "timestamp": "4:57",
+      "text": "and they buy usually government\nbonds with that money."
+    },
+    {
+      "timestamp": "5:01",
+      "text": "In other videos,"
+    },
+    {
+      "timestamp": "5:02",
+      "text": "I go into a lot more detail\nabout how that happens."
+    },
+    {
+      "timestamp": "5:04",
+      "text": "But when they use the money\nto buy government bonds,"
+    },
+    {
+      "timestamp": "5:07",
+      "text": "that money gets deposited\nin our banking system."
+    },
+    {
+      "timestamp": "5:11",
+      "text": "And when it gets deposited\nin our banking system,"
+    },
+    {
+      "timestamp": "5:13",
+      "text": "so let's say there's a bank here"
+    },
+    {
+      "timestamp": "5:16",
+      "text": "and we've just deposited\nsome of that money"
+    },
+    {
+      "timestamp": "5:18",
+      "text": "that the Federal Reserve has printed"
+    },
+    {
+      "timestamp": "5:20",
+      "text": "and used to buy someone else's bonds,"
+    },
+    {
+      "timestamp": "5:22",
+      "text": "and then they put that money in the bank,"
+    },
+    {
+      "timestamp": "5:24",
+      "text": "that bank doesn't have to\nkeep all of that money there."
+    },
+    {
+      "timestamp": "5:26",
+      "text": "It can lend a large fraction of it."
+    },
+    {
+      "timestamp": "5:29",
+      "text": "It can lend in many cases 80, 90% of it."
+    },
+    {
+      "timestamp": "5:32",
+      "text": "It depends what the rules are"
+    },
+    {
+      "timestamp": "5:34",
+      "text": "on how much they have to keep on reserve,"
+    },
+    {
+      "timestamp": "5:36",
+      "text": "and that, by the way,\nis also monetary policy"
+    },
+    {
+      "timestamp": "5:38",
+      "text": "that the Federal Reserve works on."
+    },
+    {
+      "timestamp": "5:40",
+      "text": "They say, \"Hey bank, you\nhave to keep X percent,"
+    },
+    {
+      "timestamp": "5:43",
+      "text": "\"you have to keep 10%, but\nyou could lend the other 90%.\""
+    },
+    {
+      "timestamp": "5:45",
+      "text": "So that let's say dollar can\nthen be lent to someone else,"
+    },
+    {
+      "timestamp": "5:50",
+      "text": "or 90% of it could be\nlent to someone else."
+    },
+    {
+      "timestamp": "5:52",
+      "text": "If we just for simplicity\nassumed 10% reserves,"
+    },
+    {
+      "timestamp": "5:55",
+      "text": "And so then you have 0.9"
+    },
+    {
+      "timestamp": "5:59",
+      "text": "or 90 cents on that dollar."
+    },
+    {
+      "timestamp": "6:00",
+      "text": "Let me say that this is a dollar."
+    },
+    {
+      "timestamp": "6:02",
+      "text": "That gets deposited another\nbank or even into that same bank"
+    },
+    {
+      "timestamp": "6:05",
+      "text": "'cause it's been lent to someone else,"
+    },
+    {
+      "timestamp": "6:06",
+      "text": "and now that bank, just\nfor the sake of simplicity,"
+    },
+    {
+      "timestamp": "6:09",
+      "text": "could lend out 90% of that."
+    },
+    {
+      "timestamp": "6:11",
+      "text": "And so notice, $1 of\nbase money was created,"
+    },
+    {
+      "timestamp": "6:14",
+      "text": "but as it gets lent out,"
+    },
+    {
+      "timestamp": "6:16",
+      "text": "especially if the interest\nrates are lower and lower,"
+    },
+    {
+      "timestamp": "6:17",
+      "text": "you're having more and\nmore money in the system,"
+    },
+    {
+      "timestamp": "6:19",
+      "text": "which could be used to invest,"
+    },
+    {
+      "timestamp": "6:21",
+      "text": "which could be used to consume"
+    },
+    {
+      "timestamp": "6:22",
+      "text": "and is generally viewed as\nstimulative for the economy."
+    },
+    {
+      "timestamp": "6:25",
+      "text": "Now, with more money in the system,"
+    },
+    {
+      "timestamp": "6:27",
+      "text": "it could drive inflation up,\nso we have to be careful."
+    },
+    {
+      "timestamp": "6:30",
+      "text": "If inflation is going up, you\ncan't do this as aggressively."
+    },
+    {
+      "timestamp": "6:35",
+      "text": "Now, if the economy is really strong,"
+    },
+    {
+      "timestamp": "6:37",
+      "text": "and let's say inflation is\ngoing four or five, six, 7%,"
+    },
+    {
+      "timestamp": "6:42",
+      "text": "the Federal Reserve might\nwant to do it the other way."
+    },
+    {
+      "timestamp": "6:46",
+      "text": "They might want to\nincrease interest rates,"
+    },
+    {
+      "timestamp": "6:48",
+      "text": "and the way that they would do that"
+    },
+    {
+      "timestamp": "6:50",
+      "text": "is by taking those government\nbonds and then selling them"
+    },
+    {
+      "timestamp": "6:55",
+      "text": "out there in the market,"
+    },
+    {
+      "timestamp": "6:56",
+      "text": "and then they're slurping up\ndollars out of the system."
+    },
+    {
+      "timestamp": "6:59",
+      "text": "You might say, how does\nthat impact interest rates?"
+    },
+    {
+      "timestamp": "7:01",
+      "text": "Or actually even what I just\ndescribed this first time,"
+    },
+    {
+      "timestamp": "7:03",
+      "text": "how does that impact interest rates?"
+    },
+    {
+      "timestamp": "7:05",
+      "text": "Well, if there's more money in the system,"
+    },
+    {
+      "timestamp": "7:07",
+      "text": "the cost of borrowing\nthat money goes down."
+    },
+    {
+      "timestamp": "7:09",
+      "text": "If there's less money in the system"
+    },
+    {
+      "timestamp": "7:11",
+      "text": "like I'm describing just now,"
+    },
+    {
+      "timestamp": "7:12",
+      "text": "then the cost of that money goes up."
+    },
+    {
+      "timestamp": "7:15",
+      "text": "And if you're taking\nmoney outta the system,"
+    },
+    {
+      "timestamp": "7:16",
+      "text": "then all of this might start to unwind."
+    },
+    {
+      "timestamp": "7:19",
+      "text": "Less borrowing, less money,"
+    },
+    {
+      "timestamp": "7:21",
+      "text": "less money in people's\npockets to buy things."
+    },
+    {
+      "timestamp": "7:24",
+      "text": "It's harder for people to invest,"
+    },
+    {
+      "timestamp": "7:26",
+      "text": "and so maybe the economy slows down"
+    },
+    {
+      "timestamp": "7:28",
+      "text": "and inflation could slow down."
+    },
+    {
+      "timestamp": "7:30",
+      "text": "So I'll leave you there."
+    },
+    {
+      "timestamp": "7:31",
+      "text": "I know this can be a\nlittle bit overwhelming."
+    },
+    {
+      "timestamp": "7:32",
+      "text": "It's a little bit complicated,"
+    },
+    {
+      "timestamp": "7:34",
+      "text": "but you're already getting the basics."
+    },
+    {
+      "timestamp": "7:36",
+      "text": "And if you want to go deeper,"
+    },
+    {
+      "timestamp": "7:37",
+      "text": "there's a lot of videos on Khan Academy"
+    },
+    {
+      "timestamp": "7:39",
+      "text": "that go even deeper than this one,"
+    },
+    {
+      "timestamp": "7:40",
+      "text": "and it'll hopefully give\nyou good context now"
+    },
+    {
+      "timestamp": "7:43",
+      "text": "for when you listen to the news"
+    },
+    {
+      "timestamp": "7:44",
+      "text": "and hear about what the\nFederal Reserve is doing"
+    },
+    {
+      "timestamp": "7:47",
+      "text": "as far as monetary policy is concerned."
+    }
+  ],
+  "full_text": "- [Instructor] In this video, we're gonna talk about\nmonetary policy actions. So just as a little bit of review, there's two basic types of ways that government or\ngovernment-like entities might try to influence the economy. You have fiscal policy\nor fiscal policy actions, and you also have monetary, and these don't have to be exclusive. Both of them or one of them\nmight be acting at any point. In fact, both of them are usually acting in some way, shape, or form at some point. Now, fiscal policy, we're\ntalking about the government, the government, taxing, what their tax policy is or\nwhat their spending policy is, maybe to stimulate the economy or maybe to slow down the economy, although it's usually\nmore politically expedient to try to stimulate the economy, while monetary policy is\nmore around central banks, and this is focused around\nthings like interest rates and money supply. There could be some\naround bank regulations or reserve requirements, things like that. The focus of this video\nis monetary policy. And what do we have a picture here? I got an AI to create a picture\nof the US Federal Reserve. I'm still blown away that the AI can create such nice\nimages for me like this. So the question is, what is a central bank like the US Federal Reserve trying to do with its monetary policy and\nhow would it actually do it? So, to think about what\nit's actually trying to do, I will put back, and I've\ntalked about in other videos, what many economists would consider the Goldilocks zone for the economy. When I say Goldilocks, porridge that's not too\nhot and not too cold. So, usually folks talk about 2% inflation. Inflation that is higher than this, especially a lot higher than this, can become very destructive. And a growing economy will require some or tends to have some type of inflation, and if it goes a lot lower than this and especially if it goes\nto zero or even negative, deflation has its own problem. So this is what most folks target, including the US Federal Reserve. And then most economists would say, \"Well, we want a healthy\nlevel of employment,\" and a healthy level of employment is usually around 4% unemployment. Now, I talk about in other\nvideos, why isn't it 0%? Well, most economists would say, \"There's always going to be some frictions \"in labor markets.\" There's people who need to re-skill. There are people who are need to be, may they quit a job or they're looking from\none job to another, so you wouldn't expect\nthings to actually be at 0%. But there could be some debate, maybe 3%, maybe 5% unemployment could\nbe considered full employment. But let's just view that as\nwhat the actual targets are. And these are intention to some degree, because if unemployment is high, that tends to go with lower inflation. And if unemployment is low,\nif you have a booming economy, that tends to go with high inflation, so there usually is a tension here, where if you're trying\nto keep inflation down, you might increase unemployment, and if you're trying to\ndecrease unemployment, then you might be boosting inflation. But let's think about two scenarios. Let's think about when the economy, economy is weak, and in this situation, maybe\nthe Central Bank decides that it wants to stimulate the economy using monetary policy. Now, a lot of times people\nwill hear interest rates. When you watch the news, especially if you read\nthe financial press, they'll talk about the Chairman\nof the Federal Reserve, and the Board of Governors\nis trying to decide what the target interest rate will be. And interest rates matter, interest rates, because this is the rate that people are borrowing from each other, corporations are borrowing money, banks are borrowing from each other. And in general, if interest rates, interest rates are lower, interest rates are the\ncost of borrowing money, then people are more\nlikely to borrow money, so there's more borrowing, and people are going\nto tend to borrow money because maybe they want to invest it, and maybe more factories, and maybe they're gonna build\nthings and hire more people or consumers might borrow in\norder to spend more money. And actually the way our\nbanking system works, borrowing money actually\nincreases the money supply. How does that happen? Well, let's say that you\nare the Federal Reserve, and it actually turns\nout that in most cases they aren't directly\nsetting the interest rate. They're setting a target interest rate, and what they do is they go out there, or not go out there. They can internally, that's hard to see, but they can essentially print money, and it's not always physical money. It fact, it's usually digital\nmoney that they are printing. And then they use that money and they go out into the open market and they buy usually government\nbonds with that money. In other videos, I go into a lot more detail\nabout how that happens. But when they use the money\nto buy government bonds, that money gets deposited\nin our banking system. And when it gets deposited\nin our banking system, so let's say there's a bank here and we've just deposited\nsome of that money that the Federal Reserve has printed and used to buy someone else's bonds, and then they put that money in the bank, that bank doesn't have to\nkeep all of that money there. It can lend a large fraction of it. It can lend in many cases 80, 90% of it. It depends what the rules are on how much they have to keep on reserve, and that, by the way,\nis also monetary policy that the Federal Reserve works on. They say, \"Hey bank, you\nhave to keep X percent, \"you have to keep 10%, but\nyou could lend the other 90%.\" So that let's say dollar can\nthen be lent to someone else, or 90% of it could be\nlent to someone else. If we just for simplicity\nassumed 10% reserves, And so then you have 0.9 or 90 cents on that dollar. Let me say that this is a dollar. That gets deposited another\nbank or even into that same bank 'cause it's been lent to someone else, and now that bank, just\nfor the sake of simplicity, could lend out 90% of that. And so notice, $1 of\nbase money was created, but as it gets lent out, especially if the interest\nrates are lower and lower, you're having more and\nmore money in the system, which could be used to invest, which could be used to consume and is generally viewed as\nstimulative for the economy. Now, with more money in the system, it could drive inflation up,\nso we have to be careful. If inflation is going up, you\ncan't do this as aggressively. Now, if the economy is really strong, and let's say inflation is\ngoing four or five, six, 7%, the Federal Reserve might\nwant to do it the other way. They might want to\nincrease interest rates, and the way that they would do that is by taking those government\nbonds and then selling them out there in the market, and then they're slurping up\ndollars out of the system. You might say, how does\nthat impact interest rates? Or actually even what I just\ndescribed this first time, how does that impact interest rates? Well, if there's more money in the system, the cost of borrowing\nthat money goes down. If there's less money in the system like I'm describing just now, then the cost of that money goes up. And if you're taking\nmoney outta the system, then all of this might start to unwind. Less borrowing, less money, less money in people's\npockets to buy things. It's harder for people to invest, and so maybe the economy slows down and inflation could slow down. So I'll leave you there. I know this can be a\nlittle bit overwhelming. It's a little bit complicated, but you're already getting the basics. And if you want to go deeper, there's a lot of videos on Khan Academy that go even deeper than this one, and it'll hopefully give\nyou good context now for when you listen to the news and hear about what the\nFederal Reserve is doing as far as monetary policy is concerned.",
+  "segment_count": 193
+}

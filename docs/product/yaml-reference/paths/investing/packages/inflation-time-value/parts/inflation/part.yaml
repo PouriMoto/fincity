@@ -1,0 +1,22 @@
+schema_version: 1
+id: investing.inflation-time-value.inflation
+version: 1
+order: 10
+status: planned
+title:
+  fa: تورم و قدرت خرید
+  en: Inflation and purchasing power
+description:
+  fa: درک اثر تورم بر قدرت خرید.
+  en: Understand inflation’s effect on purchasing power.
+learning_objectives:
+- id: investing.inflation-time-value.inflation.objective.1
+  text:
+    fa: فرد بتواند درک اثر تورم بر قدرت خرید.
+    en: Learners can Understand inflation’s effect on purchasing power.
+  status: draft_for_review
+lesson_ids:
+- inflation
+activity_ids: []
+indicator_ids:
+- inflation_real_return_knowledge

@@ -1,0 +1,834 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/ap-macroeconomics/basic-economics-concepts-macro/market-equilibrium-disequilibrium-and-changes-in-equilibrium/v/changes-in-market-equilibrium",
+  "slug": "changes-in-market-equilibrium",
+  "title": "Changes in market equilibrium",
+  "description": "When supply or demand change, the price and quantity in the market changes. See how a change in demand or supply affects price and quantity in this video.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "What I want to do\nin this video is"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "think about how supply and/or\ndemand might change based"
+    },
+    {
+      "timestamp": "0:06",
+      "text": "on changes in some\nfactors in the market."
+    },
+    {
+      "timestamp": "0:08",
+      "text": "And then think about what that\nmight do to the equilibrium"
+    },
+    {
+      "timestamp": "0:11",
+      "text": "price and equilibrium quantity."
+    },
+    {
+      "timestamp": "0:15",
+      "text": "So let's say at\nsome period, this"
+    },
+    {
+      "timestamp": "0:17",
+      "text": "is what the supply\ncurve looks like"
+    },
+    {
+      "timestamp": "0:19",
+      "text": "and this is what the\ndemand curve looks like."
+    },
+    {
+      "timestamp": "0:21",
+      "text": "And then all of a sudden,\nthis thing happens."
+    },
+    {
+      "timestamp": "0:23",
+      "text": "A new disease-resistant\napple is invented."
+    },
+    {
+      "timestamp": "0:26",
+      "text": "What's likely to happen\nfor the next period?"
+    },
+    {
+      "timestamp": "0:29",
+      "text": "Well, a new disease-resistant\napple being invented,"
+    },
+    {
+      "timestamp": "0:32",
+      "text": "this is something that\nclearly impacts the growers,"
+    },
+    {
+      "timestamp": "0:34",
+      "text": "clearly impacts the suppliers."
+    },
+    {
+      "timestamp": "0:36",
+      "text": "All of a sudden, they'll\nhave fewer apples"
+    },
+    {
+      "timestamp": "0:38",
+      "text": "succumbing to disease."
+    },
+    {
+      "timestamp": "0:40",
+      "text": "And so they will be able\nto produce more apples."
+    },
+    {
+      "timestamp": "0:42",
+      "text": "So at any given\nprice point, this"
+    },
+    {
+      "timestamp": "0:46",
+      "text": "will shift the\nquantity supplied up."
+    },
+    {
+      "timestamp": "0:49",
+      "text": "So at any given\nprice point, it will"
+    },
+    {
+      "timestamp": "0:51",
+      "text": "shift the quantity of\napples supplied up."
+    },
+    {
+      "timestamp": "0:56",
+      "text": "Or you could say that\nthe entire supply"
+    },
+    {
+      "timestamp": "0:57",
+      "text": "curve is shifted to the\nright, or supply goes up."
+    },
+    {
+      "timestamp": "1:04",
+      "text": "And let me draw\nthe entire curve."
+    },
+    {
+      "timestamp": "1:05",
+      "text": "And obviously, if now we have\ndisease-resistant apples,"
+    },
+    {
+      "timestamp": "1:08",
+      "text": "even our minimum price to start\nproducing apples is lower."
+    },
+    {
+      "timestamp": "1:12",
+      "text": "Now, when we had the supply\ncurve shift in this way,"
+    },
+    {
+      "timestamp": "1:15",
+      "text": "when it shifted\nto the right, what"
+    },
+    {
+      "timestamp": "1:16",
+      "text": "happens to the\nequilibrium price?"
+    },
+    {
+      "timestamp": "1:19",
+      "text": "Well our old equilibrium\nprice was right over here."
+    },
+    {
+      "timestamp": "1:22",
+      "text": "Our new equilibrium price--\nso this is the old one."
+    },
+    {
+      "timestamp": "1:25",
+      "text": "And this is our new\nequilibrium price."
+    },
+    {
+      "timestamp": "1:27",
+      "text": "We're assuming that demand\nhas not changed at all."
+    },
+    {
+      "timestamp": "1:30",
+      "text": "So this is our new\nequilibrium price."
+    },
+    {
+      "timestamp": "1:32",
+      "text": "So our new equilibrium\nprice is lower."
+    },
+    {
+      "timestamp": "1:34",
+      "text": "So the price went down."
+    },
+    {
+      "timestamp": "1:37",
+      "text": "And you don't have to-- you\ncould have probably reasoned"
+    },
+    {
+      "timestamp": "1:40",
+      "text": "through that before,\ntaking an econ class."
+    },
+    {
+      "timestamp": "1:42",
+      "text": "But this way, at least you\nhave some way to think about it"
+    },
+    {
+      "timestamp": "1:44",
+      "text": "and think about how the\ncurves are changing."
+    },
+    {
+      "timestamp": "1:46",
+      "text": "Now, let's think\nabout this scenario."
+    },
+    {
+      "timestamp": "1:49",
+      "text": "So this is before."
+    },
+    {
+      "timestamp": "1:50",
+      "text": "So in all of these\nexamples, the graph"
+    },
+    {
+      "timestamp": "1:53",
+      "text": "is what happened before\nthe news came out,"
+    },
+    {
+      "timestamp": "1:55",
+      "text": "or the event came out."
+    },
+    {
+      "timestamp": "1:56",
+      "text": "So this is before."
+    },
+    {
+      "timestamp": "1:58",
+      "text": "And then a study is released\non how apples prevent cancer."
+    },
+    {
+      "timestamp": "2:01",
+      "text": "So what is that likely to do?"
+    },
+    {
+      "timestamp": "2:02",
+      "text": "Well, no one wants cancer."
+    },
+    {
+      "timestamp": "2:04",
+      "text": "And so more people are going\nto be eager to have apples."
+    },
+    {
+      "timestamp": "2:07",
+      "text": "This will change\ncustomer preferences."
+    },
+    {
+      "timestamp": "2:09",
+      "text": "They will prefer\napples even more"
+    },
+    {
+      "timestamp": "2:11",
+      "text": "when they're at the supermarket."
+    },
+    {
+      "timestamp": "2:13",
+      "text": "So this is clearly affecting\ndemand customer preferences."
+    },
+    {
+      "timestamp": "2:16",
+      "text": "And so at a given\nprice, people will"
+    },
+    {
+      "timestamp": "2:20",
+      "text": "want-- they will demand a\nhigher quantity of apples."
+    },
+    {
+      "timestamp": "2:23",
+      "text": "The quantity of apples demanded\nat a given price will go up."
+    },
+    {
+      "timestamp": "2:27",
+      "text": "So the demand curve\nwill shift to the right."
+    },
+    {
+      "timestamp": "2:31",
+      "text": "Or you could say, the\ndemand would go up."
+    },
+    {
+      "timestamp": "2:34",
+      "text": "So that's the new demand curve."
+    },
+    {
+      "timestamp": "2:36",
+      "text": "So here, demand goes up."
+    },
+    {
+      "timestamp": "2:40",
+      "text": "And let me write it over here."
+    },
+    {
+      "timestamp": "2:42",
+      "text": "In this situation,\nsupply went up."
+    },
+    {
+      "timestamp": "2:44",
+      "text": "Here, demand goes up."
+    },
+    {
+      "timestamp": "2:45",
+      "text": "And what happens to the price?"
+    },
+    {
+      "timestamp": "2:47",
+      "text": "Well, this is our old\nequilibrium price."
+    },
+    {
+      "timestamp": "2:50",
+      "text": "This is our new\nequilibrium price."
+    },
+    {
+      "timestamp": "2:53",
+      "text": "The price clearly went up."
+    },
+    {
+      "timestamp": "2:55",
+      "text": "So the price went up."
+    },
+    {
+      "timestamp": "2:57",
+      "text": "And actually over here, let's\nthink about the quantity too"
+    },
+    {
+      "timestamp": "2:59",
+      "text": "in this first situation."
+    },
+    {
+      "timestamp": "3:01",
+      "text": "This is our old\nequilibrium quantity."
+    },
+    {
+      "timestamp": "3:03",
+      "text": "This is our new\nequilibrium quantity."
+    },
+    {
+      "timestamp": "3:05",
+      "text": "Quantity went up,\nwhich makes sense."
+    },
+    {
+      "timestamp": "3:09",
+      "text": "You have fewer apples\ndying, price went down,"
+    },
+    {
+      "timestamp": "3:11",
+      "text": "more people want to buy them."
+    },
+    {
+      "timestamp": "3:12",
+      "text": "Here, price went up, and\nwhat happened to quantity?"
+    },
+    {
+      "timestamp": "3:18",
+      "text": "Quantity-- this was our\nold equilibrium quantity."
+    },
+    {
+      "timestamp": "3:21",
+      "text": "This is our new\nequilibrium quantity."
+    },
+    {
+      "timestamp": "3:23",
+      "text": "Quantity also went up."
+    },
+    {
+      "timestamp": "3:27",
+      "text": "More people just\nwant to buy apples."
+    },
+    {
+      "timestamp": "3:28",
+      "text": "They don't want to get cancer."
+    },
+    {
+      "timestamp": "3:30",
+      "text": "Now let's think about these\nscenarios right over here."
+    },
+    {
+      "timestamp": "3:33",
+      "text": "The pear cider industry\nlaunches an ad campaign."
+    },
+    {
+      "timestamp": "3:37",
+      "text": "And for the sake of\nthis, let's assume"
+    },
+    {
+      "timestamp": "3:39",
+      "text": "that the same growers who grow\napples can also grow pears."
+    },
+    {
+      "timestamp": "3:42",
+      "text": "That makes it interesting."
+    },
+    {
+      "timestamp": "3:44",
+      "text": "So you have a couple\nof interesting things."
+    },
+    {
+      "timestamp": "3:46",
+      "text": "By launching this\nadvertising campaign--"
+    },
+    {
+      "timestamp": "3:48",
+      "text": "we're going to assume\nit's a good advertising"
+    },
+    {
+      "timestamp": "3:50",
+      "text": "campaign-- this clearly will\nmake demand go up for-- sorry,"
+    },
+    {
+      "timestamp": "3:55",
+      "text": "it'll make demand go up\nfor cider, for pear cider,"
+    },
+    {
+      "timestamp": "3:59",
+      "text": "relative to apple cider."
+    },
+    {
+      "timestamp": "4:00",
+      "text": "Most people, when\nthey think of cider,"
+    },
+    {
+      "timestamp": "4:02",
+      "text": "they think of apple cider."
+    },
+    {
+      "timestamp": "4:03",
+      "text": "Now all of a sudden,\npear cider comes out."
+    },
+    {
+      "timestamp": "4:05",
+      "text": "It'll make demand for\napple cider go down."
+    },
+    {
+      "timestamp": "4:08",
+      "text": "So this is apple cider\ndemand will go down."
+    },
+    {
+      "timestamp": "4:17",
+      "text": "Now, if apple cider\ndemand goes down,"
+    },
+    {
+      "timestamp": "4:19",
+      "text": "the apple cider producers are\ngoing to demand fewer apples."
+    },
+    {
+      "timestamp": "4:23",
+      "text": "So this is going to mean that\napple demand will go down."
+    },
+    {
+      "timestamp": "4:31",
+      "text": "At any given price point,\napple demand will go down."
+    },
+    {
+      "timestamp": "4:34",
+      "text": "So apple demand, the demand\ncurve, will shift to the left."
+    },
+    {
+      "timestamp": "4:38",
+      "text": "Or I should say at\nany given price point,"
+    },
+    {
+      "timestamp": "4:39",
+      "text": "the quantity demanded\nwill go down."
+    },
+    {
+      "timestamp": "4:42",
+      "text": "And so the entire demand\ncurve, the entire relationship,"
+    },
+    {
+      "timestamp": "4:44",
+      "text": "will shift to the left."
+    },
+    {
+      "timestamp": "4:48",
+      "text": "Now, that's not all\nthat might happen."
+    },
+    {
+      "timestamp": "4:50",
+      "text": "Because if you think about\nit from the suppliers"
+    },
+    {
+      "timestamp": "4:52",
+      "text": "point of view, and I don't know\nif this really is the case,"
+    },
+    {
+      "timestamp": "4:54",
+      "text": "but let's assume that the\nfarmers who grow apples"
+    },
+    {
+      "timestamp": "4:57",
+      "text": "can also grow pears."
+    },
+    {
+      "timestamp": "4:59",
+      "text": "Well, they might say,\nwell, now that there's"
+    },
+    {
+      "timestamp": "5:01",
+      "text": "more demand for pears,\nthey're doing this advertising"
+    },
+    {
+      "timestamp": "5:04",
+      "text": "campaign, I want to-- and\nprobably the price of pears"
+    },
+    {
+      "timestamp": "5:08",
+      "text": "has gone up-- they\nmight say, well,"
+    },
+    {
+      "timestamp": "5:10",
+      "text": "I'm going to devote more of\nmy land to pears and less"
+    },
+    {
+      "timestamp": "5:12",
+      "text": "of my land to apples."
+    },
+    {
+      "timestamp": "5:14",
+      "text": "And so the supply of apples-- so\napple supply-- want to be clear"
+    },
+    {
+      "timestamp": "5:21",
+      "text": "here that we're talking about\napple-- the apple supply"
+    },
+    {
+      "timestamp": "5:24",
+      "text": "might go down."
+    },
+    {
+      "timestamp": "5:25",
+      "text": "So it'll also shift to the left."
+    },
+    {
+      "timestamp": "5:27",
+      "text": "So they're both\nshifting to the left."
+    },
+    {
+      "timestamp": "5:32",
+      "text": "Now what is likely\nto happen here?"
+    },
+    {
+      "timestamp": "5:34",
+      "text": "So the demand went down\nand the supply went down."
+    },
+    {
+      "timestamp": "5:36",
+      "text": "They both shifted to the left."
+    },
+    {
+      "timestamp": "5:38",
+      "text": "Well, here the way I drew it,\nthis was our old equilibrium"
+    },
+    {
+      "timestamp": "5:43",
+      "text": "price, this is our\nnew equilibrium price."
+    },
+    {
+      "timestamp": "5:45",
+      "text": "It actually looks the way that\nI drew it right over here,"
+    },
+    {
+      "timestamp": "5:47",
+      "text": "that it did not change."
+    },
+    {
+      "timestamp": "5:49",
+      "text": "The equilibrium quantity\ndefinitely did change."
+    },
+    {
+      "timestamp": "5:51",
+      "text": "So let's see, this is our\nold equilibrium quantity."
+    },
+    {
+      "timestamp": "5:54",
+      "text": "This is our new\nequilibrium quantity."
+    },
+    {
+      "timestamp": "5:55",
+      "text": "This clearly, the\nquantity, went down."
+    },
+    {
+      "timestamp": "5:58",
+      "text": "It was a bad day for apples."
+    },
+    {
+      "timestamp": "6:00",
+      "text": "But the price didn't\nchange, because, at least"
+    },
+    {
+      "timestamp": "6:02",
+      "text": "in the example, we assume\nthat the farmers actually also"
+    },
+    {
+      "timestamp": "6:04",
+      "text": "produced fewer apples."
+    },
+    {
+      "timestamp": "6:06",
+      "text": "It turns out, I could have\ndrawn this in multiple ways."
+    },
+    {
+      "timestamp": "6:09",
+      "text": "And actually, let me draw\nit in different ways here."
+    },
+    {
+      "timestamp": "6:12",
+      "text": "So the quantity\ndefinitely-- so let's"
+    },
+    {
+      "timestamp": "6:15",
+      "text": "think about other scenarios."
+    },
+    {
+      "timestamp": "6:16",
+      "text": "Let me draw it\nslightly different."
+    },
+    {
+      "timestamp": "6:18",
+      "text": "Let's say that the supply goes\ndown even more dramatically."
+    },
+    {
+      "timestamp": "6:21",
+      "text": "So let's say the supply shifts\nall the way-- the supply shifts"
+    },
+    {
+      "timestamp": "6:26",
+      "text": "really far back."
+    },
+    {
+      "timestamp": "6:27",
+      "text": "Now, what happened?"
+    },
+    {
+      "timestamp": "6:29",
+      "text": "Well now, our\nequilibrium price--"
+    },
+    {
+      "timestamp": "6:31",
+      "text": "because the reduction in\nsupply was kind of more extreme"
+    },
+    {
+      "timestamp": "6:37",
+      "text": "than the reduction in demand."
+    },
+    {
+      "timestamp": "6:40",
+      "text": "And it really depends on how the\ncurve shapes and all of that."
+    },
+    {
+      "timestamp": "6:42",
+      "text": "The main thing is\nto reason through it"
+    },
+    {
+      "timestamp": "6:44",
+      "text": "or to actually see what\nthe actual results are."
+    },
+    {
+      "timestamp": "6:46",
+      "text": "But in this situation, all of a\nsudden that the price went up,"
+    },
+    {
+      "timestamp": "6:50",
+      "text": "but the quantity\ndefinitely still went down."
+    },
+    {
+      "timestamp": "6:52",
+      "text": "So in this case, the one\nthing that you're always"
+    },
+    {
+      "timestamp": "6:54",
+      "text": "going to be sure of\nis that the quantity"
+    },
+    {
+      "timestamp": "6:56",
+      "text": "will go down but\nthe price went up."
+    },
+    {
+      "timestamp": "6:58",
+      "text": "Because this effect-- the\nsupply went down much more"
+    },
+    {
+      "timestamp": "7:03",
+      "text": "than the demand did."
+    },
+    {
+      "timestamp": "7:04",
+      "text": "And so the price went up."
+    },
+    {
+      "timestamp": "7:06",
+      "text": "Now I could have done\nanother scenario."
+    },
+    {
+      "timestamp": "7:07",
+      "text": "I could have done another\nscenario where maybe the supply"
+    },
+    {
+      "timestamp": "7:10",
+      "text": "barely budged or maybe the\ndemand went down dramatically."
+    },
+    {
+      "timestamp": "7:13",
+      "text": "Let me draw it where the\nsupply barely budges."
+    },
+    {
+      "timestamp": "7:15",
+      "text": "So maybe the supply, it only\ngets shifted a little bit"
+    },
+    {
+      "timestamp": "7:19",
+      "text": "to the left."
+    },
+    {
+      "timestamp": "7:20",
+      "text": "So maybe the supply\ncurve looks like this."
+    },
+    {
+      "timestamp": "7:22",
+      "text": "Now all of a sudden, once again,\nquantity definitely goes down."
+    },
+    {
+      "timestamp": "7:25",
+      "text": "So in all of the scenarios,\nthe quantity will go down."
+    },
+    {
+      "timestamp": "7:29",
+      "text": "But I've just done three\nscenarios where the price could"
+    },
+    {
+      "timestamp": "7:31",
+      "text": "be neutral, the price could go\nup, or the price could go down."
+    },
+    {
+      "timestamp": "7:34",
+      "text": "So you actually\ndon't know what is"
+    },
+    {
+      "timestamp": "7:36",
+      "text": "going to happen to the\nprice based on this."
+    },
+    {
+      "timestamp": "7:38",
+      "text": "You would actually have to\nlook at the actual curve"
+    },
+    {
+      "timestamp": "7:40",
+      "text": "and see what the new\nequilibrium prices are."
+    },
+    {
+      "timestamp": "7:43",
+      "text": "Now let's look at this one."
+    },
+    {
+      "timestamp": "7:44",
+      "text": "The apple pickers unionize and\nthey demand wage increases."
+    },
+    {
+      "timestamp": "7:50",
+      "text": "So this is an issue\nfor the suppliers."
+    },
+    {
+      "timestamp": "7:52",
+      "text": "So all of a sudden,\none of their inputs,"
+    },
+    {
+      "timestamp": "7:54",
+      "text": "one of their costs of\nproduction, which is labor,"
+    },
+    {
+      "timestamp": "7:57",
+      "text": "has gone up."
+    },
+    {
+      "timestamp": "7:59",
+      "text": "So if their cost of\nproduction has gone up,"
+    },
+    {
+      "timestamp": "8:01",
+      "text": "now at a given price point,\nthey are less profitable,"
+    },
+    {
+      "timestamp": "8:04",
+      "text": "less willing to produce apples."
+    },
+    {
+      "timestamp": "8:06",
+      "text": "So at a given price\npoint-- so we're"
+    },
+    {
+      "timestamp": "8:08",
+      "text": "talking about the suppliers--\nat a given price point,"
+    },
+    {
+      "timestamp": "8:11",
+      "text": "they will supply\na lower quantity."
+    },
+    {
+      "timestamp": "8:15",
+      "text": "So this is going\nto lower supply."
+    },
+    {
+      "timestamp": "8:21",
+      "text": "And when you lower supply,\nwhat's going to happen?"
+    },
+    {
+      "timestamp": "8:26",
+      "text": "Well, your\nequilibrium quantity--"
+    },
+    {
+      "timestamp": "8:30",
+      "text": "this was our old one, this\nwas our new one-- equilibrium"
+    },
+    {
+      "timestamp": "8:32",
+      "text": "quantity definitely goes\ndown, the quantity went down."
+    },
+    {
+      "timestamp": "8:36",
+      "text": "And what happened to the price?"
+    },
+    {
+      "timestamp": "8:37",
+      "text": "We're assuming nothing\nchanges to the demand."
+    },
+    {
+      "timestamp": "8:39",
+      "text": "So this was our old\nequilibrium price."
+    },
+    {
+      "timestamp": "8:42",
+      "text": "This is our new\nequilibrium price."
+    },
+    {
+      "timestamp": "8:44",
+      "text": "It went up."
+    },
+    {
+      "timestamp": "8:45",
+      "text": "Quantity went down,\nand price went up."
+    },
+    {
+      "timestamp": "8:49",
+      "text": "And I encourage\nyou to-- well one,"
+    },
+    {
+      "timestamp": "8:51",
+      "text": "I should have told you\nthis at the beginning, too."
+    },
+    {
+      "timestamp": "8:52",
+      "text": "You should have tried to do\nthese yourself and then see"
+    },
+    {
+      "timestamp": "8:54",
+      "text": "what I had to say\nabout them-- but I"
+    },
+    {
+      "timestamp": "8:55",
+      "text": "encourage you to try this out\nwith different situations."
+    },
+    {
+      "timestamp": "8:58",
+      "text": "Think of situations\nyourself and even"
+    },
+    {
+      "timestamp": "9:00",
+      "text": "think about different markets\nother than the apple market."
+    }
+  ],
+  "full_text": "What I want to do\nin this video is think about how supply and/or\ndemand might change based on changes in some\nfactors in the market. And then think about what that\nmight do to the equilibrium price and equilibrium quantity. So let's say at\nsome period, this is what the supply\ncurve looks like and this is what the\ndemand curve looks like. And then all of a sudden,\nthis thing happens. A new disease-resistant\napple is invented. What's likely to happen\nfor the next period? Well, a new disease-resistant\napple being invented, this is something that\nclearly impacts the growers, clearly impacts the suppliers. All of a sudden, they'll\nhave fewer apples succumbing to disease. And so they will be able\nto produce more apples. So at any given\nprice point, this will shift the\nquantity supplied up. So at any given\nprice point, it will shift the quantity of\napples supplied up. Or you could say that\nthe entire supply curve is shifted to the\nright, or supply goes up. And let me draw\nthe entire curve. And obviously, if now we have\ndisease-resistant apples, even our minimum price to start\nproducing apples is lower. Now, when we had the supply\ncurve shift in this way, when it shifted\nto the right, what happens to the\nequilibrium price? Well our old equilibrium\nprice was right over here. Our new equilibrium price--\nso this is the old one. And this is our new\nequilibrium price. We're assuming that demand\nhas not changed at all. So this is our new\nequilibrium price. So our new equilibrium\nprice is lower. So the price went down. And you don't have to-- you\ncould have probably reasoned through that before,\ntaking an econ class. But this way, at least you\nhave some way to think about it and think about how the\ncurves are changing. Now, let's think\nabout this scenario. So this is before. So in all of these\nexamples, the graph is what happened before\nthe news came out, or the event came out. So this is before. And then a study is released\non how apples prevent cancer. So what is that likely to do? Well, no one wants cancer. And so more people are going\nto be eager to have apples. This will change\ncustomer preferences. They will prefer\napples even more when they're at the supermarket. So this is clearly affecting\ndemand customer preferences. And so at a given\nprice, people will want-- they will demand a\nhigher quantity of apples. The quantity of apples demanded\nat a given price will go up. So the demand curve\nwill shift to the right. Or you could say, the\ndemand would go up. So that's the new demand curve. So here, demand goes up. And let me write it over here. In this situation,\nsupply went up. Here, demand goes up. And what happens to the price? Well, this is our old\nequilibrium price. This is our new\nequilibrium price. The price clearly went up. So the price went up. And actually over here, let's\nthink about the quantity too in this first situation. This is our old\nequilibrium quantity. This is our new\nequilibrium quantity. Quantity went up,\nwhich makes sense. You have fewer apples\ndying, price went down, more people want to buy them. Here, price went up, and\nwhat happened to quantity? Quantity-- this was our\nold equilibrium quantity. This is our new\nequilibrium quantity. Quantity also went up. More people just\nwant to buy apples. They don't want to get cancer. Now let's think about these\nscenarios right over here. The pear cider industry\nlaunches an ad campaign. And for the sake of\nthis, let's assume that the same growers who grow\napples can also grow pears. That makes it interesting. So you have a couple\nof interesting things. By launching this\nadvertising campaign-- we're going to assume\nit's a good advertising campaign-- this clearly will\nmake demand go up for-- sorry, it'll make demand go up\nfor cider, for pear cider, relative to apple cider. Most people, when\nthey think of cider, they think of apple cider. Now all of a sudden,\npear cider comes out. It'll make demand for\napple cider go down. So this is apple cider\ndemand will go down. Now, if apple cider\ndemand goes down, the apple cider producers are\ngoing to demand fewer apples. So this is going to mean that\napple demand will go down. At any given price point,\napple demand will go down. So apple demand, the demand\ncurve, will shift to the left. Or I should say at\nany given price point, the quantity demanded\nwill go down. And so the entire demand\ncurve, the entire relationship, will shift to the left. Now, that's not all\nthat might happen. Because if you think about\nit from the suppliers point of view, and I don't know\nif this really is the case, but let's assume that the\nfarmers who grow apples can also grow pears. Well, they might say,\nwell, now that there's more demand for pears,\nthey're doing this advertising campaign, I want to-- and\nprobably the price of pears has gone up-- they\nmight say, well, I'm going to devote more of\nmy land to pears and less of my land to apples. And so the supply of apples-- so\napple supply-- want to be clear here that we're talking about\napple-- the apple supply might go down. So it'll also shift to the left. So they're both\nshifting to the left. Now what is likely\nto happen here? So the demand went down\nand the supply went down. They both shifted to the left. Well, here the way I drew it,\nthis was our old equilibrium price, this is our\nnew equilibrium price. It actually looks the way that\nI drew it right over here, that it did not change. The equilibrium quantity\ndefinitely did change. So let's see, this is our\nold equilibrium quantity. This is our new\nequilibrium quantity. This clearly, the\nquantity, went down. It was a bad day for apples. But the price didn't\nchange, because, at least in the example, we assume\nthat the farmers actually also produced fewer apples. It turns out, I could have\ndrawn this in multiple ways. And actually, let me draw\nit in different ways here. So the quantity\ndefinitely-- so let's think about other scenarios. Let me draw it\nslightly different. Let's say that the supply goes\ndown even more dramatically. So let's say the supply shifts\nall the way-- the supply shifts really far back. Now, what happened? Well now, our\nequilibrium price-- because the reduction in\nsupply was kind of more extreme than the reduction in demand. And it really depends on how the\ncurve shapes and all of that. The main thing is\nto reason through it or to actually see what\nthe actual results are. But in this situation, all of a\nsudden that the price went up, but the quantity\ndefinitely still went down. So in this case, the one\nthing that you're always going to be sure of\nis that the quantity will go down but\nthe price went up. Because this effect-- the\nsupply went down much more than the demand did. And so the price went up. Now I could have done\nanother scenario. I could have done another\nscenario where maybe the supply barely budged or maybe the\ndemand went down dramatically. Let me draw it where the\nsupply barely budges. So maybe the supply, it only\ngets shifted a little bit to the left. So maybe the supply\ncurve looks like this. Now all of a sudden, once again,\nquantity definitely goes down. So in all of the scenarios,\nthe quantity will go down. But I've just done three\nscenarios where the price could be neutral, the price could go\nup, or the price could go down. So you actually\ndon't know what is going to happen to the\nprice based on this. You would actually have to\nlook at the actual curve and see what the new\nequilibrium prices are. Now let's look at this one. The apple pickers unionize and\nthey demand wage increases. So this is an issue\nfor the suppliers. So all of a sudden,\none of their inputs, one of their costs of\nproduction, which is labor, has gone up. So if their cost of\nproduction has gone up, now at a given price point,\nthey are less profitable, less willing to produce apples. So at a given price\npoint-- so we're talking about the suppliers--\nat a given price point, they will supply\na lower quantity. So this is going\nto lower supply. And when you lower supply,\nwhat's going to happen? Well, your\nequilibrium quantity-- this was our old one, this\nwas our new one-- equilibrium quantity definitely goes\ndown, the quantity went down. And what happened to the price? We're assuming nothing\nchanges to the demand. So this was our old\nequilibrium price. This is our new\nequilibrium price. It went up. Quantity went down,\nand price went up. And I encourage\nyou to-- well one, I should have told you\nthis at the beginning, too. You should have tried to do\nthese yourself and then see what I had to say\nabout them-- but I encourage you to try this out\nwith different situations. Think of situations\nyourself and even think about different markets\nother than the apple market.",
+  "segment_count": 206
+}

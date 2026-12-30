@@ -1,0 +1,22 @@
+schema_version: 1
+id: investing.markets-tools.costs
+version: 1
+order: 30
+status: planned
+title:
+  fa: هزینه‌ها، کارمزد و مالیات
+  en: Costs, fees and taxes
+description:
+  fa: شناخت اثر هزینه‌ها و مالیات در سطح مفهومی.
+  en: Understand the conceptual impact of costs, fees and taxes.
+learning_objectives:
+- id: investing.markets-tools.costs.objective.1
+  text:
+    fa: فرد بتواند شناخت اثر هزینه‌ها و مالیات در سطح مفهومی.
+    en: Learners can Understand the conceptual impact of costs, fees and taxes.
+  status: draft_for_review
+lesson_ids:
+- investment-costs
+activity_ids: []
+indicator_ids:
+- risk_return_understanding

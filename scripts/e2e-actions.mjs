@@ -1,0 +1,31 @@
+// U6 e2e against a REAL PocketBase. Usage: PB=http://127.0.0.1:8090 PB_EMAIL=su@x.test PB_PASSWORD=... node scripts/e2e-actions.mjs
+const API = process.env.PB || 'http://127.0.0.1:8090';
+let fails = 0; const ok = (n, c) => { console.log(`${c ? 'ok  ' : 'FAIL'} ${n}`); if (!c) fails++; };
+const j = async (path, { method = 'GET', body, token } = {}) => { const r = await fetch(API + path, { method, headers: { 'content-type': 'application/json', ...(token ? { Authorization: token } : {}) }, body: body ? JSON.stringify(body) : undefined }); let d = null; try { d = await r.json(); } catch { /* 204 */ } return { s: r.status, d }; };
+const mkUser = async () => { const email = `u${Date.now()}${Math.floor(Math.random() * 1e4)}@x.test`, pw = 'pass12345678'; await j('/api/collections/users/records', { method: 'POST', body: { email, password: pw, passwordConfirm: pw, name: 'T' } }); return (await j('/api/collections/users/auth-with-password', { method: 'POST', body: { identity: email, password: pw } })).d.token; };
+const su = (await j('/api/collections/_superusers/auth-with-password', { method: 'POST', body: { identity: process.env.PB_EMAIL, password: process.env.PB_PASSWORD } })).d.token;
+const count = async (c, filter) => (await j(`/api/collections/${c}/records?perPage=1&filter=${encodeURIComponent(filter || '')}`, { token: su })).d.totalItems;
+const token = await mkUser(), other = await mkUser();
+const act = { client_id: 'ac_e2eaaa111', template: 'money-meeting', activity: 'resilience.resilience-system.worksheet', indicator: 'financial_habit_followthrough', cadence: 'weekly', start: '2026-12-12', cal: 'j', consent_version: 1 };
+
+ok('anonymous cannot create an action', (await j('/fc/action', { method: 'POST', body: act })).s === 401);
+let r = await j('/fc/action', { method: 'POST', token, body: { ...act, label: 'my salary 50m', title: 'secret' } });
+ok('signed-in: action saved (201); label/title are not stored anywhere', r.s === 201 && (await count('fc_actions', 'client_id = "ac_e2eaaa111"')) === 1 && !JSON.stringify((await j('/api/collections/fc_actions/records?perPage=5', { token: su })).d).match(/salary|secret/));
+r = await j('/fc/action', { method: 'POST', token, body: act });
+ok('same client_id again: 200 duplicate, still one row', r.s === 200 && r.d.duplicate === true && (await count('fc_actions', 'client_id = "ac_e2eaaa111"')) === 1);
+ok('invalid payloads rejected (cadence, date, id, activity)', (await Promise.all([{ cadence: 'daily' }, { start: '2026-02-30x' }, { client_id: 'bad' }, { activity: 'nope' }].map((o) => j('/fc/action', { method: 'POST', token, body: { ...act, client_id: 'ac_e2ebbb222', ...o } })))).every((x) => x.s === 400));
+const ck = { client_id: 'ck_e2eaaa111', action: 'ac_e2eaaa111', due: '2026-12-12', answer: 'done', at: 1 };
+ok('check-in for an action that is not yours: 404', (await j('/fc/checkin', { method: 'POST', token: other, body: ck })).s === 404);
+r = await j('/fc/checkin', { method: 'POST', token, body: ck });
+ok('check-in saved (201)', r.s === 201 && (await count('fc_checkins', 'client_id = "ck_e2eaaa111"')) === 1);
+await j('/fc/checkin', { method: 'POST', token, body: ck });
+r = await j('/fc/checkin', { method: 'POST', token, body: { ...ck, client_id: 'ck_e2ebbb222', answer: 'not_yet' } });
+ok('retry and a second answer for the same (action, due) are no-ops: still one row, original answer kept', r.s === 200 && r.d.duplicate === true && (await count('fc_checkins', 'action = "ac_e2eaaa111"')) === 1 && (await count('fc_checkins', 'answer = "done" && client_id = "ck_e2eaaa111"')) === 1);
+ok('check-in with unknown answer rejected', (await j('/fc/checkin', { method: 'POST', token, body: { ...ck, client_id: 'ck_e2eccc333', due: '2026-12-19', answer: 'maybe' } })).s === 400);
+ok('another user cannot change my status (404); invalid status 400', (await j('/fc/action/ac_e2eaaa111/status', { method: 'POST', token: other, body: { status: 'stopped' } })).s === 404 && (await j('/fc/action/ac_e2eaaa111/status', { method: 'POST', token, body: { status: 'weird' } })).s === 400);
+r = await j('/fc/action/ac_e2eaaa111/status', { method: 'POST', token, body: { status: 'paused' } });
+ok('owner pauses: status updated, rest of the row untouched', r.s === 200 && (await count('fc_actions', 'client_id = "ac_e2eaaa111" && status = "paused" && cadence = "weekly" && start = "2026-12-12" && cal = "j"')) === 1);
+r = await j('/fc/me/actions', { token });
+ok('GET /fc/me/actions returns my action + check-in (and only mine)', r.s === 200 && r.d.actions.length === 1 && r.d.actions[0].status === 'paused' && r.d.actions[0].cal === 'j' && r.d.checkins.length === 1 && (await j('/fc/me/actions', { token: other })).d.actions.length === 0);
+ok('collections are not readable by clients directly (rules stay superuser-only)', (await j('/api/collections/fc_actions/records', { token })).s !== 200 && (await j('/api/collections/fc_checkins/records', { token })).s !== 200);
+console.log(fails ? `\n${fails} FAILED` : '\nall passed'); process.exit(fails ? 1 : 0);

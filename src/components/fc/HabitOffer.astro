@@ -1,0 +1,45 @@
+---
+// H1: end-of-lesson "small habit" card. One tap adds the 2-minute habit (starting tomorrow) to My actions (device-only). Renders nothing if the lesson has no habit template.
+import { actionCatalog } from '../../data';
+interface Props { path: string; slug: string; lang: string }
+const { path, slug, lang: l } = Astro.props; const lang = l === 'en' ? 'en' : 'fa';
+const pick = (r: { fa: string; en: string }) => r[lang];
+const t = actionCatalog.templates.find((x) => x.activity.startsWith(`${path}.${slug}.`) && x.tiny);
+const cfg = t ? {
+	lang, tpl: { id: t.id, activity: t.activity, indicator: t.indicator, cadence: t.cadence },
+	copy: Object.fromEntries(Object.entries(actionCatalog.copy).map(([k, v]) => [k, pick(v)])),
+	href: `/${lang}/actions/`,
+} : null;
+---
+{t && cfg && (
+	<aside class="fc-offer not-content" data-cfg={JSON.stringify(cfg)} dir={lang === 'fa' ? 'rtl' : 'ltr'}>
+		<small>{pick(actionCatalog.copy.offerEyebrow)}</small>
+		<b>{pick(t.title)}</b>
+		<p>{t.tiny ? pick(t.tiny) : ''}</p>
+		{t.identity && actionCatalog.identities?.[t.identity] && <p class="fc-act-id">{pick(actionCatalog.copy.becoming)}: {pick(actionCatalog.identities[t.identity])}</p>}
+		<div class="fc-act-btns"><button type="button" class="fc-btn" data-add>{pick(actionCatalog.copy.offerAdd)}</button><a class="fc-btn ghost sm" href={cfg.href}>{pick(actionCatalog.copy.offerOpen)}</a></div>
+		<p class="fc-act-muted" data-msg role="status"></p>
+	</aside>
+)}
+<script>
+	import { buildAction, sanitizeActions } from '../../lib/actions.mjs';
+	import { todayISO, addDays, calOf } from '../../lib/cal.mjs';
+	import { readCount, level, slots, activeCount } from '../../lib/habit.mjs';
+	import { load, save, track } from '../../lib/fc';
+	const root = document.querySelector<HTMLElement>('.fc-offer');
+	if (root) {
+		const cfg = JSON.parse(root.dataset.cfg!), C = cfg.copy as Record<string, string>, btn = root.querySelector<HTMLButtonElement>('[data-add]')!, out = root.querySelector<HTMLElement>('[data-msg]')!;
+		const have = () => sanitizeActions(load<unknown>('actions', [])).some((a: any) => a.template === cfg.tpl.id && a.status !== 'stopped');
+		if (have()) { btn.hidden = true; out.textContent = C.offerHave; }
+		btn.addEventListener('click', () => {
+			const list = sanitizeActions(load<unknown>('actions', []));
+			if (list.some((a: any) => a.template === cfg.tpl.id && a.status !== 'stopped')) { btn.hidden = true; out.textContent = C.offerHave; return; }
+			if (activeCount(list) >= slots(level(readCount(localStorage)))) { out.textContent = C.slotFull; return; }
+			if (activeCount(list) >= 3 && btn.dataset.warned !== '1') { btn.dataset.warned = '1'; out.textContent = C.softWarn; return; }
+			const r = buildAction(cfg.tpl, { start: addDays(todayISO(), 1), cal: calOf(cfg.lang) });
+			if (!r.action) return;
+			save('actions', [...list, r.action]); track('habit_offer_added', { tpl: cfg.tpl.id });
+			btn.hidden = true; out.textContent = C.offerAdded;
+		});
+	}
+</script>

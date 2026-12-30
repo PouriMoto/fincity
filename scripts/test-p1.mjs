@@ -1,0 +1,30 @@
+// P1 checks: timeline/game math + the real tab/games/timeline scripts in jsdom against the built profile page.
+import fs from 'node:fs';
+import { JSDOM } from 'jsdom';
+import { build } from 'esbuild';
+import { gameSummary, buildTimeline } from '../src/lib/timeline.mjs';
+let bad = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); if (!c) bad++; };
+const H = [{ sid: 'a', v: 1, t: 1000, d: { result: 'low' } }, { sid: 'b', v: 1, t: 2000, d: { result: 'high' } }, { sid: 'c', v: 1, t: 3000, d: { result: 'mid' } }];
+const g = gameSummary(H); ok(g.plays === 3 && g.last === 'mid' && g.best === 'high' && g.series.join() === 'low,high,mid', 'game summary: plays, last, best, series');
+ok(gameSummary([]).plays === 0 && gameSummary(null).best === null && gameSummary([{ t: 1, d: null }]).last === null, 'game summary: empty and unbanded safe');
+const tl = buildTimeline({ sessions: { 'resilience.behavior.game': H, 'resilience.behavior.worksheet': [{ t: 5000, d: null }] }, snaps: [{ t: 100, l: { a: 1 } }, { t: 9000, l: { a: 2 } }], checkins: [{ due: '2026-12-10', answer: 'done' }, { due: '2026-12-10', answer: 'partial' }, { due: '2026-12-10', answer: 'skipped' }], assessments: [{ at: 4000 }] });
+ok(tl[0].kind === 'checkin' && tl[0].n === 2, 'timeline: newest first, check-ins grouped per day, skipped ignored');
+ok(tl.filter((e) => e.kind === 'map').find((e) => !e.first).n === 1 && tl.some((e) => e.kind === 'map' && e.first), 'timeline: map snapshot delta and first snapshot');
+ok(tl.some((e) => e.kind === 'game' && e.band === 'high') && tl.some((e) => e.kind === 'worksheet') && tl.some((e) => e.kind === 'baseline'), 'timeline: games, worksheets, baseline');
+ok(buildTimeline({}).length === 0, 'timeline: empty input');
+// DOM
+const html = fs.readFileSync('dist/fa/profile/index.html', 'utf8'); fs.mkdirSync('.tmp', { recursive: true });
+const scriptOf = (f, n = 0) => fs.readFileSync(f, 'utf8').split('<script>')[n + 1].split('</script>')[0].replace(/'\.\.\/\.\.\/lib\//g, "'../src/lib/");
+const bundle = async (name, f, n) => { fs.writeFileSync(`.tmp/${name}.ts`, scriptOf(f, n)); return (await build({ entryPoints: [`.tmp/${name}.ts`], bundle: true, write: false, format: 'iife', platform: 'browser', define: { 'import.meta.env.PUBLIC_FC_API': '""' } })).outputFiles[0].text; };
+const dom = new JSDOM(html, { url: 'http://localhost/fa/profile/', runScripts: 'outside-only', pretendToBeVisual: true }); const w = dom.window;
+w.localStorage.setItem('fc:sessions:resilience.behavior.game', JSON.stringify(H));
+w.localStorage.setItem('fc:cmap', JSON.stringify([{ t: 100, l: { a: 1 } }]));
+w.Element.prototype.scrollIntoView = () => {}; const doc = w.document; doc.documentElement.lang = 'fa';
+w.eval(await bundle('games', 'src/components/fc/GamePerf.astro', 0)); w.eval(await bundle('tl', 'src/components/fc/Timeline.astro', 0)); w.eval(await bundle('tabs', 'src/components/fc/ProfilePage.astro', 0));
+ok(doc.querySelectorAll('.fc-games .g').length >= 1 && doc.querySelector('.fc-games .dots i.l3') !== null, 'games card shows plays and band dots');
+ok(doc.querySelector('.fc-games .g').textContent.includes('۳'), 'games card: Persian digits for plays');
+ok(doc.querySelectorAll('.fc-tl .ev').length >= 3 && doc.querySelector('.fc-tl .day') !== null, 'timeline renders days and events');
+const tabs = [...doc.querySelectorAll('[role=tab]')]; ok(tabs.length === 3 && tabs[0].getAttribute('aria-selected') === 'true' && doc.getElementById('panel-path').hidden, 'tabs: map selected, others hidden');
+tabs[1].click(); ok(!doc.getElementById('panel-path').hidden && doc.getElementById('panel-map').hidden && tabs[1].tabIndex === 0 && w.location.hash === '#path', 'tabs: click switches panel and hash');
+w.location.hash = '#fc-baseline'; w.dispatchEvent(new w.Event('hashchange')); ok(!doc.getElementById('panel-me').hidden, 'tabs: #fc-baseline opens the baseline tab');
+fs.rmSync('.tmp', { recursive: true, force: true }); process.exit(bad ? 1 : 0);

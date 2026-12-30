@@ -1,0 +1,148 @@
+---
+title: "The monthly review: a living budget"
+description: "Use one twenty-minute month-end session to compare plan with reality, name the cause of any deviation, make one small change and adapt the budget to variable income."
+---
+
+import Callout from '@fc/Callout.astro';
+import Say from '@fc/Say.astro';
+import Figure from '@fc/Figure.astro';
+import Spoiler from '@fc/Spoiler.astro';
+import Ask from '@fc/Ask.astro';
+import Think from '@fc/Think.astro';
+import Mission from '@fc/Mission.astro';
+import StudioCTA from '@fc/StudioCTA.astro';
+import Calc from '@fc/Calc.astro';
+import Cards from '@fc/Cards.astro';
+import Worksheet from '@fc/Worksheet.astro';
+import LessonCover from '@fc/LessonCover.astro';
+import Pic from '@fc/Pic.astro';
+
+<LessonCover />
+
+This lesson’s decision: **put a twenty-minute month-end review in your calendar right now.**
+
+<Say who="teacher">A budget that is never reviewed becomes a story within six months.</Say>
+<Say who="student">But when the numbers go wrong I would rather not look.</Say>
+
+<Ask id="bu4-poll" type="poll" question="When did you last compare your real numbers with the plan?" options={[
+	{ text: 'This month', why: 'Great; the lesson gives you a fixed routine so it stays that way.' },
+	{ text: 'A few months ago', why: 'Common; a fixed calendar date changes everything.' },
+	{ text: 'Never', why: 'No problem; this lesson makes your first review a ten-minute one.' },
+	{ text: 'I look but do not write', why: 'Looking is a good start; one line of cause completes the review.' },
+]} />
+
+## Four steps, twenty minutes
+
+The monthly review is short and repeatable; each step takes a few minutes.
+
+| Step | Task | Time |
+|---|---|---|
+| 1 | Real against plan | 6 min |
+| 2 | Cause of the big deviation | 6 min |
+| 3 | Were the transfers made? | 3 min |
+| 4 | One change for next month | 5 min |
+
+<Figure caption="The monthly loop: plan, real, why, adjust; then start again">
+<svg class="fc-svg" viewBox="0 0 340 130" role="img" aria-label="The monthly review loop"><rect class="b" x="14" y="40" width="68" height="44" rx="8"/><text class="v" x="48" y="67" style="font-size:12px">Plan</text><rect class="a" x="94" y="40" width="68" height="44" rx="8"/><text class="v" x="128" y="67" style="font-size:12px">Real</text><rect class="c" x="174" y="40" width="68" height="44" rx="8"/><text class="v" x="208" y="67" style="font-size:12px">Why?</text><rect class="b" x="254" y="40" width="72" height="44" rx="8"/><text class="v" x="290" y="67" style="font-size:12px">Adjust</text><text class="s" x="170" y="112">Every month, twenty minutes</text></svg>
+</Figure>
+
+<Callout type="myth" title="Common belief">
+“A bad month means the budget failed.”
+
+A bad month is data, not a verdict. The review exists to find out why it went wrong and adjust one thing.
+</Callout>
+
+## Deviation: event, habit or estimate?
+
+Work out the deviation for each bucket. Flag anything over 10% and write one line of cause.
+
+<Callout type="formula" title="Deviation">
+Deviation % = (real − plan) ÷ plan × 100
+</Callout>
+
+<Callout type="example">
+Planned flexible spending is 6 million and the real figure is 7.2 million. Deviation = 1.2 ÷ 6 × 100 = 20%, above 10%. If the cause was a one-time party it is an “event” and the plan stays. If it repeats every month it is a “habit” and the plan number should become more realistic. (Numbers are illustrative.)
+</Callout>
+
+<Think id="bu4-cause">
+Was last month’s biggest deviation an event, a habit or a wrong estimate?
+<Fragment slot="answer">Event: it happened once; do not change the number. Habit: it returns every month; fix the behavior or the plan. Wrong estimate: the starting number was naive; align the plan with reality.</Fragment>
+</Think>
+
+<Ask id="bu4-quiz1" question="Planned essentials are 15 million and the real figure is 16.5 million. What is the deviation?" options={[
+	{ text: '10%', correct: true, why: 'Right: 1.5 ÷ 15 × 100 = 10%.' },
+	{ text: '1.5%', why: 'That is the gap itself (1.5 million), not its percentage of the plan.' },
+	{ text: '9%', why: 'You divided by the real figure; the base must be the plan.' },
+]} />
+
+## Only one change
+
+After the review pick one small change for next month, not ten. Many changes do not last.
+
+<Ask id="bu4-quiz2" question="Flexible spending ran 25% over because of a one-time party. What is the best move?" options={[
+	{ text: 'Raise next month’s flexible number by 25%', why: 'A one-time event is no reason to change the plan; it inflates the number for nothing.' },
+	{ text: 'Write one line of cause and keep the plan', correct: true, why: 'Right: the event is recorded but the plan does not change.' },
+	{ text: 'Drop the budget', why: 'One bad month does not mean the whole system failed.' },
+]} />
+
+## Budgeting on variable income
+
+If your income changes month to month, build the budget from your income floor (see the irregular-income lesson) and split anything above the floor by a rule set in advance.
+
+<Callout type="example" title="An Iranian number, dated">
+On 24 Esfand 1404 the Supreme Labour Council raised the 1405 minimum wage by 60%; at the time Hamshahri Online reported the workers’ living-cost basket up by more than 80%. So even a “fixed” income moves at a different speed from costs. Takeaway: the monthly review is not only for variable income; every budget needs it.
+</Callout>
+
+<Calc kind="buckets" />
+
+<Ask id="bu4-stance" type="poll" question="About reviewing your budget, which is closest to you?" options={[
+	{ text: 'I do not review', why: 'A description, not better or worse; many people do not.' },
+	{ text: 'I look sometimes', why: 'A fixed date makes it regular.' },
+	{ text: 'Almost every month', why: 'A good starting point; you can keep it.' },
+	{ text: 'Every month, with notes', why: 'A description of today; answer again in a few months to see change.' },
+]} />
+
+## Common mistakes
+
+- Not reviewing, or reviewing only when money runs short.
+- Changing everything in one month.
+- Judging yourself instead of recording the cause; the review is for understanding, not blame.
+- Changing the plan after a one-time event.
+
+<Callout type="warning">
+The review is for understanding, not blame. If you feel bad after each one, shorten it rather than dropping it.
+</Callout>
+
+<Spoiler id="bu4-spoiler">A budget that gets one small change a month fits your life far better after six months than a “perfect” one that is never touched.</Spoiler>
+
+<Pic name="lessons/resilience/budget-review-scene" alt="A desk with a monthly review notebook and a calendar" w={1200} h={675} optional />
+
+<Worksheet />
+
+<Mission id="bu4-week1" items={[
+	'Put the month-end review date and time in your calendar.',
+	'Write plan and real side by side for each bucket.',
+	'Flag any deviation above 10%.',
+	'Write one line of cause for the biggest deviation.',
+	'Pick one small change for next month.',
+]} />
+
+## Quick review
+
+<Cards id="bu4-cards" items={[
+	{ front: '20-minute review', back: 'Real against plan, cause, transfers, one change.' },
+	{ front: 'Deviation', back: '(real − plan) ÷ plan × 100; flag anything above 10%.' },
+	{ front: 'Event, habit, estimate', back: 'Three causes; only habit and wrong estimate change the plan.' },
+	{ front: 'Only one change', back: 'One small change for next month, not ten.' },
+]} />
+
+<StudioCTA />
+
+## Sources
+
+- Khan Academy (Texas Essential Knowledge and Skills: Personal Financial Literacy), Budgeting and saving unit; lesson structure rewritten and adapted for Iran.
+- Supreme Labour Council, resolution of 1404/12/24 on the 1405 minimum wage; Hamshahri Online, “Details of the 1405 wage resolution” (hamshahrionline.ir/news/1024272). Owner: check the percentages against the official text before release.
+- OECD/INFE, Core Competencies Framework on Financial Literacy for Adults (2016).
+- CFPB, Your Money, Your Goals (budgeting tools).
+
+Example numbers are illustrative; this lesson is not personal financial advice.

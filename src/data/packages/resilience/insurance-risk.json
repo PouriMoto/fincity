@@ -1,0 +1,91 @@
+{
+ "order": 60,
+ "title": {
+  "fa": "بیمه و مدیریت ریسک زندگی",
+  "en": "Insurance and Life Risk"
+ },
+ "status": "active",
+ "lessons": [
+  "insurance"
+ ],
+ "parts": [
+  {
+   "id": "why-is-insurance-different-from-an-emergency-fund",
+   "lesson": "insurance",
+   "title": {
+    "fa": "چرا بیمه با صندوق اضطراری فرق دارد؟",
+    "en": "Why is insurance different from an emergency fund?"
+   },
+   "anchor": {
+    "fa": "چرا-بیمه-با-صندوق-اضطراری-فرق-دارد",
+    "en": "why-is-insurance-different-from-an-emergency-fund"
+   }
+  },
+  {
+   "id": "the-risk-map-probability-and-severity",
+   "lesson": "insurance",
+   "title": {
+    "fa": "نقشه‌ی ریسک: احتمال و شدت",
+    "en": "The risk map: probability and severity"
+   },
+   "anchor": {
+    "fa": "نقشهی-ریسک-احتمال-و-شدت",
+    "en": "the-risk-map-probability-and-severity"
+   }
+  },
+  {
+   "id": "how-insurance-works-four-terms",
+   "lesson": "insurance",
+   "title": {
+    "fa": "بیمه چطور کار می‌کند؟ چهار واژه",
+    "en": "How insurance works: four terms"
+   },
+   "anchor": {
+    "fa": "بیمه-چطور-کار-میکند-چهار-واژه",
+    "en": "how-insurance-works-four-terms"
+   }
+  },
+  {
+   "id": "what-to-insure-first",
+   "lesson": "insurance",
+   "title": {
+    "fa": "چه چیزی را اول بیمه کنیم؟",
+    "en": "What to insure first"
+   },
+   "anchor": {
+    "fa": "چه-چیزی-را-اول-بیمه-کنیم",
+    "en": "what-to-insure-first"
+   }
+  },
+  {
+   "id": "how-to-read-a-policy-before-buying",
+   "lesson": "insurance",
+   "title": {
+    "fa": "یک بیمه‌نامه را قبل از خرید چطور بخوانیم؟",
+    "en": "How to read a policy before buying"
+   },
+   "anchor": {
+    "fa": "یک-بیمهنامه-را-قبل-از-خرید-چطور-بخوانیم",
+    "en": "how-to-read-a-policy-before-buying"
+   }
+  },
+  {
+   "id": "put-insurance-cost-into-the-budget",
+   "lesson": "insurance",
+   "title": {
+    "fa": "هزینه‌ی بیمه را در بودجه بنشان",
+    "en": "Put insurance cost into the budget"
+   },
+   "anchor": {
+    "fa": "هزینهی-بیمه-را-در-بودجه-بنشان",
+    "en": "put-insurance-cost-into-the-budget"
+   }
+  }
+ ],
+ "activities": [
+  "resilience.insurance.worksheet"
+ ],
+ "indicators": [
+  "risk_review_completed"
+ ]
+}

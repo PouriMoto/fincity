@@ -1,0 +1,734 @@
+{
+  "url": "https://www.khanacademy.org/college-careers-more/personal-finance/pf-taxes/tax-forms/v/w-2-intro",
+  "slug": "w-2-intro",
+  "title": "Intro to the W-2",
+  "description": "Breakdown of this common tax form ",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "So let's talk a little bit about W2 forms"
+    },
+    {
+      "timestamp": "0:03",
+      "text": "which are super important forms when you are filling out"
+    },
+    {
+      "timestamp": "0:05",
+      "text": "your taxes and to get a sense of what filling out"
+    },
+    {
+      "timestamp": "0:08",
+      "text": "your taxes are even about, let's just draw a little bit"
+    },
+    {
+      "timestamp": "0:10",
+      "text": "of a timeline and I'll draw it right here on the W2 form"
+    },
+    {
+      "timestamp": "0:13",
+      "text": "so let's say that is year one, so year one."
+    },
+    {
+      "timestamp": "0:18",
+      "text": "And then of course we go into year two, year two,"
+    },
+    {
+      "timestamp": "0:22",
+      "text": "and let's say you are working at ABC Employer"
+    },
+    {
+      "timestamp": "0:25",
+      "text": "for part of this year, so you are working for them,"
+    },
+    {
+      "timestamp": "0:27",
+      "text": "maybe full year, maybe part of the year."
+    },
+    {
+      "timestamp": "0:30",
+      "text": "So in the next year, you're going to have to fill out"
+    },
+    {
+      "timestamp": "0:31",
+      "text": "your taxes and filling out your taxes aren't necessarily"
+    },
+    {
+      "timestamp": "0:33",
+      "text": "paying your taxes, you might have been paying your taxes"
+    },
+    {
+      "timestamp": "0:35",
+      "text": "all year, your employer with every pay check"
+    },
+    {
+      "timestamp": "0:37",
+      "text": "would have probably been withholding some of your income"
+    },
+    {
+      "timestamp": "0:42",
+      "text": "for federal income tax, state income tax,"
+    },
+    {
+      "timestamp": "0:45",
+      "text": "social security taxes, Medicare taxes,"
+    },
+    {
+      "timestamp": "0:48",
+      "text": "and then when you fill out your taxes by the April 15th"
+    },
+    {
+      "timestamp": "0:51",
+      "text": "deadline, so this is four 15 deadline,"
+    },
+    {
+      "timestamp": "0:54",
+      "text": "you have to get your taxes done by that date,"
+    },
+    {
+      "timestamp": "0:56",
+      "text": "that's when you true it up, if you were paying too much"
+    },
+    {
+      "timestamp": "0:59",
+      "text": "based on your particular circumstances during the year,"
+    },
+    {
+      "timestamp": "1:02",
+      "text": "then you will get a refund, if you paid too little"
+    },
+    {
+      "timestamp": "1:04",
+      "text": "based on your particular circumstances,"
+    },
+    {
+      "timestamp": "1:06",
+      "text": "then you're going to have to pay,"
+    },
+    {
+      "timestamp": "1:07",
+      "text": "you're gonna have to true it up by that,"
+    },
+    {
+      "timestamp": "1:10",
+      "text": "you're gonna have to true it up by that date."
+    },
+    {
+      "timestamp": "1:12",
+      "text": "And to help you account for this and to help you"
+    },
+    {
+      "timestamp": "1:14",
+      "text": "account for how much you got paid and how much"
+    },
+    {
+      "timestamp": "1:16",
+      "text": "of your income was withheld for these different reasons,"
+    },
+    {
+      "timestamp": "1:20",
+      "text": "your employer issues you a W, issues you a W2 form."
+    },
+    {
+      "timestamp": "1:28",
+      "text": "And it sends one W2 form, one W2 form goes to you,"
+    },
+    {
+      "timestamp": "1:33",
+      "text": "and then one W2 form will go to the IRS,"
+    },
+    {
+      "timestamp": "1:37",
+      "text": "so just so that it knows what happened in that year as well"
+    },
+    {
+      "timestamp": "1:40",
+      "text": "and any employer you worked for in that year one"
+    },
+    {
+      "timestamp": "1:44",
+      "text": "needs to get you that W2 form by January 31,"
+    },
+    {
+      "timestamp": "1:47",
+      "text": "by January 31 of the next year so that you have it there"
+    },
+    {
+      "timestamp": "1:52",
+      "text": "to actually get your taxes done by April 15th"
+    },
+    {
+      "timestamp": "1:56",
+      "text": "and if you have more than one employer, you're going to need"
+    },
+    {
+      "timestamp": "1:58",
+      "text": "to have, you should get one W2 form for each employer."
+    },
+    {
+      "timestamp": "2:02",
+      "text": "So now let's just look at what this form is telling us"
+    },
+    {
+      "timestamp": "2:05",
+      "text": "so some of this might be a little self-explanatory."
+    },
+    {
+      "timestamp": "2:07",
+      "text": "You have your social security number,"
+    },
+    {
+      "timestamp": "2:09",
+      "text": "this is how the IRS keeps track of you."
+    },
+    {
+      "timestamp": "2:11",
+      "text": "You have your employer identification number,"
+    },
+    {
+      "timestamp": "2:13",
+      "text": "this is how the IRS keeps track of your employer."
+    },
+    {
+      "timestamp": "2:16",
+      "text": "And then you have just the general information,"
+    },
+    {
+      "timestamp": "2:18",
+      "text": "the name and address of your employer,"
+    },
+    {
+      "timestamp": "2:19",
+      "text": "your name and address, and then you have all the information"
+    },
+    {
+      "timestamp": "2:23",
+      "text": "about, well, what is your, what were your taxable wages"
+    },
+    {
+      "timestamp": "2:26",
+      "text": "and tips and compensation and then how much taxes"
+    },
+    {
+      "timestamp": "2:29",
+      "text": "were actually withheld, so we see here"
+    },
+    {
+      "timestamp": "2:31",
+      "text": "in box one, wages, tips, and other compensation"
+    },
+    {
+      "timestamp": "2:36",
+      "text": "so this is your taxable wages, tips, and other compensation"
+    },
+    {
+      "timestamp": "2:38",
+      "text": "used to calculate your federal income tax"
+    },
+    {
+      "timestamp": "2:42",
+      "text": "so this is essentially the number that was kind of input"
+    },
+    {
+      "timestamp": "2:46",
+      "text": "to think about how much was withheld and then this"
+    },
+    {
+      "timestamp": "2:49",
+      "text": "was the actual number that was withheld."
+    },
+    {
+      "timestamp": "2:52",
+      "text": "Then we go to box number three, social security wages."
+    },
+    {
+      "timestamp": "2:56",
+      "text": "And you might say, well, why is this number"
+    },
+    {
+      "timestamp": "2:59",
+      "text": "different than that number?"
+    },
+    {
+      "timestamp": "3:00",
+      "text": "Well, but they are close, and the reason is social security"
+    },
+    {
+      "timestamp": "3:03",
+      "text": "wages may include some things that, or may not include"
+    },
+    {
+      "timestamp": "3:06",
+      "text": "some things that are included in your federal taxable wages"
+    },
+    {
+      "timestamp": "3:10",
+      "text": "so for example in this case, any employee actually gave"
+    },
+    {
+      "timestamp": "3:14",
+      "text": "$1000 to their 401k program, that is on a pre-tax basis"
+    },
+    {
+      "timestamp": "3:20",
+      "text": "so they don't have to pay taxes on it from a federal"
+    },
+    {
+      "timestamp": "3:22",
+      "text": "income tax point of view but they do have,"
+    },
+    {
+      "timestamp": "3:25",
+      "text": "but it is used to calculate your social security tax"
+    },
+    {
+      "timestamp": "3:28",
+      "text": "so they added that back in, so instead of 39,000,"
+    },
+    {
+      "timestamp": "3:31",
+      "text": "it's 40,000, it's what's used to calculate the social"
+    },
+    {
+      "timestamp": "3:33",
+      "text": "security tax and that actual tax withheld"
+    },
+    {
+      "timestamp": "3:36",
+      "text": "is right over here, $2,480."
+    },
+    {
+      "timestamp": "3:40",
+      "text": "Similarly, I always have trouble saying that word,"
+    },
+    {
+      "timestamp": "3:43",
+      "text": "right over here, we have your Medicare wages and tips"
+    },
+    {
+      "timestamp": "3:48",
+      "text": "and you say, well why are they just listing it again?"
+    },
+    {
+      "timestamp": "3:50",
+      "text": "It looks like the same number, well sometimes it will be"
+    },
+    {
+      "timestamp": "3:51",
+      "text": "the same number but sometimes it won't be the same number"
+    },
+    {
+      "timestamp": "3:53",
+      "text": "so for example, social security caps out after a certain"
+    },
+    {
+      "timestamp": "3:57",
+      "text": "point and so that's actually another reason why"
+    },
+    {
+      "timestamp": "3:59",
+      "text": "there could be a reality where your wages and tips up here"
+    },
+    {
+      "timestamp": "4:01",
+      "text": "and other compensation might be higher"
+    },
+    {
+      "timestamp": "4:02",
+      "text": "than your social security and wages if you make"
+    },
+    {
+      "timestamp": "4:04",
+      "text": "a relatively high income but Medicare wages and tips"
+    },
+    {
+      "timestamp": "4:07",
+      "text": "don't cap out so these numbers actually might be different"
+    },
+    {
+      "timestamp": "4:10",
+      "text": "depending on the circumstance, but this is the number"
+    },
+    {
+      "timestamp": "4:12",
+      "text": "that was used to help think about how much Medicare tax"
+    },
+    {
+      "timestamp": "4:17",
+      "text": "was withheld, and once again, the withholding,"
+    },
+    {
+      "timestamp": "4:20",
+      "text": "the withholding in general, especially when you're talking"
+    },
+    {
+      "timestamp": "4:23",
+      "text": "about the federal income tax withholding,"
+    },
+    {
+      "timestamp": "4:25",
+      "text": "this is based on things you filled out in a W4 form"
+    },
+    {
+      "timestamp": "4:28",
+      "text": "which we'll talk about in more detail in another video"
+    },
+    {
+      "timestamp": "4:30",
+      "text": "but it's based primarily on are you single or married,"
+    },
+    {
+      "timestamp": "4:33",
+      "text": "what are and how many dependents do you have?"
+    },
+    {
+      "timestamp": "4:36",
+      "text": "And as you go into these other boxes,"
+    },
+    {
+      "timestamp": "4:37",
+      "text": "you go into the parts that it's might be empty"
+    },
+    {
+      "timestamp": "4:41",
+      "text": "or they might be filled in, depending on your particular"
+    },
+    {
+      "timestamp": "4:43",
+      "text": "circumstances but they're not as consistently filled in"
+    },
+    {
+      "timestamp": "4:46",
+      "text": "as these top six boxes right over here."
+    },
+    {
+      "timestamp": "4:49",
+      "text": "So box number seven, these are your social security tips,"
+    },
+    {
+      "timestamp": "4:52",
+      "text": "these are the tips that you reported to your employer"
+    },
+    {
+      "timestamp": "4:58",
+      "text": "that are susceptible to social security tax"
+    },
+    {
+      "timestamp": "5:01",
+      "text": "and you might notice over here in box three,"
+    },
+    {
+      "timestamp": "5:03",
+      "text": "they only say social security wages, not wages and tips"
+    },
+    {
+      "timestamp": "5:07",
+      "text": "like we have in box five and box one."
+    },
+    {
+      "timestamp": "5:09",
+      "text": "And so that is actually separated out right over there."
+    },
+    {
+      "timestamp": "5:12",
+      "text": "Box number eight, allocated tips, this is the IRS's way"
+    },
+    {
+      "timestamp": "5:16",
+      "text": "of keeping track that at least a reasonable amount"
+    },
+    {
+      "timestamp": "5:19",
+      "text": "of tip income is reported, this is tips allocated by"
+    },
+    {
+      "timestamp": "5:24",
+      "text": "an employer and I won't go into it,"
+    },
+    {
+      "timestamp": "5:27",
+      "text": "it gets quite complicated, but it's a percentage of,"
+    },
+    {
+      "timestamp": "5:30",
+      "text": "if they are a restaurant or a bar, a place where people"
+    },
+    {
+      "timestamp": "5:33",
+      "text": "are likely to get tips, they allocate a percentage"
+    },
+    {
+      "timestamp": "5:36",
+      "text": "based on the revenue, a certain percentage of that"
+    },
+    {
+      "timestamp": "5:38",
+      "text": "to employees and you can almost view them"
+    },
+    {
+      "timestamp": "5:40",
+      "text": "as what was likely going to be the tips."
+    },
+    {
+      "timestamp": "5:43",
+      "text": "And this actually can get into a fairly complicated"
+    },
+    {
+      "timestamp": "5:44",
+      "text": "discussion, the big takeaway of it is, is if you are getting"
+    },
+    {
+      "timestamp": "5:47",
+      "text": "tips, it's good to keep track of it yourself"
+    },
+    {
+      "timestamp": "5:50",
+      "text": "and it's good to report it to your employer."
+    },
+    {
+      "timestamp": "5:53",
+      "text": "Now as we go into these other boxes, box number nine,"
+    },
+    {
+      "timestamp": "5:56",
+      "text": "I won't go once again into the details of it,"
+    },
+    {
+      "timestamp": "5:58",
+      "text": "but as of the time of this video was made,"
+    },
+    {
+      "timestamp": "6:01",
+      "text": "as you can tell, it was made in 2014, this box was no longer"
+    },
+    {
+      "timestamp": "6:05",
+      "text": "used and so that's why it's grayed out."
+    },
+    {
+      "timestamp": "6:08",
+      "text": "And then as we go down once again, these are many many"
+    },
+    {
+      "timestamp": "6:10",
+      "text": "boxes that don't always get filled out,"
+    },
+    {
+      "timestamp": "6:13",
+      "text": "dependent care benefits, these might be,"
+    },
+    {
+      "timestamp": "6:16",
+      "text": "they are what they say, if you got some type of benefit"
+    },
+    {
+      "timestamp": "6:19",
+      "text": "that helped with childcare or some type of schooling,"
+    },
+    {
+      "timestamp": "6:23",
+      "text": "that would be listed over here, nonqualified plans,"
+    },
+    {
+      "timestamp": "6:28",
+      "text": "these are things like deferred compensation plans,"
+    },
+    {
+      "timestamp": "6:30",
+      "text": "they often apply to kind of higher level executives"
+    },
+    {
+      "timestamp": "6:35",
+      "text": "but they're just there just to list them"
+    },
+    {
+      "timestamp": "6:37",
+      "text": "just so that they can be broken out."
+    },
+    {
+      "timestamp": "6:39",
+      "text": "Now this section over here, there's a bunch of different"
+    },
+    {
+      "timestamp": "6:41",
+      "text": "codes you can see and I'm not gonna go into each of those"
+    },
+    {
+      "timestamp": "6:43",
+      "text": "codes, actually each of those codes could probably be"
+    },
+    {
+      "timestamp": "6:46",
+      "text": "their own video and if I did 'em all together,"
+    },
+    {
+      "timestamp": "6:48",
+      "text": "there's a whole set of them, it's a listing of"
+    },
+    {
+      "timestamp": "6:50",
+      "text": "if you've made contributions to, say, things like a 401k"
+    },
+    {
+      "timestamp": "6:54",
+      "text": "plan and in this example, the code D is actually"
+    },
+    {
+      "timestamp": "6:58",
+      "text": "talking about, hey, a $1000 contribution was made"
+    },
+    {
+      "timestamp": "7:02",
+      "text": "to a 401k plan, we've already seen that's what accounts"
+    },
+    {
+      "timestamp": "7:05",
+      "text": "for the discrepancy between boxes one and three"
+    },
+    {
+      "timestamp": "7:08",
+      "text": "or between boxes one and five, and obviously,"
+    },
+    {
+      "timestamp": "7:10",
+      "text": "you can list multiple of these."
+    },
+    {
+      "timestamp": "7:12",
+      "text": "Now 13, these are just checkboxes to see if certain things"
+    },
+    {
+      "timestamp": "7:16",
+      "text": "happened, if you were a statutory employee,"
+    },
+    {
+      "timestamp": "7:18",
+      "text": "once again I'm not gonna go into detail on that,"
+    },
+    {
+      "timestamp": "7:20",
+      "text": "that can get a little bit involved, retirement plan,"
+    },
+    {
+      "timestamp": "7:23",
+      "text": "that clearly happened here, we just talked about that,"
+    },
+    {
+      "timestamp": "7:25",
+      "text": "third-party sick pay, that's if maybe your employer"
+    },
+    {
+      "timestamp": "7:28",
+      "text": "had a insurance plan for sick pay and so you received"
+    },
+    {
+      "timestamp": "7:33",
+      "text": "from the insurer as opposed to from your employer."
+    },
+    {
+      "timestamp": "7:36",
+      "text": "Box 14, other, it is what it says, it's space"
+    },
+    {
+      "timestamp": "7:39",
+      "text": "for your employer to kind of list other types"
+    },
+    {
+      "timestamp": "7:42",
+      "text": "of odds and ends that might have been relevant to you."
+    },
+    {
+      "timestamp": "7:45",
+      "text": "And then after that, we start breaking into the state"
+    },
+    {
+      "timestamp": "7:48",
+      "text": "and local wages and taxes, so you see over here in box 15,"
+    },
+    {
+      "timestamp": "7:54",
+      "text": "you can list the state or states,"
+    },
+    {
+      "timestamp": "7:59",
+      "text": "up to two right over that you might have worked in,"
+    },
+    {
+      "timestamp": "8:02",
+      "text": "in that year, even for this one employer,"
+    },
+    {
+      "timestamp": "8:06",
+      "text": "maybe you moved for that same employer in that same year"
+    },
+    {
+      "timestamp": "8:09",
+      "text": "and you can list the name of the state but also"
+    },
+    {
+      "timestamp": "8:11",
+      "text": "the state ID number which is how the IRS keeps track"
+    },
+    {
+      "timestamp": "8:15",
+      "text": "of the states and it's really just keeping the information"
+    },
+    {
+      "timestamp": "8:18",
+      "text": "to be a little bit redundant so in case there's a mistake,"
+    },
+    {
+      "timestamp": "8:20",
+      "text": "people can still keep track of things."
+    },
+    {
+      "timestamp": "8:23",
+      "text": "Then if you're in a state with state income taxes,"
+    },
+    {
+      "timestamp": "8:25",
+      "text": "well you would be doing this if you're in a state"
+    },
+    {
+      "timestamp": "8:28",
+      "text": "with state income, if you're in a state with state"
+    },
+    {
+      "timestamp": "8:30",
+      "text": "income taxes, you would list your wages, tips,"
+    },
+    {
+      "timestamp": "8:33",
+      "text": "and compensation that are susceptible to state income"
+    },
+    {
+      "timestamp": "8:36",
+      "text": "taxes here, and then you would say,"
+    },
+    {
+      "timestamp": "8:38",
+      "text": "well what was actually withheld?"
+    },
+    {
+      "timestamp": "8:40",
+      "text": "Then, 18 and 19 and 20, if you are in a city"
+    },
+    {
+      "timestamp": "8:44",
+      "text": "that also collects income tax, place like New York City"
+    },
+    {
+      "timestamp": "8:47",
+      "text": "and there's others, that's what you list over here,"
+    },
+    {
+      "timestamp": "8:50",
+      "text": "the wages that are susceptible to it,"
+    },
+    {
+      "timestamp": "8:51",
+      "text": "how much you paid, and the actual locality name."
+    }
+  ],
+  "full_text": "So let's talk a little bit about W2 forms which are super important forms when you are filling out your taxes and to get a sense of what filling out your taxes are even about, let's just draw a little bit of a timeline and I'll draw it right here on the W2 form so let's say that is year one, so year one. And then of course we go into year two, year two, and let's say you are working at ABC Employer for part of this year, so you are working for them, maybe full year, maybe part of the year. So in the next year, you're going to have to fill out your taxes and filling out your taxes aren't necessarily paying your taxes, you might have been paying your taxes all year, your employer with every pay check would have probably been withholding some of your income for federal income tax, state income tax, social security taxes, Medicare taxes, and then when you fill out your taxes by the April 15th deadline, so this is four 15 deadline, you have to get your taxes done by that date, that's when you true it up, if you were paying too much based on your particular circumstances during the year, then you will get a refund, if you paid too little based on your particular circumstances, then you're going to have to pay, you're gonna have to true it up by that, you're gonna have to true it up by that date. And to help you account for this and to help you account for how much you got paid and how much of your income was withheld for these different reasons, your employer issues you a W, issues you a W2 form. And it sends one W2 form, one W2 form goes to you, and then one W2 form will go to the IRS, so just so that it knows what happened in that year as well and any employer you worked for in that year one needs to get you that W2 form by January 31, by January 31 of the next year so that you have it there to actually get your taxes done by April 15th and if you have more than one employer, you're going to need to have, you should get one W2 form for each employer. So now let's just look at what this form is telling us so some of this might be a little self-explanatory. You have your social security number, this is how the IRS keeps track of you. You have your employer identification number, this is how the IRS keeps track of your employer. And then you have just the general information, the name and address of your employer, your name and address, and then you have all the information about, well, what is your, what were your taxable wages and tips and compensation and then how much taxes were actually withheld, so we see here in box one, wages, tips, and other compensation so this is your taxable wages, tips, and other compensation used to calculate your federal income tax so this is essentially the number that was kind of input to think about how much was withheld and then this was the actual number that was withheld. Then we go to box number three, social security wages. And you might say, well, why is this number different than that number? Well, but they are close, and the reason is social security wages may include some things that, or may not include some things that are included in your federal taxable wages so for example in this case, any employee actually gave $1000 to their 401k program, that is on a pre-tax basis so they don't have to pay taxes on it from a federal income tax point of view but they do have, but it is used to calculate your social security tax so they added that back in, so instead of 39,000, it's 40,000, it's what's used to calculate the social security tax and that actual tax withheld is right over here, $2,480. Similarly, I always have trouble saying that word, right over here, we have your Medicare wages and tips and you say, well why are they just listing it again? It looks like the same number, well sometimes it will be the same number but sometimes it won't be the same number so for example, social security caps out after a certain point and so that's actually another reason why there could be a reality where your wages and tips up here and other compensation might be higher than your social security and wages if you make a relatively high income but Medicare wages and tips don't cap out so these numbers actually might be different depending on the circumstance, but this is the number that was used to help think about how much Medicare tax was withheld, and once again, the withholding, the withholding in general, especially when you're talking about the federal income tax withholding, this is based on things you filled out in a W4 form which we'll talk about in more detail in another video but it's based primarily on are you single or married, what are and how many dependents do you have? And as you go into these other boxes, you go into the parts that it's might be empty or they might be filled in, depending on your particular circumstances but they're not as consistently filled in as these top six boxes right over here. So box number seven, these are your social security tips, these are the tips that you reported to your employer that are susceptible to social security tax and you might notice over here in box three, they only say social security wages, not wages and tips like we have in box five and box one. And so that is actually separated out right over there. Box number eight, allocated tips, this is the IRS's way of keeping track that at least a reasonable amount of tip income is reported, this is tips allocated by an employer and I won't go into it, it gets quite complicated, but it's a percentage of, if they are a restaurant or a bar, a place where people are likely to get tips, they allocate a percentage based on the revenue, a certain percentage of that to employees and you can almost view them as what was likely going to be the tips. And this actually can get into a fairly complicated discussion, the big takeaway of it is, is if you are getting tips, it's good to keep track of it yourself and it's good to report it to your employer. Now as we go into these other boxes, box number nine, I won't go once again into the details of it, but as of the time of this video was made, as you can tell, it was made in 2014, this box was no longer used and so that's why it's grayed out. And then as we go down once again, these are many many boxes that don't always get filled out, dependent care benefits, these might be, they are what they say, if you got some type of benefit that helped with childcare or some type of schooling, that would be listed over here, nonqualified plans, these are things like deferred compensation plans, they often apply to kind of higher level executives but they're just there just to list them just so that they can be broken out. Now this section over here, there's a bunch of different codes you can see and I'm not gonna go into each of those codes, actually each of those codes could probably be their own video and if I did 'em all together, there's a whole set of them, it's a listing of if you've made contributions to, say, things like a 401k plan and in this example, the code D is actually talking about, hey, a $1000 contribution was made to a 401k plan, we've already seen that's what accounts for the discrepancy between boxes one and three or between boxes one and five, and obviously, you can list multiple of these. Now 13, these are just checkboxes to see if certain things happened, if you were a statutory employee, once again I'm not gonna go into detail on that, that can get a little bit involved, retirement plan, that clearly happened here, we just talked about that, third-party sick pay, that's if maybe your employer had a insurance plan for sick pay and so you received from the insurer as opposed to from your employer. Box 14, other, it is what it says, it's space for your employer to kind of list other types of odds and ends that might have been relevant to you. And then after that, we start breaking into the state and local wages and taxes, so you see over here in box 15, you can list the state or states, up to two right over that you might have worked in, in that year, even for this one employer, maybe you moved for that same employer in that same year and you can list the name of the state but also the state ID number which is how the IRS keeps track of the states and it's really just keeping the information to be a little bit redundant so in case there's a mistake, people can still keep track of things. Then if you're in a state with state income taxes, well you would be doing this if you're in a state with state income, if you're in a state with state income taxes, you would list your wages, tips, and compensation that are susceptible to state income taxes here, and then you would say, well what was actually withheld? Then, 18 and 19 and 20, if you are in a city that also collects income tax, place like New York City and there's others, that's what you list over here, the wages that are susceptible to it, how much you paid, and the actual locality name.",
+  "segment_count": 181
+}

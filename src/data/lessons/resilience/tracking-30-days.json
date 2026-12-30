@@ -1,0 +1,45 @@
+{
+ "order": 23,
+ "title": {
+  "fa": "ردیابی ۳۰ روزه: نشت را پیدا کن",
+  "en": "A 30-day log: find the leak"
+ },
+ "icon": "list-check",
+ "desc": {
+  "fa": "سی روز خرج‌هایت را ثبت کن، مرور هفتگی انجام بده و بزرگ‌ترین نشت را پیدا کن.",
+  "en": "Log 30 days of spending, review weekly and find the biggest leak."
+ },
+ "access": "public",
+ "minutes": 25,
+ "hasExercise": true,
+ "engineLink": "cashflow",
+ "concepts": [
+  "spending-log",
+  "categories",
+  "weekly-review"
+ ],
+ "tags": {
+  "fa": [
+   "ثبت خرج",
+   "مرور هفتگی",
+   "نشت"
+  ],
+  "en": [
+   "Spending log",
+   "Weekly review",
+   "Leaks"
+  ]
+ },
+ "cta": {
+  "fa": "ثبت ۳۰ روزه‌ات را در برگه‌ی تمرین مرور کن",
+  "en": "Review your 30-day log on the worksheet"
+ },
+ "cover": {
+  "alt": {
+   "fa": "ذره‌بین روی صفحه‌ی خرج‌ها",
+   "en": "A magnifier over a page of spending"
+  },
+  "desc": "ذره‌بینی بالای یک صفحه‌ی خرج‌ها که یک سکه‌ی نشتی را از میان ردیف‌ها پیدا می‌کند. پهن و کشیده.",
+  "prompt": "wide flat vector illustration, a magnifying glass over a spending ledger revealing one leaking coin, navy and teal palette with amber accents, no text, 16:7 banner"
+ }
+}

@@ -1,0 +1,50 @@
+schema_version: 1
+id: resilience.debt.worksheet
+version: 1
+activity_schema_version: 1
+status: manifest_draft
+type: worksheet
+locale: fa
+locales:
+- fa
+- en
+title:
+  fa: کاربرگ بدهی و تعهدات
+  en: Debt and Obligations Worksheet
+entry:
+  fa: /worksheets/resilience/debt-fa.html
+  en: /worksheets/resilience/debt-en.html
+standalone: true
+printable: true
+measures:
+- obligations_mapped
+- repayment_plan_created
+inputs:
+- id: obligation_details
+  kind: structured_financial_data
+  sensitivity: sensitive
+  storage: local_only
+outputs:
+- id: obligations_map_completed
+  kind: boolean
+  sensitivity: personal
+  storage: local_only
+- id: repayment_plan_draft
+  kind: action_draft
+  sensitivity: sensitive
+  storage: local_only
+completion:
+  rule: user_submitted
+  required: true
+creates_actions: true
+privacy:
+  default_storage: local_first
+  server_sync: allowlisted_fields_only
+  free_text: local_only
+  exact_financial_values: local_only
+integration:
+  legacy_asset_exists: true
+  manifest_verified_against_html: false
+  requires_adapter_migration: true
+  note: Asset path was found in the uploaded ZIP. Inspect actual HTML fields and existing SDK behaviour before implementing
+    this manifest.

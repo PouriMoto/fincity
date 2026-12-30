@@ -1,0 +1,602 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/ap-macroeconomics/basic-economics-concepts-macro/supply/v/factors-affecting-supply",
+  "slug": "factors-affecting-supply",
+  "title": "Factors affecting supply",
+  "description": "Price changes the quantity supplied, but what might cause supply to increase even if price hasn't changed? In this video, we explore the determinants of supply: those factors that cause an entire supply curve to shift.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "In the last video, we introduced\nourselves to the law of supply."
+    },
+    {
+      "timestamp": "0:03",
+      "text": "And it was a fairly\ncommon sense idea"
+    },
+    {
+      "timestamp": "0:05",
+      "text": "that if we hold all else equal,\nthat if the price of something"
+    },
+    {
+      "timestamp": "0:09",
+      "text": "goes up, there's more\nincentive for more producers"
+    },
+    {
+      "timestamp": "0:12",
+      "text": "to produce it or a given\nproducer to produce more of it."
+    },
+    {
+      "timestamp": "0:15",
+      "text": "And we saw that."
+    },
+    {
+      "timestamp": "0:15",
+      "text": "As the price goes up, we\nmoved along the supply curve,"
+    },
+    {
+      "timestamp": "0:19",
+      "text": "and the quantity\nproduced went up."
+    },
+    {
+      "timestamp": "0:22",
+      "text": "Now what I want to talk about in\nthis video is all of the things"
+    },
+    {
+      "timestamp": "0:24",
+      "text": "we held equal in the last video."
+    },
+    {
+      "timestamp": "0:27",
+      "text": "And the first of these, I'll\ncall this the price of inputs,"
+    },
+    {
+      "timestamp": "0:33",
+      "text": "or another way to think about\nit is the cost of production."
+    },
+    {
+      "timestamp": "0:36",
+      "text": "So if the price of inputs,\nmaybe the price of labor,"
+    },
+    {
+      "timestamp": "0:39",
+      "text": "the people who would\nhave to pick the grapes,"
+    },
+    {
+      "timestamp": "0:41",
+      "text": "or our fuel that we\nneed to transport"
+    },
+    {
+      "timestamp": "0:43",
+      "text": "the grapes, or the land,\nif any of that increased,"
+    },
+    {
+      "timestamp": "0:46",
+      "text": "that at a given price point,\nwe would make less money."
+    },
+    {
+      "timestamp": "0:49",
+      "text": "There's less incentive\nfor us to do it,"
+    },
+    {
+      "timestamp": "0:51",
+      "text": "especially if this is\ntrue only for grapes."
+    },
+    {
+      "timestamp": "0:54",
+      "text": "Maybe we'll say,\nOK, if it's now more"
+    },
+    {
+      "timestamp": "0:56",
+      "text": "expensive to get\ngrape seeds, maybe"
+    },
+    {
+      "timestamp": "0:58",
+      "text": "I'll start planting\nsomething else,"
+    },
+    {
+      "timestamp": "1:00",
+      "text": "because I'm not getting as\nmuch profit per pound of grape."
+    },
+    {
+      "timestamp": "1:03",
+      "text": "So if the price of my inputs,\nor if the price of my cost--"
+    },
+    {
+      "timestamp": "1:06",
+      "text": "or if the size of my costs goes\nup, at any given price point,"
+    },
+    {
+      "timestamp": "1:11",
+      "text": "I'd want to produce less."
+    },
+    {
+      "timestamp": "1:13",
+      "text": "So if my price of inputs go\nup, my supply, the supply,"
+    },
+    {
+      "timestamp": "1:19",
+      "text": "would go down."
+    },
+    {
+      "timestamp": "1:22",
+      "text": "So if this becomes,\nat this price point,"
+    },
+    {
+      "timestamp": "1:25",
+      "text": "I'd make less money,\nso I would produce less"
+    },
+    {
+      "timestamp": "1:27",
+      "text": "or maybe I would\nproduce other things."
+    },
+    {
+      "timestamp": "1:29",
+      "text": "So the whole supply curve\nwould shift to the left."
+    },
+    {
+      "timestamp": "1:37",
+      "text": "And also even the\nminimum price I"
+    },
+    {
+      "timestamp": "1:39",
+      "text": "would need to supply\nany of it would also"
+    },
+    {
+      "timestamp": "1:40",
+      "text": "go up, when you shift\nthe curve to the left,"
+    },
+    {
+      "timestamp": "1:42",
+      "text": "because now all of\na sudden, it costs"
+    },
+    {
+      "timestamp": "1:44",
+      "text": "me more to produce\neven that first unit."
+    },
+    {
+      "timestamp": "1:47",
+      "text": "And likewise, if my\nprice of my inputs"
+    },
+    {
+      "timestamp": "1:49",
+      "text": "went down, now all of a sudden\nat any given price point,"
+    },
+    {
+      "timestamp": "1:53",
+      "text": "producing grapes would\nbecome more profitable"
+    },
+    {
+      "timestamp": "1:55",
+      "text": "and I would have more incentive\nto maybe produce grapes"
+    },
+    {
+      "timestamp": "1:57",
+      "text": "relative to other things\nand use more land for grapes"
+    },
+    {
+      "timestamp": "2:01",
+      "text": "than other things."
+    },
+    {
+      "timestamp": "2:02",
+      "text": "And then you would have the\nwhole curve shift to the right."
+    },
+    {
+      "timestamp": "2:06",
+      "text": "Now let's think\nabout related goods."
+    },
+    {
+      "timestamp": "2:11",
+      "text": "So what happens with the\nprice of related goods."
+    },
+    {
+      "timestamp": "2:14",
+      "text": "And we have to put our-- when we\nthink about this, we don't want"
+    },
+    {
+      "timestamp": "2:17",
+      "text": "to think of it from a\ndemand point of view,"
+    },
+    {
+      "timestamp": "2:19",
+      "text": "because we're\ntalking about supply."
+    },
+    {
+      "timestamp": "2:20",
+      "text": "You want to think about it from\nthe producer's point of view."
+    },
+    {
+      "timestamp": "2:23",
+      "text": "So when we think about\nrelated goods here,"
+    },
+    {
+      "timestamp": "2:25",
+      "text": "we want to think about\nsubstitutes for production."
+    },
+    {
+      "timestamp": "2:27",
+      "text": "So maybe I'm a farmer--\nand I know very little bit"
+    },
+    {
+      "timestamp": "2:30",
+      "text": "about farming, so I don't even\nknow if this is possible--"
+    },
+    {
+      "timestamp": "2:32",
+      "text": "but maybe on my land, I'm\nsaying, well, some of my land"
+    },
+    {
+      "timestamp": "2:35",
+      "text": "is going to be for\ngrapes and some of it"
+    },
+    {
+      "timestamp": "2:37",
+      "text": "is going to be for blueberries."
+    },
+    {
+      "timestamp": "2:39",
+      "text": "And so what would happen if\nthe price of a related good,"
+    },
+    {
+      "timestamp": "2:43",
+      "text": "in particular blueberries,\nwhat would happen"
+    },
+    {
+      "timestamp": "2:46",
+      "text": "if the price of\nblueberries went up?"
+    },
+    {
+      "timestamp": "2:49",
+      "text": "Well, if the price of\nblueberries went up,"
+    },
+    {
+      "timestamp": "2:52",
+      "text": "then I would say, wow, maybe I\ncan do better with blueberries."
+    },
+    {
+      "timestamp": "2:55",
+      "text": "And I would allocate\nmore of my land"
+    },
+    {
+      "timestamp": "2:57",
+      "text": "to blueberries than to grapes."
+    },
+    {
+      "timestamp": "2:59",
+      "text": "And so once again, the\nprice of related goods--"
+    },
+    {
+      "timestamp": "3:02",
+      "text": "well, it depends\nwhich related goods--"
+    },
+    {
+      "timestamp": "3:04",
+      "text": "but if the price of\nproductive substitutes--"
+    },
+    {
+      "timestamp": "3:08",
+      "text": "so price of other\nthings I could produce,"
+    },
+    {
+      "timestamp": "3:11",
+      "text": "other things I can produce."
+    },
+    {
+      "timestamp": "3:16",
+      "text": "If the price of other things\nI can produce goes up,"
+    },
+    {
+      "timestamp": "3:22",
+      "text": "then my supply of grapes,\nonce again, would go down."
+    },
+    {
+      "timestamp": "3:26",
+      "text": "And the important thing is, is\nin any of these circumstances--"
+    },
+    {
+      "timestamp": "3:29",
+      "text": "literally, just\nthink it through."
+    },
+    {
+      "timestamp": "3:30",
+      "text": "Do not just look at\nwhat I'm writing here"
+    },
+    {
+      "timestamp": "3:32",
+      "text": "and just try to memorize it\nin some way, shape, or form."
+    },
+    {
+      "timestamp": "3:35",
+      "text": "This is really just a way\nto think about things."
+    },
+    {
+      "timestamp": "3:38",
+      "text": "Hey, obviously, if I\ncan make more money off"
+    },
+    {
+      "timestamp": "3:41",
+      "text": "of blueberries now\nall of a sudden,"
+    },
+    {
+      "timestamp": "3:42",
+      "text": "I'm going to allocate\nmore of my land"
+    },
+    {
+      "timestamp": "3:44",
+      "text": "to blueberries than to grapes."
+    },
+    {
+      "timestamp": "3:45",
+      "text": "Supply of grapes will go down."
+    },
+    {
+      "timestamp": "3:48",
+      "text": "Now, let's think\nabout what happens"
+    },
+    {
+      "timestamp": "3:50",
+      "text": "with the number of suppliers."
+    },
+    {
+      "timestamp": "3:55",
+      "text": "And this one is\npretty common sense."
+    },
+    {
+      "timestamp": "3:58",
+      "text": "The more people\nthey are supplying,"
+    },
+    {
+      "timestamp": "4:01",
+      "text": "the higher the supply would be."
+    },
+    {
+      "timestamp": "4:03",
+      "text": "So if the number of\nsuppliers goes up-- and now"
+    },
+    {
+      "timestamp": "4:06",
+      "text": "you wouldn't imagine--\nthis is a curve maybe"
+    },
+    {
+      "timestamp": "4:08",
+      "text": "for the aggregate supply."
+    },
+    {
+      "timestamp": "4:09",
+      "text": "So if the number of\nsuppliers goes up,"
+    },
+    {
+      "timestamp": "4:12",
+      "text": "then the aggregate supply would\ngo up at any given price point."
+    },
+    {
+      "timestamp": "4:15",
+      "text": "If the number of\nsuppliers were to go down,"
+    },
+    {
+      "timestamp": "4:18",
+      "text": "then the aggregate\nsupply would go down"
+    },
+    {
+      "timestamp": "4:20",
+      "text": "at any given price point."
+    },
+    {
+      "timestamp": "4:22",
+      "text": "So this one, hopefully,\nis somewhat obvious."
+    },
+    {
+      "timestamp": "4:24",
+      "text": "Then we could think about\nthings like technology."
+    },
+    {
+      "timestamp": "4:27",
+      "text": "And so this is\njust maybe, there's"
+    },
+    {
+      "timestamp": "4:29",
+      "text": "some innovation,\nsome new type of seed"
+    },
+    {
+      "timestamp": "4:32",
+      "text": "that with the same amount of\nwork, the same amount of land,"
+    },
+    {
+      "timestamp": "4:35",
+      "text": "can produce that\nmany more grapes."
+    },
+    {
+      "timestamp": "4:37",
+      "text": "So if we have technological\nimprovements--"
+    },
+    {
+      "timestamp": "4:42",
+      "text": "I'm assuming we're not going to\ngo into some type of dark ages."
+    },
+    {
+      "timestamp": "4:45",
+      "text": "If we have technological\nimprovements,"
+    },
+    {
+      "timestamp": "4:46",
+      "text": "then that will also\nmake the supply go up."
+    },
+    {
+      "timestamp": "4:54",
+      "text": "You can also think\nof it as it might"
+    },
+    {
+      "timestamp": "4:55",
+      "text": "make it cheaper to produce."
+    },
+    {
+      "timestamp": "4:56",
+      "text": "So it's kind of the\nsame thing here."
+    },
+    {
+      "timestamp": "4:58",
+      "text": "The price of inputs\nmight go down."
+    },
+    {
+      "timestamp": "5:00",
+      "text": "So that would make\nyour supply go up."
+    },
+    {
+      "timestamp": "5:02",
+      "text": "Or you could just\nsay, hey, look,"
+    },
+    {
+      "timestamp": "5:03",
+      "text": "there's just going to be\nmore grapes popping off"
+    },
+    {
+      "timestamp": "5:05",
+      "text": "of these new types\nof vines that we got,"
+    },
+    {
+      "timestamp": "5:07",
+      "text": "so we're just going to\nproduce more grapes."
+    },
+    {
+      "timestamp": "5:09",
+      "text": "And then the last\none, I'll cover--"
+    },
+    {
+      "timestamp": "5:11",
+      "text": "and it's a little bit strange\nin the grape analogy--"
+    },
+    {
+      "timestamp": "5:13",
+      "text": "is the expected future prices."
+    },
+    {
+      "timestamp": "5:16",
+      "text": "So the expected future\nprices, price expectations."
+    },
+    {
+      "timestamp": "5:24",
+      "text": "Now let's go away\nfrom the grapes,"
+    },
+    {
+      "timestamp": "5:25",
+      "text": "because grapes, they're\nperishable goods, they go bad."
+    },
+    {
+      "timestamp": "5:29",
+      "text": "It's not like you can save\ngoods to use them later."
+    },
+    {
+      "timestamp": "5:33",
+      "text": "But if, let's say, you\nare an oil producer."
+    },
+    {
+      "timestamp": "5:35",
+      "text": "And oil is something you can\nstore and you can use it later."
+    },
+    {
+      "timestamp": "5:41",
+      "text": "If you expected oil prices\nto be neutral today, and then"
+    },
+    {
+      "timestamp": "5:45",
+      "text": "tomorrow, all of\na sudden, you are"
+    },
+    {
+      "timestamp": "5:47",
+      "text": "sure that oil prices are going\nto go up in the future-- you're"
+    },
+    {
+      "timestamp": "5:51",
+      "text": "sure that a year\nfrom now, oil prices"
+    },
+    {
+      "timestamp": "5:52",
+      "text": "are just going to go through the\nroof-- what's your incentive?"
+    },
+    {
+      "timestamp": "5:55",
+      "text": "Well, you should\nhoard all of your oil."
+    },
+    {
+      "timestamp": "5:57",
+      "text": "Do not sell it today and wait\nto sell it in the future,"
+    },
+    {
+      "timestamp": "6:00",
+      "text": "if you're sure that's\nwhat's going to happen."
+    },
+    {
+      "timestamp": "6:05",
+      "text": "If there's a change in\nexpected future prices--"
+    },
+    {
+      "timestamp": "6:08",
+      "text": "so if you go from neutral to\nexpecting prices go up-- prices"
+    },
+    {
+      "timestamp": "6:14",
+      "text": "go up in the future, then you're\ngoing to hoard your goods."
+    },
+    {
+      "timestamp": "6:17",
+      "text": "You can't hoard grapes, because\nthe grapes will just go bad."
+    },
+    {
+      "timestamp": "6:20",
+      "text": "You might be able\nto, I don't know,"
+    },
+    {
+      "timestamp": "6:21",
+      "text": "turn them into\nwine or something."
+    },
+    {
+      "timestamp": "6:22",
+      "text": "But if we're talking\nabout something like oil,"
+    },
+    {
+      "timestamp": "6:25",
+      "text": "you would say, hey,\nwhy should I pump"
+    },
+    {
+      "timestamp": "6:27",
+      "text": "all of the fixed amount\nof oil in the ground"
+    },
+    {
+      "timestamp": "6:29",
+      "text": "today to sell at\ntoday's lower prices?"
+    },
+    {
+      "timestamp": "6:32",
+      "text": "I'm going to lower\nthe supply today,"
+    },
+    {
+      "timestamp": "6:35",
+      "text": "so I can sell it in the future."
+    },
+    {
+      "timestamp": "6:37",
+      "text": "So if the expected\nfuture prices go"
+    },
+    {
+      "timestamp": "6:39",
+      "text": "from neutral to you\nexpect future prices to go"
+    },
+    {
+      "timestamp": "6:44",
+      "text": "up dramatically,\nthen current supply--"
+    },
+    {
+      "timestamp": "6:47",
+      "text": "and that's, I'm just\ngoing to emphasize"
+    },
+    {
+      "timestamp": "6:49",
+      "text": "by writing the word current--\ncurrent supply will go down."
+    },
+    {
+      "timestamp": "6:53",
+      "text": "So you can hoard it to\nsell it in the future."
+    }
+  ],
+  "full_text": "In the last video, we introduced\nourselves to the law of supply. And it was a fairly\ncommon sense idea that if we hold all else equal,\nthat if the price of something goes up, there's more\nincentive for more producers to produce it or a given\nproducer to produce more of it. And we saw that. As the price goes up, we\nmoved along the supply curve, and the quantity\nproduced went up. Now what I want to talk about in\nthis video is all of the things we held equal in the last video. And the first of these, I'll\ncall this the price of inputs, or another way to think about\nit is the cost of production. So if the price of inputs,\nmaybe the price of labor, the people who would\nhave to pick the grapes, or our fuel that we\nneed to transport the grapes, or the land,\nif any of that increased, that at a given price point,\nwe would make less money. There's less incentive\nfor us to do it, especially if this is\ntrue only for grapes. Maybe we'll say,\nOK, if it's now more expensive to get\ngrape seeds, maybe I'll start planting\nsomething else, because I'm not getting as\nmuch profit per pound of grape. So if the price of my inputs,\nor if the price of my cost-- or if the size of my costs goes\nup, at any given price point, I'd want to produce less. So if my price of inputs go\nup, my supply, the supply, would go down. So if this becomes,\nat this price point, I'd make less money,\nso I would produce less or maybe I would\nproduce other things. So the whole supply curve\nwould shift to the left. And also even the\nminimum price I would need to supply\nany of it would also go up, when you shift\nthe curve to the left, because now all of\na sudden, it costs me more to produce\neven that first unit. And likewise, if my\nprice of my inputs went down, now all of a sudden\nat any given price point, producing grapes would\nbecome more profitable and I would have more incentive\nto maybe produce grapes relative to other things\nand use more land for grapes than other things. And then you would have the\nwhole curve shift to the right. Now let's think\nabout related goods. So what happens with the\nprice of related goods. And we have to put our-- when we\nthink about this, we don't want to think of it from a\ndemand point of view, because we're\ntalking about supply. You want to think about it from\nthe producer's point of view. So when we think about\nrelated goods here, we want to think about\nsubstitutes for production. So maybe I'm a farmer--\nand I know very little bit about farming, so I don't even\nknow if this is possible-- but maybe on my land, I'm\nsaying, well, some of my land is going to be for\ngrapes and some of it is going to be for blueberries. And so what would happen if\nthe price of a related good, in particular blueberries,\nwhat would happen if the price of\nblueberries went up? Well, if the price of\nblueberries went up, then I would say, wow, maybe I\ncan do better with blueberries. And I would allocate\nmore of my land to blueberries than to grapes. And so once again, the\nprice of related goods-- well, it depends\nwhich related goods-- but if the price of\nproductive substitutes-- so price of other\nthings I could produce, other things I can produce. If the price of other things\nI can produce goes up, then my supply of grapes,\nonce again, would go down. And the important thing is, is\nin any of these circumstances-- literally, just\nthink it through. Do not just look at\nwhat I'm writing here and just try to memorize it\nin some way, shape, or form. This is really just a way\nto think about things. Hey, obviously, if I\ncan make more money off of blueberries now\nall of a sudden, I'm going to allocate\nmore of my land to blueberries than to grapes. Supply of grapes will go down. Now, let's think\nabout what happens with the number of suppliers. And this one is\npretty common sense. The more people\nthey are supplying, the higher the supply would be. So if the number of\nsuppliers goes up-- and now you wouldn't imagine--\nthis is a curve maybe for the aggregate supply. So if the number of\nsuppliers goes up, then the aggregate supply would\ngo up at any given price point. If the number of\nsuppliers were to go down, then the aggregate\nsupply would go down at any given price point. So this one, hopefully,\nis somewhat obvious. Then we could think about\nthings like technology. And so this is\njust maybe, there's some innovation,\nsome new type of seed that with the same amount of\nwork, the same amount of land, can produce that\nmany more grapes. So if we have technological\nimprovements-- I'm assuming we're not going to\ngo into some type of dark ages. If we have technological\nimprovements, then that will also\nmake the supply go up. You can also think\nof it as it might make it cheaper to produce. So it's kind of the\nsame thing here. The price of inputs\nmight go down. So that would make\nyour supply go up. Or you could just\nsay, hey, look, there's just going to be\nmore grapes popping off of these new types\nof vines that we got, so we're just going to\nproduce more grapes. And then the last\none, I'll cover-- and it's a little bit strange\nin the grape analogy-- is the expected future prices. So the expected future\nprices, price expectations. Now let's go away\nfrom the grapes, because grapes, they're\nperishable goods, they go bad. It's not like you can save\ngoods to use them later. But if, let's say, you\nare an oil producer. And oil is something you can\nstore and you can use it later. If you expected oil prices\nto be neutral today, and then tomorrow, all of\na sudden, you are sure that oil prices are going\nto go up in the future-- you're sure that a year\nfrom now, oil prices are just going to go through the\nroof-- what's your incentive? Well, you should\nhoard all of your oil. Do not sell it today and wait\nto sell it in the future, if you're sure that's\nwhat's going to happen. If there's a change in\nexpected future prices-- so if you go from neutral to\nexpecting prices go up-- prices go up in the future, then you're\ngoing to hoard your goods. You can't hoard grapes, because\nthe grapes will just go bad. You might be able\nto, I don't know, turn them into\nwine or something. But if we're talking\nabout something like oil, you would say, hey,\nwhy should I pump all of the fixed amount\nof oil in the ground today to sell at\ntoday's lower prices? I'm going to lower\nthe supply today, so I can sell it in the future. So if the expected\nfuture prices go from neutral to you\nexpect future prices to go up dramatically,\nthen current supply-- and that's, I'm just\ngoing to emphasize by writing the word current--\ncurrent supply will go down. So you can hoard it to\nsell it in the future.",
+  "segment_count": 148
+}

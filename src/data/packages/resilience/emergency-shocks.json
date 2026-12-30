@@ -1,0 +1,182 @@
+{
+ "order": 50,
+ "title": {
+  "fa": "صندوق اضطراری و آمادگی در برابر شوک",
+  "en": "Emergency Reserves and Shock Readiness"
+ },
+ "status": "active",
+ "lessons": [
+  "income-shock",
+  "emergency-fund"
+ ],
+ "parts": [
+  {
+   "id": "what-forms-can-an-income-shock-take",
+   "lesson": "income-shock",
+   "title": {
+    "fa": "شوک درآمدی چه شکل‌هایی دارد؟",
+    "en": "What forms can an income shock take?"
+   },
+   "anchor": {
+    "fa": "شوک-درآمدی-چه-شکلهایی-دارد",
+    "en": "what-forms-can-an-income-shock-take"
+   }
+  },
+  {
+   "id": "runway-the-key-number",
+   "lesson": "income-shock",
+   "title": {
+    "fa": "مدت دوام: عدد اصلی",
+    "en": "Runway: the key number"
+   },
+   "anchor": {
+    "fa": "مدت-دوام-عدد-اصلی",
+    "en": "runway-the-key-number"
+   }
+  },
+  {
+   "id": "three-spending-tiers-protect-cut-delay",
+   "lesson": "income-shock",
+   "title": {
+    "fa": "سه سطح هزینه: حفظ، کاهش، تعویق",
+    "en": "Three spending tiers: protect, cut, delay"
+   },
+   "anchor": {
+    "fa": "سه-سطح-هزینه-حفظ-کاهش-تعویق",
+    "en": "three-spending-tiers-protect-cut-delay"
+   }
+  },
+  {
+   "id": "the-first-72-hours-a-flip-card-plan",
+   "lesson": "income-shock",
+   "title": {
+    "fa": "۷۲ ساعت اول: برنامه‌ی ورق‌خورده",
+    "en": "The first 72 hours: a flip-card plan"
+   },
+   "anchor": {
+    "fa": "۷۲-ساعت-اول-برنامهی-ورقخورده",
+    "en": "the-first-72-hours-a-flip-card-plan"
+   }
+  },
+  {
+   "id": "early-warnings-before-the-shock-arrives",
+   "lesson": "income-shock",
+   "title": {
+    "fa": "هشدارهای زودهنگام: قبل از اینکه شوک برسد",
+    "en": "Early warnings: before the shock arrives"
+   },
+   "anchor": {
+    "fa": "هشدارهای-زودهنگام-قبل-از-اینکه-شوک-برسد",
+    "en": "early-warnings-before-the-shock-arrives"
+   }
+  },
+  {
+   "id": "after-the-shock-rebuilding",
+   "lesson": "income-shock",
+   "title": {
+    "fa": "بعد از شوک: بازسازی",
+    "en": "After the shock: rebuilding"
+   },
+   "anchor": {
+    "fa": "بعد-از-شوک-بازسازی",
+    "en": "after-the-shock-rebuilding"
+   }
+  },
+  {
+   "id": "why-does-this-fund-matter-more-than-returns",
+   "lesson": "emergency-fund",
+   "title": {
+    "fa": "چرا این صندوق مهم‌تر از بازده است؟",
+    "en": "Why does this fund matter more than returns?"
+   },
+   "anchor": {
+    "fa": "چرا-این-صندوق-مهمتر-از-بازده-است",
+    "en": "why-does-this-fund-matter-more-than-returns"
+   }
+  },
+  {
+   "id": "small-risks-and-big-risks",
+   "lesson": "emergency-fund",
+   "title": {
+    "fa": "ریسک کوچک و ریسک بزرگ",
+    "en": "Small risks and big risks"
+   },
+   "anchor": {
+    "fa": "ریسک-کوچک-و-ریسک-بزرگ",
+    "en": "small-risks-and-big-risks"
+   }
+  },
+  {
+   "id": "how-much-is-enough-the-size-ladder",
+   "lesson": "emergency-fund",
+   "title": {
+    "fa": "چقدر کافی است؟ نردبان اندازه",
+    "en": "How much is enough? The size ladder"
+   },
+   "anchor": {
+    "fa": "چقدر-کافی-است-نردبان-اندازه",
+    "en": "how-much-is-enough-the-size-ladder"
+   }
+  },
+  {
+   "id": "where-to-keep-it-three-properties",
+   "lesson": "emergency-fund",
+   "title": {
+    "fa": "کجا نگهش داریم؟ سه ویژگی",
+    "en": "Where to keep it? Three properties"
+   },
+   "anchor": {
+    "fa": "کجا-نگهش-داریم-سه-ویژگی",
+    "en": "where-to-keep-it-three-properties"
+   }
+  },
+  {
+   "id": "inflation-purchasing-power-and-review",
+   "lesson": "emergency-fund",
+   "title": {
+    "fa": "تورم، قدرت خرید و بازبینی",
+    "en": "Inflation, purchasing power and review"
+   },
+   "anchor": {
+    "fa": "تورم-قدرت-خرید-و-بازبینی",
+    "en": "inflation-purchasing-power-and-review"
+   }
+  },
+  {
+   "id": "how-do-we-build-it",
+   "lesson": "emergency-fund",
+   "title": {
+    "fa": "چطور بسازیمش؟",
+    "en": "How do we build it?"
+   },
+   "anchor": {
+    "fa": "چطور-بسازیمش",
+    "en": "how-do-we-build-it"
+   }
+  },
+  {
+   "id": "the-rule-of-use-three-questions",
+   "lesson": "emergency-fund",
+   "title": {
+    "fa": "قاعده‌ی استفاده: سه سؤال",
+    "en": "The rule of use: three questions"
+   },
+   "anchor": {
+    "fa": "قاعدهی-استفاده-سه-سؤال",
+    "en": "the-rule-of-use-three-questions"
+   }
+  }
+ ],
+ "activities": [
+  "resilience.income-shock.worksheet",
+  "resilience.emergency-fund.simulation",
+  "resilience.emergency-fund.game",
+  "resilience.emergency-fund.worksheet"
+ ],
+ "indicators": [
+  "shock_scenario_decision",
+  "emergency_target_defined",
+  "emergency_fund_concept",
+  "financial_habit_followthrough"
+ ]
+}

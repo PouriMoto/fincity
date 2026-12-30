@@ -1,0 +1,662 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/ap-macroeconomics/economic-iondicators-and-the-business-cycle/real-vs-nominal-gdp/v/real-gdp-and-nominal-gdp",
+  "slug": "real-gdp-and-nominal-gdp",
+  "title": "Real GDP and nominal GDP",
+  "description": "Nominal GDP measures output using current prices, while real GDP measures output using constant prices. We can explore how price changes can distort GDP using a visual representation of GDP.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "Let's say we're studying a\nvery small and oversimplified"
+    },
+    {
+      "timestamp": "0:03",
+      "text": "country that only\nsells apples, and we"
+    },
+    {
+      "timestamp": "0:08",
+      "text": "measure the GDP in year one."
+    },
+    {
+      "timestamp": "0:12",
+      "text": "And we measure\nthat GDP as $1,000."
+    },
+    {
+      "timestamp": "0:16",
+      "text": "And all of that\nis due to apples."
+    },
+    {
+      "timestamp": "0:18",
+      "text": "And we also know that the price\nof apples in year one was $0.50"
+    },
+    {
+      "timestamp": "0:22",
+      "text": "a pound."
+    },
+    {
+      "timestamp": "0:23",
+      "text": "So I'll write it\nas $0.50 per pound."
+    },
+    {
+      "timestamp": "0:29",
+      "text": "And let's say that now\nyear one has gone by"
+    },
+    {
+      "timestamp": "0:32",
+      "text": "and even year two has\ngone by, and we're"
+    },
+    {
+      "timestamp": "0:34",
+      "text": "able to measure the\nGDP in year two."
+    },
+    {
+      "timestamp": "0:35",
+      "text": "So the GDP in year\ntwo is $1,200."
+    },
+    {
+      "timestamp": "0:40",
+      "text": "And the price of apples in year\ntwo, let's just say it is $0.55"
+    },
+    {
+      "timestamp": "0:46",
+      "text": "a pound."
+    },
+    {
+      "timestamp": "0:53",
+      "text": "So my question to you is, GDP,\nthe whole point of measuring"
+    },
+    {
+      "timestamp": "0:57",
+      "text": "GDP, is measuring the\nproductivity of a country."
+    },
+    {
+      "timestamp": "1:00",
+      "text": "I mean we are measuring\nin terms of dollars,"
+    },
+    {
+      "timestamp": "1:02",
+      "text": "but we care more about\njust the dollar amount."
+    },
+    {
+      "timestamp": "1:04",
+      "text": "We really care is, was this\ncountry more productive?"
+    },
+    {
+      "timestamp": "1:07",
+      "text": "And if it was more productive,\nhow much more productive"
+    },
+    {
+      "timestamp": "1:09",
+      "text": "was it?"
+    },
+    {
+      "timestamp": "1:10",
+      "text": "And if we just look at these\nGDP numbers right over here,"
+    },
+    {
+      "timestamp": "1:13",
+      "text": "this $1,000 versus this\n$1,200, it gives you the sense"
+    },
+    {
+      "timestamp": "1:16",
+      "text": "that-- well, at least if you\njust look at the numbers--"
+    },
+    {
+      "timestamp": "1:19",
+      "text": "$1,200 is 20%\nlarger than $1,000."
+    },
+    {
+      "timestamp": "1:22",
+      "text": "So if you just look at those\nnumbers right over there,"
+    },
+    {
+      "timestamp": "1:24",
+      "text": "it looks like the\nGDP grew by 20%."
+    },
+    {
+      "timestamp": "1:27",
+      "text": "But is that an\naccurate representation"
+    },
+    {
+      "timestamp": "1:29",
+      "text": "of the productivity\nof this country?"
+    },
+    {
+      "timestamp": "1:32",
+      "text": "Did it actually\nproduce 20% more goods?"
+    },
+    {
+      "timestamp": "1:35",
+      "text": "And a big clue is looking\nat this price here."
+    },
+    {
+      "timestamp": "1:37",
+      "text": "Because some of\nthis GDP actually"
+    },
+    {
+      "timestamp": "1:39",
+      "text": "might have increased\njust due to price."
+    },
+    {
+      "timestamp": "1:41",
+      "text": "But that doesn't actually make\nthe country more productive."
+    },
+    {
+      "timestamp": "1:43",
+      "text": "The quantity, the extra\nquantity of apples"
+    },
+    {
+      "timestamp": "1:46",
+      "text": "that the country\nproduces, is actually"
+    },
+    {
+      "timestamp": "1:47",
+      "text": "what adds to the\ntotal productivity."
+    },
+    {
+      "timestamp": "1:50",
+      "text": "One way to think\nabout it-- Let me"
+    },
+    {
+      "timestamp": "1:51",
+      "text": "draw a little diagram over here."
+    },
+    {
+      "timestamp": "1:55",
+      "text": "On this axis, I'll do quantity."
+    },
+    {
+      "timestamp": "1:57",
+      "text": "On this axis, I will do price."
+    },
+    {
+      "timestamp": "1:59",
+      "text": "And P1, so if I want to figure\nout the GDP in year one,"
+    },
+    {
+      "timestamp": "2:03",
+      "text": "I would have the price\nof apples in year one--"
+    },
+    {
+      "timestamp": "2:06",
+      "text": "that's the only good or service,\njust to simplify things--"
+    },
+    {
+      "timestamp": "2:09",
+      "text": "times the quantity of\napples in year one."
+    },
+    {
+      "timestamp": "2:12",
+      "text": "And then this right\nover here, the area"
+    },
+    {
+      "timestamp": "2:14",
+      "text": "of this green rectangle,\nwould GDP in year one."
+    },
+    {
+      "timestamp": "2:20",
+      "text": "And then GDP in year two would\nbe the price in year two."
+    },
+    {
+      "timestamp": "2:23",
+      "text": "So we're going to go\nfrom $0.50 to $0.55."
+    },
+    {
+      "timestamp": "2:25",
+      "text": "The price in year two times\nthe quantity in year two--"
+    },
+    {
+      "timestamp": "2:29",
+      "text": "we'll assume some growth as\noccurred-- times the quantity"
+    },
+    {
+      "timestamp": "2:31",
+      "text": "in year two."
+    },
+    {
+      "timestamp": "2:32",
+      "text": "And so GDP in year\ntwo would be the area"
+    },
+    {
+      "timestamp": "2:36",
+      "text": "of this entire rectangle."
+    },
+    {
+      "timestamp": "2:38",
+      "text": "And if we want to find\nthe difference between GDP"
+    },
+    {
+      "timestamp": "2:40",
+      "text": "in year two and\nGDP in year one, it"
+    },
+    {
+      "timestamp": "2:42",
+      "text": "would be the difference in area."
+    },
+    {
+      "timestamp": "2:43",
+      "text": "So it would be what I am shading\nin, in blue right over here."
+    },
+    {
+      "timestamp": "2:46",
+      "text": "And based on the numbers that\nwe went over right over here,"
+    },
+    {
+      "timestamp": "2:49",
+      "text": "the area that I'm\nshading in, in blue--"
+    },
+    {
+      "timestamp": "2:52",
+      "text": "so the difference between GDP\nin year two and GDP in year one,"
+    },
+    {
+      "timestamp": "2:55",
+      "text": "the area I'm shading\nin blue-- would"
+    },
+    {
+      "timestamp": "2:57",
+      "text": "be this 200, the 200 increment."
+    },
+    {
+      "timestamp": "3:01",
+      "text": "So this area right over\nhere would be that 200."
+    },
+    {
+      "timestamp": "3:05",
+      "text": "Now when you look\nat it over here,"
+    },
+    {
+      "timestamp": "3:06",
+      "text": "you see that that\n200, some of it"
+    },
+    {
+      "timestamp": "3:08",
+      "text": "is due to an\nincrease in quantity."
+    },
+    {
+      "timestamp": "3:13",
+      "text": "But a lot of it is also due\nto an increase in price."
+    },
+    {
+      "timestamp": "3:17",
+      "text": "So if we really wanted to figure\nout how much more productive"
+    },
+    {
+      "timestamp": "3:21",
+      "text": "the country got, and we still\nwant to measure GDP in dollars,"
+    },
+    {
+      "timestamp": "3:25",
+      "text": "maybe we can take\na measure of GDP"
+    },
+    {
+      "timestamp": "3:27",
+      "text": "that measures year two's\nGDP, but it does it"
+    },
+    {
+      "timestamp": "3:29",
+      "text": "in year one's prices."
+    },
+    {
+      "timestamp": "3:31",
+      "text": "So if we could\nsomehow multiply--"
+    },
+    {
+      "timestamp": "3:33",
+      "text": "if we could multiply year two's\nquantity by year one's prices,"
+    },
+    {
+      "timestamp": "3:39",
+      "text": "then we would get this\nrectangle right over here."
+    },
+    {
+      "timestamp": "3:44",
+      "text": "And then the difference\nbetween that and year one,"
+    },
+    {
+      "timestamp": "3:46",
+      "text": "would give us the incremental\nGDP in year one prices due"
+    },
+    {
+      "timestamp": "3:52",
+      "text": "to quantity."
+    },
+    {
+      "timestamp": "3:53",
+      "text": "And that's what we care about."
+    },
+    {
+      "timestamp": "3:54",
+      "text": "We care about\ntotal productivity."
+    },
+    {
+      "timestamp": "3:56",
+      "text": "When we're thinking\nabout GDP one,"
+    },
+    {
+      "timestamp": "3:57",
+      "text": "we say how much more\nproductive did the country get?"
+    },
+    {
+      "timestamp": "4:00",
+      "text": "So let's try to do it with\nthese numbers right over here."
+    },
+    {
+      "timestamp": "4:05",
+      "text": "So we can figure\nout quantity two,"
+    },
+    {
+      "timestamp": "4:06",
+      "text": "we could figure out the\nquantity in year two"
+    },
+    {
+      "timestamp": "4:08",
+      "text": "just by dividing the\nGDP by the price."
+    },
+    {
+      "timestamp": "4:11",
+      "text": "Just by dividing this area\nof the entire blue rectangle"
+    },
+    {
+      "timestamp": "4:14",
+      "text": "and dividing it by the price,\nthat will give us the quantity."
+    },
+    {
+      "timestamp": "4:17",
+      "text": "So if we divide 1,200\ndivided by $0.55-- let"
+    },
+    {
+      "timestamp": "4:21",
+      "text": "me get my calculator out."
+    },
+    {
+      "timestamp": "4:24",
+      "text": "So if I do 1,200\ndivided by $0.55,"
+    },
+    {
+      "timestamp": "4:31",
+      "text": "this is my quantity of apples\nand in pounds in year two."
+    },
+    {
+      "timestamp": "4:35",
+      "text": "And I'll just round it, 2,182."
+    },
+    {
+      "timestamp": "4:38",
+      "text": "So this is 2,182."
+    },
+    {
+      "timestamp": "4:40",
+      "text": "So the quantity in year\ntwo is 2,182 pounds."
+    },
+    {
+      "timestamp": "4:48",
+      "text": "So this is equal to that."
+    },
+    {
+      "timestamp": "4:49",
+      "text": "And then I could multiply\nthis times the price."
+    },
+    {
+      "timestamp": "4:51",
+      "text": "So this is this quantity."
+    },
+    {
+      "timestamp": "4:52",
+      "text": "It's 2,182 pounds."
+    },
+    {
+      "timestamp": "4:54",
+      "text": "And then I could multiply it\ntimes the price in year one"
+    },
+    {
+      "timestamp": "4:57",
+      "text": "at year one's price."
+    },
+    {
+      "timestamp": "4:58",
+      "text": "So I'm going to\nmultiply it times--"
+    },
+    {
+      "timestamp": "5:00",
+      "text": "P1 is equal to $0.50 a\npound, $0.50 per pound."
+    },
+    {
+      "timestamp": "5:07",
+      "text": "And this will give me-- so let\nme just get my calculator out."
+    },
+    {
+      "timestamp": "5:10",
+      "text": "I should be able to do\nthat one in my head."
+    },
+    {
+      "timestamp": "5:11",
+      "text": "But let's see 0.5."
+    },
+    {
+      "timestamp": "5:13",
+      "text": "And I get 1,090."
+    },
+    {
+      "timestamp": "5:14",
+      "text": "Obviously, I'll\nround it to 1,091."
+    },
+    {
+      "timestamp": "5:17",
+      "text": "So this is equal to 1,091."
+    },
+    {
+      "timestamp": "5:21",
+      "text": "And this is an\ninteresting number."
+    },
+    {
+      "timestamp": "5:23",
+      "text": "So this is-- you could view\nthis as year two's GDP."
+    },
+    {
+      "timestamp": "5:33",
+      "text": "In year-- or adjusted for-- I'll\nwrite it, adjusted for prices,"
+    },
+    {
+      "timestamp": "5:41",
+      "text": "or adjusted for price increases."
+    },
+    {
+      "timestamp": "5:43",
+      "text": "Or you could say\nin year one prices."
+    },
+    {
+      "timestamp": "5:50",
+      "text": "And what's useful about\nthis is, this says, look,"
+    },
+    {
+      "timestamp": "5:53",
+      "text": "if prices had remained\nconstant, this"
+    },
+    {
+      "timestamp": "5:55",
+      "text": "is what our GDP\nwould have gotten to."
+    },
+    {
+      "timestamp": "5:58",
+      "text": "If prices did not\nincrease, our GDP"
+    },
+    {
+      "timestamp": "6:00",
+      "text": "would have gotten to this 1,091."
+    },
+    {
+      "timestamp": "6:01",
+      "text": "1,091 is this area that\nI drew in pink here."
+    },
+    {
+      "timestamp": "6:04",
+      "text": "And so now, you could say if\nprices were held constant,"
+    },
+    {
+      "timestamp": "6:07",
+      "text": "the growth in GDP would\nhave been $91 not $200."
+    },
+    {
+      "timestamp": "6:14",
+      "text": "So this area right over\nhere that I'm-- actually,"
+    },
+    {
+      "timestamp": "6:16",
+      "text": "let me do it in a color."
+    },
+    {
+      "timestamp": "6:17",
+      "text": "Let me do it in orange, maybe."
+    },
+    {
+      "timestamp": "6:19",
+      "text": "This area right over\nhere, the actual growth,"
+    },
+    {
+      "timestamp": "6:22",
+      "text": "if prices were held constant,\nwould have been $91."
+    },
+    {
+      "timestamp": "6:25",
+      "text": "We would have gone from\n$1,000 of GDP to $1,091."
+    },
+    {
+      "timestamp": "6:30",
+      "text": "So this right over\nhere, that area,"
+    },
+    {
+      "timestamp": "6:31",
+      "text": "is $91 of-- and we could\neven call it real growth."
+    },
+    {
+      "timestamp": "6:37",
+      "text": "It really measures\nthe productivity."
+    },
+    {
+      "timestamp": "6:39",
+      "text": "Now this gives us an\ninteresting, I guess,"
+    },
+    {
+      "timestamp": "6:41",
+      "text": "set of ideas."
+    },
+    {
+      "timestamp": "6:43",
+      "text": "One idea is to just measure\nyour GDP in the current year's"
+    },
+    {
+      "timestamp": "6:47",
+      "text": "dollars."
+    },
+    {
+      "timestamp": "6:48",
+      "text": "So this was GDP measured\nin year two's dollars."
+    },
+    {
+      "timestamp": "6:50",
+      "text": "It was year two GDP measured\nin year two dollars,"
+    },
+    {
+      "timestamp": "6:53",
+      "text": "year two prices."
+    },
+    {
+      "timestamp": "6:54",
+      "text": "So we could call that\nyear two's nominal GDP."
+    },
+    {
+      "timestamp": "7:00",
+      "text": "Nominal, in name."
+    },
+    {
+      "timestamp": "7:02",
+      "text": "So it's GDP in name,\nin that year's prices."
+    },
+    {
+      "timestamp": "7:04",
+      "text": "But this right over\nhere, where we measured"
+    },
+    {
+      "timestamp": "7:07",
+      "text": "year two's GDP, in some\nbase year's prices--"
+    },
+    {
+      "timestamp": "7:10",
+      "text": "so it allows a real\ncomparison of how much did"
+    },
+    {
+      "timestamp": "7:13",
+      "text": "our productivity\nactually increase."
+    },
+    {
+      "timestamp": "7:15",
+      "text": "Our productivity\nactually increased by 9%."
+    },
+    {
+      "timestamp": "7:17",
+      "text": "We produced 9% more apples."
+    },
+    {
+      "timestamp": "7:20",
+      "text": "This, we call real GDP."
+    },
+    {
+      "timestamp": "7:25",
+      "text": "Because it gives you a\nmeasure of real productivity."
+    },
+    {
+      "timestamp": "7:28",
+      "text": "It tries to take\nout price increases."
+    },
+    {
+      "timestamp": "7:30",
+      "text": "What we'll see in the\nfuture, or we might not"
+    },
+    {
+      "timestamp": "7:32",
+      "text": "do it in an introductory\ncourse, but in practice,"
+    },
+    {
+      "timestamp": "7:35",
+      "text": "it's kind of hard\nto really measure"
+    },
+    {
+      "timestamp": "7:37",
+      "text": "what the absolute-- this was a\nsimple economy, where we only"
+    },
+    {
+      "timestamp": "7:40",
+      "text": "had one product."
+    },
+    {
+      "timestamp": "7:42",
+      "text": "But if you have many, many,\nmany products-- actually"
+    },
+    {
+      "timestamp": "7:45",
+      "text": "gazillions of products in a\nreal economy and the prices"
+    },
+    {
+      "timestamp": "7:47",
+      "text": "are adjusting and the\nquantities are adjusting,"
+    },
+    {
+      "timestamp": "7:49",
+      "text": "it's not so easy to figure\nout how to adjust for price."
+    },
+    {
+      "timestamp": "7:53",
+      "text": "But the folks running the\nnational income accounts"
+    },
+    {
+      "timestamp": "7:57",
+      "text": "do try to do this."
+    },
+    {
+      "timestamp": "7:58",
+      "text": "So they get a sense of how much\nwas the actual real growth."
+    }
+  ],
+  "full_text": "Let's say we're studying a\nvery small and oversimplified country that only\nsells apples, and we measure the GDP in year one. And we measure\nthat GDP as $1,000. And all of that\nis due to apples. And we also know that the price\nof apples in year one was $0.50 a pound. So I'll write it\nas $0.50 per pound. And let's say that now\nyear one has gone by and even year two has\ngone by, and we're able to measure the\nGDP in year two. So the GDP in year\ntwo is $1,200. And the price of apples in year\ntwo, let's just say it is $0.55 a pound. So my question to you is, GDP,\nthe whole point of measuring GDP, is measuring the\nproductivity of a country. I mean we are measuring\nin terms of dollars, but we care more about\njust the dollar amount. We really care is, was this\ncountry more productive? And if it was more productive,\nhow much more productive was it? And if we just look at these\nGDP numbers right over here, this $1,000 versus this\n$1,200, it gives you the sense that-- well, at least if you\njust look at the numbers-- $1,200 is 20%\nlarger than $1,000. So if you just look at those\nnumbers right over there, it looks like the\nGDP grew by 20%. But is that an\naccurate representation of the productivity\nof this country? Did it actually\nproduce 20% more goods? And a big clue is looking\nat this price here. Because some of\nthis GDP actually might have increased\njust due to price. But that doesn't actually make\nthe country more productive. The quantity, the extra\nquantity of apples that the country\nproduces, is actually what adds to the\ntotal productivity. One way to think\nabout it-- Let me draw a little diagram over here. On this axis, I'll do quantity. On this axis, I will do price. And P1, so if I want to figure\nout the GDP in year one, I would have the price\nof apples in year one-- that's the only good or service,\njust to simplify things-- times the quantity of\napples in year one. And then this right\nover here, the area of this green rectangle,\nwould GDP in year one. And then GDP in year two would\nbe the price in year two. So we're going to go\nfrom $0.50 to $0.55. The price in year two times\nthe quantity in year two-- we'll assume some growth as\noccurred-- times the quantity in year two. And so GDP in year\ntwo would be the area of this entire rectangle. And if we want to find\nthe difference between GDP in year two and\nGDP in year one, it would be the difference in area. So it would be what I am shading\nin, in blue right over here. And based on the numbers that\nwe went over right over here, the area that I'm\nshading in, in blue-- so the difference between GDP\nin year two and GDP in year one, the area I'm shading\nin blue-- would be this 200, the 200 increment. So this area right over\nhere would be that 200. Now when you look\nat it over here, you see that that\n200, some of it is due to an\nincrease in quantity. But a lot of it is also due\nto an increase in price. So if we really wanted to figure\nout how much more productive the country got, and we still\nwant to measure GDP in dollars, maybe we can take\na measure of GDP that measures year two's\nGDP, but it does it in year one's prices. So if we could\nsomehow multiply-- if we could multiply year two's\nquantity by year one's prices, then we would get this\nrectangle right over here. And then the difference\nbetween that and year one, would give us the incremental\nGDP in year one prices due to quantity. And that's what we care about. We care about\ntotal productivity. When we're thinking\nabout GDP one, we say how much more\nproductive did the country get? So let's try to do it with\nthese numbers right over here. So we can figure\nout quantity two, we could figure out the\nquantity in year two just by dividing the\nGDP by the price. Just by dividing this area\nof the entire blue rectangle and dividing it by the price,\nthat will give us the quantity. So if we divide 1,200\ndivided by $0.55-- let me get my calculator out. So if I do 1,200\ndivided by $0.55, this is my quantity of apples\nand in pounds in year two. And I'll just round it, 2,182. So this is 2,182. So the quantity in year\ntwo is 2,182 pounds. So this is equal to that. And then I could multiply\nthis times the price. So this is this quantity. It's 2,182 pounds. And then I could multiply it\ntimes the price in year one at year one's price. So I'm going to\nmultiply it times-- P1 is equal to $0.50 a\npound, $0.50 per pound. And this will give me-- so let\nme just get my calculator out. I should be able to do\nthat one in my head. But let's see 0.5. And I get 1,090. Obviously, I'll\nround it to 1,091. So this is equal to 1,091. And this is an\ninteresting number. So this is-- you could view\nthis as year two's GDP. In year-- or adjusted for-- I'll\nwrite it, adjusted for prices, or adjusted for price increases. Or you could say\nin year one prices. And what's useful about\nthis is, this says, look, if prices had remained\nconstant, this is what our GDP\nwould have gotten to. If prices did not\nincrease, our GDP would have gotten to this 1,091. 1,091 is this area that\nI drew in pink here. And so now, you could say if\nprices were held constant, the growth in GDP would\nhave been $91 not $200. So this area right over\nhere that I'm-- actually, let me do it in a color. Let me do it in orange, maybe. This area right over\nhere, the actual growth, if prices were held constant,\nwould have been $91. We would have gone from\n$1,000 of GDP to $1,091. So this right over\nhere, that area, is $91 of-- and we could\neven call it real growth. It really measures\nthe productivity. Now this gives us an\ninteresting, I guess, set of ideas. One idea is to just measure\nyour GDP in the current year's dollars. So this was GDP measured\nin year two's dollars. It was year two GDP measured\nin year two dollars, year two prices. So we could call that\nyear two's nominal GDP. Nominal, in name. So it's GDP in name,\nin that year's prices. But this right over\nhere, where we measured year two's GDP, in some\nbase year's prices-- so it allows a real\ncomparison of how much did our productivity\nactually increase. Our productivity\nactually increased by 9%. We produced 9% more apples. This, we call real GDP. Because it gives you a\nmeasure of real productivity. It tries to take\nout price increases. What we'll see in the\nfuture, or we might not do it in an introductory\ncourse, but in practice, it's kind of hard\nto really measure what the absolute-- this was a\nsimple economy, where we only had one product. But if you have many, many,\nmany products-- actually gazillions of products in a\nreal economy and the prices are adjusting and the\nquantities are adjusting, it's not so easy to figure\nout how to adjust for price. But the folks running the\nnational income accounts do try to do this. So they get a sense of how much\nwas the actual real growth.",
+  "segment_count": 163
+}

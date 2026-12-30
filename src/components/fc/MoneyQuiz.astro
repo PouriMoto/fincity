@@ -1,0 +1,59 @@
+---
+// Q1: money-personality wizard (one question per screen, answers can be changed). Result -> suggested lesson/path.
+import { quiz } from '../../data';
+interface Props { lang: 'fa' | 'en' }
+const { lang } = Astro.props;
+const C = (k: string) => quiz.copy[k][lang];
+const data = {
+	qs: quiz.questions.map((q) => ({ id: q.id, text: q.text[lang], opts: q.options.map((o) => ({ type: o.type, text: o.text[lang] })) })),
+	types: Object.fromEntries(quiz.types.map((t) => [t.id, { label: t.label[lang], blurb: t.blurb[lang], color: t.color, href: `/${lang}/${t.lesson ? `learn/${t.path}/${t.lesson}` : `paths/${t.path}`}/`, pathHref: `/${lang}/paths/${t.path}/` }])),
+	copy: Object.fromEntries(Object.keys(quiz.copy).map((k) => [k, C(k)])), v: quiz.version, order: quiz.questions.map((q) => q.options.map((o) => o.type)),
+};
+---
+<section class="fc-quiz not-content" data-fc-quiz data-q={JSON.stringify(data)} dir={lang === 'fa' ? 'rtl' : 'ltr'}></section>
+<section class="fc-lead not-content" data-fc-lead data-copy={JSON.stringify(data.copy)} dir={lang === 'fa' ? 'rtl' : 'ltr'}><h4>{C('mine')}</h4><div class="body"></div></section>
+<script>
+	import { track, load, save } from '../../lib/fc';
+	import { scoreQuiz } from '../../lib/quiz.mjs';
+	import { initLeadBox } from '../../lib/leadbox';
+	const root = document.querySelector<HTMLElement>('[data-fc-quiz]')!;
+	const D = JSON.parse(root.dataset.q!), C = D.copy;
+	const questions = D.qs.map((q: any) => ({ options: q.opts }));
+	const saved = load<{ v: number; a: (number | null)[] } | null>('quiz', null);
+	let a: (number | null)[] = saved && saved.v === D.v && saved.a.length === D.qs.length ? saved.a : D.qs.map(() => null);
+	let i = 0, started = false;
+	const el = (tag: string, cls = '', text = '') => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
+	const dots = () => { const w = el('div', 'dots'); D.qs.forEach((_: any, k: number) => w.append(el('i', k === i ? 'on' : a[k] != null ? 'done' : ''))); return w; };
+	const badge = (color: string) => { const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('viewBox', '0 0 120 120'); s.setAttribute('class', 'badge ' + color); s.setAttribute('aria-hidden', 'true'); s.innerHTML = '<circle cx="60" cy="60" r="54"/><circle cx="60" cy="60" r="36" class="in"/><path d="M42 62l12 12 24-26" class="tick"/>'; return s; };
+	function paint() {
+		root.replaceChildren();
+		const r = scoreQuiz(questions, a);
+		if (r && i >= D.qs.length) return result(r.type);
+		if (!started && a.every((x) => x == null) && i === 0) {
+			root.append(el('p', '', C.sub)); const b = el('button', 'fc-btn amber', C.start) as HTMLButtonElement; b.type = 'button';
+			b.onclick = () => { started = true; track('quiz_start', { v: D.v }); paint(); }; root.append(b); return;
+		}
+		const q = D.qs[i];
+		root.append(dots(), el('small', 'cnt', `${i + 1} ${C.of} ${D.qs.length}`), el('h3', '', q.text));
+		const ul = el('div', 'opts');
+		q.opts.forEach((o: any, k: number) => {
+			const b = el('button', 'fc-opt', o.text) as HTMLButtonElement; b.type = 'button'; if (a[i] === k) b.dataset.state = 'chosen';
+			b.onclick = () => { a[i] = k; save('quiz', { v: D.v, a }); track('quiz_answer', { q: q.id, o: k }); i++; paint(); };
+			ul.append(b);
+		});
+		root.append(ul);
+		if (i > 0) { const bk = el('button', 'fc-link', C.back) as HTMLButtonElement; bk.type = 'button'; bk.onclick = () => { i--; paint(); }; root.append(bk); }
+	}
+	function result(type: string) {
+		const T = D.types[type];
+		track('quiz_done', { type, v: D.v });
+		const card = el('div', 'res'); card.append(badge(T.color), el('small', '', C.result), el('h3', '', T.label), el('p', '', T.blurb), el('small', 'note', C.note));
+		const go = el('a', 'fc-btn amber', C.go) as HTMLAnchorElement; go.href = T.href; go.onclick = () => track('quiz_go', { type });
+		const pt = el('a', 'fc-btn glass', C.goPath) as HTMLAnchorElement; pt.href = T.pathHref;
+		const rt = el('button', 'fc-link', C.retake) as HTMLButtonElement; rt.type = 'button'; rt.onclick = () => { i = 0; started = true; a = a.slice(); paint(); };
+		card.append(go, pt, rt); root.append(card);
+	}
+	if (scoreQuiz(questions, a)) i = D.qs.length;
+	paint();
+	initLeadBox();
+</script>

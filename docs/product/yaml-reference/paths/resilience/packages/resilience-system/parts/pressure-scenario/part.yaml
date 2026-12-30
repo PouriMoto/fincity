@@ -1,0 +1,22 @@
+schema_version: 1
+id: resilience.resilience-system.pressure-scenario
+version: 1
+order: 20
+status: planned
+title:
+  fa: سناریوی فشار مالی
+  en: Financial pressure scenario
+description:
+  fa: بررسی تعامل چند فشار مالی در یک سناریو.
+  en: Explore how multiple pressures interact in a scenario.
+learning_objectives:
+- id: resilience.resilience-system.pressure-scenario.objective.1
+  text:
+    fa: فرد بتواند بررسی تعامل چند فشار مالی در یک سناریو.
+    en: Learners can Explore how multiple pressures interact in a scenario.
+  status: draft_for_review
+lesson_ids:
+- resilience-pressure
+activity_ids: []
+indicator_ids:
+- shock_scenario_decision

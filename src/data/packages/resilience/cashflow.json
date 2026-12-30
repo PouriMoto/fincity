@@ -1,0 +1,122 @@
+{
+ "order": 20,
+ "title": {
+  "fa": "شناخت جریان نقدی",
+  "en": "Understanding Cash Flow"
+ },
+ "status": "active",
+ "lessons": [
+  "cashflow",
+  "periodic-costs",
+  "irregular-income",
+  "tracking-30-days"
+ ],
+ "parts": [
+  {
+   "id": "why-cash-flow-first",
+   "lesson": "cashflow",
+   "title": {
+    "fa": "چرا اول «جریان نقدی»؟",
+    "en": "Why cash flow first?"
+   },
+   "anchor": {
+    "fa": "چرا-اول-جریان-نقدی",
+    "en": "why-cash-flow-first"
+   }
+  },
+  {
+   "id": "the-map-of-one-month-three-outflows-and-a-remainder",
+   "lesson": "cashflow",
+   "title": {
+    "fa": "نقشه‌ی یک ماه: سه خروجی و یک باقی‌مانده",
+    "en": "The map of one month: three outflows and a remainder"
+   },
+   "anchor": {
+    "fa": "نقشهی-یک-ماه-سه-خروجی-و-یک-باقیمانده",
+    "en": "the-map-of-one-month-three-outflows-and-a-remainder"
+   }
+  },
+  {
+   "id": "irregular-income-plan-on-the-floor",
+   "lesson": "cashflow",
+   "title": {
+    "fa": "درآمد ناپایدار: با «کف» برنامه بریز",
+    "en": "Irregular income: plan on the floor"
+   },
+   "anchor": {
+    "fa": "درآمد-ناپایدار-با-کف-برنامه-بریز",
+    "en": "irregular-income-plan-on-the-floor"
+   }
+  },
+  {
+   "id": "periodic-costs-one-twelfth-a-month",
+   "lesson": "cashflow",
+   "title": {
+    "fa": "هزینه‌های دوره‌ای: ماهی یک‌دوازدهم",
+    "en": "Periodic costs: one twelfth a month"
+   },
+   "anchor": {
+    "fa": "هزینههای-دورهای-ماهی-یکدوازدهم",
+    "en": "periodic-costs-one-twelfth-a-month"
+   }
+  },
+  {
+   "id": "a-30-day-log-three-methods-one-rule",
+   "lesson": "cashflow",
+   "title": {
+    "fa": "ردیابی ۳۰ روزه: سه روش، یک قانون",
+    "en": "A 30-day log: three methods, one rule"
+   },
+   "anchor": {
+    "fa": "ردیابی-۳۰-روزه-سه-روش-یک-قانون",
+    "en": "a-30-day-log-three-methods-one-rule"
+   }
+  },
+  {
+   "id": "periodic-costs-intro",
+   "lesson": "periodic-costs",
+   "title": {
+    "fa": "چرا خرج‌های دوره‌ای غافلگیرمان می‌کنند؟",
+    "en": "Why do periodic costs catch us off guard?"
+   },
+   "anchor": {
+    "fa": "چرا-خرجهای-دورهای-غافلگیرمان-میکنند",
+    "en": "why-do-periodic-costs-catch-us-off-guard"
+   }
+  },
+  {
+   "id": "irregular-income-intro",
+   "lesson": "irregular-income",
+   "title": {
+    "fa": "چرا میانگین فریبنده است؟",
+    "en": "Why is the average misleading?"
+   },
+   "anchor": {
+    "fa": "چرا-میانگین-فریبنده-است",
+    "en": "why-is-the-average-misleading"
+   }
+  },
+  {
+   "id": "tracking-30-days-intro",
+   "lesson": "tracking-30-days",
+   "title": {
+    "fa": "چرا حدس کافی نیست؟",
+    "en": "Why is guessing not enough?"
+   },
+   "anchor": {
+    "fa": "چرا-حدس-کافی-نیست",
+    "en": "why-is-guessing-not-enough"
+   }
+  }
+ ],
+ "activities": [
+  "resilience.cashflow.worksheet",
+  "resilience.periodic-costs.worksheet",
+  "resilience.irregular-income.worksheet",
+  "resilience.tracking-30-days.worksheet"
+ ],
+ "indicators": [
+  "cashflow_mapping",
+  "expense_categorization"
+ ]
+}

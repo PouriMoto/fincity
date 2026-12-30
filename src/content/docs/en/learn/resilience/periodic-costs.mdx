@@ -1,0 +1,168 @@
+---
+title: "Periodic costs: one twelfth a month"
+description: "List your once-a-year costs, divide by 12 and set aside each month's share so Nowruz, insurance and school never catch you off guard."
+---
+
+import Callout from '@fc/Callout.astro';
+import Say from '@fc/Say.astro';
+import Figure from '@fc/Figure.astro';
+import Spoiler from '@fc/Spoiler.astro';
+import Ask from '@fc/Ask.astro';
+import Think from '@fc/Think.astro';
+import Mission from '@fc/Mission.astro';
+import StudioCTA from '@fc/StudioCTA.astro';
+import Calc from '@fc/Calc.astro';
+import Cards from '@fc/Cards.astro';
+import Worksheet from '@fc/Worksheet.astro';
+import LessonCover from '@fc/LessonCover.astro';
+
+<LessonCover />
+
+The decision for this lesson: **this week, write down your once-a-year costs and find your monthly share.**
+
+<Say who="teacher">When did a "sudden" cost last arrive and wreck that month's pay?</Say>
+<Say who="student">Car insurance, right in the month rent was also due.</Say>
+
+<Ask id="pc-poll" type="poll" question="Which kind was your last surprise cost?" options={[
+	{ text: 'Insurance, road fees or inspection', why: 'These come every year; the surprise is in not seeing them, not in the costs themselves.' },
+	{ text: 'Nowruz, school or occasions', why: 'Their dates are fixed, so you can set aside a share months ahead.' },
+	{ text: 'A repair or breakdown', why: 'Amount and timing are unknown, but "something breaks" is predictable; that is why a repairs share goes on the list.' },
+]} />
+
+## Why do periodic costs catch us off guard?
+
+Most budgets are written by the month, but part of life is yearly: car insurance, fees, Nowruz, the new school year, subscription renewals, home repairs. We do not "see" a cost that is not in this month; when it arrives it looks like an emergency and eats the emergency fund. Yet these costs are not emergencies. They were simply **noticed late**.
+
+<Callout type="myth" title="Common belief">
+"When insurance or the holidays arrive, I'll manage somehow."
+
+Sometimes that works, but the price is debt, selling something, or draining savings meant for another goal. A cost whose date you already know becomes predictable with one simple division.
+</Callout>
+
+## Step one: list the next 12 months
+
+For each cost write three things: **what, when, roughly how much**. If unsure, use last year's amount and round up; the last section explains why.
+
+| Month (sample) | Periodic cost | Reminder |
+|---|---|---|
+| Esfand and Farvardin | Nowruz: shopping, travel, gifts | Start months before |
+| Ordibehesht to Tir | Car insurance, fees, inspection | The due date is on the policy |
+| Shahrivar and Mehr | School, stationery, classes | The date is fixed |
+| Azar and Dey | Winter repairs, heating | Seasonal |
+| Spread out | Gifts and occasions, yearly subscriptions, repairs | A fixed share for "something breaks" |
+
+<Think id="pc-list">
+Write your periodic costs for the next 12 months, each with a month and a rough amount.
+<Fragment slot="answer">These are often forgotten: body and third-party insurance, road fees, the new school year, Nowruz, appliances, dental and eye care, gifts, domain or software renewals. Keep the list on your phone and add to it whenever you remember something.</Fragment>
+</Think>
+
+## Step two: divide by 12
+
+<Figure caption="A yearly total of 36 million; 3 million a month goes to a separate account and each cost is paid from it">
+<svg class="fc-svg" viewBox="0 0 340 200" role="img" aria-label="Monthly share of periodic costs"><rect class="a" x="14" y="40" width="46" height="120" rx="6"/><text class="v" x="37" y="104" style="font-size:14px">36</text><text class="s" x="37" y="182">Year total</text><rect class="b" x="90" y="130" width="46" height="30" rx="6"/><text class="v" x="113" y="150" style="font-size:14px">3</text><text class="s" x="113" y="182">Each month</text><rect class="b" x="166" y="100" width="46" height="60" rx="6"/><text class="v" x="189" y="134" style="font-size:14px">6</text><text class="s" x="189" y="182">After 2 months</text><rect class="c" x="242" y="40" width="46" height="120" rx="6"/><text class="v" x="265" y="104" style="font-size:14px">36</text><text class="s" x="265" y="182">After 12 months</text></svg>
+</Figure>
+
+<Callout type="formula" title="The one-twelfth formula">
+Monthly share = yearly total of periodic costs ÷ 12
+</Callout>
+
+<Callout type="example">
+Next year's periodic costs total 36 million toman. Monthly share = 36 ÷ 12 = 3 million. Each month you move 3 million to a separate account; when insurance costs 9 million you pay it from there and that month stays intact. (Numbers are illustrative.)
+</Callout>
+
+<Callout type="example" title="An Iranian number, with a date">
+The Central Insurance of Iran announced the 1405 base rates for compulsory third-party car insurance after the blood-money (diyah) figure rose; reports put the average increase near 34%, with the minimum premium for private cars above 7.5 million toman (Hamshahri Online and Donya-e-Eqtesad, 1405). One periodic cost became roughly a third more expensive in a single year. For you: rewrite your list with fresh prices every 3 to 6 months.
+</Callout>
+
+Try it yourself:
+
+<Calc kind="sinking" />
+
+<Ask id="pc-quiz1" question="Your periodic costs for next year total 48 million toman. What is the monthly share?" options={[
+	{ text: '3 million', why: 'That is 36 ÷ 12; your total is 48.' },
+	{ text: '4 million', correct: true, why: 'Right: 48 ÷ 12 = 4 million a month.' },
+	{ text: '48 million in one month', why: 'That pays the whole thing at once; the goal is to spread it over 12 months.' },
+]} />
+
+## A full example: five costs, one share
+
+A household has five periodic costs. Nowruz 12 million, car insurance 9, school and stationery 8, repairs and appliances 4, and gifts and occasions 3 million; 36 million a year. If they set aside 3 million a month starting in Farvardin, by Ordibehesht when insurance falls due the account holds 6 million; 3 million short of 9. This matters: **the order of costs in the year matters, not only their total.**
+
+The fix is to write the table month by month: compute the balance after each deposit and each withdrawal. If a month goes negative, either raise the monthly share or move one cost to another month. This way you see "running short mid-year" before it happens.
+
+<Callout type="example">
+A 3 million monthly share; by Ordibehesht the balance is 6 million and insurance is 9 million. Two options: raise the share to 4.5 million so you have 9 million by then, or pay insurance in instalments and list the instalment cost. (Numbers are illustrative.)
+</Callout>
+
+## What does not belong on this list?
+
+To keep the list simple, three things stay off it. **Monthly costs** such as rent and instalments, because they already sit in the monthly budget. **Real emergencies** such as sudden illness or job loss, because the emergency fund covers them. And **big goals** such as buying a home or car, because they are goals, not periodic costs. If you mix these, the separate account stops having a clear meaning and you cannot tell where a shortfall comes from.
+
+<Think id="pc-exclude">
+Which items on your list are really monthly costs or long-term goals?
+<Fragment slot="answer">For example a "car instalment" is monthly and a "home down payment" is a goal. Take these off the list and put them where they belong (the monthly budget or goals).</Fragment>
+</Think>
+
+## Step three: a separate account and a withdrawal rule
+
+The monthly share only works if it is **separate** from the rest of your money: a separate account, a short-term deposit, or even a notebook line saying which part of the balance is "insurance money". The withdrawal rule is simple: **take from it only for items on the list**, and if a cost is bigger than expected, cover the difference from that month's flexible budget, not from the emergency fund.
+
+<Callout type="warning">
+A periodic cost is not "savings". That money is already spent; it simply has not arrived yet. Real savings is what remains after setting this share aside.
+</Callout>
+
+<Ask id="pc-quiz2" question="Which is a correct withdrawal from the periodic-costs account?" options={[
+	{ text: 'Paying the yearly car insurance', correct: true, why: 'Right: it is exactly the cost you set a share aside for.' },
+	{ text: 'A sudden leisure purchase', why: 'That comes from the flexible budget, not the periodic share.' },
+	{ text: 'Paying the monthly loan instalment', why: 'A monthly instalment is a fixed cost and belongs in the monthly budget.' },
+]} />
+
+## When the numbers change
+
+Prices do not stand still; the list you wrote this year falls short next year. Two rules help: rewrite the list with new prices every three months, and keep a fixed share for unknown costs such as repairs. If you find mid-year that you set aside too little, raise the monthly share; no need to be harsh on yourself, just correct the number.
+
+See how easily the numbers mislead: <Spoiler id="pc-spoiler">If you do not set the periodic share aside, the remainder of cheap months looks bigger than reality and expensive months look like "bad luck".</Spoiler>
+
+<Ask id="pc-stance" type="poll" question="About setting money aside for future costs, which is closest to how you are?" options={[
+	{ text: 'I think about it when it arrives', why: 'This is only a description, neither better nor worse. Many people are here.' },
+	{ text: 'Sometimes I set money aside, without a plan', why: 'A common description; a simple list makes it regular.' },
+	{ text: 'I have a share for a few big costs', why: 'A good starting point; you can complete the list or leave it as is.' },
+	{ text: 'I have a monthly share for most costs', why: 'A description of where you are now, not a score; answer again in a few months to see change.' },
+]} />
+
+## Common mistakes
+
+- Keeping the list in your head instead of writing it.
+- Treating the periodic share as savings.
+- Reusing this year's prices next year without updating.
+- Putting everything in one account with nothing marking which part belongs to which cost.
+
+<Worksheet />
+
+<Mission id="pc-week1" items={[
+	'Write your periodic costs for the next 12 months.',
+	'Add a month and a rough amount to each cost.',
+	'Divide the total by 12 and note the monthly number.',
+	'Choose a separate account or notebook line for this share.',
+	'Put a date in your calendar to rewrite the list.',
+]} />
+
+## Quick review
+
+<Cards id="pc-cards" items={[
+	{ front: 'Periodic cost', back: 'A cost that comes once or a few times a year with a roughly predictable date and amount.' },
+	{ front: 'Monthly share', back: 'Yearly periodic total divided by 12.' },
+	{ front: 'Separate account', back: 'Where you keep the monthly share and withdraw only for items on that list.' },
+	{ front: 'Rewrite', back: 'Update the list with fresh prices every few months.' },
+]} />
+
+<StudioCTA />
+
+## Sources
+
+- Khan Academy (Texas Essential Knowledge and Skills: Personal Financial Literacy), unit "Budgeting and saving": the lesson structure follows this unit, rewritten in our own words and adapted for Iran.
+- OECD/INFE, Core Competencies Framework on Financial Literacy for Adults (2016).
+- CFPB, Your Money, Your Goals (budgeting toolkit).
+- Central Insurance of Iran, 1405 third-party insurance base rates, as reported by Hamshahri Online (hamshahrionline.ir/news/1024992) and Donya-e-Eqtesad. Owner: cross-check the percentage and amounts against the official Central Insurance circular before publishing.
+
+Example numbers are illustrative and this lesson is not personal financial advice.

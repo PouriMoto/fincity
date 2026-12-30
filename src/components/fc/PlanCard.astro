@@ -1,0 +1,67 @@
+---
+// L1: two plans (free / premium) + discount code. Display only: no gateway, no server check (B1/U9).
+import { plans } from '../../data';
+import { labelsFor, t } from '../../lib/i18n';
+interface Props { lang: 'fa' | 'en' }
+const { lang } = Astro.props;
+const loc = lang === 'fa' ? 'fa-IR' : 'en-US';
+const money = (n: number) => (n === 0 ? t(lang, 'l1Free') : `${n.toLocaleString(loc)} ${plans.currency[lang]}`);
+const labels = labelsFor(lang, ['l1CodeBad', 'l1CodeOk', 'l1Active', 'l1Free', 'planOk', 'planBadCode', 'planPay', 'planExhausted', 'planNeedCode', 'planNet']);
+---
+<section class="fc-plans not-content" data-fc-plans data-lang={lang} data-codes={JSON.stringify(plans.codes)} data-prices={JSON.stringify(Object.fromEntries(plans.plans.map((p) => [p.id, p.price])))} data-cur={plans.currency[lang]} data-labels={labels} dir={lang === 'fa' ? 'rtl' : 'ltr'}>
+	<div class="grid">
+		{plans.plans.map((p) => (
+			<article class={`plan ${p.id}`} data-plan={p.id}>
+				<h3>{p.name[lang]}</h3>
+				<p class="price"><s data-old hidden></s> <b data-price>{money(p.price)}</b></p>
+				<small>{p.tagline[lang]}</small>
+				<ul>{p.features[lang].map((f) => <li>{f}</li>)}</ul>
+				<button type="button" class="fc-btn" data-pick={p.id}>{t(lang, 'l1Choose')}</button>
+			</article>
+		))}
+	</div>
+	<form class="code" data-code-form onsubmit="return false">
+		<label>{t(lang, 'l1Code')} <input type="text" data-code dir="ltr" maxlength="20" autocomplete="off" /></label>
+		<button type="button" class="fc-btn glass" data-apply>{t(lang, 'l1Apply')}</button>
+		<output data-msg role="status"></output>
+	</form>
+	<small class="note">{t(lang, 'l1Soon')}</small>
+</section>
+<script>
+	import { track, load, save } from '../../lib/fc';
+	import { getAuth } from '../../lib/auth';
+	import { openAuth } from '../../lib/authui';
+	import { applyCode } from '../../lib/copyai.mjs';
+	import { API } from '../../lib/fc';
+	import { activateCode, syncPlan } from '../../lib/plan';
+	document.querySelectorAll<HTMLElement>('[data-fc-plans]').forEach((root) => {
+		const codes = JSON.parse(root.dataset.codes!), prices = JSON.parse(root.dataset.prices!), L = JSON.parse(root.dataset.labels!), cur = root.dataset.cur!;
+		const loc = root.dataset.lang === 'fa' ? 'fa-IR' : 'en-US';
+		const msg = root.querySelector<HTMLElement>('[data-msg]')!, input = root.querySelector<HTMLInputElement>('[data-code]')!;
+		let code = '';
+		track('plan_view');
+		root.querySelector('[data-apply]')!.addEventListener('click', () => {
+			const r = applyCode(codes, input.value, prices.premium);
+			msg.textContent = r.ok ? L.l1CodeOk : L.l1CodeBad; code = r.ok ? input.value.trim().toUpperCase() : '';
+			const card = root.querySelector('.plan.premium')!, old = card.querySelector<HTMLElement>('[data-old]')!, now = card.querySelector<HTMLElement>('[data-price]')!;
+			old.hidden = !r.ok; old.textContent = prices.premium.toLocaleString(loc);
+			now.textContent = r.final === 0 ? L.l1Free : `${r.final.toLocaleString(loc)} ${cur}`;
+			track('plan_code', { ok: r.ok });
+		});
+		root.querySelectorAll<HTMLElement>('[data-pick]').forEach((b) => b.addEventListener('click', async () => {
+			const id = b.dataset.pick!;
+			track('plan_pick', { id });
+			if (!getAuth()) { openAuth(L, 'register'); return; }
+			if (!API) { save('plan', { id, code: id === 'premium' ? code : '', t: Date.now() }); msg.textContent = L.l1Active; return; } // preview without a backend: local demo only
+			if (id === 'free') { msg.textContent = L.l1Active; return; }
+			const typed = input.value.trim(); if (!typed) { msg.textContent = L.planNeedCode; input.focus(); return; }
+			const r = await activateCode(typed);
+			msg.textContent = r.ok ? L.planOk : r.error === 'payment_required' ? L.planPay : r.error === 'code_exhausted' ? L.planExhausted : r.error === 'net' ? L.planNet : L.planBadCode;
+			track('plan_activate', { ok: r.ok });
+			if (r.ok) root.querySelector('.plan.premium')?.classList.add('on');
+		}));
+		if (API && getAuth()) void syncPlan().then((p) => { if (p === 'premium') root.querySelector('.plan.premium')?.classList.add('on'); });
+		const saved = load<{ id: string } | null>('plan', null);
+		if (saved) root.querySelector(`.plan.${saved.id}`)?.classList.add('on');
+	});
+</script>

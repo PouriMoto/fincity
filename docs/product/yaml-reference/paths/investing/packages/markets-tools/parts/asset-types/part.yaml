@@ -1,0 +1,23 @@
+schema_version: 1
+id: investing.markets-tools.asset-types
+version: 1
+order: 10
+status: planned
+title:
+  fa: سهام، اوراق، صندوق‌ها و سپرده
+  en: Stocks, bonds, funds and deposits
+description:
+  fa: شناخت دسته‌های اصلی دارایی و ابزار.
+  en: Understand major asset and instrument categories.
+learning_objectives:
+- id: investing.markets-tools.asset-types.objective.1
+  text:
+    fa: فرد بتواند شناخت دسته‌های اصلی دارایی و ابزار.
+    en: Learners can Understand major asset and instrument categories.
+  status: draft_for_review
+lesson_ids:
+- assets-markets
+activity_ids: []
+indicator_ids:
+- liquidity_understanding
+- risk_return_understanding

@@ -1,0 +1,23 @@
+schema_version: 1
+id: resilience.insurance-risk.risk-concepts
+version: 1
+order: 10
+status: active
+title:
+  fa: ریسک و عدم قطعیت
+  en: Risk and uncertainty
+description:
+  fa: شناخت ریسک، احتمال و پیامد.
+  en: Understand risk, probability and impact.
+learning_objectives:
+- id: resilience.insurance-risk.risk-concepts.objective.1
+  text:
+    fa: فرد بتواند شناخت ریسک، احتمال و پیامد.
+    en: Learners can Understand risk, probability and impact.
+  status: draft_for_review
+lesson_ids:
+- insurance
+activity_ids:
+- resilience.insurance.worksheet
+indicator_ids:
+- risk_review_completed

@@ -1,0 +1,858 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/ap-macroeconomics/ap-financial-sector/definition-measurement-and-functions-of-money-ap/v/commodity-money-vs-fiat-money",
+  "slug": "commodity-money-vs-fiat-money",
+  "title": "Commodity money vs. Fiat money",
+  "description": "A brief look at how money has evolved over time from being printed on valuable substances (commodity money), to merely representing those valuable substances (commodity-backed money), to not representing anything at all (fiat money).",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Voiceover] Let's take a look at a"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "United States one dollar bill."
+    },
+    {
+      "timestamp": "0:03",
+      "text": "What is it that gives this thing value?"
+    },
+    {
+      "timestamp": "0:05",
+      "text": "You can give it to people and get back,"
+    },
+    {
+      "timestamp": "0:07",
+      "text": "ya know food that you can\neat, or things that you"
+    },
+    {
+      "timestamp": "0:09",
+      "text": "can use, and things of hard value."
+    },
+    {
+      "timestamp": "0:11",
+      "text": "But what is it about this\nlittle piece of paper"
+    },
+    {
+      "timestamp": "0:13",
+      "text": "that makes it valuable?"
+    },
+    {
+      "timestamp": "0:14",
+      "text": "Or I guess it's not paper, as it's cotton,"
+    },
+    {
+      "timestamp": "0:16",
+      "text": "something like that, right?"
+    },
+    {
+      "timestamp": "0:17",
+      "text": "But the questions stands, right, like what"
+    },
+    {
+      "timestamp": "0:19",
+      "text": "makes this flimsy little\nthing, that doesn't"
+    },
+    {
+      "timestamp": "0:21",
+      "text": "seem to have any use in\nit's own right, valuable?"
+    },
+    {
+      "timestamp": "0:24",
+      "text": "Well, one kind of interesting exercise is"
+    },
+    {
+      "timestamp": "0:26",
+      "text": "to step back in time a little bit"
+    },
+    {
+      "timestamp": "0:28",
+      "text": "and take a look at what\nthe very, very first"
+    },
+    {
+      "timestamp": "0:30",
+      "text": "United States dollars looked liked."
+    },
+    {
+      "timestamp": "0:33",
+      "text": "So I have here one of the\nvery first that was printed,"
+    },
+    {
+      "timestamp": "0:35",
+      "text": "and let's zoom in on it and kind of read"
+    },
+    {
+      "timestamp": "0:37",
+      "text": "some of the words associated with it."
+    },
+    {
+      "timestamp": "0:39",
+      "text": "So if we zoom in, let's just\nsay towards the very top here."
+    },
+    {
+      "timestamp": "0:42",
+      "text": "Notice that it says silver certificate,"
+    },
+    {
+      "timestamp": "0:45",
+      "text": "silver certificate up at the top."
+    },
+    {
+      "timestamp": "0:48",
+      "text": "So what does that mean?"
+    },
+    {
+      "timestamp": "0:49",
+      "text": "Well, if we zoom out\na little bit, it says,"
+    },
+    {
+      "timestamp": "0:52",
+      "text": "it says that this certifies\nthat there has been"
+    },
+    {
+      "timestamp": "0:55",
+      "text": "deposited in the treasury of\nthe United States of America"
+    },
+    {
+      "timestamp": "0:59",
+      "text": "and then the sentence kind of continues"
+    },
+    {
+      "timestamp": "1:01",
+      "text": "in an awkward way below,\none silver dollar payable"
+    },
+    {
+      "timestamp": "1:06",
+      "text": "to the bearer on demand."
+    },
+    {
+      "timestamp": "1:08",
+      "text": "So what that means, what this\ndollar originally represented"
+    },
+    {
+      "timestamp": "1:11",
+      "text": "was the fact that you\nwere gonna be able to"
+    },
+    {
+      "timestamp": "1:13",
+      "text": "turn in this bill for a silver dollar."
+    },
+    {
+      "timestamp": "1:16",
+      "text": "This piece of paper in\ntheory, could be turned in"
+    },
+    {
+      "timestamp": "1:19",
+      "text": "to the United States\ntreasury, which guaranteed"
+    },
+    {
+      "timestamp": "1:22",
+      "text": "that it had in its\ndeposits a silver dollar,"
+    },
+    {
+      "timestamp": "1:25",
+      "text": "an actual piece of\nsilver, and I'll show what"
+    },
+    {
+      "timestamp": "1:26",
+      "text": "one of those looked like in just a moment,"
+    },
+    {
+      "timestamp": "1:28",
+      "text": "It would return to you for this bill."
+    },
+    {
+      "timestamp": "1:31",
+      "text": "So in a sense what gave it\nvalue was this guarantee"
+    },
+    {
+      "timestamp": "1:34",
+      "text": "that you could turn it\ninto silver if you wanted."
+    },
+    {
+      "timestamp": "1:36",
+      "text": "So this way you could trade\nthis with other people"
+    },
+    {
+      "timestamp": "1:38",
+      "text": "as if it were a piece of\nsilver, 'cause if you gave"
+    },
+    {
+      "timestamp": "1:40",
+      "text": "it to someone that person, now\nbeing the bearer on demand,"
+    },
+    {
+      "timestamp": "1:45",
+      "text": "could then in theory, turn this in"
+    },
+    {
+      "timestamp": "1:47",
+      "text": "and get a silver dollar as a result."
+    },
+    {
+      "timestamp": "1:49",
+      "text": "And the reason for even\nhaving this paper money,"
+    },
+    {
+      "timestamp": "1:51",
+      "text": "and printing these bills\nis that it was pretty"
+    },
+    {
+      "timestamp": "1:53",
+      "text": "inconvenient to always lug\naround actual pieces of silver,"
+    },
+    {
+      "timestamp": "1:56",
+      "text": "and actual pieces of metal."
+    },
+    {
+      "timestamp": "1:57",
+      "text": "And this would be\nespecially true in the case"
+    },
+    {
+      "timestamp": "1:58",
+      "text": "of even higher amounts."
+    },
+    {
+      "timestamp": "2:00",
+      "text": "So for example, here we\nhave a 10,000 dollar bill."
+    },
+    {
+      "timestamp": "2:04",
+      "text": "Something you don't really see too often."
+    },
+    {
+      "timestamp": "2:06",
+      "text": "And if we zoom in and\nkind of see the guarantees"
+    },
+    {
+      "timestamp": "2:08",
+      "text": "that are written on this guy,\nit's actually very similar,"
+    },
+    {
+      "timestamp": "2:11",
+      "text": "but its this is instead\nin gold instead of silver."
+    },
+    {
+      "timestamp": "2:14",
+      "text": "It says that $10,000 in gold\nare payable to the bearer"
+    },
+    {
+      "timestamp": "2:18",
+      "text": "on demand, as authorized by law."
+    },
+    {
+      "timestamp": "2:20",
+      "text": "So kind of legally backing up\nthe idea that this could be"
+    },
+    {
+      "timestamp": "2:23",
+      "text": "turned in for $10,000 worth of gold."
+    },
+    {
+      "timestamp": "2:26",
+      "text": "So that way people could\nactually treat this as if it was,"
+    },
+    {
+      "timestamp": "2:29",
+      "text": "ya know $10,000 worth\nof gold, without having"
+    },
+    {
+      "timestamp": "2:31",
+      "text": "to lug around that much money."
+    },
+    {
+      "timestamp": "2:33",
+      "text": "So what is it that you actually\ngot when you turned in,"
+    },
+    {
+      "timestamp": "2:35",
+      "text": "ya know for one silver dollar\nor something like that."
+    },
+    {
+      "timestamp": "2:37",
+      "text": "What is it that was payable on demand?"
+    },
+    {
+      "timestamp": "2:41",
+      "text": "Well you have, what's\nanother form of money,"
+    },
+    {
+      "timestamp": "2:43",
+      "text": "what you can use in\ncommerce and kind of trade"
+    },
+    {
+      "timestamp": "2:45",
+      "text": "with people as a medium of exchange."
+    },
+    {
+      "timestamp": "2:47",
+      "text": "Officially United States\nmoney, but the difference is"
+    },
+    {
+      "timestamp": "2:49",
+      "text": "that the piece of money\nitself, is the valuable metal."
+    },
+    {
+      "timestamp": "2:52",
+      "text": "It actually is the silver,\nso in theory if you ya know,"
+    },
+    {
+      "timestamp": "2:55",
+      "text": "didn't trust the United\nStates Government anymore,"
+    },
+    {
+      "timestamp": "2:57",
+      "text": "you could melt it down\nfor just the pure silver"
+    },
+    {
+      "timestamp": "3:00",
+      "text": "and maybe other countries\nstill value that silver."
+    },
+    {
+      "timestamp": "3:02",
+      "text": "And similarly there was\ngold coins like this"
+    },
+    {
+      "timestamp": "3:05",
+      "text": "that people would use."
+    },
+    {
+      "timestamp": "3:06",
+      "text": "Like this right here is a gold coin"
+    },
+    {
+      "timestamp": "3:07",
+      "text": "worth two and a half dollars."
+    },
+    {
+      "timestamp": "3:09",
+      "text": "So, this is something\nwhere the value is held"
+    },
+    {
+      "timestamp": "3:12",
+      "text": "within it because presumably\npeople value gold,"
+    },
+    {
+      "timestamp": "3:14",
+      "text": "and even if this didn't\nhave a fancy you know,"
+    },
+    {
+      "timestamp": "3:16",
+      "text": "United States symbol all stamped onto it,"
+    },
+    {
+      "timestamp": "3:18",
+      "text": "it would be something\nvaluable, because it's gold."
+    },
+    {
+      "timestamp": "3:21",
+      "text": "And this kind of money,\nthis ya know gold coins"
+    },
+    {
+      "timestamp": "3:23",
+      "text": "or these silver coins has\na special kind of name."
+    },
+    {
+      "timestamp": "3:26",
+      "text": "It's called commodity money."
+    },
+    {
+      "timestamp": "3:28",
+      "text": "Let's see, commodity money."
+    },
+    {
+      "timestamp": "3:31",
+      "text": "And basically what this\nmeans is that the thing"
+    },
+    {
+      "timestamp": "3:33",
+      "text": "that you're using for\nmoney, the thing that you're"
+    },
+    {
+      "timestamp": "3:35",
+      "text": "trading around, has some\nvalue in it's own right."
+    },
+    {
+      "timestamp": "3:37",
+      "text": "Even if it wasn't money, it would still"
+    },
+    {
+      "timestamp": "3:39",
+      "text": "be something valuable."
+    },
+    {
+      "timestamp": "3:40",
+      "text": "This word here, commodity,\nbasically means just"
+    },
+    {
+      "timestamp": "3:43",
+      "text": "anything valuable, it\ncould not only be ya know"
+    },
+    {
+      "timestamp": "3:45",
+      "text": "silver or gold, but things\nlike food or furniture"
+    },
+    {
+      "timestamp": "3:48",
+      "text": "or livestock."
+    },
+    {
+      "timestamp": "3:50",
+      "text": "These are commodities."
+    },
+    {
+      "timestamp": "3:52",
+      "text": "And you know you could\nargue that silver and gold"
+    },
+    {
+      "timestamp": "3:55",
+      "text": "aren't valuable other\nthan the fact that people"
+    },
+    {
+      "timestamp": "3:57",
+      "text": "just like using them for trading."
+    },
+    {
+      "timestamp": "3:58",
+      "text": "I mean they're kind of pretty\nand useful for jewelry,"
+    },
+    {
+      "timestamp": "4:00",
+      "text": "and there's some\nelectronics that use them,"
+    },
+    {
+      "timestamp": "4:02",
+      "text": "but on the whole, the\nmain reason that people"
+    },
+    {
+      "timestamp": "4:04",
+      "text": "value silver and gold is because\nthey're used for trading."
+    },
+    {
+      "timestamp": "4:07",
+      "text": "It's kind of because\nother people value them."
+    },
+    {
+      "timestamp": "4:09",
+      "text": "So it's a little bit\nweird that these are the"
+    },
+    {
+      "timestamp": "4:10",
+      "text": "quintessential examples\nof commodity money,"
+    },
+    {
+      "timestamp": "4:13",
+      "text": "when in fact other\ncommodities ya know like wheat"
+    },
+    {
+      "timestamp": "4:16",
+      "text": "or oranges feel much\nmore real, hard valuable,"
+    },
+    {
+      "timestamp": "4:19",
+      "text": "something you can use in its own right,"
+    },
+    {
+      "timestamp": "4:21",
+      "text": "than the pieces of metal."
+    },
+    {
+      "timestamp": "4:22",
+      "text": "But never the less, these\nare, these are commodities."
+    },
+    {
+      "timestamp": "4:25",
+      "text": "And the other form of\nmoney here, where you have"
+    },
+    {
+      "timestamp": "4:27",
+      "text": "something that you could in\ntheory exchange to a bank,"
+    },
+    {
+      "timestamp": "4:29",
+      "text": "and then the bank would return to you,"
+    },
+    {
+      "timestamp": "4:31",
+      "text": "ya know the actual silver\nthat it represents,"
+    },
+    {
+      "timestamp": "4:33",
+      "text": "the commodity that it represents,"
+    },
+    {
+      "timestamp": "4:36",
+      "text": "ya know in this case silver."
+    },
+    {
+      "timestamp": "4:38",
+      "text": "These are called commodity-backed money."
+    },
+    {
+      "timestamp": "4:40",
+      "text": "Commodity-backed."
+    },
+    {
+      "timestamp": "4:44",
+      "text": "Because their value is being\nbacked up by the value of"
+    },
+    {
+      "timestamp": "4:48",
+      "text": "whatever commodity they represent."
+    },
+    {
+      "timestamp": "4:50",
+      "text": "Another term that you\nmight hear for them is"
+    },
+    {
+      "timestamp": "4:51",
+      "text": "representative money,\nbecause they are representing"
+    },
+    {
+      "timestamp": "4:54",
+      "text": "another good, representative."
+    },
+    {
+      "timestamp": "4:57",
+      "text": "In this case, silver or gold."
+    },
+    {
+      "timestamp": "5:03",
+      "text": "But in the early days of money,\nlike thousands of years ago,"
+    },
+    {
+      "timestamp": "5:05",
+      "text": "you would have representative\nmoney like the shekel,"
+    },
+    {
+      "timestamp": "5:08",
+      "text": "which represented a\ncertain weight of barley."
+    },
+    {
+      "timestamp": "5:11",
+      "text": "So it doesn't just have\nto be silver or gold,"
+    },
+    {
+      "timestamp": "5:13",
+      "text": "sometimes you have money\nthat represents a different"
+    },
+    {
+      "timestamp": "5:15",
+      "text": "sort of commodity, so\ncommodity-backed, representative."
+    },
+    {
+      "timestamp": "5:18",
+      "text": "This is the kind of old\nstyle United States,"
+    },
+    {
+      "timestamp": "5:21",
+      "text": "or other countries money."
+    },
+    {
+      "timestamp": "5:22",
+      "text": "A lot of people had\ncommodity-backed money."
+    },
+    {
+      "timestamp": "5:25",
+      "text": "But in modern terms, it's common"
+    },
+    {
+      "timestamp": "5:27",
+      "text": "not to have either of those."
+    },
+    {
+      "timestamp": "5:28",
+      "text": "You can just have this bill\nthat's not backed up by silver."
+    },
+    {
+      "timestamp": "5:30",
+      "text": "You could not turn this in\nand get silver as a result."
+    },
+    {
+      "timestamp": "5:33",
+      "text": "And this, this is termed fiat money."
+    },
+    {
+      "timestamp": "5:37",
+      "text": "Fiat money."
+    },
+    {
+      "timestamp": "5:40",
+      "text": "And this word fiat kind of means a decree"
+    },
+    {
+      "timestamp": "5:42",
+      "text": "or a declaration, so it's\nlike the United States"
+    },
+    {
+      "timestamp": "5:44",
+      "text": "Government has declared\nthat this is money."
+    },
+    {
+      "timestamp": "5:46",
+      "text": "And just by declaring that it's money,"
+    },
+    {
+      "timestamp": "5:48",
+      "text": "presumably that gives its value."
+    },
+    {
+      "timestamp": "5:50",
+      "text": "So it kind of feels much\nmore hollow in comparison"
+    },
+    {
+      "timestamp": "5:52",
+      "text": "to commodity money, or\ncommodity backed money."
+    },
+    {
+      "timestamp": "5:54",
+      "text": "But there's a couple, a couple\nhard things backing this up."
+    },
+    {
+      "timestamp": "5:57",
+      "text": "One of them, if we kind of zoom in on"
+    },
+    {
+      "timestamp": "5:59",
+      "text": "some of the words here."
+    },
+    {
+      "timestamp": "6:02",
+      "text": "If you go you see that it says\nthis note is legal tender."
+    },
+    {
+      "timestamp": "6:05",
+      "text": "So here, I'll write that down."
+    },
+    {
+      "timestamp": "6:06",
+      "text": "This note is legal tender for\nall debts public and private."
+    },
+    {
+      "timestamp": "6:10",
+      "text": "And I talked about the\nidea of legal tender"
+    },
+    {
+      "timestamp": "6:12",
+      "text": "in the last video and\nhow that actually ya know"
+    },
+    {
+      "timestamp": "6:14",
+      "text": "gives a little bit of clout\nto this being valuable"
+    },
+    {
+      "timestamp": "6:17",
+      "text": "as long as you trust that the government"
+    },
+    {
+      "timestamp": "6:19",
+      "text": "will enforce it's laws,\nas it claims that it will."
+    },
+    {
+      "timestamp": "6:23",
+      "text": "But for the most part, what\nmakes this stuff valuable"
+    },
+    {
+      "timestamp": "6:27",
+      "text": "is the fact that other\npeople trust it, right?"
+    },
+    {
+      "timestamp": "6:29",
+      "text": "The reason that you value\nhaving a dollar bill"
+    },
+    {
+      "timestamp": "6:31",
+      "text": "is because you know you\ncan give it to most people"
+    },
+    {
+      "timestamp": "6:33",
+      "text": "and they are willing to trade\nyou valuable things for it."
+    },
+    {
+      "timestamp": "6:36",
+      "text": "And at the end of the day,\nthat's what was making,"
+    },
+    {
+      "timestamp": "6:38",
+      "text": "ya know silver dollars or these $10,000"
+    },
+    {
+      "timestamp": "6:41",
+      "text": "ya know gold notes valuable."
+    },
+    {
+      "timestamp": "6:44",
+      "text": "'Cause almost no one would actually trade"
+    },
+    {
+      "timestamp": "6:46",
+      "text": "it in for the silver,\n'cause why would you?"
+    },
+    {
+      "timestamp": "6:48",
+      "text": "It's just as good, and it's a little bit"
+    },
+    {
+      "timestamp": "6:49",
+      "text": "more convenient to just\ntrade around the bill itself."
+    },
+    {
+      "timestamp": "6:51",
+      "text": "So once that's actually in\nthe psychology of a society,"
+    },
+    {
+      "timestamp": "6:54",
+      "text": "and once everyone kind\nof is used to the idea of"
+    },
+    {
+      "timestamp": "6:57",
+      "text": "trading around this paper\nrepresentative money"
+    },
+    {
+      "timestamp": "6:59",
+      "text": "in order to get things of\nvalue, it's not actually"
+    },
+    {
+      "timestamp": "7:02",
+      "text": "a huge leap to just have the\npaper that you're trading"
+    },
+    {
+      "timestamp": "7:04",
+      "text": "around as long as everyone else trusts it."
+    },
+    {
+      "timestamp": "7:06",
+      "text": "And it still serves\nthose functions of money"
+    },
+    {
+      "timestamp": "7:09",
+      "text": "that I talked about in previous videos."
+    },
+    {
+      "timestamp": "7:10",
+      "text": "It's a medium of exchange,\nand you can store this"
+    },
+    {
+      "timestamp": "7:13",
+      "text": "for value, right?"
+    },
+    {
+      "timestamp": "7:14",
+      "text": "The paper's not going to\ndegrade, it's something"
+    },
+    {
+      "timestamp": "7:15",
+      "text": "you can store, and it\ndoes give a unit of value."
+    },
+    {
+      "timestamp": "7:18",
+      "text": "Assigning a number to\nvarious goods out there."
+    },
+    {
+      "timestamp": "7:22",
+      "text": "But it is, it is just\nsomething that was declared,"
+    },
+    {
+      "timestamp": "7:24",
+      "text": "it's not an actual hard good,"
+    },
+    {
+      "timestamp": "7:26",
+      "text": "and this is kind of an\nimportant distinction"
+    },
+    {
+      "timestamp": "7:27",
+      "text": "to recognize is that fiat\nmoney really does mean"
+    },
+    {
+      "timestamp": "7:31",
+      "text": "it's just trusted, it's\njust taken on faith"
+    },
+    {
+      "timestamp": "7:34",
+      "text": "that people will find this valuable."
+    },
+    {
+      "timestamp": "7:36",
+      "text": "But for that matter, that's also true of"
+    },
+    {
+      "timestamp": "7:37",
+      "text": "silver and gold, right?"
+    },
+    {
+      "timestamp": "7:39",
+      "text": "Like, it's just taken on\nfaith that if you melted"
+    },
+    {
+      "timestamp": "7:41",
+      "text": "down the silver other people\nwould find that valuable."
+    },
+    {
+      "timestamp": "7:44",
+      "text": "And same goes for gold,\nand in fact in some,"
+    },
+    {
+      "timestamp": "7:47",
+      "text": "ya know even though a\nlot of western cultures"
+    },
+    {
+      "timestamp": "7:49",
+      "text": "valued gold a lot, there\nwere other cultures"
+    },
+    {
+      "timestamp": "7:51",
+      "text": "that they might find like in Asia,"
+    },
+    {
+      "timestamp": "7:53",
+      "text": "that didn't value gold in the same way."
+    },
+    {
+      "timestamp": "7:55",
+      "text": "And just thought why is everyone getting"
+    },
+    {
+      "timestamp": "7:57",
+      "text": "all up in a fuss about this fancy metal?"
+    },
+    {
+      "timestamp": "7:59",
+      "text": "So this idea of having\nmoney that we use basically"
+    },
+    {
+      "timestamp": "8:02",
+      "text": "because we trust that others\nwill find it valuable,"
+    },
+    {
+      "timestamp": "8:04",
+      "text": "isn't actually that absurd,\nand as long as it serves"
+    },
+    {
+      "timestamp": "8:06",
+      "text": "the same three basic functions of money,"
+    },
+    {
+      "timestamp": "8:09",
+      "text": "you can have a working society."
+    },
+    {
+      "timestamp": "8:11",
+      "text": "Ya know barring things\nlike hyperinflation,"
+    },
+    {
+      "timestamp": "8:13",
+      "text": "that makes it so that it no longer serves"
+    },
+    {
+      "timestamp": "8:15",
+      "text": "those functions of money."
+    },
+    {
+      "timestamp": "8:16",
+      "text": "See you next video!"
+    }
+  ],
+  "full_text": "- [Voiceover] Let's take a look at a United States one dollar bill. What is it that gives this thing value? You can give it to people and get back, ya know food that you can\neat, or things that you can use, and things of hard value. But what is it about this\nlittle piece of paper that makes it valuable? Or I guess it's not paper, as it's cotton, something like that, right? But the questions stands, right, like what makes this flimsy little\nthing, that doesn't seem to have any use in\nit's own right, valuable? Well, one kind of interesting exercise is to step back in time a little bit and take a look at what\nthe very, very first United States dollars looked liked. So I have here one of the\nvery first that was printed, and let's zoom in on it and kind of read some of the words associated with it. So if we zoom in, let's just\nsay towards the very top here. Notice that it says silver certificate, silver certificate up at the top. So what does that mean? Well, if we zoom out\na little bit, it says, it says that this certifies\nthat there has been deposited in the treasury of\nthe United States of America and then the sentence kind of continues in an awkward way below,\none silver dollar payable to the bearer on demand. So what that means, what this\ndollar originally represented was the fact that you\nwere gonna be able to turn in this bill for a silver dollar. This piece of paper in\ntheory, could be turned in to the United States\ntreasury, which guaranteed that it had in its\ndeposits a silver dollar, an actual piece of\nsilver, and I'll show what one of those looked like in just a moment, It would return to you for this bill. So in a sense what gave it\nvalue was this guarantee that you could turn it\ninto silver if you wanted. So this way you could trade\nthis with other people as if it were a piece of\nsilver, 'cause if you gave it to someone that person, now\nbeing the bearer on demand, could then in theory, turn this in and get a silver dollar as a result. And the reason for even\nhaving this paper money, and printing these bills\nis that it was pretty inconvenient to always lug\naround actual pieces of silver, and actual pieces of metal. And this would be\nespecially true in the case of even higher amounts. So for example, here we\nhave a 10,000 dollar bill. Something you don't really see too often. And if we zoom in and\nkind of see the guarantees that are written on this guy,\nit's actually very similar, but its this is instead\nin gold instead of silver. It says that $10,000 in gold\nare payable to the bearer on demand, as authorized by law. So kind of legally backing up\nthe idea that this could be turned in for $10,000 worth of gold. So that way people could\nactually treat this as if it was, ya know $10,000 worth\nof gold, without having to lug around that much money. So what is it that you actually\ngot when you turned in, ya know for one silver dollar\nor something like that. What is it that was payable on demand? Well you have, what's\nanother form of money, what you can use in\ncommerce and kind of trade with people as a medium of exchange. Officially United States\nmoney, but the difference is that the piece of money\nitself, is the valuable metal. It actually is the silver,\nso in theory if you ya know, didn't trust the United\nStates Government anymore, you could melt it down\nfor just the pure silver and maybe other countries\nstill value that silver. And similarly there was\ngold coins like this that people would use. Like this right here is a gold coin worth two and a half dollars. So, this is something\nwhere the value is held within it because presumably\npeople value gold, and even if this didn't\nhave a fancy you know, United States symbol all stamped onto it, it would be something\nvaluable, because it's gold. And this kind of money,\nthis ya know gold coins or these silver coins has\na special kind of name. It's called commodity money. Let's see, commodity money. And basically what this\nmeans is that the thing that you're using for\nmoney, the thing that you're trading around, has some\nvalue in it's own right. Even if it wasn't money, it would still be something valuable. This word here, commodity,\nbasically means just anything valuable, it\ncould not only be ya know silver or gold, but things\nlike food or furniture or livestock. These are commodities. And you know you could\nargue that silver and gold aren't valuable other\nthan the fact that people just like using them for trading. I mean they're kind of pretty\nand useful for jewelry, and there's some\nelectronics that use them, but on the whole, the\nmain reason that people value silver and gold is because\nthey're used for trading. It's kind of because\nother people value them. So it's a little bit\nweird that these are the quintessential examples\nof commodity money, when in fact other\ncommodities ya know like wheat or oranges feel much\nmore real, hard valuable, something you can use in its own right, than the pieces of metal. But never the less, these\nare, these are commodities. And the other form of\nmoney here, where you have something that you could in\ntheory exchange to a bank, and then the bank would return to you, ya know the actual silver\nthat it represents, the commodity that it represents, ya know in this case silver. These are called commodity-backed money. Commodity-backed. Because their value is being\nbacked up by the value of whatever commodity they represent. Another term that you\nmight hear for them is representative money,\nbecause they are representing another good, representative. In this case, silver or gold. But in the early days of money,\nlike thousands of years ago, you would have representative\nmoney like the shekel, which represented a\ncertain weight of barley. So it doesn't just have\nto be silver or gold, sometimes you have money\nthat represents a different sort of commodity, so\ncommodity-backed, representative. This is the kind of old\nstyle United States, or other countries money. A lot of people had\ncommodity-backed money. But in modern terms, it's common not to have either of those. You can just have this bill\nthat's not backed up by silver. You could not turn this in\nand get silver as a result. And this, this is termed fiat money. Fiat money. And this word fiat kind of means a decree or a declaration, so it's\nlike the United States Government has declared\nthat this is money. And just by declaring that it's money, presumably that gives its value. So it kind of feels much\nmore hollow in comparison to commodity money, or\ncommodity backed money. But there's a couple, a couple\nhard things backing this up. One of them, if we kind of zoom in on some of the words here. If you go you see that it says\nthis note is legal tender. So here, I'll write that down. This note is legal tender for\nall debts public and private. And I talked about the\nidea of legal tender in the last video and\nhow that actually ya know gives a little bit of clout\nto this being valuable as long as you trust that the government will enforce it's laws,\nas it claims that it will. But for the most part, what\nmakes this stuff valuable is the fact that other\npeople trust it, right? The reason that you value\nhaving a dollar bill is because you know you\ncan give it to most people and they are willing to trade\nyou valuable things for it. And at the end of the day,\nthat's what was making, ya know silver dollars or these $10,000 ya know gold notes valuable. 'Cause almost no one would actually trade it in for the silver,\n'cause why would you? It's just as good, and it's a little bit more convenient to just\ntrade around the bill itself. So once that's actually in\nthe psychology of a society, and once everyone kind\nof is used to the idea of trading around this paper\nrepresentative money in order to get things of\nvalue, it's not actually a huge leap to just have the\npaper that you're trading around as long as everyone else trusts it. And it still serves\nthose functions of money that I talked about in previous videos. It's a medium of exchange,\nand you can store this for value, right? The paper's not going to\ndegrade, it's something you can store, and it\ndoes give a unit of value. Assigning a number to\nvarious goods out there. But it is, it is just\nsomething that was declared, it's not an actual hard good, and this is kind of an\nimportant distinction to recognize is that fiat\nmoney really does mean it's just trusted, it's\njust taken on faith that people will find this valuable. But for that matter, that's also true of silver and gold, right? Like, it's just taken on\nfaith that if you melted down the silver other people\nwould find that valuable. And same goes for gold,\nand in fact in some, ya know even though a\nlot of western cultures valued gold a lot, there\nwere other cultures that they might find like in Asia, that didn't value gold in the same way. And just thought why is everyone getting all up in a fuss about this fancy metal? So this idea of having\nmoney that we use basically because we trust that others\nwill find it valuable, isn't actually that absurd,\nand as long as it serves the same three basic functions of money, you can have a working society. Ya know barring things\nlike hyperinflation, that makes it so that it no longer serves those functions of money. See you next video!",
+  "segment_count": 212
+}

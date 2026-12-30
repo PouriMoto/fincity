@@ -1,0 +1,35 @@
+schema_version: 1
+id: resilience.debt
+slug: debt
+version: 1
+status: published
+title:
+  fa: بدهی و مدیریت تعهدات
+  en: Debt and obligations
+order: 10
+estimated_minutes: 30
+source: src/content/docs/{locale}/learn/resilience/debt.mdx
+learning_objectives: []
+measurement:
+  indicator_ids:
+  - debt_concepts_knowledge
+  - obligations_mapped
+  interpretation: Use indicator-specific labels and limitations; do not create a global financial-health score.
+activity_ids:
+- resilience.debt.worksheet
+lesson_structure:
+- opening_situation
+- learning_objectives
+- short_explanation
+- worked_example_or_scenario
+- interaction
+- feedback
+- key_takeaways
+- next_action_if_relevant
+- sources
+publishing:
+  content_review_required: true
+  scientific_review_required: true
+  url_migration: preserve_existing_url
+notes: metadata_only means metadata exists in current ZIP but an MDX lesson was not found; planned means content
+  has not yet been authored. Empty learning_objectives must be authored from the lesson content before publication.

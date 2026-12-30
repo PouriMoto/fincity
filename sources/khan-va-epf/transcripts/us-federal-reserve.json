@@ -1,0 +1,510 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/economics-personal-finance-va/x3ed8f3aede624754:u-s-financial-system/x3ed8f3aede624754:the-federal-reserve/v/us-federal-reserve",
+  "slug": "us-federal-reserve",
+  "title": "US Federal Reserve",
+  "description": "The Federal Reserve was established in 1913 to provide financial stability and centralize monetary policy in the United States. Its structure includes member banks divided into 12 districts, each served by a regional bank with its own President and Board of Directors, overseen by a Board of Governors appointed by the President, with one governor serving as the Chairman. The primary functions of the Federal Reserve include acting as the bank for the U.S. government and commercial banks, supervising and regulating banks, and managing the money supply to control inflation through tools like government securities and the Required Reserve Ratio.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Narrator] Let's do a deep dive"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "into the US Federal Reserve,"
+    },
+    {
+      "timestamp": "0:03",
+      "text": "and to help us there, I got this diagram"
+    },
+    {
+      "timestamp": "0:05",
+      "text": "from the US Federal Reserve's website,"
+    },
+    {
+      "timestamp": "0:08",
+      "text": "and we're just gonna go block by block"
+    },
+    {
+      "timestamp": "0:10",
+      "text": "and make sure we\nunderstand what's going on."
+    },
+    {
+      "timestamp": "0:12",
+      "text": "So at the highest level,"
+    },
+    {
+      "timestamp": "0:13",
+      "text": "you have the Federal Reserve System,"
+    },
+    {
+      "timestamp": "0:16",
+      "text": "which really encapsulates\neverything that I'm about"
+    },
+    {
+      "timestamp": "0:19",
+      "text": "to describe in this video."
+    },
+    {
+      "timestamp": "0:20",
+      "text": "People would call that the Central Bank."
+    },
+    {
+      "timestamp": "0:22",
+      "text": "And that is broken down\ninto three key entities"
+    },
+    {
+      "timestamp": "0:26",
+      "text": "as this diagram says."
+    },
+    {
+      "timestamp": "0:28",
+      "text": "You have the Federal\nReserve Board of Governors."
+    },
+    {
+      "timestamp": "0:31",
+      "text": "These are seven folks who are\nappointed by the President"
+    },
+    {
+      "timestamp": "0:35",
+      "text": "of the United States"
+    },
+    {
+      "timestamp": "0:36",
+      "text": "and confirmed by the Senate,"
+    },
+    {
+      "timestamp": "0:38",
+      "text": "who collectively govern everything else"
+    },
+    {
+      "timestamp": "0:41",
+      "text": "that we are seeing here."
+    },
+    {
+      "timestamp": "0:43",
+      "text": "They have 14 year terms,"
+    },
+    {
+      "timestamp": "0:45",
+      "text": "which is a longer term than\nmost political offices."
+    },
+    {
+      "timestamp": "0:47",
+      "text": "So you could imagine that they're intended"
+    },
+    {
+      "timestamp": "0:49",
+      "text": "to not get caught up into politics."
+    },
+    {
+      "timestamp": "0:52",
+      "text": "Now, we often talk about\nthe Federal Reserve"
+    },
+    {
+      "timestamp": "0:55",
+      "text": "as a quasi government or a\nquasi independent institution."
+    },
+    {
+      "timestamp": "0:59",
+      "text": "Quasi means kind of\nindependent, kind of government."
+    },
+    {
+      "timestamp": "1:03",
+      "text": "And even though it is for\nthe most part intended"
+    },
+    {
+      "timestamp": "1:05",
+      "text": "to be non-political"
+    },
+    {
+      "timestamp": "1:06",
+      "text": "and not part of the government,"
+    },
+    {
+      "timestamp": "1:08",
+      "text": "the fact that the president\nappoints these seven reserve,"
+    },
+    {
+      "timestamp": "1:12",
+      "text": "these seven Board of Governors implies"
+    },
+    {
+      "timestamp": "1:14",
+      "text": "that there is a connection."
+    },
+    {
+      "timestamp": "1:16",
+      "text": "And the President also appoints a chairman"
+    },
+    {
+      "timestamp": "1:19",
+      "text": "and a vice chairman."
+    },
+    {
+      "timestamp": "1:20",
+      "text": "So picks from this seven\nto take to have a chairman"
+    },
+    {
+      "timestamp": "1:23",
+      "text": "who has a four year term."
+    },
+    {
+      "timestamp": "1:25",
+      "text": "So you have a chairman\nand a vice chairman."
+    },
+    {
+      "timestamp": "1:29",
+      "text": "So there is a linkage\nbetween the government"
+    },
+    {
+      "timestamp": "1:31",
+      "text": "and the Federal Reserve here."
+    },
+    {
+      "timestamp": "1:34",
+      "text": "Now, above and beyond\nthis Board of Governors,"
+    },
+    {
+      "timestamp": "1:36",
+      "text": "you have 12 regional\nFederal Reserve banks,"
+    },
+    {
+      "timestamp": "1:39",
+      "text": "and I have a map of them here."
+    },
+    {
+      "timestamp": "1:41",
+      "text": "You could see there's one in San Francisco"
+    },
+    {
+      "timestamp": "1:43",
+      "text": "that is meant there to\nbe the regional bank"
+    },
+    {
+      "timestamp": "1:46",
+      "text": "for all the members, the\nregional Federal Reserve Bank"
+    },
+    {
+      "timestamp": "1:49",
+      "text": "for all the member banks\nin this region in Orange."
+    },
+    {
+      "timestamp": "1:51",
+      "text": "You have one in Minneapolis, Kansas City,"
+    },
+    {
+      "timestamp": "1:53",
+      "text": "Dallas, Atlanta, St. Louis,\nRichmond, Cleveland, Chicago,"
+    },
+    {
+      "timestamp": "1:57",
+      "text": "and then Washington, Philadelphia,\nNew York, and Boston."
+    },
+    {
+      "timestamp": "2:00",
+      "text": "And they get a little quenched up there,"
+    },
+    {
+      "timestamp": "2:02",
+      "text": "but you could see them."
+    },
+    {
+      "timestamp": "2:03",
+      "text": "And so as I mentioned, those\nbanks are there to deal with"
+    },
+    {
+      "timestamp": "2:06",
+      "text": "or those regional, those 12\nFederal Reserve banks are there"
+    },
+    {
+      "timestamp": "2:10",
+      "text": "to serve the banks in that region."
+    },
+    {
+      "timestamp": "2:14",
+      "text": "And then a combination of the\nseven Federal Reserve Board"
+    },
+    {
+      "timestamp": "2:18",
+      "text": "of Governors plus five of the presidents"
+    },
+    {
+      "timestamp": "2:21",
+      "text": "of these Federal Reserve Regional banks"
+    },
+    {
+      "timestamp": "2:23",
+      "text": "form the Federal Open Market Committee."
+    },
+    {
+      "timestamp": "2:26",
+      "text": "You'll often see it abbreviated as FOMC."
+    },
+    {
+      "timestamp": "2:30",
+      "text": "And these are the folks who\nactually enact monetary policy."
+    },
+    {
+      "timestamp": "2:33",
+      "text": "And we'll talk more about\nthat in a little bit."
+    },
+    {
+      "timestamp": "2:36",
+      "text": "So the little bit is here,\nwhat are those functions?"
+    },
+    {
+      "timestamp": "2:39",
+      "text": "So as I just said, conducting\nthe nation's monetary policy,"
+    },
+    {
+      "timestamp": "2:43",
+      "text": "which is driven primarily by\nthe open market committee here."
+    },
+    {
+      "timestamp": "2:46",
+      "text": "So this is things like\ndeciding on interest rates,"
+    },
+    {
+      "timestamp": "2:51",
+      "text": "interest rates, especially\nshort term interest rates,"
+    },
+    {
+      "timestamp": "2:53",
+      "text": "setting the target interest rates,"
+    },
+    {
+      "timestamp": "2:55",
+      "text": "or the rates at which banks can borrow"
+    },
+    {
+      "timestamp": "2:58",
+      "text": "from the Federal Reserve\nas a lender of last resort."
+    },
+    {
+      "timestamp": "3:03",
+      "text": "We could be talking\nabout the money supply."
+    },
+    {
+      "timestamp": "3:05",
+      "text": "Let me write it over here."
+    },
+    {
+      "timestamp": "3:07",
+      "text": "Money supply, just how much\nmoney, at least base money,"
+    },
+    {
+      "timestamp": "3:11",
+      "text": "and there's other videos\nthat go into much more detail"
+    },
+    {
+      "timestamp": "3:13",
+      "text": "there, should be in circulation."
+    },
+    {
+      "timestamp": "3:16",
+      "text": "Once again, these are part"
+    },
+    {
+      "timestamp": "3:17",
+      "text": "of the Federal Open Market Committee."
+    },
+    {
+      "timestamp": "3:20",
+      "text": "Now, another role is helping\nmaintain the stability"
+    },
+    {
+      "timestamp": "3:23",
+      "text": "of the financial system."
+    },
+    {
+      "timestamp": "3:24",
+      "text": "So the Federal Reserve\nwas created in 1913,"
+    },
+    {
+      "timestamp": "3:28",
+      "text": "but some of you might know,\n1929, major stock crash."
+    },
+    {
+      "timestamp": "3:31",
+      "text": "We had a run on banks.\n1930s was a very tough time."
+    },
+    {
+      "timestamp": "3:34",
+      "text": "The Great Depression and\npeople realized by 1935"
+    },
+    {
+      "timestamp": "3:39",
+      "text": "that you had to do a major\noverhaul of the Federal Reserve."
+    },
+    {
+      "timestamp": "3:42",
+      "text": "And one of its roles is\nto help ensure stability."
+    },
+    {
+      "timestamp": "3:45",
+      "text": "So these are things like\nproviding deposit insurance"
+    },
+    {
+      "timestamp": "3:49",
+      "text": "to banks so that even\nif a bank were to go out"
+    },
+    {
+      "timestamp": "3:51",
+      "text": "of business, that's actually insurance"
+    },
+    {
+      "timestamp": "3:53",
+      "text": "to their clients of the bank."
+    },
+    {
+      "timestamp": "3:54",
+      "text": "So if the bank were to go out of business,"
+    },
+    {
+      "timestamp": "3:56",
+      "text": "that those clients up to a limit"
+    },
+    {
+      "timestamp": "3:58",
+      "text": "could still get their money back."
+    },
+    {
+      "timestamp": "3:59",
+      "text": "So people don't have to have a panic"
+    },
+    {
+      "timestamp": "4:01",
+      "text": "that there is a lender of last resort."
+    },
+    {
+      "timestamp": "4:03",
+      "text": "And also it's a little\nbit of a quid pro quo."
+    },
+    {
+      "timestamp": "4:05",
+      "text": "\"Hey, we're gonna help insure you,"
+    },
+    {
+      "timestamp": "4:07",
+      "text": "but we're also going to make\nsure that there are regulations"
+    },
+    {
+      "timestamp": "4:10",
+      "text": "around how much capital you need to do.\""
+    },
+    {
+      "timestamp": "4:12",
+      "text": "What type of things are you allowed to do"
+    },
+    {
+      "timestamp": "4:14",
+      "text": "with other people's money"
+    },
+    {
+      "timestamp": "4:15",
+      "text": "and what that kind of things\nare you not allowed to do."
+    },
+    {
+      "timestamp": "4:17",
+      "text": "And so that is another role."
+    },
+    {
+      "timestamp": "4:19",
+      "text": "Now, as you can imagine,\nthe whole financial system"
+    },
+    {
+      "timestamp": "4:21",
+      "text": "has a lot of machinery behind the scenes."
+    },
+    {
+      "timestamp": "4:24",
+      "text": "A lot of technology these days"
+    },
+    {
+      "timestamp": "4:25",
+      "text": "about how money can get transferred"
+    },
+    {
+      "timestamp": "4:27",
+      "text": "and how one entity can pay another entity."
+    },
+    {
+      "timestamp": "4:31",
+      "text": "And if they were to transfer it,"
+    },
+    {
+      "timestamp": "4:33",
+      "text": "how do you make sure that\neverything is good in the books?"
+    },
+    {
+      "timestamp": "4:35",
+      "text": "That's what settlement means."
+    },
+    {
+      "timestamp": "4:37",
+      "text": "That it's done safely, that\nhackers can't get into it"
+    },
+    {
+      "timestamp": "4:40",
+      "text": "and it's done efficiently,\nthat it doesn't take days"
+    },
+    {
+      "timestamp": "4:42",
+      "text": "and take a lot of resources."
+    },
+    {
+      "timestamp": "4:44",
+      "text": "That is also the job\nof the Federal Reserve."
+    },
+    {
+      "timestamp": "4:47",
+      "text": "And then last but not least,"
+    },
+    {
+      "timestamp": "4:48",
+      "text": "promoting consumer protection\nand community development."
+    },
+    {
+      "timestamp": "4:51",
+      "text": "This is making sure that people\nknow what their rights are,"
+    },
+    {
+      "timestamp": "4:55",
+      "text": "that people have financial literacy."
+    },
+    {
+      "timestamp": "4:57",
+      "text": "I'd argue that's probably why\nthey created a diagram like"
+    },
+    {
+      "timestamp": "5:00",
+      "text": "this that I was able\nto use for this video."
+    },
+    {
+      "timestamp": "5:03",
+      "text": "That they're trying to just make sure"
+    },
+    {
+      "timestamp": "5:04",
+      "text": "that there's overall health"
+    },
+    {
+      "timestamp": "5:06",
+      "text": "and overall health in the\nfinancial system isn't just about"
+    },
+    {
+      "timestamp": "5:08",
+      "text": "the banks being healthy,"
+    },
+    {
+      "timestamp": "5:09",
+      "text": "but it's also about people\nunderstanding the system"
+    },
+    {
+      "timestamp": "5:13",
+      "text": "and understanding how it\ncan work in their favor."
+    }
+  ],
+  "full_text": "- [Narrator] Let's do a deep dive into the US Federal Reserve, and to help us there, I got this diagram from the US Federal Reserve's website, and we're just gonna go block by block and make sure we\nunderstand what's going on. So at the highest level, you have the Federal Reserve System, which really encapsulates\neverything that I'm about to describe in this video. People would call that the Central Bank. And that is broken down\ninto three key entities as this diagram says. You have the Federal\nReserve Board of Governors. These are seven folks who are\nappointed by the President of the United States and confirmed by the Senate, who collectively govern everything else that we are seeing here. They have 14 year terms, which is a longer term than\nmost political offices. So you could imagine that they're intended to not get caught up into politics. Now, we often talk about\nthe Federal Reserve as a quasi government or a\nquasi independent institution. Quasi means kind of\nindependent, kind of government. And even though it is for\nthe most part intended to be non-political and not part of the government, the fact that the president\nappoints these seven reserve, these seven Board of Governors implies that there is a connection. And the President also appoints a chairman and a vice chairman. So picks from this seven\nto take to have a chairman who has a four year term. So you have a chairman\nand a vice chairman. So there is a linkage\nbetween the government and the Federal Reserve here. Now, above and beyond\nthis Board of Governors, you have 12 regional\nFederal Reserve banks, and I have a map of them here. You could see there's one in San Francisco that is meant there to\nbe the regional bank for all the members, the\nregional Federal Reserve Bank for all the member banks\nin this region in Orange. You have one in Minneapolis, Kansas City, Dallas, Atlanta, St. Louis,\nRichmond, Cleveland, Chicago, and then Washington, Philadelphia,\nNew York, and Boston. And they get a little quenched up there, but you could see them. And so as I mentioned, those\nbanks are there to deal with or those regional, those 12\nFederal Reserve banks are there to serve the banks in that region. And then a combination of the\nseven Federal Reserve Board of Governors plus five of the presidents of these Federal Reserve Regional banks form the Federal Open Market Committee. You'll often see it abbreviated as FOMC. And these are the folks who\nactually enact monetary policy. And we'll talk more about\nthat in a little bit. So the little bit is here,\nwhat are those functions? So as I just said, conducting\nthe nation's monetary policy, which is driven primarily by\nthe open market committee here. So this is things like\ndeciding on interest rates, interest rates, especially\nshort term interest rates, setting the target interest rates, or the rates at which banks can borrow from the Federal Reserve\nas a lender of last resort. We could be talking\nabout the money supply. Let me write it over here. Money supply, just how much\nmoney, at least base money, and there's other videos\nthat go into much more detail there, should be in circulation. Once again, these are part of the Federal Open Market Committee. Now, another role is helping\nmaintain the stability of the financial system. So the Federal Reserve\nwas created in 1913, but some of you might know,\n1929, major stock crash. We had a run on banks.\n1930s was a very tough time. The Great Depression and\npeople realized by 1935 that you had to do a major\noverhaul of the Federal Reserve. And one of its roles is\nto help ensure stability. So these are things like\nproviding deposit insurance to banks so that even\nif a bank were to go out of business, that's actually insurance to their clients of the bank. So if the bank were to go out of business, that those clients up to a limit could still get their money back. So people don't have to have a panic that there is a lender of last resort. And also it's a little\nbit of a quid pro quo. \"Hey, we're gonna help insure you, but we're also going to make\nsure that there are regulations around how much capital you need to do.\" What type of things are you allowed to do with other people's money and what that kind of things\nare you not allowed to do. And so that is another role. Now, as you can imagine,\nthe whole financial system has a lot of machinery behind the scenes. A lot of technology these days about how money can get transferred and how one entity can pay another entity. And if they were to transfer it, how do you make sure that\neverything is good in the books? That's what settlement means. That it's done safely, that\nhackers can't get into it and it's done efficiently,\nthat it doesn't take days and take a lot of resources. That is also the job\nof the Federal Reserve. And then last but not least, promoting consumer protection\nand community development. This is making sure that people\nknow what their rights are, that people have financial literacy. I'd argue that's probably why\nthey created a diagram like this that I was able\nto use for this video. That they're trying to just make sure that there's overall health and overall health in the\nfinancial system isn't just about the banks being healthy, but it's also about people\nunderstanding the system and understanding how it\ncan work in their favor.",
+  "segment_count": 125
+}

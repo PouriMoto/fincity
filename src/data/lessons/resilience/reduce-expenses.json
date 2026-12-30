@@ -1,0 +1,45 @@
+{
+ "order": 32,
+ "title": {
+  "fa": "کم‌کردن خرج بدون قفس",
+  "en": "Cutting spending without a cage"
+ },
+ "icon": "scissors",
+ "desc": {
+  "fa": "سه خرج بزرگ، قیمت واحد، اشتراک‌های فراموش‌شده و قاعده‌ی کم‌کردن ۱۰٪.",
+  "en": "Three big costs, unit price, forgotten subscriptions and the 10% rule."
+ },
+ "access": "public",
+ "minutes": 20,
+ "hasExercise": true,
+ "engineLink": "budgeting",
+ "concepts": [
+  "unit-price",
+  "subscription-audit",
+  "ten-percent-cut"
+ ],
+ "tags": {
+  "fa": [
+   "کاهش خرج",
+   "قیمت واحد",
+   "اشتراک"
+  ],
+  "en": [
+   "Cutting costs",
+   "Unit price",
+   "Subscriptions"
+  ]
+ },
+ "cta": {
+  "fa": "سه خرج را انتخاب کن و صرفه‌جویی سالانه‌ات را ببین",
+  "en": "Pick three costs and see your yearly saving"
+ },
+ "cover": {
+  "alt": {
+   "fa": "ترازو با دو بسته و قیمت واحد",
+   "en": "A scale with two packages and unit prices"
+  },
+  "desc": "ترازویی که دو بسته‌ی هم‌اندازه با برچسب‌های قیمت واحد را مقایسه می‌کند؛ پهن و کشیده.",
+  "prompt": "wide flat vector illustration, a balance scale comparing two packages with unit price tags, navy and teal palette with amber accents, no text, 16:7 banner"
+ }
+}

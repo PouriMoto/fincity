@@ -1,0 +1,466 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/ap-macroeconomics/basic-economics-concepts-macro/production-possibilities-curve-scarcity-choice-and-opportunity-cost-macro/v/opportunity-cost",
+  "slug": "opportunity-cost",
+  "title": "Opportunity cost",
+  "description": "Opportunity cost is the trade-off that one makes when deciding between two options. The example of choosing between catching rabbits and gathering berries illustrates how opportunity cost works. The related concept of marginal cost is the cost of producing one extra unit of something.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "Let's say we've been\nhanging out in scenario E"
+    },
+    {
+      "timestamp": "0:03",
+      "text": "for a bunch of days."
+    },
+    {
+      "timestamp": "0:04",
+      "text": "On average, we've been\ncatching one rabbit,"
+    },
+    {
+      "timestamp": "0:06",
+      "text": "but gathering 280 berries."
+    },
+    {
+      "timestamp": "0:08",
+      "text": "We were in, I\nguess, a berry mood."
+    },
+    {
+      "timestamp": "0:10",
+      "text": "So this is scenario\nE right over here."
+    },
+    {
+      "timestamp": "0:12",
+      "text": "But now all of a sudden, we're\nin the mood for more protein."
+    },
+    {
+      "timestamp": "0:15",
+      "text": "So let me write down,\nwe are in scenario E."
+    },
+    {
+      "timestamp": "0:20",
+      "text": "And we're in the mood\nfor more protein."
+    },
+    {
+      "timestamp": "0:23",
+      "text": "And so we want to think about\nwhat are the trade-offs if we"
+    },
+    {
+      "timestamp": "0:25",
+      "text": "try to catch more rabbits?"
+    },
+    {
+      "timestamp": "0:27",
+      "text": "So what I want to\ndo-- I want to say,"
+    },
+    {
+      "timestamp": "0:29",
+      "text": "if I want to catch\n1 more rabbit,"
+    },
+    {
+      "timestamp": "0:35",
+      "text": "what am I going to\nhave to give up?"
+    },
+    {
+      "timestamp": "0:37",
+      "text": "So if I catch one\nmore rabbit-- so"
+    },
+    {
+      "timestamp": "0:39",
+      "text": "I go from 1 rabbit on\naverage to 2 rabbits a day."
+    },
+    {
+      "timestamp": "0:42",
+      "text": "So I'm really going\nfrom scenario E"
+    },
+    {
+      "timestamp": "0:44",
+      "text": "to scenario D. What\nam I going to give up?"
+    },
+    {
+      "timestamp": "0:46",
+      "text": "So this is plus 1 over here."
+    },
+    {
+      "timestamp": "0:48",
+      "text": "Well, I'm going to\ngive up 40 berries."
+    },
+    {
+      "timestamp": "0:52",
+      "text": "And you can see it\nvisually right here."
+    },
+    {
+      "timestamp": "0:54",
+      "text": "If I try to get 1\nmore rabbit, I can't"
+    },
+    {
+      "timestamp": "0:56",
+      "text": "go into this impossible,\nthis unattainable part"
+    },
+    {
+      "timestamp": "0:59",
+      "text": "right over here."
+    },
+    {
+      "timestamp": "1:00",
+      "text": "I have to stay on the production\npossibilities frontier,"
+    },
+    {
+      "timestamp": "1:03",
+      "text": "sometimes abbreviated as PPF."
+    },
+    {
+      "timestamp": "1:07",
+      "text": "Or I guess the acronym for\nit, I should say, is PPF."
+    },
+    {
+      "timestamp": "1:11",
+      "text": "But if I want 1 more rabbit,\nthe production possibilities"
+    },
+    {
+      "timestamp": "1:15",
+      "text": "frontier drops off, and I\nwill have to give up 40 fruit."
+    },
+    {
+      "timestamp": "1:19",
+      "text": "So 1 more rabbit means\nthat I have a cost."
+    },
+    {
+      "timestamp": "1:23",
+      "text": "So I have to give up,\non average, 40 berries."
+    },
+    {
+      "timestamp": "1:30",
+      "text": "And the technical term for\nwhat I've just described"
+    },
+    {
+      "timestamp": "1:33",
+      "text": "is the opportunity cost\nof going after 1 more"
+    },
+    {
+      "timestamp": "1:36",
+      "text": "rabbit is giving up 40 berries."
+    },
+    {
+      "timestamp": "1:39",
+      "text": "So let me write this down."
+    },
+    {
+      "timestamp": "1:40",
+      "text": "The opportunity cost of\n1 more rabbit-- and this"
+    },
+    {
+      "timestamp": "1:51",
+      "text": "is particular to\nscenario E. As we'll see,"
+    },
+    {
+      "timestamp": "1:55",
+      "text": "it's going to change depending\non what scenario we are in,"
+    },
+    {
+      "timestamp": "1:58",
+      "text": "at least for this example."
+    },
+    {
+      "timestamp": "1:59",
+      "text": "So the opportunity\ncost of 1 more rabbit"
+    },
+    {
+      "timestamp": "2:01",
+      "text": "is 40 berries, assuming\nwe are in scenario E. 1"
+    },
+    {
+      "timestamp": "2:09",
+      "text": "more rabbit, I have\nto give up 40 berries."
+    },
+    {
+      "timestamp": "2:12",
+      "text": "And another term when we\ntalk about the opportunity"
+    },
+    {
+      "timestamp": "2:14",
+      "text": "cost of going after--\nafter producing I"
+    },
+    {
+      "timestamp": "2:18",
+      "text": "guess you could say-- the\noperating cost of producing"
+    },
+    {
+      "timestamp": "2:20",
+      "text": "1 more rabbit here, when we\ntalk about the opportunity"
+    },
+    {
+      "timestamp": "2:22",
+      "text": "cost of producing 1 more\nunit, that's sometimes"
+    },
+    {
+      "timestamp": "2:24",
+      "text": "called the marginal cost."
+    },
+    {
+      "timestamp": "2:26",
+      "text": "So this right over\nhere, you can also"
+    },
+    {
+      "timestamp": "2:28",
+      "text": "view it as the marginal cost."
+    },
+    {
+      "timestamp": "2:33",
+      "text": "In the context of\nthis video, our costs"
+    },
+    {
+      "timestamp": "2:35",
+      "text": "are in terms of the\nthing that I'm giving up,"
+    },
+    {
+      "timestamp": "2:38",
+      "text": "the opportunity\nthat I'm giving up."
+    },
+    {
+      "timestamp": "2:40",
+      "text": "In other scenarios, you'll\nsee sometimes a marginal cost"
+    },
+    {
+      "timestamp": "2:43",
+      "text": "be given in actual monetary\nunits, like dollars or whatever"
+    },
+    {
+      "timestamp": "2:46",
+      "text": "else."
+    },
+    {
+      "timestamp": "2:46",
+      "text": "What was the cost of\nproducing that extra unit,"
+    },
+    {
+      "timestamp": "2:49",
+      "text": "that extra widget,\nright over there."
+    },
+    {
+      "timestamp": "2:51",
+      "text": "But let's make sure we\nunderstand opportunity cost."
+    },
+    {
+      "timestamp": "2:54",
+      "text": "So that's when we were sitting\nin scenario E, the opportunity"
+    },
+    {
+      "timestamp": "2:56",
+      "text": "cost of 1 more rabbit."
+    },
+    {
+      "timestamp": "2:58",
+      "text": "But what's the opportunity\ncost-- let's say,"
+    },
+    {
+      "timestamp": "3:02",
+      "text": "we're tired of eating meat."
+    },
+    {
+      "timestamp": "3:03",
+      "text": "We're sitting in\nscenario E, and we"
+    },
+    {
+      "timestamp": "3:04",
+      "text": "want to become\nvegetarians altogether."
+    },
+    {
+      "timestamp": "3:06",
+      "text": "So we want to go to scenario F--\nessentially not eat any rabbits"
+    },
+    {
+      "timestamp": "3:12",
+      "text": "and eat as much\nfruit as possible."
+    },
+    {
+      "timestamp": "3:14",
+      "text": "So another thing you\ncould ask in scenario E"
+    },
+    {
+      "timestamp": "3:17",
+      "text": "is the opportunity\ncost of-- and just"
+    },
+    {
+      "timestamp": "3:24",
+      "text": "to make the numbers\neasier-- I'm going"
+    },
+    {
+      "timestamp": "3:26",
+      "text": "to say opportunity\ncost of 20 more berries"
+    },
+    {
+      "timestamp": "3:32",
+      "text": "is, well, I'm going\nto give up a rabbit."
+    },
+    {
+      "timestamp": "3:37",
+      "text": "So over here, what we're\ndoing is we're saying,"
+    },
+    {
+      "timestamp": "3:40",
+      "text": "OK, I want to increase\nmy berries by 20,"
+    },
+    {
+      "timestamp": "3:42",
+      "text": "but to do that, I have to\ndecrease my rabbits by 1."
+    },
+    {
+      "timestamp": "3:46",
+      "text": "So the opportunity\ncost-- assuming we"
+    },
+    {
+      "timestamp": "3:48",
+      "text": "are in scenario E-- the\nopportunity cost of 20 more"
+    },
+    {
+      "timestamp": "3:51",
+      "text": "berries is 1 rabbit."
+    },
+    {
+      "timestamp": "3:56",
+      "text": "Now this right over here\nis not a marginal cost,"
+    },
+    {
+      "timestamp": "3:59",
+      "text": "because I'm talking about the\ncost of 20 more units, not just"
+    },
+    {
+      "timestamp": "4:02",
+      "text": "1."
+    },
+    {
+      "timestamp": "4:03",
+      "text": "If I want to write this as a\nmarginal cost of 1 more berry,"
+    },
+    {
+      "timestamp": "4:07",
+      "text": "then I could just say, well\nif 20 berries is 1 rabbit,"
+    },
+    {
+      "timestamp": "4:11",
+      "text": "you could essentially\ndivide both sides by 20."
+    },
+    {
+      "timestamp": "4:13",
+      "text": "So 1 more berry-- and I'll\nassume, for those of you who"
+    },
+    {
+      "timestamp": "4:19",
+      "text": "want to get technical, that\nit's somewhat linear right"
+    },
+    {
+      "timestamp": "4:22",
+      "text": "over here-- 1 more berry if\nwe divide both sides by 20"
+    },
+    {
+      "timestamp": "4:25",
+      "text": "is 1/20 of a rabbit."
+    },
+    {
+      "timestamp": "4:32",
+      "text": "So if I go for one extra\nberry sitting in scenario E,"
+    },
+    {
+      "timestamp": "4:36",
+      "text": "on average I'm going to\nget 1/20 less of a berry."
+    },
+    {
+      "timestamp": "4:40",
+      "text": "And when I phrase\nit this way, it"
+    },
+    {
+      "timestamp": "4:42",
+      "text": "is being phrased\nas a marginal cost."
+    },
+    {
+      "timestamp": "4:51",
+      "text": "Now for those of you who want\nto get a little technical,"
+    },
+    {
+      "timestamp": "4:53",
+      "text": "this is a curve right over here."
+    },
+    {
+      "timestamp": "4:55",
+      "text": "So it might not be exactly this."
+    },
+    {
+      "timestamp": "4:57",
+      "text": "Well, I don't want to get\ntoo technical for the sake"
+    },
+    {
+      "timestamp": "5:00",
+      "text": "of this one right\nover here, this"
+    },
+    {
+      "timestamp": "5:02",
+      "text": "is a safe way to think about it."
+    },
+    {
+      "timestamp": "5:03",
+      "text": "The opportunity cost of 20\nmore berries is 1 rabbit,"
+    },
+    {
+      "timestamp": "5:06",
+      "text": "but if you assume\nthat this is somewhat"
+    },
+    {
+      "timestamp": "5:08",
+      "text": "linear right over here--\nit's not so curved,"
+    },
+    {
+      "timestamp": "5:10",
+      "text": "it's somewhat of a line\nbetween those 2 points--"
+    },
+    {
+      "timestamp": "5:13",
+      "text": "then the opportunity cost of\n1 berry is 1/20 of a rabbit."
+    },
+    {
+      "timestamp": "5:17",
+      "text": "Or the marginal cost of an\nextra berry is 1/20 of a rabbit."
+    },
+    {
+      "timestamp": "5:21",
+      "text": "And we can do it at different\npoints of this curve,"
+    },
+    {
+      "timestamp": "5:23",
+      "text": "and I actually\nencourage you to do."
+    },
+    {
+      "timestamp": "5:25",
+      "text": "Based on the data that we\nhave in this table that we"
+    },
+    {
+      "timestamp": "5:27",
+      "text": "constructed in the last\nvideo and maybe this curve,"
+    },
+    {
+      "timestamp": "5:29",
+      "text": "think about what\nthe opportunity cost"
+    },
+    {
+      "timestamp": "5:31",
+      "text": "is in the different scenarios."
+    },
+    {
+      "timestamp": "5:33",
+      "text": "If you're in scenario B and\nif you want an extra rabbit,"
+    },
+    {
+      "timestamp": "5:36",
+      "text": "how much is that going to\ncost you in terms of berries?"
+    },
+    {
+      "timestamp": "5:41",
+      "text": "Or if you want more\nberries, what's"
+    },
+    {
+      "timestamp": "5:44",
+      "text": "that going to cost you\nin terms of rabbits?"
+    }
+  ],
+  "full_text": "Let's say we've been\nhanging out in scenario E for a bunch of days. On average, we've been\ncatching one rabbit, but gathering 280 berries. We were in, I\nguess, a berry mood. So this is scenario\nE right over here. But now all of a sudden, we're\nin the mood for more protein. So let me write down,\nwe are in scenario E. And we're in the mood\nfor more protein. And so we want to think about\nwhat are the trade-offs if we try to catch more rabbits? So what I want to\ndo-- I want to say, if I want to catch\n1 more rabbit, what am I going to\nhave to give up? So if I catch one\nmore rabbit-- so I go from 1 rabbit on\naverage to 2 rabbits a day. So I'm really going\nfrom scenario E to scenario D. What\nam I going to give up? So this is plus 1 over here. Well, I'm going to\ngive up 40 berries. And you can see it\nvisually right here. If I try to get 1\nmore rabbit, I can't go into this impossible,\nthis unattainable part right over here. I have to stay on the production\npossibilities frontier, sometimes abbreviated as PPF. Or I guess the acronym for\nit, I should say, is PPF. But if I want 1 more rabbit,\nthe production possibilities frontier drops off, and I\nwill have to give up 40 fruit. So 1 more rabbit means\nthat I have a cost. So I have to give up,\non average, 40 berries. And the technical term for\nwhat I've just described is the opportunity cost\nof going after 1 more rabbit is giving up 40 berries. So let me write this down. The opportunity cost of\n1 more rabbit-- and this is particular to\nscenario E. As we'll see, it's going to change depending\non what scenario we are in, at least for this example. So the opportunity\ncost of 1 more rabbit is 40 berries, assuming\nwe are in scenario E. 1 more rabbit, I have\nto give up 40 berries. And another term when we\ntalk about the opportunity cost of going after--\nafter producing I guess you could say-- the\noperating cost of producing 1 more rabbit here, when we\ntalk about the opportunity cost of producing 1 more\nunit, that's sometimes called the marginal cost. So this right over\nhere, you can also view it as the marginal cost. In the context of\nthis video, our costs are in terms of the\nthing that I'm giving up, the opportunity\nthat I'm giving up. In other scenarios, you'll\nsee sometimes a marginal cost be given in actual monetary\nunits, like dollars or whatever else. What was the cost of\nproducing that extra unit, that extra widget,\nright over there. But let's make sure we\nunderstand opportunity cost. So that's when we were sitting\nin scenario E, the opportunity cost of 1 more rabbit. But what's the opportunity\ncost-- let's say, we're tired of eating meat. We're sitting in\nscenario E, and we want to become\nvegetarians altogether. So we want to go to scenario F--\nessentially not eat any rabbits and eat as much\nfruit as possible. So another thing you\ncould ask in scenario E is the opportunity\ncost of-- and just to make the numbers\neasier-- I'm going to say opportunity\ncost of 20 more berries is, well, I'm going\nto give up a rabbit. So over here, what we're\ndoing is we're saying, OK, I want to increase\nmy berries by 20, but to do that, I have to\ndecrease my rabbits by 1. So the opportunity\ncost-- assuming we are in scenario E-- the\nopportunity cost of 20 more berries is 1 rabbit. Now this right over here\nis not a marginal cost, because I'm talking about the\ncost of 20 more units, not just 1. If I want to write this as a\nmarginal cost of 1 more berry, then I could just say, well\nif 20 berries is 1 rabbit, you could essentially\ndivide both sides by 20. So 1 more berry-- and I'll\nassume, for those of you who want to get technical, that\nit's somewhat linear right over here-- 1 more berry if\nwe divide both sides by 20 is 1/20 of a rabbit. So if I go for one extra\nberry sitting in scenario E, on average I'm going to\nget 1/20 less of a berry. And when I phrase\nit this way, it is being phrased\nas a marginal cost. Now for those of you who want\nto get a little technical, this is a curve right over here. So it might not be exactly this. Well, I don't want to get\ntoo technical for the sake of this one right\nover here, this is a safe way to think about it. The opportunity cost of 20\nmore berries is 1 rabbit, but if you assume\nthat this is somewhat linear right over here--\nit's not so curved, it's somewhat of a line\nbetween those 2 points-- then the opportunity cost of\n1 berry is 1/20 of a rabbit. Or the marginal cost of an\nextra berry is 1/20 of a rabbit. And we can do it at different\npoints of this curve, and I actually\nencourage you to do. Based on the data that we\nhave in this table that we constructed in the last\nvideo and maybe this curve, think about what\nthe opportunity cost is in the different scenarios. If you're in scenario B and\nif you want an extra rabbit, how much is that going to\ncost you in terms of berries? Or if you want more\nberries, what's that going to cost you\nin terms of rabbits?",
+  "segment_count": 114
+}

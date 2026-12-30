@@ -1,0 +1,18 @@
+{
+ "version": 1,
+ "type": "game",
+ "status": "live",
+ "title": {
+  "fa": "کدام سوگیری؟",
+  "en": "Which bias?"
+ },
+ "measures": [
+  "decision_bias_knowledge"
+ ],
+ "completion": "game_end",
+ "storage": "bands_only",
+ "entry": {
+  "fa": "/games/resilience/behavior/index.html",
+  "en": "/games/resilience/behavior/index.html"
+ }
+}

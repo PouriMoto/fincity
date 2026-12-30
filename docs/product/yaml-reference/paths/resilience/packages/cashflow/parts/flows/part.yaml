@@ -1,0 +1,23 @@
+schema_version: 1
+id: resilience.cashflow.flows
+version: 1
+order: 10
+status: active
+title:
+  fa: درآمد، هزینه و زمان‌بندی جریان پول
+  en: Income, expenses and timing
+description:
+  fa: شناخت جریان ورود و خروج و زمان‌بندی آن.
+  en: Understand inflows, outflows and timing.
+learning_objectives:
+- id: resilience.cashflow.flows.objective.1
+  text:
+    fa: فرد بتواند شناخت جریان ورود و خروج و زمان‌بندی آن.
+    en: Learners can Understand inflows, outflows and timing.
+  status: draft_for_review
+lesson_ids:
+- cashflow
+activity_ids:
+- resilience.cashflow.worksheet
+indicator_ids:
+- cashflow_mapping

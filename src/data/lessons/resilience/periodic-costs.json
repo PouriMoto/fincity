@@ -1,0 +1,45 @@
+{
+ "order": 21,
+ "title": {
+  "fa": "هزینه‌های دوره‌ای: ماهی یک‌دوازدهم",
+  "en": "Periodic costs: one twelfth a month"
+ },
+ "icon": "calendar-stats",
+ "desc": {
+  "fa": "هزینه‌های سالی‌یک‌بار را فهرست کن، بر ۱۲ تقسیم کن و هر ماه سهمش را جدا کن.",
+  "en": "List once-a-year costs, divide by 12 and set each month’s share aside."
+ },
+ "access": "public",
+ "minutes": 20,
+ "hasExercise": true,
+ "engineLink": "cashflow",
+ "concepts": [
+  "sinking-fund",
+  "periodic-costs",
+  "monthly-share"
+ ],
+ "tags": {
+  "fa": [
+   "هزینه دوره‌ای",
+   "نوروز",
+   "بیمه"
+  ],
+  "en": [
+   "Periodic costs",
+   "Nowruz",
+   "Insurance"
+  ]
+ },
+ "cta": {
+  "fa": "سهم ماهانه‌ی هزینه‌های دوره‌ای‌ات را در برگه‌ی تمرین پیدا کن",
+  "en": "Find your monthly periodic share on the worksheet"
+ },
+ "cover": {
+  "alt": {
+   "fa": "تقویم دوازده‌ماهه و گنجه‌ی مشترک سکه",
+   "en": "A twelve-month calendar feeding one shared coin chest"
+  },
+  "desc": "تقویم سالانه‌ای که از دوازده ستون پول به یک گنجه‌ی مشترک سرازیر می‌شود؛ هر ماه یک سکه به گنجه می‌افتد و چند برچسب (نوروز، بیمه، مدرسه) از گنجه بیرون می‌آید. پهن و کشیده.",
+  "prompt": "wide flat vector illustration, a twelve-column year calendar with coins dropping into one shared chest and three labelled tags coming out, navy and teal palette with amber accents, no text, 16:7 banner"
+ }
+}

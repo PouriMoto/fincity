@@ -1,0 +1,22 @@
+schema_version: 1
+id: life-design.long-term-goals.goal-plan
+version: 1
+order: 30
+status: planned
+title:
+  fa: برنامه و نقاط بازبینی
+  en: Plans and review points
+description:
+  fa: ساخت برنامه قابل اصلاح و نقاط بازبینی.
+  en: Create an adjustable plan and review points.
+learning_objectives:
+- id: life-design.long-term-goals.goal-plan.objective.1
+  text:
+    fa: فرد بتواند ساخت برنامه قابل اصلاح و نقاط بازبینی.
+    en: Learners can Create an adjustable plan and review points.
+  status: draft_for_review
+lesson_ids:
+- goal-plan
+activity_ids: []
+indicator_ids:
+- goal_plan_created

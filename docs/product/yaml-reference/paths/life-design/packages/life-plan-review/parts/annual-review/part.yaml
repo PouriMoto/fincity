@@ -1,0 +1,22 @@
+schema_version: 1
+id: life-design.life-plan-review.annual-review
+version: 1
+order: 30
+status: planned
+title:
+  fa: بازبینی سالانه
+  en: Annual review
+description:
+  fa: مرور تغییر شرایط و اصلاح نقشه مالی.
+  en: Review changing circumstances and adjust the plan.
+learning_objectives:
+- id: life-design.life-plan-review.annual-review.objective.1
+  text:
+    fa: فرد بتواند مرور تغییر شرایط و اصلاح نقشه مالی.
+    en: Learners can Review changing circumstances and adjust the plan.
+  status: draft_for_review
+lesson_ids:
+- annual-review
+activity_ids: []
+indicator_ids:
+- financial_plan_reviewed

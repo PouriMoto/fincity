@@ -1,0 +1,175 @@
+{
+ "name": {
+  "fa": "شهر مالی",
+  "en": "Finance City"
+ },
+ "tagline": {
+  "fa": "آموزش مالی عملی، از دانستن تا انجام دادن",
+  "en": "Practical money education, from knowing to doing"
+ },
+ "description": {
+  "fa": "سایت دوزبانه‌ی آموزش مالی شخصی: اول تاب‌آوری مالی، بعد سواد سرمایه‌گذاری، بعد طراحی زندگی مالی.",
+  "en": "Bilingual personal-finance learning site: financial resilience first, then investment literacy, then financial life design."
+ },
+ "nav": [
+  {
+   "key": "paths",
+   "icon": "map-2",
+   "label": {
+    "fa": "مسیرها",
+    "en": "Paths"
+   },
+   "href": "/{lang}/paths/resilience/"
+  },
+  {
+   "key": "me",
+   "icon": "chart-bar",
+   "label": {
+    "fa": "نتایج من",
+    "en": "My results"
+   },
+   "href": "/{lang}/me/"
+  }
+ ],
+ "footer": {
+  "columns": [
+   {
+    "title": {
+     "fa": "یادگیری",
+     "en": "Learn"
+    },
+    "links": [
+     {
+      "label": {
+       "fa": "تاب‌آوری مالی",
+       "en": "Financial Resilience"
+      },
+      "href": "/{lang}/paths/resilience/"
+     },
+     {
+      "label": {
+       "fa": "سواد سرمایه‌گذاری",
+       "en": "Investment Literacy"
+      },
+      "href": "/{lang}/paths/investing/"
+     },
+     {
+      "label": {
+       "fa": "طراحی زندگی مالی",
+       "en": "Financial Life Design"
+      },
+      "href": "/{lang}/paths/life-design/"
+     },
+     {
+      "label": {
+       "fa": "تست شخصیت مالی",
+       "en": "Money quiz"
+      },
+      "href": "/{lang}/quiz/"
+     }
+    ]
+   },
+   {
+    "title": {
+     "fa": "حساب",
+     "en": "Account"
+    },
+    "links": [
+     {
+      "label": {
+       "fa": "حساب من",
+       "en": "My account"
+      },
+      "href": "/{lang}/account/"
+     },
+     {
+      "label": {
+       "fa": "نتایج و یادداشت‌ها",
+       "en": "Results and notes"
+      },
+      "href": "/{lang}/me/"
+     },
+     {
+      "label": {
+       "fa": "پلن‌ها",
+       "en": "Plans"
+      },
+      "href": "/{lang}/plans/"
+     }
+    ]
+   },
+   {
+    "title": {
+     "fa": "قوانین",
+     "en": "Legal"
+    },
+    "links": [
+     {
+      "label": {
+       "fa": "حریم خصوصی",
+       "en": "Privacy"
+      },
+      "href": "/{lang}/legal/privacy/"
+     },
+     {
+      "label": {
+       "fa": "شرایط استفاده",
+       "en": "Terms"
+      },
+      "href": "/{lang}/legal/terms/"
+     },
+     {
+      "label": {
+       "fa": "سلب مسئولیت",
+       "en": "Disclaimer"
+      },
+      "href": "/{lang}/legal/disclaimer/"
+     }
+    ]
+   }
+  ],
+  "note": {
+   "fa": "این سایت آموزشی است و توصیه‌ی مالی شخصی نیست.",
+   "en": "This site is educational and not personal financial advice."
+  }
+ },
+ "social": [
+  {
+   "name": "Instagram",
+   "icon": "brand-instagram",
+   "href": "https://instagram.com/"
+  },
+  {
+   "name": "Telegram",
+   "icon": "brand-telegram",
+   "href": "https://t.me/"
+  },
+  {
+   "name": "Rubika",
+   "icon": "rubika",
+   "href": "https://rubika.ir/"
+  },
+  {
+   "name": "Bale",
+   "icon": "bale",
+   "href": "https://ble.ir/"
+  },
+  {
+   "name": "Eitaa",
+   "icon": "eitaa",
+   "href": "https://eitaa.com/"
+  }
+ ],
+ "contact": {
+  "email": ""
+ },
+ "analytics": {
+  "ga4": null,
+  "consentRequired": true
+ },
+ "features": {
+  "accounts": true,
+  "highlights": true,
+  "comments": false
+ }
+}

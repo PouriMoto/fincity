@@ -1,0 +1,42 @@
+schema_version: 1
+id: life-design.life-plan-review
+version: 1
+order: 60
+status: planned
+title:
+  fa: نقشه مالی شخصی و بازبینی
+  en: Personal Financial Plan and Review
+description:
+  fa: ترکیب اهداف و تصمیم‌ها در یک نقشه قابل بازبینی.
+  en: A structured learning package covering personal financial plan and review.
+problem_statement:
+  fa: ترکیب اهداف و تصمیم‌ها در یک نقشه قابل بازبینی.
+  en: A learner needs a structured way to understand and apply personal financial plan and review.
+prerequisites: []
+learning_objectives:
+- id: life-design.life-plan-review.objective.1
+  text:
+    fa: فرد بتواند مفاهیم اصلی «نقشه مالی شخصی و بازبینی» را در یک موقعیت آموزشی توضیح دهد و به کار گیرد.
+    en: Learners can explain and apply the core ideas of personal financial plan and review in a learning scenario.
+parts:
+- plan-integration
+- review-cycle
+- annual-review
+lesson_ids:
+- life-plan
+- review-system
+- annual-review
+measurement_dimensions:
+- financial_life_design
+indicator_ids:
+- goal_plan_created
+- financial_plan_reviewed
+activity_ids: []
+completion:
+  required_parts: all
+  final_review: null
+  completion_does_not_imply_real_world_financial_improvement: true
+estimated_minutes: null
+content_quality:
+  evidence_review_required: true
+  expert_review_required_for_high_stakes_topics: true

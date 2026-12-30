@@ -1,0 +1,31 @@
+---
+// One lesson card (extracted from CourseView in U2; markup unchanged so lib/courseui.ts keeps working).
+import Icon from '../Icon.astro';
+import { t } from '../../lib/i18n';
+import type { CourseItem } from '../../lib/course';
+interface Props { it: CourseItem; lang: 'fa' | 'en'; catalog: boolean }
+const { it, lang, catalog } = Astro.props;
+const T = (k: string) => t(lang, k);
+const nf = (n: number) => n.toLocaleString(lang === 'en' ? 'en-US' : 'fa-IR');
+---
+	<li class:list={['card', { cur: it.current }]} data-href={it.href ?? undefined} data-state={it.live ? 'todo' : 'soon'}>
+		<span class="num">{nf(it.n)}</span>
+		<div class="body">
+			<h3>{it.live ? <a href={it.href!}>{it.title}</a> : <span>{it.title}</span>}</h3>
+			{catalog && it.desc && <p class="d">{it.desc}</p>}
+			{catalog && it.tags.length > 0 && <ul class="tags">{it.tags.map((g) => <li>{g}</li>)}</ul>}
+			<ul class="badges">
+				{it.minutes && <li><Icon name="clock" size={14} />{nf(it.minutes)} {T('minShort')}</li>}
+				{it.live && <li>{it.levelLabel}</li>}
+				{it.live && it.ex && <li><Icon name="pencil" size={14} />{T('hasExercise')}</li>}
+				{it.live && (it.member ? <li class="mem"><Icon name="lock" size={14} />{it.premium ? T('premium') : T('member')}</li> : <li class="free"><Icon name="gift" size={14} />{T('freeSample')}</li>)}
+				{!it.live && <li class="soon">{T('soon')}</li>}
+			</ul>
+			{it.live && it.asks.length > 0 && <small class="q" data-q hidden></small>}
+		</div>
+		<div class="side">
+			<span class="st st-cur">{T('stCurrent')}</span>
+			<span class="st st-done"><Icon name="circle-check" size={16} />{T('progDone')}</span>
+			{catalog && it.live && <a class="fc-btn sm cta" href={it.href!} data-cta>{T('btnStart')}</a>}
+		</div>
+	</li>

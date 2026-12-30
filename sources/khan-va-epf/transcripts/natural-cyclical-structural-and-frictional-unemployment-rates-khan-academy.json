@@ -1,0 +1,594 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/ap-macroeconomics/economic-iondicators-and-the-business-cycle/unemployment/v/natural-cyclical-structural-and-frictional-unemployment-rates-khan-academy",
+  "slug": "natural-cyclical-structural-and-frictional-unemployment-rates-khan-academy",
+  "title": "Natural, cyclical, structural, and frictional unemployment rates",
+  "description": "Economists typically focus on three kinds of unemployment: cyclical, frictional, and structural. Learn about them, and how they relate to the business cycle, in this video.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Instructor] We've already discussed"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "the notion of unemployment\nat length in other videos."
+    },
+    {
+      "timestamp": "0:05",
+      "text": "And what we're going to do in this video"
+    },
+    {
+      "timestamp": "0:07",
+      "text": "is dig a little bit deeper"
+    },
+    {
+      "timestamp": "0:08",
+      "text": "and think about what makes\nup the unemployment rate?"
+    },
+    {
+      "timestamp": "0:12",
+      "text": "And just as a review,\nthe unemployment rate,"
+    },
+    {
+      "timestamp": "0:15",
+      "text": "it's the percentage of\npeople in the labor force"
+    },
+    {
+      "timestamp": "0:19",
+      "text": "who are actively looking for a job."
+    },
+    {
+      "timestamp": "0:22",
+      "text": "And on this chart that you\nsee here, or this graph,"
+    },
+    {
+      "timestamp": "0:25",
+      "text": "from the St. Louis Federal Reserve,"
+    },
+    {
+      "timestamp": "0:27",
+      "text": "this brown color is the unemployment rate."
+    },
+    {
+      "timestamp": "0:30",
+      "text": "And you can see how it jumps around,"
+    },
+    {
+      "timestamp": "0:32",
+      "text": "along with the economic cycles."
+    },
+    {
+      "timestamp": "0:34",
+      "text": "These gray areas, right over here,"
+    },
+    {
+      "timestamp": "0:36",
+      "text": "these show recessions,"
+    },
+    {
+      "timestamp": "0:37",
+      "text": "and then the white areas are expansion."
+    },
+    {
+      "timestamp": "0:39",
+      "text": "You can see how the unemployment rate"
+    },
+    {
+      "timestamp": "0:41",
+      "text": "jumps during most of these recessions,"
+    },
+    {
+      "timestamp": "0:43",
+      "text": "or really all of these recessions here."
+    },
+    {
+      "timestamp": "0:46",
+      "text": "But then we have other things graphed."
+    },
+    {
+      "timestamp": "0:47",
+      "text": "We have this thing in blue,"
+    },
+    {
+      "timestamp": "0:49",
+      "text": "known as the natural rate of unemployment."
+    },
+    {
+      "timestamp": "0:52",
+      "text": "What is that?"
+    },
+    {
+      "timestamp": "0:54",
+      "text": "Well, it is what the word describes."
+    },
+    {
+      "timestamp": "0:56",
+      "text": "You could view this blue line,"
+    },
+    {
+      "timestamp": "0:58",
+      "text": "and it's really an approximation,"
+    },
+    {
+      "timestamp": "1:00",
+      "text": "of what would the unemployment rate be"
+    },
+    {
+      "timestamp": "1:04",
+      "text": "if you did not have these economic cycles."
+    },
+    {
+      "timestamp": "1:06",
+      "text": "These periods of expansion\nand then recession."
+    },
+    {
+      "timestamp": "1:09",
+      "text": "In some ways, you can view it as"
+    },
+    {
+      "timestamp": "1:11",
+      "text": "the smoothed out unemployment rate."
+    },
+    {
+      "timestamp": "1:13",
+      "text": "And so if this in brown,\nis the unemployment rate,"
+    },
+    {
+      "timestamp": "1:18",
+      "text": "and then in blue, right over here,"
+    },
+    {
+      "timestamp": "1:20",
+      "text": "you have your natural\nrate of unemployment."
+    },
+    {
+      "timestamp": "1:24",
+      "text": "People will sometimes use NRU for that."
+    },
+    {
+      "timestamp": "1:26",
+      "text": "The difference between the two,"
+    },
+    {
+      "timestamp": "1:28",
+      "text": "that's the unemployment\ncaused by the business cycle."
+    },
+    {
+      "timestamp": "1:32",
+      "text": "So this is, so let's say\nif we go right over here,"
+    },
+    {
+      "timestamp": "1:35",
+      "text": "where we had a high unemployment rate,"
+    },
+    {
+      "timestamp": "1:37",
+      "text": "this difference right over here,"
+    },
+    {
+      "timestamp": "1:40",
+      "text": "so you could view this as"
+    },
+    {
+      "timestamp": "1:41",
+      "text": "the unemployment rate minus"
+    },
+    {
+      "timestamp": "1:44",
+      "text": "the natural rate of unemployment,"
+    },
+    {
+      "timestamp": "1:46",
+      "text": "minus the natural rate of unemployment,"
+    },
+    {
+      "timestamp": "1:49",
+      "text": "that's the unemployment that's\ncaused by the business cycle."
+    },
+    {
+      "timestamp": "1:53",
+      "text": "and so that's why it is called cyclical."
+    },
+    {
+      "timestamp": "1:56",
+      "text": "Cyclical unemployment."
+    },
+    {
+      "timestamp": "2:00",
+      "text": "And so you could see at,"
+    },
+    {
+      "timestamp": "2:02",
+      "text": "during recessions or shortly\nafter recession ends,"
+    },
+    {
+      "timestamp": "2:04",
+      "text": "when the unemployment rate,"
+    },
+    {
+      "timestamp": "2:05",
+      "text": "when the regular unemployment\nrate is very high,"
+    },
+    {
+      "timestamp": "2:08",
+      "text": "your cyclical unemployment,"
+    },
+    {
+      "timestamp": "2:09",
+      "text": "the unemployment caused\ndue to the business cycle,"
+    },
+    {
+      "timestamp": "2:12",
+      "text": "is going to be positive."
+    },
+    {
+      "timestamp": "2:13",
+      "text": "But when the economy is really humming,"
+    },
+    {
+      "timestamp": "2:15",
+      "text": "there, you can even have\nnegative cyclical unemployment."
+    },
+    {
+      "timestamp": "2:19",
+      "text": "Right over here."
+    },
+    {
+      "timestamp": "2:20",
+      "text": "Where the true unemployment rate"
+    },
+    {
+      "timestamp": "2:22",
+      "text": "is lower than the natural\nrate of unemployment,"
+    },
+    {
+      "timestamp": "2:25",
+      "text": "maybe people who are hiring,"
+    },
+    {
+      "timestamp": "2:26",
+      "text": "maybe business just have to hire people"
+    },
+    {
+      "timestamp": "2:28",
+      "text": "that aren't fully qualified\nfor the jobs, or whatever else,"
+    },
+    {
+      "timestamp": "2:31",
+      "text": "just because things are so\nhot at that moment in time."
+    },
+    {
+      "timestamp": "2:36",
+      "text": "But then we can break\ndown things even further."
+    },
+    {
+      "timestamp": "2:38",
+      "text": "We can break down this notion of"
+    },
+    {
+      "timestamp": "2:40",
+      "text": "natural rate of unemployment\ninto two components."
+    },
+    {
+      "timestamp": "2:43",
+      "text": "You can break it down into structural,"
+    },
+    {
+      "timestamp": "2:46",
+      "text": "I will do that in this blue color,"
+    },
+    {
+      "timestamp": "2:48",
+      "text": "so structural."
+    },
+    {
+      "timestamp": "2:50",
+      "text": "Structural unemployment and\nfrictional unemployment."
+    },
+    {
+      "timestamp": "2:55",
+      "text": "Not fictional, frictional. (laughs)"
+    },
+    {
+      "timestamp": "2:57",
+      "text": "Frictional unemployment."
+    },
+    {
+      "timestamp": "2:59",
+      "text": "And we don't have the\nexact data that here,"
+    },
+    {
+      "timestamp": "3:01",
+      "text": "but let's, I'll just draw\nsomething just to imagine."
+    },
+    {
+      "timestamp": "3:04",
+      "text": "Let's just imagine,"
+    },
+    {
+      "timestamp": "3:05",
+      "text": "this isn't the exact,"
+    },
+    {
+      "timestamp": "3:06",
+      "text": "this isn't the exact information."
+    },
+    {
+      "timestamp": "3:08",
+      "text": "But let's imagine that the\nfrictional unemployment rate"
+    },
+    {
+      "timestamp": "3:10",
+      "text": "would be this much right over here."
+    },
+    {
+      "timestamp": "3:14",
+      "text": "And then the structural would be the rest"
+    },
+    {
+      "timestamp": "3:16",
+      "text": "to make it add up to the\nnatural rate of unemployment."
+    },
+    {
+      "timestamp": "3:20",
+      "text": "And so one thing that\nyou might immediately say"
+    },
+    {
+      "timestamp": "3:22",
+      "text": "is okay, the natural rate is made up of"
+    },
+    {
+      "timestamp": "3:24",
+      "text": "structural plus frictional unemployment"
+    },
+    {
+      "timestamp": "3:26",
+      "text": "or if you add frictional plus structural,"
+    },
+    {
+      "timestamp": "3:28",
+      "text": "you get your natural rate."
+    },
+    {
+      "timestamp": "3:29",
+      "text": "But what are these things?"
+    },
+    {
+      "timestamp": "3:32",
+      "text": "Well, structural unemployment,"
+    },
+    {
+      "timestamp": "3:34",
+      "text": "this is a situation"
+    },
+    {
+      "timestamp": "3:35",
+      "text": "where people are being counted\nin the unemployment rate,"
+    },
+    {
+      "timestamp": "3:39",
+      "text": "but there's something about,"
+    },
+    {
+      "timestamp": "3:40",
+      "text": "a disconnect between their skills"
+    },
+    {
+      "timestamp": "3:42",
+      "text": "and what employers are looking for,"
+    },
+    {
+      "timestamp": "3:44",
+      "text": "that is making it difficult\nfor them to find a job."
+    },
+    {
+      "timestamp": "3:46",
+      "text": "You could imagine"
+    },
+    {
+      "timestamp": "3:47",
+      "text": "when the car was replacing\nthe horse and buggy,"
+    },
+    {
+      "timestamp": "3:49",
+      "text": "if you are a horse and buggy driver,"
+    },
+    {
+      "timestamp": "3:51",
+      "text": "or you were good caring for horses,"
+    },
+    {
+      "timestamp": "3:53",
+      "text": "but now people were\nlooking for auto mechanics,"
+    },
+    {
+      "timestamp": "3:55",
+      "text": "or people who knew about cars,"
+    },
+    {
+      "timestamp": "3:57",
+      "text": "or people who could help\nbuild roads for cars."
+    },
+    {
+      "timestamp": "4:00",
+      "text": "Well then that would be a situation"
+    },
+    {
+      "timestamp": "4:01",
+      "text": "with structural unemployment."
+    },
+    {
+      "timestamp": "4:02",
+      "text": "Where the skills did not match the jobs."
+    },
+    {
+      "timestamp": "4:04",
+      "text": "And so over time, and there's,"
+    },
+    {
+      "timestamp": "4:06",
+      "text": "you might say, well over time"
+    },
+    {
+      "timestamp": "4:07",
+      "text": "those people would learn\nto do things for cars."
+    },
+    {
+      "timestamp": "4:09",
+      "text": "But there's always change in the economy."
+    },
+    {
+      "timestamp": "4:12",
+      "text": "If you think about it right now,"
+    },
+    {
+      "timestamp": "4:12",
+      "text": "technology is constantly evolving."
+    },
+    {
+      "timestamp": "4:14",
+      "text": "There's constantly new\nneeds in the economy,"
+    },
+    {
+      "timestamp": "4:16",
+      "text": "and so there will always\nbe some lack of fit"
+    },
+    {
+      "timestamp": "4:19",
+      "text": "between the skills that\npeople have right now"
+    },
+    {
+      "timestamp": "4:23",
+      "text": "and the skills that employers need."
+    },
+    {
+      "timestamp": "4:26",
+      "text": "It might also relate to where people are."
+    },
+    {
+      "timestamp": "4:29",
+      "text": "Where the people might not be"
+    },
+    {
+      "timestamp": "4:30",
+      "text": "in the place where the\njobs are, or vice versa."
+    },
+    {
+      "timestamp": "4:33",
+      "text": "Now, frictional unemployment."
+    },
+    {
+      "timestamp": "4:35",
+      "text": "Well, that comes out of the ideas"
+    },
+    {
+      "timestamp": "4:36",
+      "text": "that there are some frictions\nwhen you look for a job."
+    },
+    {
+      "timestamp": "4:39",
+      "text": "You've got to submit your resume,"
+    },
+    {
+      "timestamp": "4:41",
+      "text": "you have to interview around,"
+    },
+    {
+      "timestamp": "4:43",
+      "text": "everyone doesn't go directly\nfrom one job to the next."
+    },
+    {
+      "timestamp": "4:46",
+      "text": "It's a good situation to be in,"
+    },
+    {
+      "timestamp": "4:47",
+      "text": "but many times you might\nhave graduated from college,"
+    },
+    {
+      "timestamp": "4:50",
+      "text": "you are looking for a job."
+    },
+    {
+      "timestamp": "4:52",
+      "text": "Employers are looking to fill a position."
+    },
+    {
+      "timestamp": "4:54",
+      "text": "And so this is just a\nnatural state of affairs."
+    },
+    {
+      "timestamp": "4:57",
+      "text": "Over time, if technology gets better,"
+    },
+    {
+      "timestamp": "4:59",
+      "text": "if there's better ways to match jobs,"
+    },
+    {
+      "timestamp": "5:01",
+      "text": "the frictional unemployment\ncould decrease."
+    },
+    {
+      "timestamp": "5:05",
+      "text": "But it's unlikely it will ever go to zero."
+    },
+    {
+      "timestamp": "5:07",
+      "text": "That there will always be some\npeople in the labor market"
+    },
+    {
+      "timestamp": "5:10",
+      "text": "who are actively looking for a job,"
+    },
+    {
+      "timestamp": "5:12",
+      "text": "who have the skills that\nthe labor market needs,"
+    },
+    {
+      "timestamp": "5:14",
+      "text": "so they wouldn't be counted in\nthe structural unemployment,"
+    },
+    {
+      "timestamp": "5:16",
+      "text": "but they haven't found that job yet."
+    },
+    {
+      "timestamp": "5:19",
+      "text": "So I will leave you there."
+    },
+    {
+      "timestamp": "5:21",
+      "text": "And hopefully this gives\nyou an appreciation"
+    },
+    {
+      "timestamp": "5:22",
+      "text": "that you often see the unemployment rate,"
+    },
+    {
+      "timestamp": "5:25",
+      "text": "but you can think about\nit as being made up of"
+    },
+    {
+      "timestamp": "5:27",
+      "text": "the natural rate of unemployment"
+    },
+    {
+      "timestamp": "5:29",
+      "text": "and the cyclical unemployment."
+    },
+    {
+      "timestamp": "5:31",
+      "text": "And then the natural rate\nof unemployment itself,"
+    },
+    {
+      "timestamp": "5:33",
+      "text": "can be broken down further"
+    },
+    {
+      "timestamp": "5:34",
+      "text": "into structural and\nfrictional unemployment."
+    }
+  ],
+  "full_text": "- [Instructor] We've already discussed the notion of unemployment\nat length in other videos. And what we're going to do in this video is dig a little bit deeper and think about what makes\nup the unemployment rate? And just as a review,\nthe unemployment rate, it's the percentage of\npeople in the labor force who are actively looking for a job. And on this chart that you\nsee here, or this graph, from the St. Louis Federal Reserve, this brown color is the unemployment rate. And you can see how it jumps around, along with the economic cycles. These gray areas, right over here, these show recessions, and then the white areas are expansion. You can see how the unemployment rate jumps during most of these recessions, or really all of these recessions here. But then we have other things graphed. We have this thing in blue, known as the natural rate of unemployment. What is that? Well, it is what the word describes. You could view this blue line, and it's really an approximation, of what would the unemployment rate be if you did not have these economic cycles. These periods of expansion\nand then recession. In some ways, you can view it as the smoothed out unemployment rate. And so if this in brown,\nis the unemployment rate, and then in blue, right over here, you have your natural\nrate of unemployment. People will sometimes use NRU for that. The difference between the two, that's the unemployment\ncaused by the business cycle. So this is, so let's say\nif we go right over here, where we had a high unemployment rate, this difference right over here, so you could view this as the unemployment rate minus the natural rate of unemployment, minus the natural rate of unemployment, that's the unemployment that's\ncaused by the business cycle. and so that's why it is called cyclical. Cyclical unemployment. And so you could see at, during recessions or shortly\nafter recession ends, when the unemployment rate, when the regular unemployment\nrate is very high, your cyclical unemployment, the unemployment caused\ndue to the business cycle, is going to be positive. But when the economy is really humming, there, you can even have\nnegative cyclical unemployment. Right over here. Where the true unemployment rate is lower than the natural\nrate of unemployment, maybe people who are hiring, maybe business just have to hire people that aren't fully qualified\nfor the jobs, or whatever else, just because things are so\nhot at that moment in time. But then we can break\ndown things even further. We can break down this notion of natural rate of unemployment\ninto two components. You can break it down into structural, I will do that in this blue color, so structural. Structural unemployment and\nfrictional unemployment. Not fictional, frictional. (laughs) Frictional unemployment. And we don't have the\nexact data that here, but let's, I'll just draw\nsomething just to imagine. Let's just imagine, this isn't the exact, this isn't the exact information. But let's imagine that the\nfrictional unemployment rate would be this much right over here. And then the structural would be the rest to make it add up to the\nnatural rate of unemployment. And so one thing that\nyou might immediately say is okay, the natural rate is made up of structural plus frictional unemployment or if you add frictional plus structural, you get your natural rate. But what are these things? Well, structural unemployment, this is a situation where people are being counted\nin the unemployment rate, but there's something about, a disconnect between their skills and what employers are looking for, that is making it difficult\nfor them to find a job. You could imagine when the car was replacing\nthe horse and buggy, if you are a horse and buggy driver, or you were good caring for horses, but now people were\nlooking for auto mechanics, or people who knew about cars, or people who could help\nbuild roads for cars. Well then that would be a situation with structural unemployment. Where the skills did not match the jobs. And so over time, and there's, you might say, well over time those people would learn\nto do things for cars. But there's always change in the economy. If you think about it right now, technology is constantly evolving. There's constantly new\nneeds in the economy, and so there will always\nbe some lack of fit between the skills that\npeople have right now and the skills that employers need. It might also relate to where people are. Where the people might not be in the place where the\njobs are, or vice versa. Now, frictional unemployment. Well, that comes out of the ideas that there are some frictions\nwhen you look for a job. You've got to submit your resume, you have to interview around, everyone doesn't go directly\nfrom one job to the next. It's a good situation to be in, but many times you might\nhave graduated from college, you are looking for a job. Employers are looking to fill a position. And so this is just a\nnatural state of affairs. Over time, if technology gets better, if there's better ways to match jobs, the frictional unemployment\ncould decrease. But it's unlikely it will ever go to zero. That there will always be some\npeople in the labor market who are actively looking for a job, who have the skills that\nthe labor market needs, so they wouldn't be counted in\nthe structural unemployment, but they haven't found that job yet. So I will leave you there. And hopefully this gives\nyou an appreciation that you often see the unemployment rate, but you can think about\nit as being made up of the natural rate of unemployment and the cyclical unemployment. And then the natural rate\nof unemployment itself, can be broken down further into structural and\nfrictional unemployment.",
+  "segment_count": 146
+}

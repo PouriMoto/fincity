@@ -1,0 +1,19 @@
+---
+// Link to the lesson worksheet. Default file: /worksheets/<path>/<slug>-<lang>.html (convention); `file` overrides.
+import { t, locOf } from '../../lib/i18n';
+import { locate } from '../../data';
+interface Props { file?: string; title?: string }
+const { file, title } = Astro.props;
+const l = locOf(Astro.url, Astro.currentLocale);
+const hit = locate(Astro.url.pathname);
+const href = file ?? (hit ? `/worksheets/${hit.path}/${hit.slug}-${hit.lang}.html` : undefined);
+if (!href) throw new Error('Worksheet: pass `file` when used outside a lesson');
+---
+<p class="fc-worksheet"><a class="fc-btn ghost" href={href} target="_blank" rel="noopener" data-ws={href}>📄 {title ?? t(l, 'worksheet')}</a></p>
+<script>
+	import { track } from '../../lib/fc';
+	document.addEventListener('click', (e) => {
+		const a = (e.target as HTMLElement).closest<HTMLElement>('a[data-ws]');
+		if (a) track('worksheet_download', { file: a.dataset.ws });
+	});
+</script>

@@ -1,0 +1,33 @@
+schema_version: 1
+id: investing.decision-framework
+slug: decision-framework
+version: 1
+status: metadata_only
+title:
+  fa: چارچوب تصمیم‌گیری سرمایه‌گذاری
+  en: An investment decision framework
+order: 10
+estimated_minutes: 15
+source: src/data/lessons/investing/decision-framework.json
+learning_objectives: []
+measurement:
+  indicator_ids:
+  - investment_claim_evaluation
+  interpretation: Use indicator-specific labels and limitations; do not create a global financial-health score.
+activity_ids: []
+lesson_structure:
+- opening_situation
+- learning_objectives
+- short_explanation
+- worked_example_or_scenario
+- interaction
+- feedback
+- key_takeaways
+- next_action_if_relevant
+- sources
+publishing:
+  content_review_required: true
+  scientific_review_required: true
+  url_migration: preserve_existing_url
+notes: metadata_only means metadata exists in current ZIP but an MDX lesson was not found; planned means content
+  has not yet been authored. Empty learning_objectives must be authored from the lesson content before publication.

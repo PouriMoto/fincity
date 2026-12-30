@@ -1,0 +1,22 @@
+schema_version: 1
+id: investing.evaluation-decisions.investor-psychology
+version: 1
+order: 40
+status: planned
+title:
+  fa: روان‌شناسی سرمایه‌گذار
+  en: Investor psychology
+description:
+  fa: شناخت واکنش‌های رفتاری در تصمیم‌های سرمایه‌گذاری.
+  en: Recognise behavioural reactions in investment decisions.
+learning_objectives:
+- id: investing.evaluation-decisions.investor-psychology.objective.1
+  text:
+    fa: فرد بتواند شناخت واکنش‌های رفتاری در تصمیم‌های سرمایه‌گذاری.
+    en: Learners can Recognise behavioural reactions in investment decisions.
+  status: draft_for_review
+lesson_ids:
+- psychology
+activity_ids: []
+indicator_ids:
+- investment_claim_evaluation

@@ -1,0 +1,458 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/ap-microeconomics/basic-economic-concepts/cost-benefit-analysis/v/opportunity-costs",
+  "slug": "opportunity-costs",
+  "title": "Optimal Decision-making and opportunity costs",
+  "description": "A rational agent considers all costs, including explicit and implicit costs, when deciding whether or not to undertake an action. In this video, learn about how opportunity costs represent the cost of the next best alternative.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "- [Instructor] What we're\ngoing to do in this video"
+    },
+    {
+      "timestamp": "0:01",
+      "text": "is think about optimal decision\nmaking by rational agents."
+    },
+    {
+      "timestamp": "0:05",
+      "text": "And it's just thinking\nabout how would a logical,"
+    },
+    {
+      "timestamp": "0:08",
+      "text": "someone with a lot of reasoning ability,"
+    },
+    {
+      "timestamp": "0:11",
+      "text": "make optimal decisions,"
+    },
+    {
+      "timestamp": "0:12",
+      "text": "make the best decisions for themselves?"
+    },
+    {
+      "timestamp": "0:16",
+      "text": "Well they would look at the\ncosts and benefits of a decision"
+    },
+    {
+      "timestamp": "0:19",
+      "text": "and they would try to do\nthe action that maximizes"
+    },
+    {
+      "timestamp": "0:23",
+      "text": "the difference between benefits and costs."
+    },
+    {
+      "timestamp": "0:25",
+      "text": "So they would wanna maximize benefits,"
+    },
+    {
+      "timestamp": "0:28",
+      "text": "benefits minus costs."
+    },
+    {
+      "timestamp": "0:31",
+      "text": "And this is an important\nidea because I think"
+    },
+    {
+      "timestamp": "0:33",
+      "text": "all of us would like\nto be rational agents,"
+    },
+    {
+      "timestamp": "0:36",
+      "text": "logical agents, making optimal decisions."
+    },
+    {
+      "timestamp": "0:40",
+      "text": "Now when we think about\nbenefits and costs,"
+    },
+    {
+      "timestamp": "0:43",
+      "text": "benefits you might try\nto quantify it somehow,"
+    },
+    {
+      "timestamp": "0:45",
+      "text": "maybe in terms of dollars."
+    },
+    {
+      "timestamp": "0:46",
+      "text": "What's the benefit of say going to a movie"
+    },
+    {
+      "timestamp": "0:49",
+      "text": "or having some ice cream?"
+    },
+    {
+      "timestamp": "0:51",
+      "text": "And costs, we tend to\nassociate with a price,"
+    },
+    {
+      "timestamp": "0:54",
+      "text": "the cost of going to a\nmovie say might be $10."
+    },
+    {
+      "timestamp": "0:57",
+      "text": "Those types of things are\nknown as explicit costs,"
+    },
+    {
+      "timestamp": "1:01",
+      "text": "when there's an explicit\nprice associated with it."
+    },
+    {
+      "timestamp": "1:04",
+      "text": "But there's also something\nknown as implicit costs,"
+    },
+    {
+      "timestamp": "1:08",
+      "text": "and the most well-defined implicit cost"
+    },
+    {
+      "timestamp": "1:12",
+      "text": "is the idea of an opportunity cost."
+    },
+    {
+      "timestamp": "1:15",
+      "text": "And the opportunity cost in economic terms"
+    },
+    {
+      "timestamp": "1:18",
+      "text": "is defined as the cost of\nthe next best alternative."
+    },
+    {
+      "timestamp": "1:24",
+      "text": "So if I'm going to go to\na movie, there might be"
+    },
+    {
+      "timestamp": "1:27",
+      "text": "the explicit costs of\npaying for the movie,"
+    },
+    {
+      "timestamp": "1:30",
+      "text": "but then there's the implicit cost."
+    },
+    {
+      "timestamp": "1:32",
+      "text": "Maybe if I'm going to a movie,\nthat time I could've used"
+    },
+    {
+      "timestamp": "1:34",
+      "text": "for something else."
+    },
+    {
+      "timestamp": "1:35",
+      "text": "Maybe I could've earned money somehow."
+    },
+    {
+      "timestamp": "1:38",
+      "text": "And so a rational actor\nwould consider both of those"
+    },
+    {
+      "timestamp": "1:41",
+      "text": "and then compare them to the\nbenefit of going to the movie,"
+    },
+    {
+      "timestamp": "1:44",
+      "text": "and if that's what\nmaximizes the difference"
+    },
+    {
+      "timestamp": "1:46",
+      "text": "between benefits and\ncosts, well they might"
+    },
+    {
+      "timestamp": "1:48",
+      "text": "decide to do that."
+    },
+    {
+      "timestamp": "1:50",
+      "text": "Now to make this a\nlittle bit more tangible,"
+    },
+    {
+      "timestamp": "1:52",
+      "text": "let's look at that exact example."
+    },
+    {
+      "timestamp": "1:55",
+      "text": "So right over here, we are told,"
+    },
+    {
+      "timestamp": "1:58",
+      "text": "suppose you have the choice\nbetween going to a movie"
+    },
+    {
+      "timestamp": "2:01",
+      "text": "for three hours versus\nworking for three hours."
+    },
+    {
+      "timestamp": "2:04",
+      "text": "Movie tickets cost $10."
+    },
+    {
+      "timestamp": "2:07",
+      "text": "If you work, you can earn\n$30 an hour mowing lawns,"
+    },
+    {
+      "timestamp": "2:11",
+      "text": "$12 an hour working in an ice cream shop,"
+    },
+    {
+      "timestamp": "2:14",
+      "text": "or $10 an hour weeding your aunt's garden."
+    },
+    {
+      "timestamp": "2:18",
+      "text": "What is the opportunity\ncost of going to a movie"
+    },
+    {
+      "timestamp": "2:21",
+      "text": "for three hours?"
+    },
+    {
+      "timestamp": "2:22",
+      "text": "And what is the total cost?"
+    },
+    {
+      "timestamp": "2:24",
+      "text": "So pause this video and see\nif you can figure that out."
+    },
+    {
+      "timestamp": "2:27",
+      "text": "All right well we just have\nto go back to the definition."
+    },
+    {
+      "timestamp": "2:29",
+      "text": "The opportunity cost is the cost"
+    },
+    {
+      "timestamp": "2:31",
+      "text": "of the next best alternative."
+    },
+    {
+      "timestamp": "2:34",
+      "text": "So what is the next best\nalternative to going to the movie?"
+    },
+    {
+      "timestamp": "2:39",
+      "text": "Well, I can make the most\nmoney if I am mowing lawns,"
+    },
+    {
+      "timestamp": "2:43",
+      "text": "if I am mowing lawns."
+    },
+    {
+      "timestamp": "2:45",
+      "text": "And so my opportunity cost\nis going to be $30 an hour,"
+    },
+    {
+      "timestamp": "2:49",
+      "text": "and if I'm going to a movie,\nthat would've been three hours"
+    },
+    {
+      "timestamp": "2:52",
+      "text": "that I would not have\nbeen able to mow lawns."
+    },
+    {
+      "timestamp": "2:54",
+      "text": "And so my opportunity cost, I'll write OC,"
+    },
+    {
+      "timestamp": "2:56",
+      "text": "I'm not talking about Orange County,"
+    },
+    {
+      "timestamp": "2:59",
+      "text": "the opportunity cost right\nover here is going to be"
+    },
+    {
+      "timestamp": "3:02",
+      "text": "$30 an hour times three hours,"
+    },
+    {
+      "timestamp": "3:05",
+      "text": "so 30 times three, which\nis going to be a $90,"
+    },
+    {
+      "timestamp": "3:09",
+      "text": "$90 opportunity cost."
+    },
+    {
+      "timestamp": "3:12",
+      "text": "Now some of you might be\nsaying, well what about"
+    },
+    {
+      "timestamp": "3:14",
+      "text": "the $12 an hour for an ice\ncream shop or $10 an hour"
+    },
+    {
+      "timestamp": "3:16",
+      "text": "for weeding your aunt's garden?"
+    },
+    {
+      "timestamp": "3:19",
+      "text": "Well, those weren't the\nnext best alternative."
+    },
+    {
+      "timestamp": "3:21",
+      "text": "The next best alternative\nwas mowing the lawn."
+    },
+    {
+      "timestamp": "3:25",
+      "text": "Some people might be confused and say,"
+    },
+    {
+      "timestamp": "3:26",
+      "text": "okay I'm gonna add all of\nthese together per hour"
+    },
+    {
+      "timestamp": "3:29",
+      "text": "and multiply by three, but\nyou're not gonna be able"
+    },
+    {
+      "timestamp": "3:31",
+      "text": "to do all three of these things."
+    },
+    {
+      "timestamp": "3:32",
+      "text": "You're going to have to pick one of them."
+    },
+    {
+      "timestamp": "3:34",
+      "text": "And we're assuming that maybe\nthere aren't any extra costs"
+    },
+    {
+      "timestamp": "3:38",
+      "text": "that are not, maybe you get\nextra tired from mowing lawns"
+    },
+    {
+      "timestamp": "3:42",
+      "text": "versus working in an ice cream shop,"
+    },
+    {
+      "timestamp": "3:44",
+      "text": "but we're trying to simplify things,"
+    },
+    {
+      "timestamp": "3:45",
+      "text": "so let's not get overly\ncomplicated right now."
+    },
+    {
+      "timestamp": "3:48",
+      "text": "So at a very face level\nor at a high level,"
+    },
+    {
+      "timestamp": "3:51",
+      "text": "the next best alternative"
+    },
+    {
+      "timestamp": "3:53",
+      "text": "is making $30 an hour mowing lawns."
+    },
+    {
+      "timestamp": "3:56",
+      "text": "So that would be the opportunity cost."
+    },
+    {
+      "timestamp": "3:58",
+      "text": "Now what would be the total cost?"
+    },
+    {
+      "timestamp": "4:00",
+      "text": "Well the total cost would be\nthe sum of the implicit costs,"
+    },
+    {
+      "timestamp": "4:04",
+      "text": "which is opportunity cost\nis an example of that,"
+    },
+    {
+      "timestamp": "4:07",
+      "text": "plus the explicit cost."
+    },
+    {
+      "timestamp": "4:09",
+      "text": "So the implicit costs, we\nalready talked about that,"
+    },
+    {
+      "timestamp": "4:12",
+      "text": "that is $90."
+    },
+    {
+      "timestamp": "4:14",
+      "text": "That's the cost of not,\nthat's the opportunity cost"
+    },
+    {
+      "timestamp": "4:17",
+      "text": "of not mowing lawns."
+    },
+    {
+      "timestamp": "4:18",
+      "text": "And then to that you're\ngonna add the explicit cost"
+    },
+    {
+      "timestamp": "4:22",
+      "text": "of just the price of the movie ticket."
+    },
+    {
+      "timestamp": "4:23",
+      "text": "For $10 you get to watch\na movie for three hours."
+    },
+    {
+      "timestamp": "4:26",
+      "text": "So there's a $10 explicit cost."
+    },
+    {
+      "timestamp": "4:28",
+      "text": "So the total cost of going\nto the movie is $100."
+    },
+    {
+      "timestamp": "4:32",
+      "text": "And so how would an optimal decision"
+    },
+    {
+      "timestamp": "4:35",
+      "text": "or how would a rational\nagent use this information"
+    },
+    {
+      "timestamp": "4:38",
+      "text": "to make an optimal decision?"
+    },
+    {
+      "timestamp": "4:40",
+      "text": "Well they would wanna\ncompare that to the benefit"
+    },
+    {
+      "timestamp": "4:42",
+      "text": "of going to a movie."
+    },
+    {
+      "timestamp": "4:44",
+      "text": "And so if they could\nquantify that benefit somehow"
+    },
+    {
+      "timestamp": "4:46",
+      "text": "and say oh, yeah, the benefit\nto me of going to a movie"
+    },
+    {
+      "timestamp": "4:50",
+      "text": "is $200 and that difference\nbetween $200 and $100,"
+    },
+    {
+      "timestamp": "4:54",
+      "text": "that's the best difference that I can get"
+    },
+    {
+      "timestamp": "4:56",
+      "text": "out of all of my choices between\nmy benefits and my costs."
+    },
+    {
+      "timestamp": "5:00",
+      "text": "Well then I'm going to go to that movie."
+    },
+    {
+      "timestamp": "5:03",
+      "text": "So I will leave you there\nand in future videos,"
+    },
+    {
+      "timestamp": "5:05",
+      "text": "we'll dig a little bit deeper into this."
+    }
+  ],
+  "full_text": "- [Instructor] What we're\ngoing to do in this video is think about optimal decision\nmaking by rational agents. And it's just thinking\nabout how would a logical, someone with a lot of reasoning ability, make optimal decisions, make the best decisions for themselves? Well they would look at the\ncosts and benefits of a decision and they would try to do\nthe action that maximizes the difference between benefits and costs. So they would wanna maximize benefits, benefits minus costs. And this is an important\nidea because I think all of us would like\nto be rational agents, logical agents, making optimal decisions. Now when we think about\nbenefits and costs, benefits you might try\nto quantify it somehow, maybe in terms of dollars. What's the benefit of say going to a movie or having some ice cream? And costs, we tend to\nassociate with a price, the cost of going to a\nmovie say might be $10. Those types of things are\nknown as explicit costs, when there's an explicit\nprice associated with it. But there's also something\nknown as implicit costs, and the most well-defined implicit cost is the idea of an opportunity cost. And the opportunity cost in economic terms is defined as the cost of\nthe next best alternative. So if I'm going to go to\na movie, there might be the explicit costs of\npaying for the movie, but then there's the implicit cost. Maybe if I'm going to a movie,\nthat time I could've used for something else. Maybe I could've earned money somehow. And so a rational actor\nwould consider both of those and then compare them to the\nbenefit of going to the movie, and if that's what\nmaximizes the difference between benefits and\ncosts, well they might decide to do that. Now to make this a\nlittle bit more tangible, let's look at that exact example. So right over here, we are told, suppose you have the choice\nbetween going to a movie for three hours versus\nworking for three hours. Movie tickets cost $10. If you work, you can earn\n$30 an hour mowing lawns, $12 an hour working in an ice cream shop, or $10 an hour weeding your aunt's garden. What is the opportunity\ncost of going to a movie for three hours? And what is the total cost? So pause this video and see\nif you can figure that out. All right well we just have\nto go back to the definition. The opportunity cost is the cost of the next best alternative. So what is the next best\nalternative to going to the movie? Well, I can make the most\nmoney if I am mowing lawns, if I am mowing lawns. And so my opportunity cost\nis going to be $30 an hour, and if I'm going to a movie,\nthat would've been three hours that I would not have\nbeen able to mow lawns. And so my opportunity cost, I'll write OC, I'm not talking about Orange County, the opportunity cost right\nover here is going to be $30 an hour times three hours, so 30 times three, which\nis going to be a $90, $90 opportunity cost. Now some of you might be\nsaying, well what about the $12 an hour for an ice\ncream shop or $10 an hour for weeding your aunt's garden? Well, those weren't the\nnext best alternative. The next best alternative\nwas mowing the lawn. Some people might be confused and say, okay I'm gonna add all of\nthese together per hour and multiply by three, but\nyou're not gonna be able to do all three of these things. You're going to have to pick one of them. And we're assuming that maybe\nthere aren't any extra costs that are not, maybe you get\nextra tired from mowing lawns versus working in an ice cream shop, but we're trying to simplify things, so let's not get overly\ncomplicated right now. So at a very face level\nor at a high level, the next best alternative is making $30 an hour mowing lawns. So that would be the opportunity cost. Now what would be the total cost? Well the total cost would be\nthe sum of the implicit costs, which is opportunity cost\nis an example of that, plus the explicit cost. So the implicit costs, we\nalready talked about that, that is $90. That's the cost of not,\nthat's the opportunity cost of not mowing lawns. And then to that you're\ngonna add the explicit cost of just the price of the movie ticket. For $10 you get to watch\na movie for three hours. So there's a $10 explicit cost. So the total cost of going\nto the movie is $100. And so how would an optimal decision or how would a rational\nagent use this information to make an optimal decision? Well they would wanna\ncompare that to the benefit of going to a movie. And so if they could\nquantify that benefit somehow and say oh, yeah, the benefit\nto me of going to a movie is $200 and that difference\nbetween $200 and $100, that's the best difference that I can get out of all of my choices between\nmy benefits and my costs. Well then I'm going to go to that movie. So I will leave you there\nand in future videos, we'll dig a little bit deeper into this.",
+  "segment_count": 112
+}

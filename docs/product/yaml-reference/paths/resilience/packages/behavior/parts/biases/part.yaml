@@ -1,0 +1,23 @@
+schema_version: 1
+id: resilience.behavior.biases
+version: 1
+order: 20
+status: planned
+title:
+  fa: سوگیری‌ها و میان‌برهای تصمیم‌گیری
+  en: Decision biases and heuristics
+description:
+  fa: شناخت میان‌برهای ذهنی و بررسی اثر آن‌ها در موقعیت‌های مالی.
+  en: Recognise mental shortcuts and examine their effects in financial situations.
+learning_objectives:
+- id: resilience.behavior.biases.objective.1
+  text:
+    fa: فرد بتواند شناخت میان‌برهای ذهنی و بررسی اثر آن‌ها در موقعیت‌های مالی.
+    en: Learners can Recognise mental shortcuts and examine their effects in financial situations.
+  status: draft_for_review
+lesson_ids:
+- decision-biases
+- mental-accounting
+activity_ids: []
+indicator_ids:
+- decision_bias_knowledge

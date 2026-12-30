@@ -1,0 +1,350 @@
+{
+  "url": "https://www.khanacademy.org/math/financial-mathematics-tx-teks/x647545bbd61df4a7:loans-and-debt/x647545bbd61df4a7:terms-of-borrowing/v/apr",
+  "slug": "apr",
+  "title": "Credit 101: What is APR and why does it matter?",
+  "description": "APR stands for Annual Percentage Rate, which tells you how much it costs to borrow money for a year. It includes interest and fees, so it helps you understand the true cost of borrowing and makes it easier to compare different loans or credit cards.",
+  "segments": [
+    {
+      "timestamp": "0:01",
+      "text": "- Let's talk a little bit about credit"
+    },
+    {
+      "timestamp": "0:02",
+      "text": "and in particular, how\nmuch you pay for credit."
+    },
+    {
+      "timestamp": "0:05",
+      "text": "So just as a reminder, credit\nis essentially the ability"
+    },
+    {
+      "timestamp": "0:09",
+      "text": "or when you actually\nborrow from someone else."
+    },
+    {
+      "timestamp": "0:11",
+      "text": "It could take the form of a mortgage"
+    },
+    {
+      "timestamp": "0:13",
+      "text": "where say you're borrowing\nmoney to buy a house,"
+    },
+    {
+      "timestamp": "0:16",
+      "text": "or it could take the form of a credit card"
+    },
+    {
+      "timestamp": "0:17",
+      "text": "where when you purchase\nthings with that credit card"
+    },
+    {
+      "timestamp": "0:20",
+      "text": "you are borrowing money\nfrom the bank issuer"
+    },
+    {
+      "timestamp": "0:22",
+      "text": "in order to purchase whatever you want."
+    },
+    {
+      "timestamp": "0:24",
+      "text": "Now, credit can be useful,"
+    },
+    {
+      "timestamp": "0:26",
+      "text": "it could be convenient in\nthe case of a credit card"
+    },
+    {
+      "timestamp": "0:29",
+      "text": "where you don't have to carry cash around."
+    },
+    {
+      "timestamp": "0:31",
+      "text": "Some places only accept\ncredit or a credit card,"
+    },
+    {
+      "timestamp": "0:35",
+      "text": "and it can help you sometimes\nmake good investments."
+    },
+    {
+      "timestamp": "0:38",
+      "text": "For example, if you borrow money"
+    },
+    {
+      "timestamp": "0:41",
+      "text": "in order to make an investment\nthat's going to return"
+    },
+    {
+      "timestamp": "0:43",
+      "text": "more money than you put in."
+    },
+    {
+      "timestamp": "0:44",
+      "text": "But you have to be careful,"
+    },
+    {
+      "timestamp": "0:45",
+      "text": "there's always some risk involved,"
+    },
+    {
+      "timestamp": "0:47",
+      "text": "that actually could be a\ngood financial decision."
+    },
+    {
+      "timestamp": "0:50",
+      "text": "Now, we also have to be\nvery, very, very careful,"
+    },
+    {
+      "timestamp": "0:53",
+      "text": "especially, if you're using\ncredit to buy something"
+    },
+    {
+      "timestamp": "0:58",
+      "text": "that isn't an investment."
+    },
+    {
+      "timestamp": "0:59",
+      "text": "That's really just all about consumption."
+    },
+    {
+      "timestamp": "1:01",
+      "text": "Hey, there's a new outfit I want"
+    },
+    {
+      "timestamp": "1:03",
+      "text": "I'm going to use credit for it."
+    },
+    {
+      "timestamp": "1:04",
+      "text": "Maybe you're using it for the convenience"
+    },
+    {
+      "timestamp": "1:06",
+      "text": "and you're going to pay off the balance"
+    },
+    {
+      "timestamp": "1:07",
+      "text": "at the end of the month,"
+    },
+    {
+      "timestamp": "1:09",
+      "text": "but if you are using it"
+    },
+    {
+      "timestamp": "1:10",
+      "text": "because you actually don't have the money"
+    },
+    {
+      "timestamp": "1:12",
+      "text": "that is a bad sign."
+    },
+    {
+      "timestamp": "1:13",
+      "text": "That is a sign that you\nare spending more money"
+    },
+    {
+      "timestamp": "1:15",
+      "text": "than you are bringing in,"
+    },
+    {
+      "timestamp": "1:16",
+      "text": "and you're using credit to\nkind of not notice that."
+    },
+    {
+      "timestamp": "1:20",
+      "text": "And the reason why that's\na big deal was one,"
+    },
+    {
+      "timestamp": "1:22",
+      "text": "you are spending unsustainably,"
+    },
+    {
+      "timestamp": "1:23",
+      "text": "but the other issue is there is usually"
+    },
+    {
+      "timestamp": "1:25",
+      "text": "a pretty significant cost\nespecially to credit cards."
+    },
+    {
+      "timestamp": "1:29",
+      "text": "All credit, someone is\ngoing to charge you interest"
+    },
+    {
+      "timestamp": "1:32",
+      "text": "for the amount that you borrow"
+    },
+    {
+      "timestamp": "1:33",
+      "text": "and there's usually going to\nbe some fees on top of that."
+    },
+    {
+      "timestamp": "1:35",
+      "text": "And one way to think\nabout the cost of credit"
+    },
+    {
+      "timestamp": "1:38",
+      "text": "you'll see something called APR."
+    },
+    {
+      "timestamp": "1:40",
+      "text": "These are annual percentage rate."
+    },
+    {
+      "timestamp": "1:42",
+      "text": "And what they do in the\ncase of a credit card,"
+    },
+    {
+      "timestamp": "1:46",
+      "text": "they look at your average daily balance"
+    },
+    {
+      "timestamp": "1:48",
+      "text": "and they're gonna charge you\na certain amount of interest"
+    },
+    {
+      "timestamp": "1:50",
+      "text": "plus fees on that average daily balance."
+    },
+    {
+      "timestamp": "1:53",
+      "text": "Now, if you were to just\nkeep that balance all year,"
+    },
+    {
+      "timestamp": "1:56",
+      "text": "you would actually have to compound"
+    },
+    {
+      "timestamp": "1:58",
+      "text": "that average daily balance by 365 days."
+    },
+    {
+      "timestamp": "2:01",
+      "text": "But to simplify the calculation,"
+    },
+    {
+      "timestamp": "2:03",
+      "text": "APR just takes how much interest\nyou would pay times 365."
+    },
+    {
+      "timestamp": "2:08",
+      "text": "So it actually understates a little bit."
+    },
+    {
+      "timestamp": "2:10",
+      "text": "It's actually the interest\nplus the fees you would pay"
+    },
+    {
+      "timestamp": "2:12",
+      "text": "as a percentage times 365\nwhich actually understates"
+    },
+    {
+      "timestamp": "2:16",
+      "text": "a little bit what you would pay"
+    },
+    {
+      "timestamp": "2:18",
+      "text": "if you actually had to compound."
+    },
+    {
+      "timestamp": "2:20",
+      "text": "But it's a good standardized\nmeasure of roughly"
+    },
+    {
+      "timestamp": "2:23",
+      "text": "what you're going to pay for a loan."
+    },
+    {
+      "timestamp": "2:24",
+      "text": "It's not uncommon for a credit card APR"
+    },
+    {
+      "timestamp": "2:27",
+      "text": "to be in the high 10s or even in the 20s."
+    },
+    {
+      "timestamp": "2:29",
+      "text": "In some cases I've even\nseen them in the 30% range."
+    },
+    {
+      "timestamp": "2:34",
+      "text": "That's a lot of expense\nto pay to borrow money,"
+    },
+    {
+      "timestamp": "2:37",
+      "text": "especially if you're not\nusing it for investments."
+    },
+    {
+      "timestamp": "2:40",
+      "text": "Mortgages will also have APRs"
+    },
+    {
+      "timestamp": "2:42",
+      "text": "although they will be significantly lower,"
+    },
+    {
+      "timestamp": "2:44",
+      "text": "mainly because of people lending to you,"
+    },
+    {
+      "timestamp": "2:46",
+      "text": "view that as a safer bet\nfrom their point of view."
+    },
+    {
+      "timestamp": "2:49",
+      "text": "And even when you're using credit"
+    },
+    {
+      "timestamp": "2:52",
+      "text": "for what you think are investments,"
+    },
+    {
+      "timestamp": "2:54",
+      "text": "you have to be very conscientious of risk"
+    },
+    {
+      "timestamp": "2:56",
+      "text": "because credit is really\na way of getting leverage"
+    },
+    {
+      "timestamp": "2:58",
+      "text": "and we can talk more about\nthat in other videos."
+    },
+    {
+      "timestamp": "3:01",
+      "text": "It can magnify how much you make"
+    },
+    {
+      "timestamp": "3:03",
+      "text": "if say the asset increases in value,"
+    },
+    {
+      "timestamp": "3:05",
+      "text": "but it can also magnify how much you lose"
+    },
+    {
+      "timestamp": "3:08",
+      "text": "if the asset decreases in value."
+    },
+    {
+      "timestamp": "3:09",
+      "text": "We'll talk about that at other times."
+    },
+    {
+      "timestamp": "3:11",
+      "text": "But generally speaking, be\nvery careful about credit,"
+    },
+    {
+      "timestamp": "3:14",
+      "text": "especially if you're using\nit to consume versus invest."
+    },
+    {
+      "timestamp": "3:18",
+      "text": "And look at that APR,\nit's a standardized way"
+    },
+    {
+      "timestamp": "3:21",
+      "text": "of really getting a sense\nof how costly that loan is."
+    }
+  ],
+  "full_text": "- Let's talk a little bit about credit and in particular, how\nmuch you pay for credit. So just as a reminder, credit\nis essentially the ability or when you actually\nborrow from someone else. It could take the form of a mortgage where say you're borrowing\nmoney to buy a house, or it could take the form of a credit card where when you purchase\nthings with that credit card you are borrowing money\nfrom the bank issuer in order to purchase whatever you want. Now, credit can be useful, it could be convenient in\nthe case of a credit card where you don't have to carry cash around. Some places only accept\ncredit or a credit card, and it can help you sometimes\nmake good investments. For example, if you borrow money in order to make an investment\nthat's going to return more money than you put in. But you have to be careful, there's always some risk involved, that actually could be a\ngood financial decision. Now, we also have to be\nvery, very, very careful, especially, if you're using\ncredit to buy something that isn't an investment. That's really just all about consumption. Hey, there's a new outfit I want I'm going to use credit for it. Maybe you're using it for the convenience and you're going to pay off the balance at the end of the month, but if you are using it because you actually don't have the money that is a bad sign. That is a sign that you\nare spending more money than you are bringing in, and you're using credit to\nkind of not notice that. And the reason why that's\na big deal was one, you are spending unsustainably, but the other issue is there is usually a pretty significant cost\nespecially to credit cards. All credit, someone is\ngoing to charge you interest for the amount that you borrow and there's usually going to\nbe some fees on top of that. And one way to think\nabout the cost of credit you'll see something called APR. These are annual percentage rate. And what they do in the\ncase of a credit card, they look at your average daily balance and they're gonna charge you\na certain amount of interest plus fees on that average daily balance. Now, if you were to just\nkeep that balance all year, you would actually have to compound that average daily balance by 365 days. But to simplify the calculation, APR just takes how much interest\nyou would pay times 365. So it actually understates a little bit. It's actually the interest\nplus the fees you would pay as a percentage times 365\nwhich actually understates a little bit what you would pay if you actually had to compound. But it's a good standardized\nmeasure of roughly what you're going to pay for a loan. It's not uncommon for a credit card APR to be in the high 10s or even in the 20s. In some cases I've even\nseen them in the 30% range. That's a lot of expense\nto pay to borrow money, especially if you're not\nusing it for investments. Mortgages will also have APRs although they will be significantly lower, mainly because of people lending to you, view that as a safer bet\nfrom their point of view. And even when you're using credit for what you think are investments, you have to be very conscientious of risk because credit is really\na way of getting leverage and we can talk more about\nthat in other videos. It can magnify how much you make if say the asset increases in value, but it can also magnify how much you lose if the asset decreases in value. We'll talk about that at other times. But generally speaking, be\nvery careful about credit, especially if you're using\nit to consume versus invest. And look at that APR,\nit's a standardized way of really getting a sense\nof how costly that loan is.",
+  "segment_count": 85
+}

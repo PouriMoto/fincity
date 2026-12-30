@@ -1,0 +1,95 @@
+{
+ "order": 70,
+ "title": {
+  "fa": "یکپارچه‌سازی سیستم تاب‌آوری",
+  "en": "Integrating a Resilience System"
+ },
+ "status": "active",
+ "lessons": [
+  "resilience-system"
+ ],
+ "parts": [
+  {
+   "id": "why-a-system-not-separate-tricks",
+   "lesson": "resilience-system",
+   "title": {
+    "fa": "چرا سیستم، نه چند ترفند جدا؟",
+    "en": "Why a system, not separate tricks?"
+   },
+   "anchor": {
+    "fa": "چرا-سیستم-نه-چند-ترفند-جدا",
+    "en": "why-a-system-not-separate-tricks"
+   }
+  },
+  {
+   "id": "the-six-pillars-of-resilience",
+   "lesson": "resilience-system",
+   "title": {
+    "fa": "شش ستون تاب‌آوری",
+    "en": "The six pillars of resilience"
+   },
+   "anchor": {
+    "fa": "شش-ستون-تابآوری",
+    "en": "the-six-pillars-of-resilience"
+   }
+  },
+  {
+   "id": "scoring-the-weakest-link",
+   "lesson": "resilience-system",
+   "title": {
+    "fa": "امتیازدهی: ضعیف‌ترین حلقه",
+    "en": "Scoring: the weakest link"
+   },
+   "anchor": {
+    "fa": "امتیازدهی-ضعیفترین-حلقه",
+    "en": "scoring-the-weakest-link"
+   }
+  },
+  {
+   "id": "the-90-day-plan-one-change-a-month",
+   "lesson": "resilience-system",
+   "title": {
+    "fa": "برنامه‌ی ۹۰ روزه: یک تغییر در هر ماه",
+    "en": "The 90-day plan: one change a month"
+   },
+   "anchor": {
+    "fa": "برنامهی-۹۰-روزه-یک-تغییر-در-هر-ماه",
+    "en": "the-90-day-plan-one-change-a-month"
+   }
+  },
+  {
+   "id": "the-twenty-minute-monthly-review",
+   "lesson": "resilience-system",
+   "title": {
+    "fa": "بازبینی ماهانه‌ی بیست‌دقیقه‌ای",
+    "en": "The twenty-minute monthly review"
+   },
+   "anchor": {
+    "fa": "بازبینی-ماهانهی-بیستدقیقهای",
+    "en": "the-twenty-minute-monthly-review"
+   }
+  },
+  {
+   "id": "when-life-changes",
+   "lesson": "resilience-system",
+   "title": {
+    "fa": "وقتی زندگی تغییر می‌کند",
+    "en": "When life changes"
+   },
+   "anchor": {
+    "fa": "وقتی-زندگی-تغییر-میکند",
+    "en": "when-life-changes"
+   }
+  }
+ ],
+ "activities": [
+  "resilience.resilience-system.worksheet"
+ ],
+ "indicators": [
+  "cashflow_mapping",
+  "budget_plan_created",
+  "risk_review_completed",
+  "shock_scenario_decision",
+  "financial_habit_followthrough"
+ ]
+}

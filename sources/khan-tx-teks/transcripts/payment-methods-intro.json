@@ -1,0 +1,658 @@
+{
+  "url": "https://www.khanacademy.org/math/financial-mathematics-tx-teks/x647545bbd61df4a7:budgeting-and-saving/x647545bbd61df4a7:payment-methods/v/payment-methods-intro",
+  "slug": "payment-methods-intro",
+  "title": "Payment methods intro",
+  "description": "Cash is one of the oldest and most straightforward payment methods, where consumers simply exchange physical currency for goods or services. Credit cards allow people to buy now and pay later, using a line of credit that can be paid off in installments. Other options, such as layaway, rent-to-own, and installment plans, let consumers reserve or receive an item immediately, but pay for it over time.",
+  "segments": [
+    {
+      "timestamp": "0:01",
+      "text": "- Hi, everyone, Sal\nhere, and in this video,"
+    },
+    {
+      "timestamp": "0:02",
+      "text": "we're gonna talk a little bit\nabout how you pay for things,"
+    },
+    {
+      "timestamp": "0:05",
+      "text": "and you're probably\nalready familiar with this,"
+    },
+    {
+      "timestamp": "0:06",
+      "text": "but maybe we'll get into\na little bit more detail"
+    },
+    {
+      "timestamp": "0:08",
+      "text": "than you might have fully realized."
+    },
+    {
+      "timestamp": "0:11",
+      "text": "So the most basic form of\npayment is cash, like this."
+    },
+    {
+      "timestamp": "0:16",
+      "text": "I'm sure that y'all are all\nvery familiar with this,"
+    },
+    {
+      "timestamp": "0:19",
+      "text": "and this has some advantages."
+    },
+    {
+      "timestamp": "0:21",
+      "text": "It's accepted almost everywhere."
+    },
+    {
+      "timestamp": "0:24",
+      "text": "In fact, by law, it needs to be accepted,"
+    },
+    {
+      "timestamp": "0:25",
+      "text": "although I have seen a few situations"
+    },
+    {
+      "timestamp": "0:27",
+      "text": "where people don't want to accept it"
+    },
+    {
+      "timestamp": "0:29",
+      "text": "because you gotta carry it\naround, it might not be safe,"
+    },
+    {
+      "timestamp": "0:32",
+      "text": "or they just might not\nhave the change necessary"
+    },
+    {
+      "timestamp": "0:35",
+      "text": "to give you back whatever you\nneed to get back in change."
+    },
+    {
+      "timestamp": "0:38",
+      "text": "But that's what's useful\nabout it. It's very simple."
+    },
+    {
+      "timestamp": "0:41",
+      "text": "Use it everywhere, you\ndon't need technology."
+    },
+    {
+      "timestamp": "0:44",
+      "text": "You don't need to plug into\nsome type of credit card system"
+    },
+    {
+      "timestamp": "0:46",
+      "text": "in order to verify that\nsomeone has the funds,"
+    },
+    {
+      "timestamp": "0:49",
+      "text": "because the cash is right there."
+    },
+    {
+      "timestamp": "0:51",
+      "text": "The negatives, it's a\nlittle bit extra stuff"
+    },
+    {
+      "timestamp": "0:54",
+      "text": "that you gotta carry around,\nit might not be so safe,"
+    },
+    {
+      "timestamp": "0:57",
+      "text": "and you have all of the\nwork of giving you cash,"
+    },
+    {
+      "timestamp": "1:01",
+      "text": "getting change, putting\nthat change in your pocket,"
+    },
+    {
+      "timestamp": "1:03",
+      "text": "and then that change drops into your sofa"
+    },
+    {
+      "timestamp": "1:05",
+      "text": "and then you never see it again,"
+    },
+    {
+      "timestamp": "1:07",
+      "text": "and it's not the easiest to keep track of."
+    },
+    {
+      "timestamp": "1:10",
+      "text": "If I withdraw a bunch of\ncash from my bank account"
+    },
+    {
+      "timestamp": "1:12",
+      "text": "and then I use it on different things,"
+    },
+    {
+      "timestamp": "1:13",
+      "text": "later on, when I go to my bank account,"
+    },
+    {
+      "timestamp": "1:15",
+      "text": "I have no idea what I spent that money on,"
+    },
+    {
+      "timestamp": "1:17",
+      "text": "and so it's hard for doing\nthings like budgeting"
+    },
+    {
+      "timestamp": "1:19",
+      "text": "or keeping track of my finances,"
+    },
+    {
+      "timestamp": "1:22",
+      "text": "but cash is always\nprobably part of our mix."
+    },
+    {
+      "timestamp": "1:26",
+      "text": "Now, the next thing, and actually,"
+    },
+    {
+      "timestamp": "1:27",
+      "text": "I'll talk about them together,"
+    },
+    {
+      "timestamp": "1:29",
+      "text": "that you might be familiar with,"
+    },
+    {
+      "timestamp": "1:30",
+      "text": "when you just see what I'm holding here,"
+    },
+    {
+      "timestamp": "1:31",
+      "text": "you say, oh, those are credit cards,"
+    },
+    {
+      "timestamp": "1:32",
+      "text": "but when you look a\nlittle bit more closely,"
+    },
+    {
+      "timestamp": "1:34",
+      "text": "this one right over here is a credit card,"
+    },
+    {
+      "timestamp": "1:36",
+      "text": "and I covered up the important\ninformation for good reason,"
+    },
+    {
+      "timestamp": "1:39",
+      "text": "'cause I don't want you to\nhave my credit card number,"
+    },
+    {
+      "timestamp": "1:41",
+      "text": "and this is a debit card."
+    },
+    {
+      "timestamp": "1:44",
+      "text": "Now, they look the same, and\nthey'll oftentimes say things"
+    },
+    {
+      "timestamp": "1:47",
+      "text": "like Visa on it or MasterCard on it,"
+    },
+    {
+      "timestamp": "1:49",
+      "text": "because they're plugging\ninto that credit card system"
+    },
+    {
+      "timestamp": "1:51",
+      "text": "in order for payment,\nbut what is happening"
+    },
+    {
+      "timestamp": "1:54",
+      "text": "between a credit card and a debit card"
+    },
+    {
+      "timestamp": "1:57",
+      "text": "is actually quite different."
+    },
+    {
+      "timestamp": "1:59",
+      "text": "A debit card, the money is coming straight"
+    },
+    {
+      "timestamp": "2:01",
+      "text": "from your bank account."
+    },
+    {
+      "timestamp": "2:03",
+      "text": "So you spend $50 on your debit card,"
+    },
+    {
+      "timestamp": "2:06",
+      "text": "then when you go back\nto your bank account,"
+    },
+    {
+      "timestamp": "2:07",
+      "text": "you're gonna see that it\njust took that $50 out."
+    },
+    {
+      "timestamp": "2:10",
+      "text": "A credit card, on the other hand,"
+    },
+    {
+      "timestamp": "2:12",
+      "text": "you are borrowing that money."
+    },
+    {
+      "timestamp": "2:14",
+      "text": "So you spend money on your credit card,"
+    },
+    {
+      "timestamp": "2:16",
+      "text": "you're borrowing it from\nthe credit card issuer,"
+    },
+    {
+      "timestamp": "2:19",
+      "text": "and you need to, well,\nif you do pay it on time,"
+    },
+    {
+      "timestamp": "2:22",
+      "text": "you won't pay any interest on it,"
+    },
+    {
+      "timestamp": "2:24",
+      "text": "but then if you don't pay it on time,"
+    },
+    {
+      "timestamp": "2:26",
+      "text": "you're essentially going to\ncontinue to borrow that money,"
+    },
+    {
+      "timestamp": "2:28",
+      "text": "and we talk about that in other videos,"
+    },
+    {
+      "timestamp": "2:30",
+      "text": "and you could pay some\ninterest, and in fact,"
+    },
+    {
+      "timestamp": "2:32",
+      "text": "you'll probably pay\nsignificant interest on it."
+    },
+    {
+      "timestamp": "2:34",
+      "text": "So both of these can be very convenient,"
+    },
+    {
+      "timestamp": "2:37",
+      "text": "and oftentimes, you'll\nsee credit card issuers"
+    },
+    {
+      "timestamp": "2:38",
+      "text": "give you all sorts of incentives,"
+    },
+    {
+      "timestamp": "2:40",
+      "text": "things like, you can see on\nmine, it says cash rewards."
+    },
+    {
+      "timestamp": "2:43",
+      "text": "It'll give you 1%, 2%, 3%,"
+    },
+    {
+      "timestamp": "2:45",
+      "text": "maybe rewards for gas or for\ntravel or something like that,"
+    },
+    {
+      "timestamp": "2:49",
+      "text": "but you always have to think,\nwhy are they doing that?"
+    },
+    {
+      "timestamp": "2:52",
+      "text": "Why are they giving you\nback something of value?"
+    },
+    {
+      "timestamp": "2:54",
+      "text": "Well, because their statisticians know"
+    },
+    {
+      "timestamp": "2:55",
+      "text": "that a lot of people like that,"
+    },
+    {
+      "timestamp": "2:58",
+      "text": "but then they end up putting\na balance on their credit card"
+    },
+    {
+      "timestamp": "3:00",
+      "text": "and paying very, very high interest on it,"
+    },
+    {
+      "timestamp": "3:02",
+      "text": "and so it might pay off\nfor them in the long run"
+    },
+    {
+      "timestamp": "3:05",
+      "text": "to give you something back"
+    },
+    {
+      "timestamp": "3:06",
+      "text": "so that they can charge\nyou large interest,"
+    },
+    {
+      "timestamp": "3:08",
+      "text": "so be very careful, and\nalso, on the other side,"
+    },
+    {
+      "timestamp": "3:12",
+      "text": "there could be some benefits\nhere above and beyond"
+    },
+    {
+      "timestamp": "3:14",
+      "text": "on the credit card side,"
+    },
+    {
+      "timestamp": "3:15",
+      "text": "above and beyond just the\nrewards they might give."
+    },
+    {
+      "timestamp": "3:17",
+      "text": "There's sometimes a safety to it."
+    },
+    {
+      "timestamp": "3:19",
+      "text": "For example, if someone\nuses your credit card,"
+    },
+    {
+      "timestamp": "3:21",
+      "text": "some of the credit card issuers say, hey,"
+    },
+    {
+      "timestamp": "3:23",
+      "text": "if there's any fraud\nor something like that,"
+    },
+    {
+      "timestamp": "3:25",
+      "text": "we'll insure you to a certain amount."
+    },
+    {
+      "timestamp": "3:26",
+      "text": "We can reverse that transaction."
+    },
+    {
+      "timestamp": "3:28",
+      "text": "So there are also sometimes\nsome safety benefits to it."
+    },
+    {
+      "timestamp": "3:32",
+      "text": "Now, a debit card is actually,"
+    },
+    {
+      "timestamp": "3:34",
+      "text": "even though it looks like a\ncredit card, in a lot of ways,"
+    },
+    {
+      "timestamp": "3:36",
+      "text": "it's very similar to a checkbook of old."
+    },
+    {
+      "timestamp": "3:39",
+      "text": "The checkbook of old,"
+    },
+    {
+      "timestamp": "3:41",
+      "text": "and I remember sitting\nin the checkout line"
+    },
+    {
+      "timestamp": "3:42",
+      "text": "watching my mom write a\ncheck, and they check her ID,"
+    },
+    {
+      "timestamp": "3:46",
+      "text": "and it takes a little bit\nlonger than you're used to"
+    },
+    {
+      "timestamp": "3:47",
+      "text": "at the checkout line, that\nhad some issues with it."
+    },
+    {
+      "timestamp": "3:50",
+      "text": "It took a long time to write the check,"
+    },
+    {
+      "timestamp": "3:52",
+      "text": "and then people had to\nvalidate that it's really you."
+    },
+    {
+      "timestamp": "3:56",
+      "text": "It's very hard for the store,"
+    },
+    {
+      "timestamp": "3:58",
+      "text": "whoever you're purchasing from, to know"
+    },
+    {
+      "timestamp": "4:00",
+      "text": "that you definitely have\nthe funds, and if you don't,"
+    },
+    {
+      "timestamp": "4:02",
+      "text": "you end up with things\nlike a bounced check,"
+    },
+    {
+      "timestamp": "4:04",
+      "text": "so a debit card kinda\ntakes advantage of that."
+    },
+    {
+      "timestamp": "4:06",
+      "text": "They can verify that the funds are there,"
+    },
+    {
+      "timestamp": "4:09",
+      "text": "and it's a lot faster."
+    },
+    {
+      "timestamp": "4:10",
+      "text": "It has the convenience of a\ncredit card associated with it,"
+    },
+    {
+      "timestamp": "4:14",
+      "text": "but you still see a lot of people paying"
+    },
+    {
+      "timestamp": "4:17",
+      "text": "with things like checks for,"
+    },
+    {
+      "timestamp": "4:18",
+      "text": "for example, something like rent."
+    },
+    {
+      "timestamp": "4:21",
+      "text": "A lot of people might pay\ndirectly from their bank account"
+    },
+    {
+      "timestamp": "4:23",
+      "text": "and do direct transfer,"
+    },
+    {
+      "timestamp": "4:25",
+      "text": "but you still see a lot of\nfolks paying with checks."
+    },
+    {
+      "timestamp": "4:28",
+      "text": "Now, those aren't the only ways"
+    },
+    {
+      "timestamp": "4:29",
+      "text": "that you could pay for something."
+    },
+    {
+      "timestamp": "4:31",
+      "text": "You might see things like rent\nto own, you rent something"
+    },
+    {
+      "timestamp": "4:34",
+      "text": "and then that contributes\nto you eventually owning it."
+    },
+    {
+      "timestamp": "4:37",
+      "text": "Stores might do that\nbecause it's an incentive"
+    },
+    {
+      "timestamp": "4:39",
+      "text": "for you to at least start\nrenting saying, hey,"
+    },
+    {
+      "timestamp": "4:41",
+      "text": "maybe I could eventually own this thing."
+    },
+    {
+      "timestamp": "4:44",
+      "text": "There's things like store credit,"
+    },
+    {
+      "timestamp": "4:45",
+      "text": "which is oftentimes like a credit card,"
+    },
+    {
+      "timestamp": "4:48",
+      "text": "but it's specific to that store."
+    },
+    {
+      "timestamp": "4:49",
+      "text": "They might give you a discount,\nother rewards for doing it,"
+    },
+    {
+      "timestamp": "4:52",
+      "text": "but at the end of the day,\nthey're doing it usually"
+    },
+    {
+      "timestamp": "4:54",
+      "text": "because they wanna become\nyour credit card issuer"
+    },
+    {
+      "timestamp": "4:56",
+      "text": "or they want you to\nspend more at that store."
+    },
+    {
+      "timestamp": "4:59",
+      "text": "You also have installment agreements."
+    },
+    {
+      "timestamp": "5:01",
+      "text": "Hey, it costs $1,000,\nthat's a lot all at once,"
+    },
+    {
+      "timestamp": "5:05",
+      "text": "but you could pay in 10\ninstallments of $100 each."
+    },
+    {
+      "timestamp": "5:09",
+      "text": "Once again, they're figuring\nout ways for you to pay it."
+    },
+    {
+      "timestamp": "5:11",
+      "text": "And last but not least, you\nhave things like layaway."
+    },
+    {
+      "timestamp": "5:13",
+      "text": "When I was growing up, we had a store."
+    },
+    {
+      "timestamp": "5:16",
+      "text": "My mom ran a school uniform store,"
+    },
+    {
+      "timestamp": "5:21",
+      "text": "and a lot of people sometimes"
+    },
+    {
+      "timestamp": "5:22",
+      "text": "would put school uniforms on layaway."
+    },
+    {
+      "timestamp": "5:24",
+      "text": "The reason for doing layaway,\nwhich is essentially,"
+    },
+    {
+      "timestamp": "5:27",
+      "text": "you put a little bit money,\nand the store will lay away,"
+    },
+    {
+      "timestamp": "5:31",
+      "text": "will put aside that article of clothing"
+    },
+    {
+      "timestamp": "5:32",
+      "text": "or whatever you're trying to buy."
+    },
+    {
+      "timestamp": "5:34",
+      "text": "It has two benefits."
+    },
+    {
+      "timestamp": "5:35",
+      "text": "One, you kind of reserve that item,"
+    },
+    {
+      "timestamp": "5:38",
+      "text": "even if you don't have\nall the money you need,"
+    },
+    {
+      "timestamp": "5:40",
+      "text": "necessarily, to buy\nthat item yet, and also,"
+    },
+    {
+      "timestamp": "5:42",
+      "text": "it's a way of putting a\nlittle bit of discipline."
+    },
+    {
+      "timestamp": "5:45",
+      "text": "Hey, I already put $5\ntowards that $50 item."
+    },
+    {
+      "timestamp": "5:48",
+      "text": "I'm gonna use it almost\nlike a little place to keep,"
+    },
+    {
+      "timestamp": "5:51",
+      "text": "I'm gonna keep putting $5 at a time"
+    },
+    {
+      "timestamp": "5:52",
+      "text": "so I don't get tempted to\nspend that, and eventually,"
+    },
+    {
+      "timestamp": "5:55",
+      "text": "I will get that school\nuniform or whatever it is."
+    },
+    {
+      "timestamp": "5:58",
+      "text": "So that's just a start."
+    },
+    {
+      "timestamp": "5:59",
+      "text": "We could go into a lot\nmore depth in all of that,"
+    },
+    {
+      "timestamp": "6:01",
+      "text": "but hopefully, that gives\nyou a little bit more nuance"
+    },
+    {
+      "timestamp": "6:03",
+      "text": "of all of the different\ntypes of payments you may use"
+    },
+    {
+      "timestamp": "6:05",
+      "text": "or see other people use,\nand be thoughtful about,"
+    },
+    {
+      "timestamp": "6:08",
+      "text": "hey, why am I using cash now,"
+    },
+    {
+      "timestamp": "6:09",
+      "text": "or why am I using a debit card."
+    },
+    {
+      "timestamp": "6:10",
+      "text": "or why am I using a credit card,"
+    },
+    {
+      "timestamp": "6:11",
+      "text": "and what are the positives and negatives?"
+    }
+  ],
+  "full_text": "- Hi, everyone, Sal\nhere, and in this video, we're gonna talk a little bit\nabout how you pay for things, and you're probably\nalready familiar with this, but maybe we'll get into\na little bit more detail than you might have fully realized. So the most basic form of\npayment is cash, like this. I'm sure that y'all are all\nvery familiar with this, and this has some advantages. It's accepted almost everywhere. In fact, by law, it needs to be accepted, although I have seen a few situations where people don't want to accept it because you gotta carry it\naround, it might not be safe, or they just might not\nhave the change necessary to give you back whatever you\nneed to get back in change. But that's what's useful\nabout it. It's very simple. Use it everywhere, you\ndon't need technology. You don't need to plug into\nsome type of credit card system in order to verify that\nsomeone has the funds, because the cash is right there. The negatives, it's a\nlittle bit extra stuff that you gotta carry around,\nit might not be so safe, and you have all of the\nwork of giving you cash, getting change, putting\nthat change in your pocket, and then that change drops into your sofa and then you never see it again, and it's not the easiest to keep track of. If I withdraw a bunch of\ncash from my bank account and then I use it on different things, later on, when I go to my bank account, I have no idea what I spent that money on, and so it's hard for doing\nthings like budgeting or keeping track of my finances, but cash is always\nprobably part of our mix. Now, the next thing, and actually, I'll talk about them together, that you might be familiar with, when you just see what I'm holding here, you say, oh, those are credit cards, but when you look a\nlittle bit more closely, this one right over here is a credit card, and I covered up the important\ninformation for good reason, 'cause I don't want you to\nhave my credit card number, and this is a debit card. Now, they look the same, and\nthey'll oftentimes say things like Visa on it or MasterCard on it, because they're plugging\ninto that credit card system in order for payment,\nbut what is happening between a credit card and a debit card is actually quite different. A debit card, the money is coming straight from your bank account. So you spend $50 on your debit card, then when you go back\nto your bank account, you're gonna see that it\njust took that $50 out. A credit card, on the other hand, you are borrowing that money. So you spend money on your credit card, you're borrowing it from\nthe credit card issuer, and you need to, well,\nif you do pay it on time, you won't pay any interest on it, but then if you don't pay it on time, you're essentially going to\ncontinue to borrow that money, and we talk about that in other videos, and you could pay some\ninterest, and in fact, you'll probably pay\nsignificant interest on it. So both of these can be very convenient, and oftentimes, you'll\nsee credit card issuers give you all sorts of incentives, things like, you can see on\nmine, it says cash rewards. It'll give you 1%, 2%, 3%, maybe rewards for gas or for\ntravel or something like that, but you always have to think,\nwhy are they doing that? Why are they giving you\nback something of value? Well, because their statisticians know that a lot of people like that, but then they end up putting\na balance on their credit card and paying very, very high interest on it, and so it might pay off\nfor them in the long run to give you something back so that they can charge\nyou large interest, so be very careful, and\nalso, on the other side, there could be some benefits\nhere above and beyond on the credit card side, above and beyond just the\nrewards they might give. There's sometimes a safety to it. For example, if someone\nuses your credit card, some of the credit card issuers say, hey, if there's any fraud\nor something like that, we'll insure you to a certain amount. We can reverse that transaction. So there are also sometimes\nsome safety benefits to it. Now, a debit card is actually, even though it looks like a\ncredit card, in a lot of ways, it's very similar to a checkbook of old. The checkbook of old, and I remember sitting\nin the checkout line watching my mom write a\ncheck, and they check her ID, and it takes a little bit\nlonger than you're used to at the checkout line, that\nhad some issues with it. It took a long time to write the check, and then people had to\nvalidate that it's really you. It's very hard for the store, whoever you're purchasing from, to know that you definitely have\nthe funds, and if you don't, you end up with things\nlike a bounced check, so a debit card kinda\ntakes advantage of that. They can verify that the funds are there, and it's a lot faster. It has the convenience of a\ncredit card associated with it, but you still see a lot of people paying with things like checks for, for example, something like rent. A lot of people might pay\ndirectly from their bank account and do direct transfer, but you still see a lot of\nfolks paying with checks. Now, those aren't the only ways that you could pay for something. You might see things like rent\nto own, you rent something and then that contributes\nto you eventually owning it. Stores might do that\nbecause it's an incentive for you to at least start\nrenting saying, hey, maybe I could eventually own this thing. There's things like store credit, which is oftentimes like a credit card, but it's specific to that store. They might give you a discount,\nother rewards for doing it, but at the end of the day,\nthey're doing it usually because they wanna become\nyour credit card issuer or they want you to\nspend more at that store. You also have installment agreements. Hey, it costs $1,000,\nthat's a lot all at once, but you could pay in 10\ninstallments of $100 each. Once again, they're figuring\nout ways for you to pay it. And last but not least, you\nhave things like layaway. When I was growing up, we had a store. My mom ran a school uniform store, and a lot of people sometimes would put school uniforms on layaway. The reason for doing layaway,\nwhich is essentially, you put a little bit money,\nand the store will lay away, will put aside that article of clothing or whatever you're trying to buy. It has two benefits. One, you kind of reserve that item, even if you don't have\nall the money you need, necessarily, to buy\nthat item yet, and also, it's a way of putting a\nlittle bit of discipline. Hey, I already put $5\ntowards that $50 item. I'm gonna use it almost\nlike a little place to keep, I'm gonna keep putting $5 at a time so I don't get tempted to\nspend that, and eventually, I will get that school\nuniform or whatever it is. So that's just a start. We could go into a lot\nmore depth in all of that, but hopefully, that gives\nyou a little bit more nuance of all of the different\ntypes of payments you may use or see other people use,\nand be thoughtful about, hey, why am I using cash now, or why am I using a debit card. or why am I using a credit card, and what are the positives and negatives?",
+  "segment_count": 162
+}

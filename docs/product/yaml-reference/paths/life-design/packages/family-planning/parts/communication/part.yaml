@@ -1,0 +1,22 @@
+schema_version: 1
+id: life-design.family-planning.communication
+version: 1
+order: 20
+status: planned
+title:
+  fa: گفت‌وگوی مالی
+  en: Financial conversations
+description:
+  fa: تمرین گفت‌وگوی محترمانه و شفاف درباره پول.
+  en: Practise respectful and clear conversations about money.
+learning_objectives:
+- id: life-design.family-planning.communication.objective.1
+  text:
+    fa: فرد بتواند تمرین گفت‌وگوی محترمانه و شفاف درباره پول.
+    en: Learners can Practise respectful and clear conversations about money.
+  status: draft_for_review
+lesson_ids:
+- family-money-talk
+activity_ids: []
+indicator_ids:
+- goal_clarity

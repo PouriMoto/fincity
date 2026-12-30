@@ -1,0 +1,15 @@
+schema_version: 1
+id: path.package.part
+version: 1
+status: draft
+order: 10
+title:
+  fa: عنوان فارسی
+  en: English title
+description:
+  fa: توضیح
+  en: Description
+learning_objectives: []
+lesson_ids: []
+activity_ids: []
+indicator_ids: []

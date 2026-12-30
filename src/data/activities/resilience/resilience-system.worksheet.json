@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "type": "worksheet",
+ "status": "live",
+ "title": {
+  "fa": "کاربرگ سیستم تاب‌آوری",
+  "en": "Resilience system worksheet"
+ },
+ "entry": {
+  "fa": "/worksheets/resilience/resilience-system-fa.html",
+  "en": "/worksheets/resilience/resilience-system-en.html"
+ },
+ "measures": [
+  "cashflow_mapping",
+  "budget_plan_created",
+  "risk_review_completed"
+ ],
+ "completion": "all_required_fields",
+ "bands": [
+  "bh",
+  "cf",
+  "db",
+  "fd",
+  "in",
+  "sh"
+ ],
+ "storage": "bands_only"
+}

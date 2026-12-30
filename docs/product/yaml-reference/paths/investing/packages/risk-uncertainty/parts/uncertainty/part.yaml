@@ -1,0 +1,22 @@
+schema_version: 1
+id: investing.risk-uncertainty.uncertainty
+version: 1
+order: 40
+status: planned
+title:
+  fa: سناریو و عدم قطعیت
+  en: Scenarios and uncertainty
+description:
+  fa: فهم محدودیت پیش‌بینی و بررسی چند سناریو.
+  en: Understand limits of prediction and examine multiple scenarios.
+learning_objectives:
+- id: investing.risk-uncertainty.uncertainty.objective.1
+  text:
+    fa: فرد بتواند فهم محدودیت پیش‌بینی و بررسی چند سناریو.
+    en: Learners can Understand limits of prediction and examine multiple scenarios.
+  status: draft_for_review
+lesson_ids:
+- uncertainty-scenarios
+activity_ids: []
+indicator_ids:
+- risk_return_understanding

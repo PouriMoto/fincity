@@ -1,0 +1,13 @@
+schema_version: 1
+yaml_file_count: 191
+paths: 3
+resilience_packages: 7
+investing_packages: 7
+life_design_packages: 6
+activity_manifests: 9
+generated_from:
+- LEARNING_MAP.md
+- MEASUREMENT_MAP.md
+- ACTIVITY_CONTRACT.md
+- finance-city-site_8.zip
+validation: syntax parsed with PyYAML

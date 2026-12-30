@@ -1,0 +1,22 @@
+schema_version: 1
+id: investing.simulation-lab.decision-reflection
+version: 1
+order: 40
+status: planned
+title:
+  fa: بازاندیشی درباره تصمیم
+  en: Decision reflection
+description:
+  fa: بازتاب درباره trade-off و فرض‌های تصمیم.
+  en: Reflect on decision trade-offs and assumptions.
+learning_objectives:
+- id: investing.simulation-lab.decision-reflection.objective.1
+  text:
+    fa: فرد بتواند بازتاب درباره trade-off و فرض‌های تصمیم.
+    en: Learners can Reflect on decision trade-offs and assumptions.
+  status: draft_for_review
+lesson_ids:
+- investment-reflection
+activity_ids: []
+indicator_ids:
+- reflection_quality

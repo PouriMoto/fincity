@@ -1,0 +1,35 @@
+schema_version: 1
+product: finance-city
+catalog_version: 1.0.0
+default_locale: fa
+supported_locales:
+- fa
+- en
+content_model:
+- path
+- package
+- part
+- lesson
+- activity
+paths:
+- id: resilience
+  file: paths/resilience/path.yaml
+  status: active
+- id: investing
+  file: paths/investing/path.yaml
+  status: planned
+- id: life-design
+  file: paths/life-design/path.yaml
+  status: planned
+rules:
+  stable_ids: IDs are permanent, lowercase, and use kebab-case or dot-separated namespaces. Never reuse a retired
+    ID.
+  versions: Increment content version when learning objectives, assessment meaning, activity outputs, or scoring
+    rules change.
+  publishing: Only status=published and validation=passed content may be exposed as complete course content.
+  compatibility: Keep current Astro URLs and src/data JSON until a separately reviewed migration maps these YAML
+    files to the current runtime.
+  measurement: A lesson or activity may reference only indicators defined in measurement/indicators.yaml.
+  privacy: Raw free text and exact financial amounts are local_only by default. Server sync requires explicit allowlisting
+    and consent.
+  no_hormat: Finance City is the sole product. Do not introduce a Hormat Studio dependency.

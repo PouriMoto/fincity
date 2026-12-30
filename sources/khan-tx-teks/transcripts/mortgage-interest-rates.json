@@ -1,0 +1,1182 @@
+{
+  "url": "https://www.khanacademy.org/economics-finance-domain/core-finance/housing/mortgages-tutorial/v/mortgage-interest-rates",
+  "slug": "mortgage-interest-rates",
+  "title": "Mortgage interest rates",
+  "description": "In this video we explore the different types of mortgages and interest rates you might encounter. Topics include the difference between fixed rate mortgages, adjustable rate mortgages, and hybrids such as 5/1 loans.",
+  "segments": [
+    {
+      "timestamp": "0:00",
+      "text": "Narrator: When most people\nbuy a house they need"
+    },
+    {
+      "timestamp": "0:02",
+      "text": "to borrow money for some part of\nthe purchase price of the house."
+    },
+    {
+      "timestamp": "0:05",
+      "text": "Let's say that we have\na house right over here"
+    },
+    {
+      "timestamp": "0:08",
+      "text": "and the purchase price is $200,000,"
+    },
+    {
+      "timestamp": "0:14",
+      "text": "and I want to buy this house,\nand I've saved up $40,000."
+    },
+    {
+      "timestamp": "0:18",
+      "text": "I have saved up $40,000,\nso this is my savings,"
+    },
+    {
+      "timestamp": "0:23",
+      "text": "so I will use this as a down payment,"
+    },
+    {
+      "timestamp": "0:27",
+      "text": "but I still need to borrow the rest"
+    },
+    {
+      "timestamp": "0:29",
+      "text": "of the money in order to get to $200,000."
+    },
+    {
+      "timestamp": "0:32",
+      "text": "I'm going to have to get the\nbalance, the $160,000 as a loan."
+    },
+    {
+      "timestamp": "0:43",
+      "text": "The type of loan that\npeople that people will get,"
+    },
+    {
+      "timestamp": "0:45",
+      "text": "or that they usually get to buy\na house is called a mortgage."
+    },
+    {
+      "timestamp": "0:49",
+      "text": "Mortgage. A mortgage is really just a loan"
+    },
+    {
+      "timestamp": "0:52",
+      "text": "where if you don't pay the loan off,"
+    },
+    {
+      "timestamp": "0:55",
+      "text": "the person that you borrowed\nthe money from gets the house."
+    },
+    {
+      "timestamp": "1:00",
+      "text": "Another way to think\nabout it is it's a loan"
+    },
+    {
+      "timestamp": "1:02",
+      "text": "that's secured by the house\nuntil you pay off the loan."
+    },
+    {
+      "timestamp": "1:06",
+      "text": "When you pay off the loan\nit is your house to keep,"
+    },
+    {
+      "timestamp": "1:08",
+      "text": "but at any point if you don't pay it,"
+    },
+    {
+      "timestamp": "1:10",
+      "text": "the bank could come and take the house,"
+    },
+    {
+      "timestamp": "1:12",
+      "text": "and that is called a foreclosure."
+    },
+    {
+      "timestamp": "1:14",
+      "text": "Now, what I want to focus on in this video"
+    },
+    {
+      "timestamp": "1:16",
+      "text": "is the types of mortgage\nloans you will typically see,"
+    },
+    {
+      "timestamp": "1:19",
+      "text": "and give you at least the beginning"
+    },
+    {
+      "timestamp": "1:21",
+      "text": "of an understanding of how to understand"
+    },
+    {
+      "timestamp": "1:24",
+      "text": "what these different types of loans mean."
+    },
+    {
+      "timestamp": "1:27",
+      "text": "In all of these scenarios,\nlet's just assume"
+    },
+    {
+      "timestamp": "1:29",
+      "text": "that I'm in the market to borrow $160,000"
+    },
+    {
+      "timestamp": "1:33",
+      "text": "for this house I'm about to buy."
+    },
+    {
+      "timestamp": "1:35",
+      "text": "If you look at any\nfinancial website or any"
+    },
+    {
+      "timestamp": "1:39",
+      "text": "of the major search-web portals,"
+    },
+    {
+      "timestamp": "1:41",
+      "text": "they'll give you quotes\nfor mortgage rates."
+    },
+    {
+      "timestamp": "1:43",
+      "text": "You'll see something like this."
+    },
+    {
+      "timestamp": "1:44",
+      "text": "I made these numbers really simple."
+    },
+    {
+      "timestamp": "1:46",
+      "text": "Normally, you'll have some decimals here;\n5.25%, 4.18%."
+    },
+    {
+      "timestamp": "1:50",
+      "text": "I made these numbers a little bit\nsimpler just to make them simpler."
+    },
+    {
+      "timestamp": "1:55",
+      "text": "These are the typical types\nof mortgage you will see,"
+    },
+    {
+      "timestamp": "1:57",
+      "text": "but if you contact mortgage\nbroker they will have"
+    },
+    {
+      "timestamp": "1:59",
+      "text": "many, many more types, more exotic types;"
+    },
+    {
+      "timestamp": "2:01",
+      "text": "but these are the most common"
+    },
+    {
+      "timestamp": "2:02",
+      "text": "and this is what we'll\ncover in this video."
+    },
+    {
+      "timestamp": "2:04",
+      "text": "Hopefully they'll give you a sense"
+    },
+    {
+      "timestamp": "2:06",
+      "text": "of what the other types\nof mortgage is like."
+    },
+    {
+      "timestamp": "2:08",
+      "text": "A 30 year fixed mortgage\nmeans that your payment"
+    },
+    {
+      "timestamp": "2:12",
+      "text": "and your interest rate\nare fixed over 30 years,"
+    },
+    {
+      "timestamp": "2:15",
+      "text": "and over the course of those 30\nyears you will pay off your loan."
+    },
+    {
+      "timestamp": "2:19",
+      "text": "In this situation, this is a 30 ..."
+    },
+    {
+      "timestamp": "2:24",
+      "text": "Let me write it over here, let's\nthink about a 30 year fixed."
+    },
+    {
+      "timestamp": "2:29",
+      "text": "30 year fixed mortgage.\nWhat will happen is you"
+    },
+    {
+      "timestamp": "2:32",
+      "text": "will have a fixed mortgage\npayment every month,"
+    },
+    {
+      "timestamp": "2:38",
+      "text": "and I'll draw a little bar graph\nto show the size of your payment."
+    },
+    {
+      "timestamp": "2:41",
+      "text": "You'll see why I'm doing that in a second."
+    },
+    {
+      "timestamp": "2:43",
+      "text": "Let me just draw a little\nbit of a graph here."
+    },
+    {
+      "timestamp": "2:45",
+      "text": "Each of these blocks represent"
+    },
+    {
+      "timestamp": "2:47",
+      "text": "your monthly payment for that month;"
+    },
+    {
+      "timestamp": "2:48",
+      "text": "and I'm just going to make up the\nnumber, let's say it is $2,000."
+    },
+    {
+      "timestamp": "2:51",
+      "text": "I actually haven't figured out the math"
+    },
+    {
+      "timestamp": "2:53",
+      "text": "of what is the exact\npayment for a 30 year fixed"
+    },
+    {
+      "timestamp": "2:55",
+      "text": "with a 5% interest rate for $160,000;"
+    },
+    {
+      "timestamp": "2:58",
+      "text": "but, let's just say, for the sake\nof simplicity, it's $2,000 a month."
+    },
+    {
+      "timestamp": "3:02",
+      "text": "This height right over here,\nlet me make it like this."
+    },
+    {
+      "timestamp": "3:10",
+      "text": "This is $2,000 a month. $2,000."
+    },
+    {
+      "timestamp": "3:16",
+      "text": "This is month 1, then you\nwill pay $2,000 in month 2."
+    },
+    {
+      "timestamp": "3:21",
+      "text": "So on and so forth, all the way."
+    },
+    {
+      "timestamp": "3:23",
+      "text": "If you have 30 years times 12 months,"
+    },
+    {
+      "timestamp": "3:26",
+      "text": "you're going to get all\nthe way to month 360;"
+    },
+    {
+      "timestamp": "3:29",
+      "text": "and that is going to be your last payment."
+    },
+    {
+      "timestamp": "3:33",
+      "text": "Month 360 is the last payment in year 30,"
+    },
+    {
+      "timestamp": "3:36",
+      "text": "and you would have paid off your loan."
+    },
+    {
+      "timestamp": "3:38",
+      "text": "The interesting thing here\nis in the first month,"
+    },
+    {
+      "timestamp": "3:41",
+      "text": "since you've borrowed\nso much from the bank,"
+    },
+    {
+      "timestamp": "3:43",
+      "text": "you've borrowed $160,000, the interest"
+    },
+    {
+      "timestamp": "3:46",
+      "text": "that you have to pay on it\nis going to be pretty large."
+    },
+    {
+      "timestamp": "3:48",
+      "text": "Most of the initial payments\nare going to be interest."
+    },
+    {
+      "timestamp": "3:51",
+      "text": "I'm going to do the interest\nin this magenta color."
+    },
+    {
+      "timestamp": "3:54",
+      "text": "In that first payment. Oh, that's\nnot magenta. This is magenta."
+    },
+    {
+      "timestamp": "3:58",
+      "text": "In that first payment it's\ngoing to be mostly interest."
+    },
+    {
+      "timestamp": "4:01",
+      "text": "You're going to pay a little\nbit off of the actual loan;"
+    },
+    {
+      "timestamp": "4:05",
+      "text": "so that right there is\nyour principle payment."
+    },
+    {
+      "timestamp": "4:08",
+      "text": "Let's say, after that first\nmonth, the principle part"
+    },
+    {
+      "timestamp": "4:11",
+      "text": "of that $2,000 is, and\nI'm just making up numbers"
+    },
+    {
+      "timestamp": "4:14",
+      "text": "for the sake of simplicity,\nlet's say that is $200,"
+    },
+    {
+      "timestamp": "4:17",
+      "text": "and the interest portion is $1,800."
+    },
+    {
+      "timestamp": "4:21",
+      "text": "I'm not actually working it\nthrough with these assumptions."
+    },
+    {
+      "timestamp": "4:23",
+      "text": "You don't even have to assume\nthat's a $160,000 loan,"
+    },
+    {
+      "timestamp": "4:26",
+      "text": "but the general idea here\nis after this first month"
+    },
+    {
+      "timestamp": "4:28",
+      "text": "you would have paid $200 off of your loan."
+    },
+    {
+      "timestamp": "4:31",
+      "text": "If it was $160,000 loan,\nafter that fist month,"
+    },
+    {
+      "timestamp": "4:35",
+      "text": "you don't owe $160,000 minus 2,000,"
+    },
+    {
+      "timestamp": "4:38",
+      "text": "because 1,800 of that was interest."
+    },
+    {
+      "timestamp": "4:41",
+      "text": "You now owe $160,000 minus\n$200, so you now owe $159,800."
+    },
+    {
+      "timestamp": "4:51",
+      "text": "In the next period your interest\nis going to be a little bit lower."
+    },
+    {
+      "timestamp": "4:55",
+      "text": "It's going to be just a little bit lower,"
+    },
+    {
+      "timestamp": "4:57",
+      "text": "and your principle, since you're paying"
+    },
+    {
+      "timestamp": "5:00",
+      "text": "the same fixed payment\nof $2,000 every month,"
+    },
+    {
+      "timestamp": "5:02",
+      "text": "is going to be a little bit higher."
+    },
+    {
+      "timestamp": "5:05",
+      "text": "Maybe it's going to be, in the next month,"
+    },
+    {
+      "timestamp": "5:07",
+      "text": "something slightly higher;\nI don't know, $202."
+    },
+    {
+      "timestamp": "5:10",
+      "text": "You keep going like that\nand the math works out;"
+    },
+    {
+      "timestamp": "5:13",
+      "text": "they figure out the payment\nso that by that last"
+    },
+    {
+      "timestamp": "5:15",
+      "text": "payment you're paying\nvery little interest,"
+    },
+    {
+      "timestamp": "5:19",
+      "text": "you're paying very little interest,"
+    },
+    {
+      "timestamp": "5:22",
+      "text": "and most of that last\npayment is principle."
+    },
+    {
+      "timestamp": "5:25",
+      "text": "It's actually being used for the loan,"
+    },
+    {
+      "timestamp": "5:27",
+      "text": "and then after that last\npayment, the loan is paid off."
+    },
+    {
+      "timestamp": "5:31",
+      "text": "This will happen over 30\nyears; this is a 30 year term."
+    },
+    {
+      "timestamp": "5:35",
+      "text": "A 15 year fixed is the same exact idea,"
+    },
+    {
+      "timestamp": "5:38",
+      "text": "except instead of it taking 30 years"
+    },
+    {
+      "timestamp": "5:44",
+      "text": "to pay off the loan, you're\ngoing to do it over 15 years."
+    },
+    {
+      "timestamp": "5:48",
+      "text": "Instead of it being 360 months,"
+    },
+    {
+      "timestamp": "5:50",
+      "text": "in the 15 year case, it\nis going to be 180 months;"
+    },
+    {
+      "timestamp": "5:57",
+      "text": "and because of that,\nyour payment for the same"
+    },
+    {
+      "timestamp": "5:59",
+      "text": "loan amount is going to\nbe higher every month"
+    },
+    {
+      "timestamp": "6:01",
+      "text": "because you're paying it off quicker."
+    },
+    {
+      "timestamp": "6:03",
+      "text": "You're paying it off in fewer months."
+    },
+    {
+      "timestamp": "6:05",
+      "text": "Instead of $2,000 a month,\nmaybe it is something"
+    },
+    {
+      "timestamp": "6:07",
+      "text": "like $2,800 a month for the 15 year case."
+    },
+    {
+      "timestamp": "6:12",
+      "text": "You're paying it off quicker."
+    },
+    {
+      "timestamp": "6:14",
+      "text": "The 5/1 ARM case, and you'll see,"
+    },
+    {
+      "timestamp": "6:17",
+      "text": "and there are many types of ARMs,"
+    },
+    {
+      "timestamp": "6:19",
+      "text": "and I'm going to explain to\nyou in a second what an ARM is,"
+    },
+    {
+      "timestamp": "6:20",
+      "text": "but the 5/1 is the most typical."
+    },
+    {
+      "timestamp": "6:23",
+      "text": "I'll explain what that means in a second."
+    },
+    {
+      "timestamp": "6:25",
+      "text": "ARM means 'Adjustable Rate Mortgage.'"
+    },
+    {
+      "timestamp": "6:30",
+      "text": "Adjdustable"
+    },
+    {
+      "timestamp": "6:34",
+      "text": "Rate"
+    },
+    {
+      "timestamp": "6:36",
+      "text": "Mortgage"
+    },
+    {
+      "timestamp": "6:37",
+      "text": "As you see, in these situations we had"
+    },
+    {
+      "timestamp": "6:40",
+      "text": "the word 'fixed,' and\nthey were called fixed"
+    },
+    {
+      "timestamp": "6:42",
+      "text": "because the interest rate was fixed;"
+    },
+    {
+      "timestamp": "6:45",
+      "text": "whatever your remaining\nloan balance was you paid"
+    },
+    {
+      "timestamp": "6:48",
+      "text": "the same fixed amount of\ninterest for the next period."
+    },
+    {
+      "timestamp": "6:52",
+      "text": "For this 30 year fixed,\nwe are being quoted"
+    },
+    {
+      "timestamp": "6:55",
+      "text": "a 5% fixed rate over the next\n30 years; will not change."
+    },
+    {
+      "timestamp": "6:59",
+      "text": "For the 15 year, we're\nquoted a 4% fixed rate."
+    },
+    {
+      "timestamp": "7:02",
+      "text": "For the ARM, the rate can change."
+    },
+    {
+      "timestamp": "7:06",
+      "text": "When someone tells you about a 5/1 ARM,"
+    },
+    {
+      "timestamp": "7:08",
+      "text": "they're actually talking about\nsomething called a hybrid ARM;"
+    },
+    {
+      "timestamp": "7:11",
+      "text": "but, the general idea behind an adjustable"
+    },
+    {
+      "timestamp": "7:12",
+      "text": "rate mortgage is the\namount of interest you pay"
+    },
+    {
+      "timestamp": "7:15",
+      "text": "on your remaining balance will change."
+    },
+    {
+      "timestamp": "7:17",
+      "text": "It will change according to some index."
+    },
+    {
+      "timestamp": "7:19",
+      "text": "The most typical types of\nadjustable rate mortgages"
+    },
+    {
+      "timestamp": "7:23",
+      "text": "are things like this hybrid\nARM; so this is a hybrid."
+    },
+    {
+      "timestamp": "7:27",
+      "text": "A hybrid, it's viewed as\na mixture of 2 things,"
+    },
+    {
+      "timestamp": "7:30",
+      "text": "or a combination of 2 things."
+    },
+    {
+      "timestamp": "7:33",
+      "text": "What a hybrid adjustable rate mortgage is"
+    },
+    {
+      "timestamp": "7:35",
+      "text": "it has fixed rate for some period of time."
+    },
+    {
+      "timestamp": "7:38",
+      "text": "In this case, it's a\nfixed rate for 5 years,"
+    },
+    {
+      "timestamp": "7:43",
+      "text": "then the interest rate\ncan change once a year"
+    },
+    {
+      "timestamp": "7:47",
+      "text": "after that, or every 1 years after that."
+    },
+    {
+      "timestamp": "7:50",
+      "text": "That's what this right\nover here is telling you."
+    },
+    {
+      "timestamp": "7:52",
+      "text": "In the case of an adjustable rate mortgage"
+    },
+    {
+      "timestamp": "7:55",
+      "text": "your payment might look\nsomething like this,"
+    },
+    {
+      "timestamp": "7:58",
+      "text": "and I'll just make up\nnumbers for simplicity"
+    },
+    {
+      "timestamp": "8:01",
+      "text": "just to give you the flavor\nof what it might look like."
+    },
+    {
+      "timestamp": "8:03",
+      "text": "In the case of a 5/1, your\nfirst 5 years are fixed."
+    },
+    {
+      "timestamp": "8:08",
+      "text": "Your first 5 years. Month 1\nis going to look like that."
+    },
+    {
+      "timestamp": "8:13",
+      "text": "Month 2 is going to look like that."
+    },
+    {
+      "timestamp": "8:15",
+      "text": "You go all the way to month 60,"
+    },
+    {
+      "timestamp": "8:17",
+      "text": "which is the last month in the 5 years"
+    },
+    {
+      "timestamp": "8:19",
+      "text": "and it's going to look like that."
+    },
+    {
+      "timestamp": "8:21",
+      "text": "That's 1, that's month\n2, that is month 60."
+    },
+    {
+      "timestamp": "8:24",
+      "text": "This is the course of 5 years."
+    },
+    {
+      "timestamp": "8:27",
+      "text": "This is over the course of 5 years."
+    },
+    {
+      "timestamp": "8:29",
+      "text": "Over the course of 5 years,\nthe idea is fairly similar."
+    },
+    {
+      "timestamp": "8:33",
+      "text": "You're going to pay, some\npart of this is going"
+    },
+    {
+      "timestamp": "8:36",
+      "text": "to be interest, and the remainder is going"
+    },
+    {
+      "timestamp": "8:40",
+      "text": "to actually be used to pay down the loan."
+    },
+    {
+      "timestamp": "8:42",
+      "text": "Each month you're going to pay down"
+    },
+    {
+      "timestamp": "8:44",
+      "text": "a little bit more of the loan, and you're"
+    },
+    {
+      "timestamp": "8:45",
+      "text": "going to have to pay a\nlittle less in interest."
+    },
+    {
+      "timestamp": "8:47",
+      "text": "Make that a little bit bigger."
+    },
+    {
+      "timestamp": "8:48",
+      "text": "You're going to have to pay\na little bit less interest,"
+    },
+    {
+      "timestamp": "8:53",
+      "text": "because you have less\nremaining on your loan,"
+    },
+    {
+      "timestamp": "8:56",
+      "text": "but by year 5, or month 60, you\nstill haven't paid your loan off."
+    },
+    {
+      "timestamp": "9:02",
+      "text": "Maybe the interest is right over there,"
+    },
+    {
+      "timestamp": "9:07",
+      "text": "and actually it'll probably\nbe higher than that."
+    },
+    {
+      "timestamp": "9:08",
+      "text": "I don't want to be too exact,"
+    },
+    {
+      "timestamp": "9:09",
+      "text": "but maybe your interest is\ngoing to be right over here;"
+    },
+    {
+      "timestamp": "9:13",
+      "text": "and this is what you're\npaying down from the loan."
+    },
+    {
+      "timestamp": "9:18",
+      "text": "For a hybrid adjustable rate mortgage,"
+    },
+    {
+      "timestamp": "9:21",
+      "text": "after that 5 year period, the bank"
+    },
+    {
+      "timestamp": "9:23",
+      "text": "can now change the interest rate."
+    },
+    {
+      "timestamp": "9:26",
+      "text": "The interest rate is going to be dependent"
+    },
+    {
+      "timestamp": "9:27",
+      "text": "on some kind of underlying thing"
+    },
+    {
+      "timestamp": "9:30",
+      "text": "that everyone is paying attention to."
+    },
+    {
+      "timestamp": "9:32",
+      "text": "That underlying thing\nincreases in interest."
+    },
+    {
+      "timestamp": "9:36",
+      "text": "In this 5/1 ARM, it starts\noff at a 3% interest."
+    },
+    {
+      "timestamp": "9:41",
+      "text": "If, because of the thing that we're paying"
+    },
+    {
+      "timestamp": "9:44",
+      "text": "attention to, and I'll talk\nmore about that in a second,"
+    },
+    {
+      "timestamp": "9:47",
+      "text": "interest rates all of a sudden go up."
+    },
+    {
+      "timestamp": "9:50",
+      "text": "Let's say they go up a\nlot, then all of a sudden"
+    },
+    {
+      "timestamp": "9:52",
+      "text": "your payment could increase."
+    },
+    {
+      "timestamp": "9:54",
+      "text": "Your payment could increase\nbecause the general"
+    },
+    {
+      "timestamp": "9:56",
+      "text": "idea behind a 5/1 ARM\nis that you are still"
+    },
+    {
+      "timestamp": "10:00",
+      "text": "going to pay it off in 30 years."
+    },
+    {
+      "timestamp": "10:03",
+      "text": "They typically, I should\nsay, have a 30 year term."
+    },
+    {
+      "timestamp": "10:07",
+      "text": "If you just stick with this loan,"
+    },
+    {
+      "timestamp": "10:09",
+      "text": "you never try to borrow other money"
+    },
+    {
+      "timestamp": "10:11",
+      "text": "to replace this loan, which\nis called a refinance,"
+    },
+    {
+      "timestamp": "10:13",
+      "text": "if you just stick with this\nloan it will take you 30 years"
+    },
+    {
+      "timestamp": "10:15",
+      "text": "to pay it off, but after the first 5 years"
+    },
+    {
+      "timestamp": "10:18",
+      "text": "the amount of interest\nyou pay might actually"
+    },
+    {
+      "timestamp": "10:21",
+      "text": "change, so your payment\nmight actually change."
+    },
+    {
+      "timestamp": "10:24",
+      "text": "If the interest rate\ngoes up, all of a sudden"
+    },
+    {
+      "timestamp": "10:28",
+      "text": "you might have to pay a lot more interest"
+    },
+    {
+      "timestamp": "10:30",
+      "text": "all of a sudden in month 61, or in year 6."
+    },
+    {
+      "timestamp": "10:36",
+      "text": "Let me do that in, I can do that\npart in that same blue color."
+    },
+    {
+      "timestamp": "10:41",
+      "text": "For year 6, since this is a 5/1 ARM,"
+    },
+    {
+      "timestamp": "10:44",
+      "text": "they can't change the interest\nrate again until year 7,"
+    },
+    {
+      "timestamp": "10:47",
+      "text": "so you'll pay this constant\namount until year 7."
+    },
+    {
+      "timestamp": "10:50",
+      "text": "Then, they can change the rate again."
+    },
+    {
+      "timestamp": "10:53",
+      "text": "There usually are some caps"
+    },
+    {
+      "timestamp": "10:54",
+      "text": "on how much they can\nchange the rate each year,"
+    },
+    {
+      "timestamp": "10:56",
+      "text": "or how much they can\nchange the rate in total;"
+    },
+    {
+      "timestamp": "10:58",
+      "text": "but it is a little bit riskier because"
+    },
+    {
+      "timestamp": "11:00",
+      "text": "you really don't know\nwhat your payment might be"
+    },
+    {
+      "timestamp": "11:02",
+      "text": "in year 6, or year 7, especially\nif interest rates go up a lot."
+    },
+    {
+      "timestamp": "11:05",
+      "text": "Now, you might be asking what determines"
+    },
+    {
+      "timestamp": "11:08",
+      "text": "what that new interest rate\nis in after the 5 years."
+    },
+    {
+      "timestamp": "11:12",
+      "text": "They usually pick some type of index."
+    },
+    {
+      "timestamp": "11:15",
+      "text": "The most typical are,\nespecially in the United States,"
+    },
+    {
+      "timestamp": "11:18",
+      "text": "treasury securities; so,\nthey'll look at the 10 year"
+    },
+    {
+      "timestamp": "11:22",
+      "text": "interest rate that\nessentially the government"
+    },
+    {
+      "timestamp": "11:24",
+      "text": "has to pay when it borrows money,"
+    },
+    {
+      "timestamp": "11:26",
+      "text": "and they'll usually take\nsome premium over this."
+    },
+    {
+      "timestamp": "11:28",
+      "text": "If the 10 year treasury is at 2%,"
+    },
+    {
+      "timestamp": "11:31",
+      "text": "the bank might put in your loan documents"
+    },
+    {
+      "timestamp": "11:35",
+      "text": "that after the initial\n5 year fixed period,"
+    },
+    {
+      "timestamp": "11:37",
+      "text": "you will pay 10 year treasury rate plus,"
+    },
+    {
+      "timestamp": "11:41",
+      "text": "maybe you'll pay that plus 1%."
+    },
+    {
+      "timestamp": "11:43",
+      "text": "You start off paying the 3%, that's fixed"
+    },
+    {
+      "timestamp": "11:46",
+      "text": "even if the treasury does\nall sorts of crazy things,"
+    },
+    {
+      "timestamp": "11:48",
+      "text": "even if it goes up to\n5%, you're just going"
+    },
+    {
+      "timestamp": "11:49",
+      "text": "to keep paying the 3%\nfor the first 5 years,"
+    },
+    {
+      "timestamp": "11:52",
+      "text": "but then in that 6th year, let's say that,"
+    },
+    {
+      "timestamp": "11:56",
+      "text": "let me write it over here,"
+    },
+    {
+      "timestamp": "11:57",
+      "text": "let's say that in year 6\nthe treasury security rate"
+    },
+    {
+      "timestamp": "12:02",
+      "text": "now has bumped up to 4%, then by contract,"
+    },
+    {
+      "timestamp": "12:07",
+      "text": "by what's in your loan document,"
+    },
+    {
+      "timestamp": "12:09",
+      "text": "you're going to have to pay that plus 1%."
+    },
+    {
+      "timestamp": "12:11",
+      "text": "Now, your mortgage is\ngoing to reset to have"
+    },
+    {
+      "timestamp": "12:15",
+      "text": "a 5% rate, have a higher rate."
+    },
+    {
+      "timestamp": "12:18",
+      "text": "You might get lucky, though."
+    },
+    {
+      "timestamp": "12:20",
+      "text": "Maybe the treasury rate goes down,"
+    },
+    {
+      "timestamp": "12:22",
+      "text": "maybe it goes to 1%,\nand then your mortgage"
+    },
+    {
+      "timestamp": "12:24",
+      "text": "rate would actually be 1% plus 1%,"
+    },
+    {
+      "timestamp": "12:27",
+      "text": "so it could actually go down to 2%."
+    },
+    {
+      "timestamp": "12:29",
+      "text": "But the general idea is\nthat's a little riskier,"
+    },
+    {
+      "timestamp": "12:32",
+      "text": "because you really don't know"
+    },
+    {
+      "timestamp": "12:34",
+      "text": "how predictable that\npayment's going to be."
+    },
+    {
+      "timestamp": "12:37",
+      "text": "Most times, if you look\nat quoted interest rates,"
+    },
+    {
+      "timestamp": "12:41",
+      "text": "you'll see that the 30\nyear fixed rate is higher"
+    },
+    {
+      "timestamp": "12:45",
+      "text": "than the 15 year fixed rate, which\nis higher than the adjustable rate."
+    },
+    {
+      "timestamp": "12:49",
+      "text": "That's because the bank, there's a couple"
+    },
+    {
+      "timestamp": "12:52",
+      "text": "of different forms of risk,\nbut the bank is taking"
+    },
+    {
+      "timestamp": "12:54",
+      "text": "the least amount of risk\non the adjustable rate"
+    },
+    {
+      "timestamp": "12:56",
+      "text": "mortgage, and taking the most\nrisk on the 30 year fixed."
+    },
+    {
+      "timestamp": "13:00",
+      "text": "The biggest risk here, there's\nthe risk that you don't"
+    },
+    {
+      "timestamp": "13:02",
+      "text": "pay it off; but that's\nwhy they like to see"
+    },
+    {
+      "timestamp": "13:04",
+      "text": "a down payment, because they can get"
+    },
+    {
+      "timestamp": "13:05",
+      "text": "the house back and\nhopefully the house doesn't"
+    },
+    {
+      "timestamp": "13:07",
+      "text": "devalue by more than your down payment."
+    },
+    {
+      "timestamp": "13:09",
+      "text": "But, even more than that,\nthere's an interest rate risk."
+    },
+    {
+      "timestamp": "13:12",
+      "text": "Because what happens if\nthe bank lends you money,"
+    },
+    {
+      "timestamp": "13:14",
+      "text": "lends you a big chunk of money at 5%,"
+    },
+    {
+      "timestamp": "13:17",
+      "text": "and that interest rates go up to 6%, 7%,"
+    },
+    {
+      "timestamp": "13:20",
+      "text": "what if they go up to 10%?"
+    },
+    {
+      "timestamp": "13:21",
+      "text": "What if the bank's borrowing cost,"
+    },
+    {
+      "timestamp": "13:24",
+      "text": "the amount of money the\nbank has to pay people"
+    },
+    {
+      "timestamp": "13:25",
+      "text": "to borrow money, goes up to 10%?"
+    },
+    {
+      "timestamp": "13:27",
+      "text": "Then it will be taking\na loss on your loan,"
+    },
+    {
+      "timestamp": "13:29",
+      "text": "and they're fixing it\nfor so long, that's why"
+    },
+    {
+      "timestamp": "13:33",
+      "text": "they want to make up for some of that risk"
+    },
+    {
+      "timestamp": "13:34",
+      "text": "by charging you higher interest."
+    },
+    {
+      "timestamp": "13:36",
+      "text": "A 15 year loan? A little bit less risk,"
+    },
+    {
+      "timestamp": "13:39",
+      "text": "so they'll have a little\nbit lower interest."
+    },
+    {
+      "timestamp": "13:41",
+      "text": "A 5/1 ARM? Even lower risk."
+    },
+    {
+      "timestamp": "13:43",
+      "text": "They're only fixed for 5 years,"
+    },
+    {
+      "timestamp": "13:45",
+      "text": "and then after that this will float"
+    },
+    {
+      "timestamp": "13:48",
+      "text": "with the prevailing interest\nrate on an annual basis."
+    },
+    {
+      "timestamp": "13:51",
+      "text": "Hopefully that gives you\na little bit of a primer"
+    },
+    {
+      "timestamp": "13:53",
+      "text": "of mortgage interest\nrates, but I want to really"
+    },
+    {
+      "timestamp": "13:56",
+      "text": "make sure that you don't, just this video"
+    },
+    {
+      "timestamp": "13:59",
+      "text": "isn't all you need to take out a loan."
+    },
+    {
+      "timestamp": "14:01",
+      "text": "It's super important to\nread the fine details"
+    },
+    {
+      "timestamp": "14:03",
+      "text": "on what's happening with that loan,"
+    },
+    {
+      "timestamp": "14:05",
+      "text": "especially if you're\nbuying something more,"
+    },
+    {
+      "timestamp": "14:06",
+      "text": "if you're taking out a more exotic loan"
+    },
+    {
+      "timestamp": "14:08",
+      "text": "like an adjustable rate mortgage,"
+    },
+    {
+      "timestamp": "14:10",
+      "text": "or an interest-only\nloan, or an option ARM,"
+    },
+    {
+      "timestamp": "14:14",
+      "text": "or any of those more exotic things."
+    }
+  ],
+  "full_text": "Narrator: When most people\nbuy a house they need to borrow money for some part of\nthe purchase price of the house. Let's say that we have\na house right over here and the purchase price is $200,000, and I want to buy this house,\nand I've saved up $40,000. I have saved up $40,000,\nso this is my savings, so I will use this as a down payment, but I still need to borrow the rest of the money in order to get to $200,000. I'm going to have to get the\nbalance, the $160,000 as a loan. The type of loan that\npeople that people will get, or that they usually get to buy\na house is called a mortgage. Mortgage. A mortgage is really just a loan where if you don't pay the loan off, the person that you borrowed\nthe money from gets the house. Another way to think\nabout it is it's a loan that's secured by the house\nuntil you pay off the loan. When you pay off the loan\nit is your house to keep, but at any point if you don't pay it, the bank could come and take the house, and that is called a foreclosure. Now, what I want to focus on in this video is the types of mortgage\nloans you will typically see, and give you at least the beginning of an understanding of how to understand what these different types of loans mean. In all of these scenarios,\nlet's just assume that I'm in the market to borrow $160,000 for this house I'm about to buy. If you look at any\nfinancial website or any of the major search-web portals, they'll give you quotes\nfor mortgage rates. You'll see something like this. I made these numbers really simple. Normally, you'll have some decimals here;\n5.25%, 4.18%. I made these numbers a little bit\nsimpler just to make them simpler. These are the typical types\nof mortgage you will see, but if you contact mortgage\nbroker they will have many, many more types, more exotic types; but these are the most common and this is what we'll\ncover in this video. Hopefully they'll give you a sense of what the other types\nof mortgage is like. A 30 year fixed mortgage\nmeans that your payment and your interest rate\nare fixed over 30 years, and over the course of those 30\nyears you will pay off your loan. In this situation, this is a 30 ... Let me write it over here, let's\nthink about a 30 year fixed. 30 year fixed mortgage.\nWhat will happen is you will have a fixed mortgage\npayment every month, and I'll draw a little bar graph\nto show the size of your payment. You'll see why I'm doing that in a second. Let me just draw a little\nbit of a graph here. Each of these blocks represent your monthly payment for that month; and I'm just going to make up the\nnumber, let's say it is $2,000. I actually haven't figured out the math of what is the exact\npayment for a 30 year fixed with a 5% interest rate for $160,000; but, let's just say, for the sake\nof simplicity, it's $2,000 a month. This height right over here,\nlet me make it like this. This is $2,000 a month. $2,000. This is month 1, then you\nwill pay $2,000 in month 2. So on and so forth, all the way. If you have 30 years times 12 months, you're going to get all\nthe way to month 360; and that is going to be your last payment. Month 360 is the last payment in year 30, and you would have paid off your loan. The interesting thing here\nis in the first month, since you've borrowed\nso much from the bank, you've borrowed $160,000, the interest that you have to pay on it\nis going to be pretty large. Most of the initial payments\nare going to be interest. I'm going to do the interest\nin this magenta color. In that first payment. Oh, that's\nnot magenta. This is magenta. In that first payment it's\ngoing to be mostly interest. You're going to pay a little\nbit off of the actual loan; so that right there is\nyour principle payment. Let's say, after that first\nmonth, the principle part of that $2,000 is, and\nI'm just making up numbers for the sake of simplicity,\nlet's say that is $200, and the interest portion is $1,800. I'm not actually working it\nthrough with these assumptions. You don't even have to assume\nthat's a $160,000 loan, but the general idea here\nis after this first month you would have paid $200 off of your loan. If it was $160,000 loan,\nafter that fist month, you don't owe $160,000 minus 2,000, because 1,800 of that was interest. You now owe $160,000 minus\n$200, so you now owe $159,800. In the next period your interest\nis going to be a little bit lower. It's going to be just a little bit lower, and your principle, since you're paying the same fixed payment\nof $2,000 every month, is going to be a little bit higher. Maybe it's going to be, in the next month, something slightly higher;\nI don't know, $202. You keep going like that\nand the math works out; they figure out the payment\nso that by that last payment you're paying\nvery little interest, you're paying very little interest, and most of that last\npayment is principle. It's actually being used for the loan, and then after that last\npayment, the loan is paid off. This will happen over 30\nyears; this is a 30 year term. A 15 year fixed is the same exact idea, except instead of it taking 30 years to pay off the loan, you're\ngoing to do it over 15 years. Instead of it being 360 months, in the 15 year case, it\nis going to be 180 months; and because of that,\nyour payment for the same loan amount is going to\nbe higher every month because you're paying it off quicker. You're paying it off in fewer months. Instead of $2,000 a month,\nmaybe it is something like $2,800 a month for the 15 year case. You're paying it off quicker. The 5/1 ARM case, and you'll see, and there are many types of ARMs, and I'm going to explain to\nyou in a second what an ARM is, but the 5/1 is the most typical. I'll explain what that means in a second. ARM means 'Adjustable Rate Mortgage.' Adjdustable Rate Mortgage As you see, in these situations we had the word 'fixed,' and\nthey were called fixed because the interest rate was fixed; whatever your remaining\nloan balance was you paid the same fixed amount of\ninterest for the next period. For this 30 year fixed,\nwe are being quoted a 5% fixed rate over the next\n30 years; will not change. For the 15 year, we're\nquoted a 4% fixed rate. For the ARM, the rate can change. When someone tells you about a 5/1 ARM, they're actually talking about\nsomething called a hybrid ARM; but, the general idea behind an adjustable rate mortgage is the\namount of interest you pay on your remaining balance will change. It will change according to some index. The most typical types of\nadjustable rate mortgages are things like this hybrid\nARM; so this is a hybrid. A hybrid, it's viewed as\na mixture of 2 things, or a combination of 2 things. What a hybrid adjustable rate mortgage is it has fixed rate for some period of time. In this case, it's a\nfixed rate for 5 years, then the interest rate\ncan change once a year after that, or every 1 years after that. That's what this right\nover here is telling you. In the case of an adjustable rate mortgage your payment might look\nsomething like this, and I'll just make up\nnumbers for simplicity just to give you the flavor\nof what it might look like. In the case of a 5/1, your\nfirst 5 years are fixed. Your first 5 years. Month 1\nis going to look like that. Month 2 is going to look like that. You go all the way to month 60, which is the last month in the 5 years and it's going to look like that. That's 1, that's month\n2, that is month 60. This is the course of 5 years. This is over the course of 5 years. Over the course of 5 years,\nthe idea is fairly similar. You're going to pay, some\npart of this is going to be interest, and the remainder is going to actually be used to pay down the loan. Each month you're going to pay down a little bit more of the loan, and you're going to have to pay a\nlittle less in interest. Make that a little bit bigger. You're going to have to pay\na little bit less interest, because you have less\nremaining on your loan, but by year 5, or month 60, you\nstill haven't paid your loan off. Maybe the interest is right over there, and actually it'll probably\nbe higher than that. I don't want to be too exact, but maybe your interest is\ngoing to be right over here; and this is what you're\npaying down from the loan. For a hybrid adjustable rate mortgage, after that 5 year period, the bank can now change the interest rate. The interest rate is going to be dependent on some kind of underlying thing that everyone is paying attention to. That underlying thing\nincreases in interest. In this 5/1 ARM, it starts\noff at a 3% interest. If, because of the thing that we're paying attention to, and I'll talk\nmore about that in a second, interest rates all of a sudden go up. Let's say they go up a\nlot, then all of a sudden your payment could increase. Your payment could increase\nbecause the general idea behind a 5/1 ARM\nis that you are still going to pay it off in 30 years. They typically, I should\nsay, have a 30 year term. If you just stick with this loan, you never try to borrow other money to replace this loan, which\nis called a refinance, if you just stick with this\nloan it will take you 30 years to pay it off, but after the first 5 years the amount of interest\nyou pay might actually change, so your payment\nmight actually change. If the interest rate\ngoes up, all of a sudden you might have to pay a lot more interest all of a sudden in month 61, or in year 6. Let me do that in, I can do that\npart in that same blue color. For year 6, since this is a 5/1 ARM, they can't change the interest\nrate again until year 7, so you'll pay this constant\namount until year 7. Then, they can change the rate again. There usually are some caps on how much they can\nchange the rate each year, or how much they can\nchange the rate in total; but it is a little bit riskier because you really don't know\nwhat your payment might be in year 6, or year 7, especially\nif interest rates go up a lot. Now, you might be asking what determines what that new interest rate\nis in after the 5 years. They usually pick some type of index. The most typical are,\nespecially in the United States, treasury securities; so,\nthey'll look at the 10 year interest rate that\nessentially the government has to pay when it borrows money, and they'll usually take\nsome premium over this. If the 10 year treasury is at 2%, the bank might put in your loan documents that after the initial\n5 year fixed period, you will pay 10 year treasury rate plus, maybe you'll pay that plus 1%. You start off paying the 3%, that's fixed even if the treasury does\nall sorts of crazy things, even if it goes up to\n5%, you're just going to keep paying the 3%\nfor the first 5 years, but then in that 6th year, let's say that, let me write it over here, let's say that in year 6\nthe treasury security rate now has bumped up to 4%, then by contract, by what's in your loan document, you're going to have to pay that plus 1%. Now, your mortgage is\ngoing to reset to have a 5% rate, have a higher rate. You might get lucky, though. Maybe the treasury rate goes down, maybe it goes to 1%,\nand then your mortgage rate would actually be 1% plus 1%, so it could actually go down to 2%. But the general idea is\nthat's a little riskier, because you really don't know how predictable that\npayment's going to be. Most times, if you look\nat quoted interest rates, you'll see that the 30\nyear fixed rate is higher than the 15 year fixed rate, which\nis higher than the adjustable rate. That's because the bank, there's a couple of different forms of risk,\nbut the bank is taking the least amount of risk\non the adjustable rate mortgage, and taking the most\nrisk on the 30 year fixed. The biggest risk here, there's\nthe risk that you don't pay it off; but that's\nwhy they like to see a down payment, because they can get the house back and\nhopefully the house doesn't devalue by more than your down payment. But, even more than that,\nthere's an interest rate risk. Because what happens if\nthe bank lends you money, lends you a big chunk of money at 5%, and that interest rates go up to 6%, 7%, what if they go up to 10%? What if the bank's borrowing cost, the amount of money the\nbank has to pay people to borrow money, goes up to 10%? Then it will be taking\na loss on your loan, and they're fixing it\nfor so long, that's why they want to make up for some of that risk by charging you higher interest. A 15 year loan? A little bit less risk, so they'll have a little\nbit lower interest. A 5/1 ARM? Even lower risk. They're only fixed for 5 years, and then after that this will float with the prevailing interest\nrate on an annual basis. Hopefully that gives you\na little bit of a primer of mortgage interest\nrates, but I want to really make sure that you don't, just this video isn't all you need to take out a loan. It's super important to\nread the fine details on what's happening with that loan, especially if you're\nbuying something more, if you're taking out a more exotic loan like an adjustable rate mortgage, or an interest-only\nloan, or an option ARM, or any of those more exotic things.",
+  "segment_count": 293
+}

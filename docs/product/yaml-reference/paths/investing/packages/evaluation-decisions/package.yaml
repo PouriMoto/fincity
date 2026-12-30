@@ -1,0 +1,44 @@
+schema_version: 1
+id: investing.evaluation-decisions
+version: 1
+order: 60
+status: planned
+title:
+  fa: ارزیابی و تصمیم‌گیری سرمایه‌گذاری
+  en: Investment Evaluation and Decisions
+description:
+  fa: ارزیابی ادعاها و گزینه‌ها و ثبت منطق تصمیم.
+  en: A structured learning package covering investment evaluation and decisions.
+problem_statement:
+  fa: ارزیابی ادعاها و گزینه‌ها و ثبت منطق تصمیم.
+  en: A learner needs a structured way to understand and apply investment evaluation and decisions.
+prerequisites: []
+learning_objectives:
+- id: investing.evaluation-decisions.objective.1
+  text:
+    fa: فرد بتواند مفاهیم اصلی «ارزیابی و تصمیم‌گیری سرمایه‌گذاری» را در یک موقعیت آموزشی توضیح دهد و به کار گیرد.
+    en: Learners can explain and apply the core ideas of investment evaluation and decisions in a learning scenario.
+parts:
+- decision-checklist
+- claims-fraud
+- opportunity-cost
+- investor-psychology
+lesson_ids:
+- decision-framework
+- investment-claims
+- opportunity-cost
+- psychology
+measurement_dimensions:
+- investment_literacy
+indicator_ids:
+- investment_claim_evaluation
+- risk_return_understanding
+activity_ids: []
+completion:
+  required_parts: all
+  final_review: null
+  completion_does_not_imply_real_world_financial_improvement: true
+estimated_minutes: null
+content_quality:
+  evidence_review_required: true
+  expert_review_required_for_high_stakes_topics: true

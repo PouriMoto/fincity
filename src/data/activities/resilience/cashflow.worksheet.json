@@ -1,0 +1,15 @@
+{
+ "version": 1,
+ "type": "worksheet",
+ "status": "live",
+ "title": { "fa": "کاربرگ نقشه‌ی یک ماه", "en": "One-month cash-flow worksheet" },
+ "entry": {
+  "fa": "/worksheets/resilience/cashflow-fa.html",
+  "en": "/worksheets/resilience/cashflow-en.html"
+ },
+ "measures": ["cashflow_mapping"],
+ "completion": "user_submitted",
+ "mode": "api",
+ "bands": [],
+ "storage": "bands_only"
+}

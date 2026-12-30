@@ -1,0 +1,22 @@
+schema_version: 1
+id: life-design.future-scenarios.future-paths
+version: 1
+order: 10
+status: planned
+title:
+  fa: مسیرهای محتمل
+  en: Plausible futures
+description:
+  fa: بررسی چند مسیر ممکن و اثر آن‌ها بر اهداف.
+  en: Explore plausible paths and their effects on goals.
+learning_objectives:
+- id: life-design.future-scenarios.future-paths.objective.1
+  text:
+    fa: فرد بتواند بررسی چند مسیر ممکن و اثر آن‌ها بر اهداف.
+    en: Learners can Explore plausible paths and their effects on goals.
+  status: draft_for_review
+lesson_ids:
+- future-paths
+activity_ids: []
+indicator_ids:
+- major_decision_scenario
